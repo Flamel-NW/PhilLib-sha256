@@ -1,8 +1,24 @@
 # Reading PhilLib's formalizations
 
-[Home](../README.md) · [Theorem signatures](Theorems.md) · [Regression examples](../PhilLibTest/Examples.lean)
+[Home](../README.md) · [Theorem signatures](Theorems.md) · [Theory comparisons](Comparisons.md) · [Regression examples](../PhilLibTest/Examples.lean)
 
 Start with the quantifiers and assumptions in a theorem's signature. Examine which possibilities the model allows and compare the formalization with the original argument. The references below trace each problem to the literature. The specific models, finite sets of worlds, types, and theorem names belong to PhilLib's reconstructions.
+
+## Guides to comparisons
+
+The numbered sections below introduce the original models. The following guides develop comparisons, countermodels and connections between them.
+
+| Guide | Questions |
+| --- | --- |
+| [How to compare positions](Interactions.md) | What distinguishes a strict implication, independence, a conflict and a reversal? Which assumptions govern quantified modality, conditional reasoning, closure, semantics, duties, confirmation and abstraction? |
+| [Belief change and consequence](BeliefChange.md) | When do revision and contraction recover each other? Can an announcement undermine itself? Which inferences separate classical logic, K3, LP and FDE? |
+| [Bayesian agreement](Agreement.md) | Can two agents know each other's posteriors yet disagree? |
+| [Comparisons across domains](Bridges.md) | How do determination, knowledge and identification relate? When do accounts of causation, supervenience, parthood and identity diverge? |
+| [Personal identity](PersonalIdentity.md) | What do fission, fusion and delayed branching show about psychological continuity? |
+| [Branching time](Time.md) | When do history-relative and historical-necessity readings of future claims agree? |
+| [Ravens](Ravens.md) | Which invariance assumption makes a white shoe confirm a generalization about ravens? |
+| [Welfare, rights and decision](Welfare.md) | When do social choice principles conflict? When do decision rules and welfare criteria reverse their judgments? |
+| [Modal ontological arguments](Ontological.md) | Which frame properties license the two modal steps? What happens with the reverse possibility premise? |
 
 ## 1. Logical tools
 

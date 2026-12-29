@@ -1,2 +1,11 @@
+import PhilLibTest.Agreement
 import PhilLibTest.Audit
+import PhilLibTest.BeliefChange
+import PhilLibTest.Bridges
+import PhilLibTest.Comparisons
 import PhilLibTest.Examples
+import PhilLibTest.Ontological
+import PhilLibTest.PersonalIdentity
+import PhilLibTest.Ravens
+import PhilLibTest.Time
+import PhilLibTest.Welfare

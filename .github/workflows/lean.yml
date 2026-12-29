@@ -16,7 +16,8 @@ jobs:
           auto-config: false
           build: true
           test: true
-      - name: Check theorem index
+      - name: Check proof and comparison indexes
         run: |
           lake env lean scripts/Index.lean
-          git diff --exit-code -- docs/Theorems.md
+          node scripts/CheckExplorer.mjs
+          git diff --exit-code -- docs/Theorems.md docs/Comparisons.md docs/Explorer.html
