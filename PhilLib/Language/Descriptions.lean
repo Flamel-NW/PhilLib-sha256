@@ -19,6 +19,7 @@ structure PartialTruth where
   negative : Prop
   disjoint : ¬ (positive ∧ negative)
 
+/-- The partial reading receives either positive or negative support. -/
 def PartialTruth.Defined (p : PartialTruth) := p.positive ∨ p.negative
 
 /-- Negative predication preserves the presupposition of unique existence. -/
@@ -94,6 +95,7 @@ theorem scope_iff_rigid :
     rw [dicto_iff, re_iff]
     exact ⟨fun h v => (rigid v w) ▸ h v, fun h v => (rigid w v) ▸ h v⟩
 
+/-- The unique bearer coincides with the world label on the two-world space. -/
 def varies : Description Bool Bool :=
   ⟨fun w d => d = w, id, fun _ => rfl, fun _ _ h => h⟩
 
@@ -111,6 +113,16 @@ theorem scope_independent : Independent varies.Dicto (varies.Re true) := by
     cases bad
   · exact fun h => (varies.dicto_iff _).mp h true
   · exact fun h => (varies.re_iff _ _).mp h false
+
+/-- At one selected world, one implication from de dicto to de re for the defining condition characterizes rigidity. -/
+theorem single_test_iff_rigid (w₀ : W) :
+    (a.Dicto a.condition → a.Re w₀ a.condition) ↔ Rigid a.bearer := by
+  constructor
+  · intro h
+    have fix := (a.re_iff w₀ _).mp (h ((a.dicto_iff _).mpr a.satisfies))
+    exact fun u v => (a.unique u _ (fix u)).symm.trans (a.unique v _ (fix v))
+  · intro h _
+    exact (a.re_iff _ _).mpr fun w => (h w w₀) ▸ a.satisfies w
 
 end Description
 end PhilLib.Language

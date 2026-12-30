@@ -1,0 +1,1911 @@
+[
+  {
+    "theorem": "PhilLib.CK.extensions_independent",
+    "kind": "definition",
+    "term": "PhilLib.CK.extra",
+    "analysis": "The syntactic separation uses soundness on permissive selections. Pinning selection to the antecedent validates both schemes at once.",
+    "probes": [
+      "hf_selection"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CK.id_iff",
+    "kind": "definition",
+    "term": "PhilLib.CK.Validates",
+    "analysis": "An atom can name any antecedent, so ID detects selecting a nonmember. The soundness direction needs no atom witness.",
+    "probes": [
+      "hf_selection"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CK.mp_iff",
+    "kind": "definition",
+    "term": "PhilLib.CK.Centered",
+    "analysis": "Two independently valued letters can name the antecedent and its selection, forcing self-selection without uniqueness.",
+    "probes": [
+      "hf_ties"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CK.ranked_mp",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.WeakCenter",
+    "analysis": "Closest retains all minima, so selecting the actual point for every true antecedent requires only a weak minimum.",
+    "probes": [
+      "hf_ties"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CK.selection_independence",
+    "kind": "definition",
+    "term": "PhilLib.CK.Success",
+    "analysis": "Success controls selected outsiders while centering controls omitted actual points. Requiring the exact antecedent extension settles both.",
+    "probes": [
+      "hf_selection"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Causation.Examples.butFor_strict_contingent",
+    "kind": "model",
+    "term": "PhilLib.Causation.Examples.redundant",
+    "analysis": "The actual backup masks dependence, yet turning it off reveals the contrast. Requiring the actual background for both tests removes this gap.",
+    "probes": [
+      "hf_background"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Causation.Examples.butFor_sufficient_independent",
+    "kind": "definition",
+    "term": "PhilLib.Causation.Sufficient",
+    "analysis": "Varying the background separates necessity here from sufficiency throughout. Conjunction needs a partner, while disjunction allows backup.",
+    "probes": [
+      "hf_background"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Causation.Examples.contingent_sufficient_independent",
+    "kind": "definition",
+    "term": "PhilLib.Causation.Sufficient",
+    "analysis": "Sufficiency can hold for a constant outcome that never changes under intervention. Requiring avoidability blocks this direction of separation.",
+    "probes": [
+      "hf_unavoidable"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Causation.butFor_equivalent_intervention",
+    "kind": "definition",
+    "term": "PhilLib.Causation.asModel",
+    "analysis": "The intervention fixes the original background and changes only x. Simultaneous removal of a backup could yield a different verdict.",
+    "probes": [
+      "hf_background"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Causation.butFor_implies_contingent",
+    "kind": "definition",
+    "term": "PhilLib.Causation.Actual",
+    "analysis": "Actuality sets x to true, so the observed background itself witnesses the required contrast. No monotonicity is used.",
+    "probes": [
+      "hf_background"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Causation.prevention",
+    "kind": "definition",
+    "term": "PhilLib.Causation.Contingent",
+    "analysis": "Unequal intervention functions can differ solely through prevention. Monotonicity excludes that orientation and restores a positive contrast.",
+    "probes": [
+      "hf_prevention"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CauseMembership.alone_strict",
+    "kind": "definition",
+    "term": "PhilLib.CauseMembership.Joint",
+    "analysis": "The backup must work here yet fail in some other context. With a singleton background the joint alternative disappears.",
+    "probes": [
+      "hf_fixed_context"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CauseMembership.binary_iff",
+    "kind": "definition",
+    "term": "PhilLib.CauseMembership.fromSituation",
+    "analysis": "If an off-switch contrast lies away from actuality, two backgrounds exhaust the possibilities. This exhaustion, rather than Boolean labels, supplies uniform sufficiency.",
+    "probes": [
+      "hf_binary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CauseMembership.part_iff",
+    "kind": "definition",
+    "term": "PhilLib.CauseMembership.Part",
+    "analysis": "The contrast alone leaves open whether a backup works at actuality and whether turning x on always suffices. The extra disjunction settles exactly those cases.",
+    "probes": [
+      "hf_binary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CauseMembership.three_strict",
+    "kind": "model",
+    "term": "PhilLib.CauseMembership.three",
+    "analysis": "A third context can defeat uniform sufficiency while the first masks dependence and the second witnesses it. Exhaustion by two contexts forbids this configuration.",
+    "probes": [
+      "hf_binary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Closeness.alternating",
+    "kind": "model",
+    "term": "PhilLib.Closeness.change",
+    "analysis": "Missing minima explain both vacuous verdicts. Failure of both sphere alternatives also needs a consequent that never stabilizes on the changed worlds.",
+    "probes": [
+      "hf_tail"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Closeness.defeats",
+    "kind": "field",
+    "term": "PhilLib.Closeness.Order",
+    "analysis": "Reflexivity makes the cutoff good. Totality turns exclusion of a bad rival from the cutoff into strict defeat.",
+    "probes": [
+      "hf_incomparable"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Closeness.eventual",
+    "kind": "model",
+    "term": "PhilLib.Closeness.approach",
+    "analysis": "Excluding none and reversing the natural order make the cutoff a whole tail of indices. An initial exception can be ignored.",
+    "probes": [
+      "hf_tail"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Closeness.limit_iff",
+    "kind": "definition",
+    "term": "PhilLib.Closeness.Limit",
+    "analysis": "An attained minimum supplies a sphere via transitivity. With a live antecedent, testing falsity exposes vacuous minima by reflexivity.",
+    "probes": [
+      "hf_bounded_change"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Closeness.ranked",
+    "kind": "definition",
+    "term": "PhilLib.Closeness.byRank",
+    "analysis": "Natural ranks guarantee attainment even with ties. The comparison only needs attainment for this antecedent, which can also hold in the approach order.",
+    "probes": [
+      "hf_bounded_change"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Closeness.stricter",
+    "kind": "model",
+    "term": "PhilLib.Closeness.approach",
+    "analysis": "The live changed worlds approach the center without attaining it, making every minima test pass. Bounding their indices restores a minimum.",
+    "probes": [
+      "hf_bounded_change"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Closeness.to_minima",
+    "kind": "definition",
+    "term": "PhilLib.Closeness.Nearest",
+    "analysis": "A nearest point is below every antecedent cutoff by definition, so the forward direction survives without totality or transitivity.",
+    "probes": [
+      "hf_loose_minimum"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Constitution.historical_iff",
+    "kind": "definition",
+    "term": "PhilLib.Constitution.tests",
+    "analysis": "The admissible tests recover every actual stage value, including absence. Modal differences outside that history cannot rescue historical discernibility.",
+    "probes": [
+      "hf_history"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Constitution.identical_modal",
+    "kind": "definition",
+    "term": "PhilLib.Constitution.Identical",
+    "analysis": "Substitution of identical objects into a single stage function works across worlds. Modal stage agreement alone permits distinct objects with duplicate profiles.",
+    "probes": [
+      "hf_history"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Constitution.modal_actual",
+    "kind": "definition",
+    "term": "PhilLib.Constitution.ModalAgreement",
+    "analysis": "Specializing to the distinguished world loses information. Counterfactual survival may vary despite complete actual agreement.",
+    "probes": [
+      "hf_history"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.ThreeWorlds.ranked_to_material",
+    "kind": "model",
+    "term": "PhilLib.Counterfactual.ThreeWorlds.distance",
+    "analysis": "The actual antecedent can fail while a closest changed world falsifies the consequent. Tied alternatives are dispensable for this gap.",
+    "probes": [
+      "hf_vacuous"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.ThreeWorlds.strict_to_material",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.Material",
+    "analysis": "Material truth inspects just the point, so a second antecedent world suffices to break universal implication independently of any ranking.",
+    "probes": [
+      "hf_vacuous"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.ThreeWorlds.strict_to_ranked",
+    "kind": "model",
+    "term": "PhilLib.Counterfactual.ThreeWorlds.distance",
+    "analysis": "A more distant antecedent world can refute the consequent outside the closest set. A flat row removes this source of strictness.",
+    "probes": [
+      "hf_flat"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.modus_ponens_iff",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.WeakCenter",
+    "analysis": "All rank-cut consequents are available to detect an actual world above the minimum. Ties preserve modus ponens.",
+    "probes": [
+      "hf_ties"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.single_iff",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.Single",
+    "analysis": "Excluded middle with arbitrary consequents distinguishes two selections, but it supplies no selected world by itself.",
+    "probes": [
+      "hf_double",
+      "hf_empty_row"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.single_strict",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.CEM",
+    "analysis": "The empty selection satisfies both conditional alternatives vacuously and defeats the existence part of being single.",
+    "probes": [
+      "hf_empty_row"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.true_antecedent_iff",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.Center",
+    "analysis": "The converse from actual truth can fail at a tied rival because the language can single out the actual point.",
+    "probes": [
+      "hf_ties"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.universal_iff_flat",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.Ranked",
+    "analysis": "A nonconstant rank row hides a higher-ranked antecedent member. Admitting all consequents lets the comparison detect every such omission.",
+    "probes": [
+      "hf_flat"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.universal_implies_ranked",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.Universal",
+    "analysis": "Universal truth transfers through membership alone. Neither a ranking nor nonempty selection is required.",
+    "probes": [
+      "hf_unranked"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.conjunction_iff",
+    "kind": "definition",
+    "term": "PhilLib.Counterpart.UniqueAt",
+    "analysis": "Conjoining two existential reports at a world requires the same witness. Singleton predicates expose any two distinct matches there.",
+    "probes": [
+      "hf_counterparts"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.identity_iff",
+    "kind": "definition",
+    "term": "PhilLib.Counterpart.Could",
+    "analysis": "Equality requires the same individual at the witnessing world. Allowing other matches can create possibilities that the individual never realizes.",
+    "probes": [
+      "hf_counterparts"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.multiple",
+    "kind": "field",
+    "term": "PhilLib.Counterpart.Lawful",
+    "analysis": "The home restriction applies to cohabitants of the source. It does not limit the number of matches in a foreign world.",
+    "probes": [
+      "hf_counterparts"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.must_box",
+    "kind": "field",
+    "term": "PhilLib.Worlds.Atlas",
+    "analysis": "The box ranges over every related object, so coverage supplies a world for each. The property must be independent of that world.",
+    "probes": [
+      "hf_uncovered"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.nontransitive",
+    "kind": "model",
+    "term": "PhilLib.Counterpart.matchTwin",
+    "analysis": "Symmetric cross-world matches can compose through a common counterpart into distinct cohabitants. The home rule then obstructs transitivity.",
+    "probes": [
+      "hf_counterparts"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.cumulative_iff",
+    "kind": "definition",
+    "term": "PhilLib.Defeasible.Cumulative",
+    "analysis": "One inclusion comes from Cut and the other from Cautious by testing the selected sets themselves. Input success is dispensable.",
+    "probes": [
+      "hf_unresponsive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.monotone_iff",
+    "kind": "definition",
+    "term": "PhilLib.Defeasible.Monotone",
+    "analysis": "Recovering inclusion uses the earlier output as an admissible conclusion. Constant outputs meet both tests even when revision ignores the input.",
+    "probes": [
+      "hf_unresponsive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.row",
+    "kind": "definition",
+    "term": "PhilLib.Defeasible.Accept",
+    "analysis": "Acceptance and the conditional use the same universal test over one selection row, including the vacuous empty case.",
+    "probes": [
+      "hf_empty_row"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Dependence.role_loss",
+    "kind": "definition",
+    "term": "PhilLib.Dependence.Generic",
+    "analysis": "Persistence of an individual does not ensure availability of a specified role. Existence and role satisfaction are independent predicates.",
+    "probes": [
+      "hf_roles"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Dependence.singleton_iff",
+    "kind": "definition",
+    "term": "PhilLib.Dependence.Rigid",
+    "analysis": "A fixed singleton role forces the same witness whenever the dependent exists. A world-indexed singleton can instead change its bearer.",
+    "probes": [
+      "hf_roles"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Dependence.uniform_implies_generic",
+    "kind": "definition",
+    "term": "PhilLib.Dependence.Uniform",
+    "analysis": "Reusing one bearer is sufficient even without possible existence of the dependent. Changing roles defeats the reverse despite constant domains.",
+    "probes": [
+      "hf_roles"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Essence.analysis_invariant",
+    "kind": "definition",
+    "term": "PhilLib.Essence.Analysis",
+    "analysis": "Identifying essence with conditional necessity enforces invariance under agreement wherever the bearer exists. Invariance alone can leave all essences empty.",
+    "probes": [
+      "hf_essence"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Essence.categorical_implies",
+    "kind": "definition",
+    "term": "PhilLib.Essence.Conditional",
+    "analysis": "Categorical truth supplies every guarded instance. A single absence can defeat the converse even when the property holds throughout existence.",
+    "probes": [
+      "hf_essence"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FO.Free.eg_iff",
+    "kind": "definition",
+    "term": "PhilLib.FO.Free.EG",
+    "analysis": "Equality to the weakened term forces any existential witness to be its very value. A nonempty inner domain alone cannot license generalization.",
+    "probes": [
+      "hf_free_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FO.Free.negative_identity",
+    "kind": "definition",
+    "term": "PhilLib.FO.Free.assess",
+    "analysis": "Negative equality checks existence even for identical terms. Positive equality compares the outer values directly.",
+    "probes": [
+      "hf_free_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FO.Free.neutral_identity",
+    "kind": "definition",
+    "term": "PhilLib.FO.Free.assess",
+    "analysis": "Neutral evaluation guards both signs with definedness, so absent self-identity is gappy where negative evaluation supplies a negative sign.",
+    "probes": [
+      "hf_free_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FO.Free.ui_eg",
+    "kind": "definition",
+    "term": "PhilLib.FO.Free.UI",
+    "analysis": "The shared existence criterion uses unrestricted equality and its negation as tests in evalOn. Both rules fail for the same outside value.",
+    "probes": [
+      "hf_free_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FO.Free.ui_iff",
+    "kind": "definition",
+    "term": "PhilLib.FO.Free.UI",
+    "analysis": "Universal quantification ranges only over E. Disequality to an outside term holds throughout that range and fails at the term itself.",
+    "probes": [
+      "hf_free_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Grounding.no_base",
+    "kind": "definition",
+    "term": "PhilLib.Grounding.Founded",
+    "analysis": "Asymmetry forbids a two-way dependency yet need not supply a fundamental term. Even a strict transitive regress can lack one.",
+    "probes": [
+      "hf_regress"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Grounding.order_strict",
+    "kind": "field",
+    "term": "PhilLib.Grounding.Strict",
+    "analysis": "Irreflexivity and transitivity control finite returns. The unbounded descending chain can defeat well-foundedness despite these two laws.",
+    "probes": [
+      "hf_regress"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.branching_conflict",
+    "kind": "definition",
+    "term": "PhilLib.IPC.DirectedAbove",
+    "analysis": "The conflict needs successors with no common future. A split that later rejoins can coexist with weak excluded middle.",
+    "probes": [
+      "hf_reunion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.classical_strict",
+    "kind": "model",
+    "term": "PhilLib.IPC.chain",
+    "analysis": "A one-way future validates prelinearity without forcing truth back to the present. Two points already suffice.",
+    "probes": [
+      "hf_two_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.em_dne",
+    "kind": "definition",
+    "term": "PhilLib.IPC.forces",
+    "analysis": "Reflexivity allows double-negation elimination to be applied here to double-negated excluded middle. Both principles can still fail on a growing chain.",
+    "probes": [
+      "hf_two_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.em_iff",
+    "kind": "field",
+    "term": "PhilLib.IPC.Valuation",
+    "analysis": "Symmetry brings future truth back only for persistent forcing. Conversely, principal upsets can expose any missing return edge.",
+    "probes": [
+      "hf_persistence"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.em_linear",
+    "kind": "definition",
+    "term": "PhilLib.IPC.Base",
+    "analysis": "Transitivity combines the return edge supplied by excluded middle with the other forward edge. Comparable futures alone need no such return.",
+    "probes": [
+      "hf_two_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.em_s5",
+    "kind": "definition",
+    "term": "PhilLib.IPC.Base",
+    "analysis": "The carrier already supplies reflexivity and transitivity. Symmetry completes S5 and yields excluded middle only with the prescribed persistent valuations.",
+    "probes": [
+      "hf_persistence"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.linear_ordered",
+    "kind": "definition",
+    "term": "PhilLib.IPC.OrderedPossibilities",
+    "analysis": "Singleton possibilities test each pair of successors for comparability. A shared later state cannot order incomparable possibilities.",
+    "probes": [
+      "hf_reunion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.linear_strict",
+    "kind": "model",
+    "term": "PhilLib.IPC.diamond",
+    "analysis": "A common top witnesses directedness even when no order holds between the middle points, separating weak excluded middle from prelinearity.",
+    "probes": [
+      "hf_reunion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.linear_weak",
+    "kind": "definition",
+    "term": "PhilLib.IPC.ConnectedAbove",
+    "analysis": "A comparison supplies a common future by reflexivity at its upper endpoint. A common future need not be either endpoint.",
+    "probes": [
+      "hf_reunion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.material_fails",
+    "kind": "definition",
+    "term": "PhilLib.IPC.goedel",
+    "analysis": "Material negation sees only the present failure of the boxed atom. Translated negation must also exclude its later onset.",
+    "probes": [
+      "hf_two_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.prelinearity_iff",
+    "kind": "definition",
+    "term": "PhilLib.IPC.principal",
+    "analysis": "Two principal upsets probe comparability of successors, while persistence extends a comparison to arbitrary formulas. Rejoining leaves the test sensitive to the original split.",
+    "probes": [
+      "hf_reunion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.stable",
+    "kind": "definition",
+    "term": "PhilLib.IPC.goedel",
+    "analysis": "Persistence of the translation gives the forward box. Dropping reflexivity can make its box true at a dead end even for translated falsity.",
+    "probes": [
+      "hf_dead_end"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.weak_convergence",
+    "kind": "definition",
+    "term": "PhilLib.IPC.Convergence",
+    "analysis": "Testing convergence with the upset of one successor forces a joint extension. The argument needs no ordering of the competing successors.",
+    "probes": [
+      "hf_reunion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.IPC.weak_iff",
+    "kind": "definition",
+    "term": "PhilLib.IPC.DirectedAbove",
+    "analysis": "A joint extension makes a possible persistent truth dense. A principal valuation recovers such an extension from weak excluded middle.",
+    "probes": [
+      "hf_reunion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identity.Spheres.invariant_conflict",
+    "kind": "model",
+    "term": "PhilLib.Identity.Spheres.apart",
+    "analysis": "The exchange automorphism makes every admissible invariant test agree on the two spheres. Adding one asymmetric test removes the obstruction.",
+    "probes": [
+      "hf_thisness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identity.Spheres.pii_strict_leibniz",
+    "kind": "definition",
+    "term": "PhilLib.Identity.Leibniz",
+    "analysis": "Substitution holds for any family. Invariant tests on the two spheres can lose the converse even though a single asymmetric test can recover it.",
+    "probes": [
+      "hf_thisness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identity.invariant_pii_equivalent_rigidity",
+    "kind": "definition",
+    "term": "PhilLib.Identity.Invariant",
+    "analysis": "Automorphisms preserve every allowed predicate. If all points are fixed then even singleton tests are invariant, supplying the converse.",
+    "probes": [
+      "hf_thisness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identity.pii_equivalent_determination",
+    "kind": "definition",
+    "term": "PhilLib.Identity.profile",
+    "analysis": "Extensional equality of profiles uses exactly the admitted tests. A separating family can be much smaller than the family of all predicates.",
+    "probes": [
+      "hf_thisness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identity.pii_of_thisnesses",
+    "kind": "definition",
+    "term": "PhilLib.Identity.Thisnesses",
+    "analysis": "Being identical to the second object is enough to distinguish a given pair. On a two-object domain one such test suffices without every thisness.",
+    "probes": [
+      "hf_thisness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.ability_factivity",
+    "kind": "definition",
+    "term": "PhilLib.Frame.T",
+    "analysis": "With identity feasibility the only possible witness is the actual point. Broader ability can satisfy the requirement without factivity.",
+    "probes": [
+      "hf_ability"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.revision_cem",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.CEM",
+    "analysis": "Decisiveness and conditional excluded middle both quantify over every conclusion on a fixed selected row. Empty selections count as decisive too.",
+    "probes": [
+      "hf_singleton_rank"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.revision_conditional",
+    "kind": "definition",
+    "term": "PhilLib.Counterfactual.Ranked",
+    "analysis": "Both directions use all input predicates to expose strict rank differences. A flat row makes revision return the input and tests every antecedent world.",
+    "probes": [
+      "hf_singleton_rank",
+      "hf_flat"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.s5_kd45",
+    "kind": "field",
+    "term": "PhilLib.Frame.S5",
+    "analysis": "The reflexive, symmetric and transitive fields force seriality and both introspections. A common fixed target gives all three without a loop at every point.",
+    "probes": [
+      "hf_ability"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.s5_s4",
+    "kind": "field",
+    "term": "PhilLib.Frame.S4",
+    "analysis": "Removing symmetry admits a genuine one-way preorder, so reflexivity and transitivity alone cannot force S5.",
+    "probes": [
+      "hf_two_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.strict_decisive_conflict",
+    "kind": "model",
+    "term": "PhilLib.Counterfactual.closest",
+    "analysis": "Full agreement with universal implication forces flatness, whereas deciding every conditional forbids ties between distinct worlds. On one world both hold.",
+    "probes": [
+      "hf_singleton_rank"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.all_iff",
+    "kind": "field",
+    "term": "PhilLib.Inventory.Model",
+    "analysis": "The inclusion field supplies one direction of universal agreement. Testing occurrence itself recovers the other inclusion from agreement.",
+    "probes": [
+      "hf_omitted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.global_barcan",
+    "kind": "definition",
+    "term": "PhilLib.Inventory.Global",
+    "analysis": "Universal accessibility tests every pair of inventories. Identity accessibility permits local Barcan validity alongside changing domains.",
+    "probes": [
+      "hf_disconnected",
+      "hf_inventory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.global_iff",
+    "kind": "field",
+    "term": "PhilLib.Inventory.Model",
+    "analysis": "Support moves counted objects to possible occurrence before globality moves them back. Local inclusion is needed to recover globality from constant counts.",
+    "probes": [
+      "hf_omitted",
+      "hf_unsupported"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.witness_iff",
+    "kind": "definition",
+    "term": "PhilLib.Inventory.PossibilistAt",
+    "analysis": "Possibilism here needs one counted outsider. Classical negation extracts such an object from failed actualism without requiring unrestricted counting.",
+    "probes": [
+      "hf_inventory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.finite_limit",
+    "kind": "model",
+    "term": "PhilLib.LTL.through",
+    "analysis": "Recurrence and stabilization both reduce to truth at the last live instant, regardless of all earlier changes.",
+    "probes": [
+      "hf_last"
+    ],
+    "lemmas": [
+      "PhilLib.LTL.finite_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.infinite_limit",
+    "kind": "model",
+    "term": "PhilLib.LTL.infinite",
+    "analysis": "An unbounded trace permits arbitrarily late positive and negative stages. Restricting the trace to a last point removes the separation.",
+    "probes": [
+      "hf_last"
+    ],
+    "lemmas": [
+      "PhilLib.LTL.finite_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.limit_dual",
+    "kind": "definition",
+    "term": "PhilLib.LTL.Recurs",
+    "analysis": "Classical negation exchanges every live starting point with some counterexample tail. This duality survives a finite cutoff.",
+    "probes": [
+      "hf_last"
+    ],
+    "lemmas": [
+      "PhilLib.LTL.finite_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.next_dual",
+    "kind": "definition",
+    "term": "PhilLib.LTL.WeakNext",
+    "analysis": "The weak clause is conditional on a live successor. At a dead end the negated strong counterexample vanishes even for falsity.",
+    "probes": [
+      "hf_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.next_iff",
+    "kind": "definition",
+    "term": "PhilLib.LTL.Next",
+    "analysis": "The constant true test forces a live successor from agreement. Without one even a guaranteed consequent cannot make strong next true.",
+    "probes": [
+      "hf_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.next_strict",
+    "kind": "model",
+    "term": "PhilLib.LTL.through",
+    "analysis": "The final instant provides strictness and an earlier instant provides joint satisfaction. A one-instant horizon loses the latter.",
+    "probes": [
+      "hf_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.no_end_iff",
+    "kind": "field",
+    "term": "PhilLib.LTL.Horizon",
+    "analysis": "Induction from the required live origin propagates liveness by next agreement. Downward closure is unnecessary for that propagation.",
+    "probes": [
+      "hf_start"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.oscillation_iff",
+    "kind": "definition",
+    "term": "PhilLib.LTL.stream",
+    "analysis": "Oscillation requires both signs arbitrarily late in a single run. No finite prefix, however long, can witness that recurrence pair on its own horizon.",
+    "probes": [
+      "hf_last"
+    ],
+    "lemmas": [
+      "PhilLib.LTL.finite_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.stable_iff",
+    "kind": "definition",
+    "term": "PhilLib.LTL.Stabilizes",
+    "analysis": "A stable run fixes one classical proposition, hence one eventual sign. Finite truncation would automatically stabilize one sign of every stream.",
+    "probes": [
+      "hf_last"
+    ],
+    "lemmas": [
+      "PhilLib.LTL.finite_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.strict_future",
+    "kind": "field",
+    "term": "PhilLib.LTL.Horizon",
+    "analysis": "A later live witness guarantees a live immediate successor by downward closure. A gap after the present breaks this factorization.",
+    "probes": [
+      "hf_hole"
+    ]
+  },
+  {
+    "theorem": "PhilLib.LTL.until_iff",
+    "kind": "definition",
+    "term": "PhilLib.LTL.WeakUntil",
+    "analysis": "The always alternative needs an eventual endpoint and downward closure makes every intervening time live. Dropping the endpoint requirement admits endless postponement.",
+    "probes": [
+      "hf_hole",
+      "hf_until"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.inference_needed",
+    "kind": "definition",
+    "term": "PhilLib.Laws.Governs",
+    "analysis": "Necessitation is a separate field with no built-in constraint from the observations. A governing pair may consequently fail the actual regularity test.",
+    "probes": [
+      "hf_governance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.law_regular",
+    "kind": "field",
+    "term": "PhilLib.Laws.Study",
+    "analysis": "A best system must exist and its axioms must hold in actuality. Otherwise universal best-system consequence need not guarantee a regularity.",
+    "probes": [
+      "hf_unattained",
+      "hf_correctness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.law_some",
+    "kind": "field",
+    "term": "PhilLib.Laws.Study",
+    "analysis": "An attained best index converts universal agreement to an existential report. A ranking with no winner would make the universal report vacuous.",
+    "probes": [
+      "hf_unattained"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.regular_strict",
+    "kind": "model",
+    "term": "PhilLib.Laws.study",
+    "analysis": "Regularity checks only actuality. An exclusively preferred sparse theory can leave an actual regularity unsupported in other models.",
+    "probes": [
+      "hf_tied"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.some_regular",
+    "kind": "field",
+    "term": "PhilLib.Laws.Study",
+    "analysis": "Only correctness at the witnessing index is needed to apply its consequence to actuality. The quality ranking plays no role in that step.",
+    "probes": [
+      "hf_correctness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.tie_strict",
+    "kind": "model",
+    "term": "PhilLib.Laws.study",
+    "analysis": "The tied systems disagree on the indicated consequence despite sharing an actual model. A tie with equivalent theories would remove this gap.",
+    "probes": [
+      "hf_tied"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.ties_iff",
+    "kind": "definition",
+    "term": "PhilLib.Laws.TheoremOf",
+    "analysis": "All-versus-some agreement tests the axioms themselves, recovering equality of model classes. Distinct axiom lists with identical models can tie harmlessly.",
+    "probes": [
+      "hf_tied"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.detaches_iff",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.material",
+    "analysis": "Material implication can be supported by the negative sign of an antecedent that is also true. Such a glut turns unrestricted detachment into explosion.",
+    "probes": [
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.detachment_conflict",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Detaches",
+    "analysis": "The conflict concerns detachment for negation-disjunction. A conditional that tests positive support directly can detach even in LP.",
+    "probes": [
+      "hf_arrow"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.excludedMiddle_iff",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.NoGap",
+    "analysis": "Excluded middle tests for at least one sign, because disjunction uses positive alternatives and negation swaps signs. A single gappy atom suffices to refute it.",
+    "probes": [
+      "hf_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.explosion_iff",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Explosive",
+    "analysis": "Glut exclusion suffices by propagation through formulas. Detecting a glut by explosion also needs an independently falsifiable conclusion.",
+    "probes": [
+      "hf_shared_atom",
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.fde_strict_intersection",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Consequence",
+    "analysis": "A single FDE valuation can combine a glutted premise atom with a gappy conclusion atom, escaping the restrictions imposed separately by both rivals.",
+    "probes": [
+      "hf_mixed_signs"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.fde_strict_k3",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Allows",
+    "analysis": "Forbidding gluts shrinks the valuation space and removes the designated contradictory premise that refutes explosion in FDE.",
+    "probes": [
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.fde_strict_lp",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Allows",
+    "analysis": "LP excludes the gappy atomic valuation available in FDE, so even a premise-free excluded middle separates them.",
+    "probes": [
+      "hf_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.k3_lp_independent",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Consequence",
+    "analysis": "K3 can fail excluded middle while LP can fail explosion. Their opposite restrictions on atomic signs yield different separating sequents.",
+    "probes": [
+      "hf_gap",
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.k3_strict_classical",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Allows",
+    "analysis": "Classical values remove the gap that defeats excluded middle in K3. Both already exclude gluts.",
+    "probes": [
+      "hf_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.lp_strict_classical",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Allows",
+    "analysis": "Classical values exclude the inconsistent premise available in LP. No change to the positive designation rule is needed.",
+    "probes": [
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.paraconsistent_iff",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Logic",
+    "analysis": "The classification exhausts this four-member datatype. Both glut-permitting options also allow a separately undesignated conclusion.",
+    "probes": [
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.principles_independent",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Logic",
+    "analysis": "Independence ranges over four choices that include both unrestricted and doubly restricted valuations. Gap and glut exclusion can vary separately.",
+    "probes": [
+      "hf_mixed_signs",
+      "hf_gap",
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.syllogism_iff",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.DisjunctiveSyllogism",
+    "analysis": "The negated disjunct excludes its positive sign only under consistency. A glut can supply both premises without the remaining disjunct.",
+    "probes": [
+      "hf_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.union_strict_classical",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Consequence",
+    "analysis": "The union chooses a whole consequence relation per sequent. One composite inference can require both absence of gluts in the premise and absence of gaps in the conclusion.",
+    "probes": [
+      "hf_union"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mereology.BinaryParts.supplemented_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Mereology.BinaryParts.Supplemented",
+    "analysis": "The contradiction uses one object and a proper part of its atomic part. Supplementation constrains the separate examples but does no work in the incompatibility.",
+    "probes": [
+      "hf_atomless"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mereology.atom_iff_fundamental",
+    "kind": "definition",
+    "term": "PhilLib.Mereology.Proper",
+    "analysis": "Proper means a distinct part. The absence of any such ground characterizes atoms even if an object is not its own part.",
+    "probes": [
+      "hf_empty_part"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mereology.fusion_strict",
+    "kind": "definition",
+    "term": "PhilLib.Mereology.Fusion",
+    "analysis": "Equality parthood makes overlap distinguish each object. With less discriminating overlap, existence can coexist with two candidates for a fusion.",
+    "probes": [
+      "hf_fusion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mereology.gunk_iff_no_atom",
+    "kind": "definition",
+    "term": "PhilLib.Mereology.Gunk",
+    "analysis": "Classically each nonatom has a distinct part. Without reflexivity the gunk condition can hold vacuously even of an atom with no parts.",
+    "probes": [
+      "hf_empty_part"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.deduction",
+    "kind": "definition",
+    "term": "PhilLib.MixedStandards.arrow",
+    "analysis": "The arrow tests just positive support, returning a designated default otherwise. This internalizes single-premise consequence even on inconsistent inputs.",
+    "probes": [
+      "hf_arrow"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.detachable_strict",
+    "kind": "definition",
+    "term": "PhilLib.MixedStandards.SupportsMP",
+    "analysis": "The alternative conditional returns the consequent on a supported antecedent, whereas the material connective can use the antecedent’s negative sign instead.",
+    "probes": [
+      "hf_arrow"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.nonexplosive",
+    "kind": "definition",
+    "term": "PhilLib.ManyValued.Paraconsistent",
+    "analysis": "LP supplies a counterexample to explosion while the new arrow still detaches on its glutted value.",
+    "probes": [
+      "hf_arrow"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.st_iff",
+    "kind": "definition",
+    "term": "PhilLib.MixedStandards.Mixed",
+    "analysis": "Strict premises and tolerant conclusions let a countervaluation be completed classically because signs never clash. Gaps alone do not obstruct that completion.",
+    "probes": [
+      "hf_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.strict_iff",
+    "kind": "definition",
+    "term": "PhilLib.MixedStandards.Mixed",
+    "analysis": "Both standards require positive support and the admissibility clause already excludes gluts, exactly the K3 test. Tolerating a gap changes it.",
+    "probes": [
+      "hf_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.tolerant_iff",
+    "kind": "definition",
+    "term": "PhilLib.MixedStandards.dual",
+    "analysis": "Complementing and exchanging signs turns a tolerated gap into a designated glut, transferring both premise and conclusion tests to LP using classical duality.",
+    "probes": [
+      "hf_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.ts_empty",
+    "kind": "definition",
+    "term": "PhilLib.MixedStandards.tolerant",
+    "analysis": "The all-gap assignment survives every connective in this language, making every premise tolerant while no conclusion is strictly supported.",
+    "probes": [
+      "hf_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MixedStandards.union_strict",
+    "kind": "definition",
+    "term": "PhilLib.MixedStandards.Mixed",
+    "analysis": "Strict-to-tolerant consequence allows both advantages together. Choosing just one uniform standard per sequent loses inferences requiring both.",
+    "probes": [
+      "hf_union"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.atom_correspondence",
+    "kind": "definition",
+    "term": "PhilLib.Modal.instanceOf",
+    "analysis": "Recovering the frame condition uses every valuation of a named atom. A single true valuation can mask failure of T.",
+    "probes": [
+      "hf_fixed_value"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.fresh_iff",
+    "kind": "definition",
+    "term": "PhilLib.Modal.fresh",
+    "analysis": "Freshness permits arbitrary extensions of valuations. Restricting the target to image premises matters because an added old-language axiom can force a new consequence.",
+    "probes": [
+      "hf_extra_axiom"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.k_kd",
+    "kind": "definition",
+    "term": "PhilLib.Modal.includes",
+    "analysis": "K permits dead ends. D rules them out, and an instance on falsity already separates the calculi without any atom.",
+    "probes": [
+      "hf_dead_end"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.kd45_frames",
+    "kind": "definition",
+    "term": "PhilLib.Modal.includes",
+    "analysis": "KD45 checks seriality and the two introspections through D, 4 and 5. The selected alternative can differ from the actual point.",
+    "probes": [
+      "hf_ability"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.kd45_s5",
+    "kind": "definition",
+    "term": "PhilLib.Modal.derives",
+    "analysis": "S5 can derive D from T and replay 4 and 5. The extra T excludes even a serial single-target KD45 frame.",
+    "probes": [
+      "hf_ability"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.kd_kt",
+    "kind": "definition",
+    "term": "PhilLib.Modal.includes",
+    "analysis": "The forward proof needs a derivation of D from T because D is absent from the KT list. Seriality alone permits nonactual successors.",
+    "probes": [
+      "hf_ability"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.kt_s4",
+    "kind": "definition",
+    "term": "PhilLib.Modal.condition",
+    "analysis": "The added 4 detects a missing shortcut along a two-step path. Reflexivity alone leaves that path open.",
+    "probes": [
+      "hf_two_steps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.local_strict",
+    "kind": "definition",
+    "term": "PhilLib.Modal.localTruth",
+    "analysis": "A local premise need not hold at a successor. The strict gap via necessitation requires more than a single world.",
+    "probes": [
+      "hf_one_world"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.missing_strict",
+    "kind": "model",
+    "term": "PhilLib.Modal.Model",
+    "analysis": "The missed point falsifies the atom despite having no successors. Omitting a point with identical truth values need not give strictness.",
+    "probes": [
+      "hf_one_world"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.s4_frames",
+    "kind": "definition",
+    "term": "PhilLib.Modal.Validates",
+    "analysis": "Named atomic tests recover reflexivity and transitivity separately. A reflexive frame may still violate the boxed iteration axiom.",
+    "probes": [
+      "hf_two_steps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.s4_s5",
+    "kind": "definition",
+    "term": "PhilLib.Modal.includes",
+    "analysis": "The extra 5 rules out a one-way edge on a reflexive preorder. Such an edge is available for an S4 countervaluation.",
+    "probes": [
+      "hf_two_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.s5_frames",
+    "kind": "definition",
+    "term": "PhilLib.Modal.includes",
+    "analysis": "Although the S5 axiom list contains 4, its frame condition follows from T and 5 alone. Each included schema is still sound.",
+    "probes": [
+      "hf_redundant_four"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.systems_independent",
+    "kind": "definition",
+    "term": "PhilLib.Modal.derives",
+    "analysis": "Soundness permits opposite separating frames, one lacking T and one lacking 5. A shared reflexive equivalence frame prevents derivability of falsity in either.",
+    "probes": [
+      "hf_ability",
+      "hf_two_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.validates_iff",
+    "kind": "definition",
+    "term": "PhilLib.Modal.Validates",
+    "analysis": "Soundness propagates the included schemas to all derivations. Recovering a frame condition requires the freedom to vary an atomic valuation.",
+    "probes": [
+      "hf_fixed_value"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nominalism.agreement_iff",
+    "kind": "definition",
+    "term": "PhilLib.Nominalism.Cluster",
+    "analysis": "Each predicate must give a closed clique. Conversely a common predicate on a cluster must itself form a clique before maximality makes its extension exact.",
+    "probes": [
+      "hf_cluster"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nominalism.common_strict",
+    "kind": "model",
+    "term": "PhilLib.Nominalism.triangle",
+    "analysis": "The pairwise witnesses can vary with the pair. Supplying a single universal predicate closes the gap without changing universal resemblance.",
+    "probes": [
+      "hf_uniform"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nominalism.companions",
+    "kind": "model",
+    "term": "PhilLib.Nominalism.nested",
+    "analysis": "A universal predicate can cover every cluster while a narrower predicate still omits a resembling companion. Link and perfect coverage permit such nesting.",
+    "probes": [
+      "hf_cluster"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nominalism.predicate_iff",
+    "kind": "definition",
+    "term": "PhilLib.Nominalism.Predicable",
+    "analysis": "Quantifying over exact predicate extensions makes pairwise resemblance and closure separately testable. Neither coverage of all clusters nor an extra maximality postulate is needed.",
+    "probes": [
+      "hf_cluster"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.DelayedSplit.unique_strict",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.DelayedSplit.unique",
+    "analysis": "Uniqueness compares all reachable rivals at the target date. Two individually unique stretches can concatenate into a path whose final target has a rival.",
+    "probes": [
+      "hf_delayed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.Crossed.conflict",
+    "kind": "model",
+    "term": "PhilLib.PersonalIdentity.FissionScope.Crossed.links",
+    "analysis": "The undirected chain forces equal labels at 0 and 4 even though neither directed fission nor merger is present. Their shared date turns this into a clash.",
+    "probes": [
+      "hf_retime"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.Crossed.joint_iff",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.FissionScope.Crossed.demand",
+    "analysis": "The four neighbor equations cover precisely the displayed links because equality can be reversed. Omitting a middle equation permits a label change on that link.",
+    "probes": [
+      "hf_cut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.Crossed.minimal",
+    "kind": "model",
+    "term": "PhilLib.PersonalIdentity.FissionScope.Crossed.time",
+    "analysis": "All four equations identify simultaneous endpoints. Each single cut separates them with two labels while all other dates are distinct. Minimality is relative to this demand family.",
+    "probes": [
+      "hf_cut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.conflict",
+    "kind": "model",
+    "term": "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.links",
+    "analysis": "The skipped edge from 0 to 3 joins the two paths whose middle stages share a date. Removing that edge permits single-stage labels.",
+    "probes": [
+      "hf_shortcut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.adjacent_forward",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.FissionScope.Adjacent",
+    "analysis": "Immediate succession entails strict increase of natural dates. A skipped edge preserves increase while violating adjacency.",
+    "probes": [
+      "hf_shortcut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.exact_iff",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.FissionScope.Saturated",
+    "analysis": "Component labels encode exact representation only when every forward pair linked by a walk already has the required link. Mere fit can miss such a pair.",
+    "probes": [
+      "hf_delayed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.fits_continuous",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.FissionScope.Fits",
+    "analysis": "Adding finite paths preserves the same feasible labelings by transitivity of equality. Exact recovery of the original edges is a separate demand.",
+    "probes": [
+      "hf_delayed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.fits_iff",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.FissionScope.component",
+    "analysis": "Walk components supply sufficiently many predicate labels. Restricting the label type can prevent representation even for a coherent graph.",
+    "probes": [
+      "hf_capacity"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.fits_local",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.FissionScope.Local",
+    "analysis": "Both a split and a merger identify simultaneous rivals under any preserving label. Their absence misses longer zigzags that can force the same collision.",
+    "probes": [
+      "hf_shortcut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.Split.fission_trilemma",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.Split.SingleStage",
+    "analysis": "The incompatibility turns on distinct successors occupying one date, together with preservation along both paths. Forward branching to different dates allows one label.",
+    "probes": [
+      "hf_split_dates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.continuous_forward",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.Forward",
+    "analysis": "Strict increase composes along every nonempty finite path. Adding reflexive zero-step paths would violate forwardness at every stage.",
+    "probes": [
+      "hf_memory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.direct_iff_transitive",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.Continuous",
+    "analysis": "A two-edge path tests transitivity directly. If every such shortcut is present, induction collapses any nonempty finite path to a single link.",
+    "probes": [
+      "hf_memory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.direct_implies_continuous",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.Continuous",
+    "analysis": "One link is already a nonempty path. A chain of successor links can reach beyond the direct relation even with strictly increasing dates.",
+    "probes": [
+      "hf_memory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.memory_strict",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.Pairs",
+    "analysis": "Testing arbitrary ordered pairs exposes a skipped successor distance. There is no bound on the number of direct links allowed in a continuous path.",
+    "probes": [
+      "hf_memory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.preserves_iff",
+    "kind": "definition",
+    "term": "PhilLib.PersonalIdentity.Preserves",
+    "analysis": "Equality propagates over each concatenation. This equivalence of preservation requirements does not force the underlying relations to agree.",
+    "probes": [
+      "hf_delayed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.pii_implies",
+    "kind": "definition",
+    "term": "PhilLib.Qualities.qualitative",
+    "analysis": "Equal quality bundles give equal resemblance-class profiles. The converse can collapse distinct tokens of one kind, defeating discernment by kinds.",
+    "probes": [
+      "hf_replicas"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.shared_implies",
+    "kind": "field",
+    "term": "PhilLib.Qualities.Model",
+    "analysis": "A shared token resembles itself by reflexivity. Distinct tokens can also resemble each other, so common kind need not mean shared quality.",
+    "probes": [
+      "hf_replicas"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Quantified.barcan_iff",
+    "kind": "definition",
+    "term": "PhilLib.Quantified.Barcan",
+    "analysis": "An arbitrary predicate can name the starting domain and expose any newcomer. Transporting universal instances only needs backward inclusion along each edge.",
+    "probes": [
+      "hf_growth"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Quantified.barcan_independent",
+    "kind": "model",
+    "term": "PhilLib.Quantified.step",
+    "analysis": "A one-way edge allows independent gains and losses despite a permanent inhabitant. A return edge makes the two inclusion tests coincide.",
+    "probes": [
+      "hf_growth"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Quantified.both_iff",
+    "kind": "definition",
+    "term": "PhilLib.Quantified.ConstantAlong",
+    "analysis": "Both directions determine extensional equality on each edge. No constraint connects distinct components.",
+    "probes": [
+      "hf_disconnected"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Quantified.converse_iff",
+    "kind": "definition",
+    "term": "PhilLib.Quantified.ConverseBarcan",
+    "analysis": "Testing with the domain predicate itself recovers forward inclusion. New objects pose no obstacle to carrying old instances forward.",
+    "probes": [
+      "hf_growth"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Relevance.contraposition",
+    "kind": "field",
+    "term": "PhilLib.Relevance.Frame",
+    "analysis": "Normal diagonality gives pointwise implication, so forward contraposition can test any starred point. Reflection requires enough such points, supplied by involution.",
+    "probes": [
+      "hf_star"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Relevance.double_neg",
+    "kind": "field",
+    "term": "PhilLib.Relevance.Frame",
+    "analysis": "Two negations evaluate back at the original world by involution and classical double-negation elimination. A constant star need not return there.",
+    "probes": [
+      "hf_star"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Relevance.first_degree",
+    "kind": "model",
+    "term": "PhilLib.Relevance.twins",
+    "analysis": "The two starred worlds realize independent signs for each atom. The identification with FDE is limited to the embedded fragment without internal implications.",
+    "probes": [
+      "hf_mixed_signs"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Relevance.relevant_strict_classical",
+    "kind": "model",
+    "term": "PhilLib.Relevance.singleton",
+    "analysis": "The one-point reading admits an unrelated consequent that is true by identity. Normal links at other points need not preserve this classical inference.",
+    "probes": [
+      "hf_irrelevance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Relevance.sharing_strict",
+    "kind": "definition",
+    "term": "PhilLib.Relevance.Shares",
+    "analysis": "A shared occurrence imposes no semantic agreement on polarity or on additional conjuncts. One extra false conjunct defeats the converse.",
+    "probes": [
+      "hf_sharing"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Relevance.variable_sharing",
+    "kind": "model",
+    "term": "PhilLib.Relevance.separating",
+    "analysis": "The quantifier over frames includes nonnormal links that separate disjoint vocabularies. Restricting to the singleton admits implications with no shared atom.",
+    "probes": [
+      "hf_irrelevance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.RestrictedFitch.complement",
+    "kind": "definition",
+    "term": "PhilLib.RestrictedFitch.Factual",
+    "analysis": "Negation preserves independence from the second coordinate, with classical double negation for the reverse. This closure does not ensure admission of Moore sentences.",
+    "probes": [
+      "hf_restricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.RestrictedFitch.unrestricted",
+    "kind": "definition",
+    "term": "PhilLib.RestrictedFitch.Possible",
+    "analysis": "The always-true admission condition tests every proposition. Limiting admission to first-coordinate facts can preserve learnability while unrestricted knowability fails.",
+    "probes": [
+      "hf_restricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Semantics.Translation.conservative_iff",
+    "kind": "field",
+    "term": "PhilLib.Semantics.Translation",
+    "analysis": "The truth law turns preservation of premises into interpretation. Reflection only needs some target refuter for each failed sentence, using classical countermodels.",
+    "probes": [
+      "hf_isolation",
+      "hf_extra_axiom"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Semantics.Translation.expansion_strict",
+    "kind": "model",
+    "term": "PhilLib.Semantics.Translation.embed",
+    "analysis": "The extra sentence can exclude the all-true model without removing any refutation of an old letter. Distinguishing models by truth is weaker than isolating each by failure.",
+    "probes": [
+      "hf_isolation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Substance.all_iff",
+    "kind": "field",
+    "term": "PhilLib.Substance.History",
+    "analysis": "Soundness transports a source kind to the target when a sortal identity holds. Stability must still be supplemented by completeness for the reverse.",
+    "probes": [
+      "hf_sortals"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Substance.bundle_iff",
+    "kind": "field",
+    "term": "PhilLib.Substance.History",
+    "analysis": "Equal profiles must recover both bearer and date, since only that pair uniquely identifies a stage. Recovering the bearer alone leaves repeated profiles possible.",
+    "probes": [
+      "hf_dates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Substance.profile_iff",
+    "kind": "definition",
+    "term": "PhilLib.Substance.ProfileCriterion",
+    "analysis": "The criterion combines constancy along each career with separation between bearers. Even both together need not separate stages of one bearer.",
+    "probes": [
+      "hf_dates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.fresh_conflict",
+    "kind": "definition",
+    "term": "PhilLib.TemporalOntology.Fresh",
+    "analysis": "A later novelty is supported by occurrence somewhere, so eternalism counts it earlier. With no earlier edge there is no exclusion to violate.",
+    "probes": [
+      "hf_edge_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.fresh_strict",
+    "kind": "definition",
+    "term": "PhilLib.TemporalOntology.Growing",
+    "analysis": "Accumulation permits a constant stock. Adding freshness requires a new object even when there are no losses.",
+    "probes": [
+      "hf_stagnant"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.growing_past",
+    "kind": "definition",
+    "term": "PhilLib.TemporalOntology.Growing",
+    "analysis": "Counting every past occupant suffices for past exchange. An inventory may additionally count future occupants and still pass the exchange test.",
+    "probes": [
+      "hf_inventory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.limit_separates",
+    "kind": "model",
+    "term": "PhilLib.TemporalOntology.atLimit",
+    "analysis": "Every finite stage misses some later object, yet their union exhausts the limit. A single missed witness uniform over predecessors is stronger.",
+    "probes": [
+      "hf_limit_union"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.proper_of_fresh",
+    "kind": "definition",
+    "term": "PhilLib.TemporalOntology.ProperGrowth",
+    "analysis": "Freshness gives a single witness against every earlier stage and guarantees initial habitation. Persistence alone allows a stagnant stock.",
+    "probes": [
+      "hf_stagnant"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.scope_iff",
+    "kind": "definition",
+    "term": "PhilLib.TemporalOntology.Witness",
+    "analysis": "Moving the existential outside needs the same individual to count now. A predicate naming that individual exposes any missing target occupant.",
+    "probes": [
+      "hf_inventory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.collapse_iff",
+    "kind": "definition",
+    "term": "PhilLib.Tense.F",
+    "analysis": "Arbitrary singleton events detect a missing two-step shortcut. Transitive strict time can still have immediate successors.",
+    "probes": [
+      "hf_density"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.converse_iff",
+    "kind": "definition",
+    "term": "PhilLib.Tense.reverse",
+    "analysis": "Each return schema yields only one inclusion by testing singletons. Both are needed to identify the past relation with the exact converse.",
+    "probes": [
+      "hf_converse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.ever_iff",
+    "kind": "definition",
+    "term": "PhilLib.Tense.Ever",
+    "analysis": "Past, present and future exhaust existence only when every date is comparable with the evaluation date. A singleton event exposes a disconnected date.",
+    "probes": [
+      "hf_isolated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.exchange_iff",
+    "kind": "model",
+    "term": "PhilLib.Tense.isolated",
+    "analysis": "Exchange checks accessible dates in both directions. An isolated occupant can be excluded at an incomparable date despite satisfying both exchanges.",
+    "probes": [
+      "hf_isolated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.expansion_iff",
+    "kind": "definition",
+    "term": "PhilLib.Tense.Dense",
+    "analysis": "The intermediate witness need only factor an edge. Reflexive loops can supply it, while a strict successor edge may have no intermediate point.",
+    "probes": [
+      "hf_density"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.lin_iff",
+    "kind": "definition",
+    "term": "PhilLib.Tense.ForwardLinear",
+    "analysis": "The schema compares two points reached from a common predecessor. It never compares points in distinct components.",
+    "probes": [
+      "hf_isolated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.local_strict",
+    "kind": "definition",
+    "term": "PhilLib.Tense.LinF",
+    "analysis": "Linearities in both directions still miss disconnected pairs. Reflexive loops give every point a predecessor and a successor without connecting those pairs.",
+    "probes": [
+      "hf_isolated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.sometime_iff",
+    "kind": "definition",
+    "term": "PhilLib.Tense.sometime",
+    "analysis": "Negated universal failure becomes a diamond by classical duality. A past or future endpoint still has no witness in the missing direction.",
+    "probes": [
+      "hf_density"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.Examples.delayed_open",
+    "kind": "model",
+    "term": "PhilLib.Time.Examples.delayed",
+    "analysis": "The common initial point guarantees intersecting histories while the later leaves disagree on a singleton event. The two notions of openness diverge there.",
+    "probes": [
+      "hf_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.Examples.determinacy_strict_excludedMiddle",
+    "kind": "definition",
+    "term": "PhilLib.Time.ExcludedMiddle",
+    "analysis": "Classical bivalence applies separately to each history. It gives no common verdict across histories even when they share a beginning.",
+    "probes": [
+      "hf_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.Examples.fork_settled_equivalent_uniform",
+    "kind": "model",
+    "term": "PhilLib.Time.Examples.fork",
+    "analysis": "Uniform truth at the leaves characterizes settlement because each fork history is a singleton. A line can settle a nonuniform event.",
+    "probes": [
+      "hf_fork_line"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.Examples.inevitable_strict_possible",
+    "kind": "model",
+    "term": "PhilLib.Time.Examples.fork",
+    "analysis": "A leaf event occurs along only one fork history. Keeping the same two history labels while making both paths complete eliminates that gap.",
+    "probes": [
+      "hf_fork_line"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.Examples.shared_strict_inevitable",
+    "kind": "definition",
+    "term": "PhilLib.Time.Shared",
+    "analysis": "Inevitability allows a different occurrence per history. Even intersecting histories may have no shared occurrence of the chosen event.",
+    "probes": [
+      "hf_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.determinacy_equivalent_agreement",
+    "kind": "definition",
+    "term": "PhilLib.Time.Along",
+    "analysis": "Agreement is tested for each history and each event. A single branch-specific occurrence defeats agreement even if the histories intersect.",
+    "probes": [
+      "hf_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.determinacy_equivalent_collapse",
+    "kind": "definition",
+    "term": "PhilLib.Time.Settled",
+    "analysis": "Once some history witnesses the event the uniform negative alternative is unavailable. Classical case analysis supplies settlement from the collapse.",
+    "probes": [
+      "hf_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.future_em_equivalent_intersection",
+    "kind": "definition",
+    "term": "PhilLib.Time.FutureExcludedMiddle",
+    "analysis": "The complement is taken at points before quantifying over histories. A shared point can therefore secure the disjunction without securing agreement.",
+    "probes": [
+      "hf_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.inevitable_implies_possible",
+    "kind": "field",
+    "term": "PhilLib.Time.Cone",
+    "analysis": "The proof selects one history from the inhabitance field. Without any histories the universal claim can hold while the existential claim fails.",
+    "probes": [
+      "hf_no_histories"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.linear_equivalent_determinate",
+    "kind": "field",
+    "term": "PhilLib.Time.Cone",
+    "analysis": "Maximality fills each path on a linear order. In reverse, coverage and the chain condition turn singleton agreement into comparability.",
+    "probes": [
+      "hf_partial_paths"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.linear_equivalent_shared",
+    "kind": "field",
+    "term": "PhilLib.Time.Cone",
+    "analysis": "On a line maximality makes each possible witness common to all paths. Truncated chains can cover the line while defeating that step.",
+    "probes": [
+      "hf_partial_paths"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Time.shared_implies_inevitable",
+    "kind": "definition",
+    "term": "PhilLib.Time.Shared",
+    "analysis": "A shared occasion can be reused on every path independently of order. When the occasion varies by path the implication need not reverse.",
+    "probes": [
+      "hf_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Worlds.access_independent",
+    "kind": "definition",
+    "term": "PhilLib.Worlds.Concrete",
+    "analysis": "Accessibility is a separate component of the tested pairs. Identifying it with the tie on singleton worlds forces every concrete example to satisfy S5.",
+    "probes": [
+      "hf_access"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Worlds.concrete_iff",
+    "kind": "definition",
+    "term": "PhilLib.Worlds.Mates",
+    "analysis": "Coverage places the source of a tie in a world, where maximality supplies the target. An uncovered self-related individual defeats this inference despite connectedness and maximality. The reverse direction uses boundedness.",
+    "probes": [
+      "hf_tie_source",
+      "hf_duplicate_worlds"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Worlds.worldbound",
+    "kind": "field",
+    "term": "PhilLib.Worlds.Atlas",
+    "analysis": "Connection and maximality equate member profiles of overlapping worlds. Extensionality is what turns that profile agreement into world identity.",
+    "probes": [
+      "hf_duplicate_worlds"
+    ]
+  }
+]

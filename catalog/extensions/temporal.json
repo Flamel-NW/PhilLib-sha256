@@ -1,0 +1,14 @@
+[
+  {
+    "id": "temporal-freedom",
+    "bridge": "Keep two individuals. Every date is occupied and each individual occurs at two ordered dates and at every intermediate date between any two of its occurrences. Use a transitive irreflexive chronology with a four-date chain, supplied on any dense order by one edge.",
+    "result": "All three inventory readings remain pairwise independent, including on rational time. At fixed occurrences, presentism and accumulation agree for every admissible counting rule exactly when occupants never leave. Accumulation and eternalism agree uniformly exactly when each eventual occupant has appeared by every date.",
+    "limit": "Convex lifetimes allow permanent exits. The common witness uses two constant occupants, while the separating models split the chronology at a cut. The independence proof allows the occurrence profile to vary."
+  },
+  {
+    "id": "temporal-turnover",
+    "bridge": "Interpret presence in the persistence model as temporal location. The two original labels each occur at just one date, so adjoin a single persisting subject to both location and quantifier range. Hold this enlarged inventory fixed and vary which local individuals are parts of that subject.",
+    "result": "The original turnover inventory cannot realize the persistence background. The enlargement preserves and reflects all three inventory tests. Every subset of the two dates can be the set of slice dates, including full slicing and an unsliced subject with all its parts always present.",
+    "limit": "The third individual changes the original domain. The comparison uses atemporal parthood with lifespan inclusion and the library's instantaneous slice test. It assumes neither unrestricted fusion nor an identification of temporal location with the unrestricted quantifier."
+  }
+]

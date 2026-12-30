@@ -19,6 +19,7 @@ structure Model (W : Type) where
   rank : W → W → Nat
   seen : W → W
 
+/-- Belief is truth at the world presented by the observation method. -/
 def Believes (m : Model W) (w : W) (p : Intension W) : Prop := p (m.seen w)
 
 /-- The subject does not believe p in any of the closest worlds where p is false. -/
@@ -29,6 +30,7 @@ def Sensitive (m : Model W) (p : Intension W) : Prop :=
 def Adherent (m : Model W) (p : Intension W) : Prop :=
   Would (closest m.rank) p (fun w => Believes m w p) m.actual
 
+/-- Truth and belief at actuality together with sensitivity and adherence. -/
 def Tracks (m : Model W) (p : Intension W) : Prop :=
   p m.actual ∧ Believes m m.actual p ∧ Sensitive m p ∧ Adherent m p
 
@@ -36,6 +38,7 @@ def Tracks (m : Model W) (p : Intension W) : Prop :=
 def Safe (m : Model W) (r : Nat) (p : Intension W) : Prop :=
   ∀ w, m.rank m.actual w ≤ r → Believes m w p → p w
 
+/-- Tracking is closed under modus ponens at the actual world. -/
 def MPClosed (m : Model W) : Prop :=
   ∀ p q : Intension W, Tracks m p → Tracks m (fun w => p w → q w) → Tracks m q
 
@@ -61,6 +64,7 @@ theorem sensitive_of_safe (m : Model W) (p : Intension W) (u : W)
 
 namespace Zoo
 
+/-- Four situations distinguished by species and possible disguises. -/
 inductive World where
   | zebra | ordinaryMule | stripedHorse | paintedMule
   deriving DecidableEq
@@ -77,7 +81,9 @@ def scene : Model World where
     | .ordinaryMule => .ordinaryMule
     | _ => .zebra
 
+/-- Only the genuine zebra satisfies the species claim. -/
 def isZebra : Intension World := fun w => w = .zebra
+/-- The animal is not the disguised mule. -/
 def notPaintedMule : Intension World := fun w => w ≠ .paintedMule
 
 /-- Being a zebra entails being something other than a painted mule. -/

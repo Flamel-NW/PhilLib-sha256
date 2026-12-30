@@ -1,0 +1,1942 @@
+[
+  {
+    "key": "PhilLib.Abduction.wins_best",
+    "source": "harman-1965",
+    "locator": "Pages 88–89, introduction of the inference and comparison with alternative hypotheses.",
+    "assessment": "Harman supplies the comparison with rival explanations. The direction from winning to maximality, its converse with uniqueness and the exact enlargement test turn on a fixed total numerical order over the candidates. They leave open whether merits shift as the field changes.",
+    "results": [
+      {
+        "name": "PhilLib.Abduction.wins_best",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abduction.unique_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abduction.enlarge",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Agreement.common_iff_all_levels",
+    "source": "aumann-1976",
+    "locator": "Pages 1236–1237, partition assumptions, Proposition and reachability argument following the proof.",
+    "assessment": "Aumann characterizes common knowledge through the meet of partitions and derives agreement on one event. Lean uses an existential closed set for the first construction and positive natural weights for the second. Requiring positive weight at every point strengthens nonnullity of joint cells.",
+    "results": [
+      {
+        "name": "PhilLib.Agreement.common_iff_all_levels",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Agreement.agreement",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Agreement.mass_positive",
+    "source": "aumann-1976",
+    "locator": "Page 1237, Proposition, proof by partitioning the meet cell.",
+    "assessment": "The proof of the Proposition sums across whole cells carrying a constant conditional probability. PhilLib recovers this step by deleting cells in a finite recursion. The two positivity lemmas rely on its full-support prior, while splitting a sum requires no cancellation.",
+    "results": [
+      {
+        "name": "PhilLib.Agreement.mass_positive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Agreement.cell_positive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Agreement.mass_split",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Agreement.aggregate",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Armchair.reductio",
+    "source": "mckinsey-1991",
+    "locator": "Page 15, conceptual implication (2b) and the inconsistent triad (1), (2b), (3).",
+    "assessment": "The two available propositions and closure reproduce the deductive step of the reductio. The conceptual link enters as an available conditional. Its availability cannot be inferred from truth-functional implication alone.",
+    "results": [
+      {
+        "name": "PhilLib.Armchair.reductio",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.harper_acceptance",
+    "source": "agm-1985",
+    "locator": "Sections 1–2, Levi identity and (+6), PDF pp. 2–4, especially Observation 2.3.",
+    "assessment": "Harper acceptance interprets the intersection in (+6) through a union of live possibilities. Classical complements and extensional equality of world-set functions support the two exact round-trip criteria. These latter characterizations concern the encoding.",
+    "results": [
+      {
+        "name": "PhilLib.BeliefRevision.harper_acceptance",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.levi_harper_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.harper_levi_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.ranked_levi_harper",
+    "source": "agm-1985",
+    "locator": "Section 2, contraction conditions 2, 4 and 6 and Observation 2.3, PDF p. 4.",
+    "assessment": "The contraction postulates motivate inclusion, recovery and success. Minimal counterexample worlds implement the last test only for a nonvalid target. Reconstructing the ranked operator through both identities is a consequence of the library’s round-trip result.",
+    "results": [
+      {
+        "name": "PhilLib.BeliefRevision.ranked_levi_harper",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.ranked_contraction",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.contraction_success",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.ranked_success",
+    "source": "agm-1985",
+    "locator": "Section 2, (+2)–(+4) and Observation 2.3, PDF p. 4. Section 3, (+7)–(+8), PDF p. 6.",
+    "assessment": "PhilLib realizes the basic and supplementary requirements by minimizing natural ranks. Nonempty choice for satisfiable inputs supplies one consistency direction and success gives the other. The prior inclusion lemma is a fact about retaining tied minima. The conditional equality combines two inclusions under live overlap.",
+    "results": [
+      {
+        "name": "PhilLib.BeliefRevision.ranked_success",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.consistent_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.superexpansion",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.conditional_expansion",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.ranked_inclusion",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.vacuity",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.restrict_selection",
+    "source": "agm-1985",
+    "locator": "Section 3, supplementary revision postulates (+7) and (+8), PDF p. 6.",
+    "assessment": "The paired postulates translate to restricting a prior selection when some selected point survives. The proof by unions also uses success and selection on inhabited inputs. Neither the exact factoring equivalence in predicate semantics nor its ranked corollary is credited to this passage.",
+    "results": [
+      {
+        "name": "PhilLib.BeliefRevision.restrict_selection",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.factoring_iff_supplementary",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.ranked_factoring",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CausalKnowledge.prediction_fork",
+    "source": "goldman-1967",
+    "locator": "Pages 363–365, report error and the prediction about going downtown, especially pp. 364–365 on common causation.",
+    "assessment": "Goldman’s prediction uses an intention with distinct routes to the belief and the future event. PhilLib compresses this structure to a fork. The two proper-inclusion claims compare specified graph tests, with a report example supplying an additional failure of reconstruction.",
+    "results": [
+      {
+        "name": "PhilLib.CausalKnowledge.prediction_fork",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.directed_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.appropriate_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CausalKnowledge.report_bare",
+    "source": "goldman-1967",
+    "locator": "Page 363, Figure 2 and the printing and reading errors.",
+    "assessment": "The printing error and missed negation motivate a route that transmits the right verdict by accident. Making both inferential safeguards free parameters on a fixed route yields the exact conjunction criterion in Lean.",
+    "results": [
+      {
+        "name": "PhilLib.CausalKnowledge.report_bare",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.report_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.rival_systems",
+    "source": "bonjour-1976",
+    "locator": "Pages 288–289, explanatory connections and objection (I) about equally coherent alternatives.",
+    "assessment": "BonJour raises a challenge about incompatible alternatives. PhilLib realizes it with two separately satisfiable triples under deductive coherence. The example cannot establish parity of the wider explanatory virtues that could select a system.",
+    "results": [
+      {
+        "name": "PhilLib.Coherence.rival_systems",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.triple_coherent",
+    "source": "rescher-1973",
+    "locator": "Linked reprint pp. 181–182, conditions (i)–(iii), redundancy and deductive interlinkage.",
+    "assessment": "The reprint supplies the redundancy and consistency requirements. Testing a conjunction against its two conjuncts isolates collective support. The example and the two proper inclusions omit the additional interlinkage requirement, so their force is limited to this reduced theory.",
+    "results": [
+      {
+        "name": "PhilLib.Coherence.triple_coherent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Coherence.collective_only",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Coherence.single_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Coherence.coherence_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.complement_conflict",
+    "source": "fitelson-2007",
+    "locator": "PDF p. 7, difference measure d and its relation to evidence favoring a hypothesis.",
+    "assessment": "The sign of the difference measure motivates the tests. Row exchange and two witnesses give a conflict in the table model. Evidence assigned probability one in that model can still be logically contingent.",
+    "results": [
+      {
+        "name": "PhilLib.Confirmation.complement_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Confirmation.tautology_neutral",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.prediction_strict",
+    "source": "fitelson-2007",
+    "locator": "PDF p. 7, probability increase and the difference measure.",
+    "assessment": "Increasing support, the cited criterion, leaves both a majority cutoff and a nontrivial prediction requirement open. The strict comparison and the four joint models vary numerical cell counts to separate these further tests.",
+    "results": [
+      {
+        "name": "PhilLib.Confirmation.prediction_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Confirmation.probability_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.raises_iff",
+    "source": "fitelson-2007",
+    "locator": "PDF p. 7, the difference, ratio and likelihood-ratio measures.",
+    "assessment": "The published measures compare change in probability with relative likelihood. Lean passes through two determinant calculations and uses an inequality that remains meaningful when the rival likelihood vanishes. This extends the comparison beyond the ordinary domain of a ratio.",
+    "results": [
+      {
+        "name": "PhilLib.Confirmation.raises_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Confirmation.favors_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Confirmation.bayes_likelihood",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.certain_meet",
+    "source": "jeffrey-2004",
+    "locator": "Chapter 3, §3.1, pp. 52–53, invariant conditional probabilities, odds and probability factors (1)–(3).",
+    "assessment": "Jeffrey states both directions connecting conditioning to certainty and invariance. Lean uses integer quotes and cross multiplication for relative prices, so no division by a zero subevent is needed. The initial meet calculation supplies a separate coherent-price lemma.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.certain_meet",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.update_ratios",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Credence.ratios_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.decomposition",
+    "source": "kemeny-1955",
+    "locator": "Page 270, weights for state descriptions and their use for prior probabilities.",
+    "assessment": "The finite representation reworks the assignment of weights to state descriptions. Summation along a duplicate-free covering list proves the reverse implication in the integer-price setting. Decomposition for partial lists covering a single event is a separate tool.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.decomposition",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.atomic_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.dutch_iff",
+    "source": "kemeny-1955",
+    "locator": "Pages 264–269, fairness, necessity of the probability laws and Theorems 1–2.",
+    "assessment": "Kemeny’s ordinary fairness theorem and the necessity argument are combined for finite spaces with prices in a common unit. The no-book predicate bars loss at every state, so weights of zero remain possible. Strict fairness would require a further condition.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.dutch_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.mixture_iff",
+    "source": "jeffrey-2004",
+    "locator": "Chapter 3, §§3.1–3.2, pp. 52–54, invariant odds and the two-answer probability kinematics formula.",
+    "assessment": "Jeffrey obtains the mixture from invariance. The finite biconditional also reconstructs stability from the mixture by testing intersections. The second equivalence translates invariant odds to one-cell rigidity with positive prior cell mass.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.mixture_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Credence.stable_ratios",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.same_price",
+    "source": "jeffrey-2004",
+    "locator": "Pages 8–9, pricing a ticket against disjoint component tickets.",
+    "assessment": "Jeffrey compares trades with identical payoffs to justify additivity. Finite buy and sell lists extend the payoff argument to portfolios and yield the finite normalization and additivity tests. No countable betting claim is inferred.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.same_price",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Credence.noBook_coherent",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.sharp_strict",
+    "source": "jeffrey-2004",
+    "locator": "Chapter 3, §§3.1–3.2, pp. 51–54, certainty, invariance and generalized conditioning.",
+    "assessment": "The sharp rule follows the certainty and invariance argument with rigidity phrased on both cells. The three-state instance with a posterior news probability of four fifths tests failure of the converse if certainty is dropped.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.sharp_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.sharp_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.update_iff",
+    "source": "jeffrey-2004",
+    "locator": "Chapter 3, §3.1, pp. 51–53, conditioning and certainty, especially p. 52 n. 1.",
+    "assessment": "The implication from conditioning to certainty is part of Jeffrey’s argument. The implementation makes a canonical book, compares it up to scale, cancels the evidence price and checks coherence and preservation of zeros. These consequences use the particular representation of sharp updating.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.update_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.condition_update",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.unique",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.coherent_update",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.update_certain",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Credence.preserve_zero",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.awareness_iff",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript §2, pp. 6–7, L1 and L2 and their frame conditions, and Proposition A.2, pp. 19–20.",
+    "assessment": "L2 constrains a knowledge step followed by belief. With KD45, seriality and equal successor cells strengthen this to an upper bound. L1 yields the matching lower cell bound only under S5. The interval criterion for factive relations combines the bounds without requiring transitivity.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.awareness_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.inclusion_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.bounds_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.expresses_cell_iff",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript §§3–4.1, Theorems 4.1 and 4.4 on explicit and implicit definition.",
+    "assessment": "The source asks for a uniform formula across a logic. Here an expression may depend on the individual belief frame and is tested for one letter over every valuation. The exact factivity threshold and the conflict in a fixed class of S4 expansions apply at this different level.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.expresses_cell_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.definition_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.locality",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript §3 and Appendix, Proposition A.5, p. 20, formula for the reflexive closure.",
+    "assessment": "A fixed-frame locality induction bounds the reach of any belief formula. The positive construction reuses the true-belief formula for the reflexive closure. The reverse implication, under transitivity of belief, reflexivity of knowledge and L1, is an additional restriction on that one frame.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.locality",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.expresses_iff_lower",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.lower_admissible",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript Appendix, Propositions A.2 and A.5, pp. 19–20.",
+    "assessment": "Proposition A.2 gives the unique S5 relation via a shared successor, equivalent on KD45 frames to equal successor sets. The reflexive closure from A.5 supplies an S4 candidate. Comparing these endpoints, isolating factivity and constructing strictness witnesses are separate fixed-frame deductions.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.lower_admissible",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.s5_iff_cell",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.endpoints_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.agreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.strict_of_nonfactive",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.lower_box",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript Appendix, proofs of Propositions A.2 and A.5, pp. 19–20.",
+    "assessment": "The true-belief calculation in A.5 works even without the paper’s KD45 background. Equality of successor sets forms an equivalence for any relation. The KD45 successor lemma reworks the inclusion in A.2 using equal rows instead of a common successor.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.lower_box",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.cell_s5",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.successor_cell",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FitchScope.distribute",
+    "source": "fitch-1963",
+    "locator": "Pages 138–139, Theorems 4 and 5, linked scan transcription.",
+    "assessment": "Fitch’s single truth missed by everyone motivates the quantifier test. The reverse exchange requires a strongest available truth, supplied by the singleton history for unrestricted predicates. Extensional weakening and this vocabulary choice explain why separate failures then suffice.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.FitchScope.distribute",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FitchScope.weaken",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FitchScope.strongest_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FitchScope.full_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FitchScope.separate_fitch",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FrameScope.inclusion",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript §2, pp. 6–7, KD45 and S5 frame characterizations.",
+    "assessment": "The authors supply two frame characterizations. PhilLib compares them on one carrier, tests arbitrary background classes and isolates factivity of each admissible KD45 frame. Absence of any such frame can make agreement vacuous.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.FrameScope.inclusion",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FrameScope.background_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FrameScope.factive_agreement",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FrameScope.small_agreement",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript §2, pp. 6–7, nonempty frames and the KD45 and S5 conditions.",
+    "assessment": "The source assumes a nonempty domain. Varying its size, including the empty type, isolates the exact threshold for proper inclusion. On larger types a constant target keeps seriality and introspection while defeating reflexivity.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.FrameScope.small_agreement",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FrameScope.strict_of_distinct",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.FrameScope.strict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.collapse_iff",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript §2, pp. 6–7, L1 and L2 and the relevant modal axioms.",
+    "assessment": "Replacing L2 with belief in one’s knowledge reverses the composite relation and drives the collapse under the further modal assumptions. Adding factivity to KD45 on a single relation is a separate comparison. Neither result licenses collapse from the authors’ two bridges.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.collapse_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.s5_iff_factive_kd45",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.ever_sound",
+    "source": "fitch-1963",
+    "locator": "Page 139, Theorem 5 and its reference to the preceding proof, linked scan transcription.",
+    "assessment": "Fitch’s Theorem 5 starts with one proposition unknown across all agents and dates. Lean supplies a history semantics and a lemma preserving factivity and elimination for the existential aggregate. Learning later separates current from persistent ignorance in a second model.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.ever_sound",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.fitch_histories",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.dated_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.ignorance_implies_unknowable",
+    "source": "fitch-1963",
+    "locator": "Pages 138–139, Theorems 2 and 4, n. 5 and the proof on p. 139, linked scan transcription.",
+    "assessment": "Theorem 4 gives the forward existential conclusion from one agent’s ignorance, using Theorem 2 to change the proposition. Fitch explicitly credits an earlier referee. Uniform reversibility is a further claim tested here with identity knowledge and singleton propositions.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.ignorance_implies_unknowable",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Epistemology.ignorance_iff_reflexive",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.knowledge_belief_iff",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Authors’ manuscript §2, pp. 6–7, L1 and L2 and the final two frame characterizations.",
+    "assessment": "Section 2 gives the L1 inclusion and the L2 knowledge-then-belief composition. Lean quantifies over all predicates, also allowing the vacuous empty carrier. The intervening result swaps the nesting to belief then knowledge and needs its own frame test.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.knowledge_belief_iff",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Epistemology.believes_knowledge_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.knows_beliefs_iff",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.moore_unknowable",
+    "source": "fitch-1963",
+    "locator": "Pages 137–139, truth classes and Theorems 1, 2 and 4, linked scan transcription.",
+    "assessment": "Fitch excludes membership of the self-undermining conjunction in a truth class closed under conjunction elimination. The knowledge specialization supports a classical omniscience reformulation. Lean isolates a double-negation stage separately, which the cited proof does not distinguish.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.moore_unknowable",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.fitch_constructive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.fitch",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.of_reflexive",
+    "source": "halpern-1991",
+    "locator": "Section 3, axioms T, 4 and 5 and frame conditions before Theorem 3.1, indexed PDF text.",
+    "assessment": "The frame correspondences motivate the three sufficient conditions. Lean takes only the forward implications for arbitrary predicates. The reflexive case bundles factivity with a separate conjunction lemma that already holds on unrestricted frames.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.of_reflexive",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.positive_introspection",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.negative_introspection",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.relevant_closed",
+    "source": "halpern-1991",
+    "locator": "Section 3, normality and axiom K before Theorem 3.1, indexed PDF text.",
+    "assessment": "Axiom K supplies distribution for an individual box. Applying it in parallel to relevant alternatives, support and belief and transferring closure along equivalences are additional proofs for PhilLib’s compound analyses.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.relevant_closed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.justified_closed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.closed_congr",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.tracking_closure_conflict",
+    "source": "dretske-1970",
+    "locator": "pp. 1015–1016, zoo case and the epistemic implication at issue.",
+    "assessment": "The zoo story challenges transmission to the denial of a disguised alternative. The ranked tracking interpretation adds a distinct semantics. Its conflict with closure, impossibility of representation and conditional location of the mismatch are consequences of the four-world formalization.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.tracking_closure_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.no_gettier_model_representation",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.locate_disagreement",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.fit_evidentialist",
+    "source": "feldman-1985",
+    "locator": "Page 15, EJ and the dependence of justification on evidence.",
+    "assessment": "EJ makes justification depend on fit to the whole evidence. Using one fixed standard recovers invariance for a single attitude. In the reverse direction choosing an extensional rule on realized evidence sets leaves the normative quality of that rule unspecified.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.fit_evidentialist",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Evidence.fit_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.identity_iff",
+    "source": "williamson-1997",
+    "locator": "Pages 717–718 on the extension of E = K and p. 732 on truth of evidence.",
+    "assessment": "Williamson’s identity is extensional. Splitting it into two inclusions is a set-theoretic operation. Lean isolates the weaker inclusion sufficient to recover truth of evidence through the factivity of knowledge.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.identity_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.only_factive",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Explanation.testability",
+    "source": "hempel-oppenheim-1948",
+    "locator": "Page 137, requirements R1–R4 and the observation concerning the empirical content of the explanandum.",
+    "assessment": "Hempel and Oppenheim infer testability from derivation of an empirical result. Here the proof also uses the need for the law to obtain a point where the observable result fails. This ties testability to the chosen vocabulary. Redundancy of the test, truth transfer and the further risk claim belong to that semantic encoding.",
+    "results": [
+      {
+        "name": "PhilLib.Explanation.testability",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Explanation.dn_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Explanation.factive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Explanation.risk",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Barn.direct",
+    "source": "goldman-1976",
+    "locator": "Pages 772–773, Henry’s ordinary roadside identification and the surrounding façades.",
+    "assessment": "A direct perception has no cited premise to fail, so the no-false-lemma test succeeds trivially. The competing façade verdict recasts Goldman’s change of environment as a switch in the set of relevant alternatives.",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.Barn.direct",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.Barn.relevant_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Job.entailment",
+    "source": "gettier-1963",
+    "locator": "Page 122, Case I, propositions (d) and (e) and the subsequent change of successful applicant.",
+    "assessment": "The text explicitly states the entailment from (d) to (e). The formal case also tests a separate clean-inference condition, recording the false Jones premise in a support structure with a variable world predicate.",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.Job.entailment",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.Job.case_one",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Falsification.disjunction",
+    "source": "popper-1959",
+    "locator": "English edition, chapter I, §6, pp. 19–20, asymmetry and auxiliary hypotheses.",
+    "assessment": "The deductive asymmetry motivates refutation of a joint prediction and of the hypothesis when auxiliaries are held fixed. The unrestricted family of auxiliary hypotheses is a modeling choice. Distinguishing risk from failure and realizing every pair of the incompatible triple add independent witness obligations.",
+    "results": [
+      {
+        "name": "PhilLib.Falsification.disjunction",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Falsification.isolate",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Falsification.risk_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Falsification.test_trilemma",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Gettier.Ford.false_lemma",
+    "source": "gettier-1963",
+    "locator": "Case II, pp. 122–123, propositions (f) and (h).",
+    "assessment": "The disjunction in Case II is justified by the false ownership claim and made true by Brown’s unexpected location. Lean represents support by truth on normal alternatives. It realizes the negative knowledge verdict through a further relevant alternative, so insufficiency here concerns this particular knowledge condition.",
+    "results": [
+      {
+        "name": "PhilLib.Gettier.Ford.false_lemma",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Gettier.Ford.lucky_truth",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Gettier.Ford.not_known",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Gettier.Ford.jtb_insufficient",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Gettier.jtb_of_knows",
+    "source": "gettier-1963",
+    "locator": "Page 121, analysis (a) and assumptions about justification.",
+    "assessment": "Gettier’s analysis (a) supplies the candidate analysis. The inclusion from knowledge uses the model’s relevance conditions. The exact converse criterion also quantifies over all predicates and can recover extra relevant worlds with a hand-picked test.",
+    "results": [
+      {
+        "name": "PhilLib.Gettier.jtb_of_knows",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Gettier.sufficiency_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.direct_ignorance",
+    "source": "pearl-2009",
+    "locator": "Page 109, Definition 2 on identifiability, PDF p. 14.",
+    "assessment": "Pearl’s definition quantifies over models agreeing on an observed distribution. The tests here use the entire function on labeled backgrounds. The direct-cause countermodel, homogeneous coverage result and strict gain from adding treatment responses require that stronger observation language.",
+    "results": [
+      {
+        "name": "PhilLib.Identification.direct_ignorance",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.intervention_unknown",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.covered_intervention_known",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.experiment_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.observation_s5",
+    "source": "aumann-1976",
+    "locator": "Pages 1236–1237, partition semantics and individual knowledge in the reachability argument.",
+    "assessment": "The information-cell condition is applied to equality of a target value on each observation fiber. That translation gives the determination test. The S5 lemma, arbitrary predicate tests and recovery from the realized range are consequences of representing observations by a function.",
+    "results": [
+      {
+        "name": "PhilLib.Identification.observation_s5",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.determination_equivalent_known",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Identification.known_equivalent_tests",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.known_equivalent_reconstruction",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.strong_equivalent_known",
+    "source": "moyer-2008",
+    "locator": "Manuscript PDF pp. 3 and 13, functional formulations of individual and global supervenience.",
+    "assessment": "Moyer’s supervenience formulations motivate which profiles are grouped together. Adding a world label changes exactly what an ideal observer sees. The three knowledge comparisons require the library’s epistemic reconstruction and the global one retains labels for individuals.",
+    "results": [
+      {
+        "name": "PhilLib.Identification.strong_equivalent_known",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.weak_equivalent_known",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.global_equivalent_known",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.InferenceReliability.all_true",
+    "source": "goldman-1979",
+    "locator": "Reprint PDF pp. 8–9, conditional reliability and clauses (6A)–(6B).",
+    "assessment": "Goldman distinguishes belief-dependent processes assessed on true inputs from processes assessed without this restriction. The two sample calculations, collapse under all-true inputs and independence at a fixed cutoff use a supplied calibration batch. Justified inputs at the actual trial do not fix that batch.",
+    "results": [
+      {
+        "name": "PhilLib.InferenceReliability.all_true",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.InferenceReliability.pooled",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.InferenceReliability.conditional_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.InferenceReliability.unconditional_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.InferenceReliability.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MethodTracking.constant_iff",
+    "source": "nozick-1981",
+    "locator": "The Analysis of Knowledge excerpt, Ways and Methods, printed p. 30 onward, method-indexed clauses (1)–(4), indexed scan.",
+    "assessment": "Nozick restricts the counterfactuals by the method used. The coincidence result holds when the method never changes. In the switch example, restricting candidates before minimization exchanges which world controls the verdict. The independent switches are an extra feature of this model.",
+    "results": [
+      {
+        "name": "PhilLib.MethodTracking.constant_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MethodTracking.ordinary_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MethodTracking.through_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MethodTracking.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MethodTracking.safety",
+    "source": "sosa-apt",
+    "locator": "Oxford handout, PDF p. 1, points 5–6 on basis-relative safety and sensitivity.",
+    "assessment": "Sosa motivates attention to the basis of belief. Monotonicity of safety under restriction, the link to closest counterexamples and strictness all require a particular way of combining a radius with the same-method condition. The source specifies no such metric.",
+    "results": [
+      {
+        "name": "PhilLib.MethodTracking.safety",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MethodTracking.safeguard",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MethodTracking.safety_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Nicod.extensive",
+    "source": "nicod-1924",
+    "locator": "Linked English excerpt, PDF p. 9, Hypothesis Concerning the Two Elementary Relations of a Fact to a Law, indexed scan.",
+    "assessment": "Nicod’s positive judgment motivates the starting rule. The closure operator, its universal property and the characterization of all additional supporting observations use freedom to vary the presentation of a material conditional. They do not settle invalidation or neutrality.",
+    "results": [
+      {
+        "name": "PhilLib.Nicod.extensive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nicod.invariant",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nicod.least",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nicod.fixed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nicod.transfer_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.TwoWorlds.initial_s5",
+    "source": "van-ditmarsch-hoek-kooi-2005",
+    "locator": "Pages 124–126, Figure 9 on a failed update and the discussion of the successful conjuncts on p. 126.",
+    "assessment": "The letter example illustrates an unsuccessful announcement. Lean drops the outer operator for the informed speaker and tests the addressee’s Moore sentence directly. The initial frame check and the proper inclusion for arbitrary persistence are further tests.",
+    "results": [
+      {
+        "name": "PhilLib.PublicAnnouncement.TwoWorlds.initial_s5",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.TwoWorlds.moore_countermodel",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.TwoWorlds.persistence_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.moore_self_refuting",
+    "source": "ditmarsch-2005",
+    "locator": "Pages 124–126, Figure 9, Definition 4 and discussion of the conjunction of p and ignorance of p.",
+    "assessment": "The first proof generalizes the destruction of Moore content to arbitrary accessibility relations. The precise success criterion, frame collapse and comparison to static knowability use all factual predicates. That last comparison needs reflexivity for both relations.",
+    "results": [
+      {
+        "name": "PhilLib.PublicAnnouncement.moore_self_refuting",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.moore_success_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.universal_moore_iff_collapse",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.knowability_iff_moore_success",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.persistent_implies_successful",
+    "source": "van-ditmarsch-hoek-kooi-2005",
+    "locator": "Pages 125–126, Definition 4 and the discussion of successful formulas and common knowledge.",
+    "assessment": "The paper connects valid success with ensuing common knowledge. PhilLib restricts the comparison to one reflexive agent on a fixed relation and reevaluates the sentence after restriction. The implication from arbitrary persistence is a separate specialization.",
+    "results": [
+      {
+        "name": "PhilLib.PublicAnnouncement.persistent_implies_successful",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.successful_iff_learned",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.reduction",
+    "source": "ditmarsch-2005",
+    "locator": "Pages 118–122, restriction semantics on p. 118, announcement composition on p. 120 and knowledge reduction on pp. 121–122.",
+    "assessment": "The paper gives composition with a reevaluated second condition and the conditional reduction for knowledge. Lean lifts these laws to functions on arbitrary relations while retaining the carrier. Learning a fact and matching ranked revision are further consequences, the latter requiring agreement with the prior minima.",
+    "results": [
+      {
+        "name": "PhilLib.PublicAnnouncement.reduction",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.composition",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.learn_fact",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.announcement_revision",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+    "source": "ditmarsch-2005",
+    "locator": "Pages 118–119, public announcements by restriction to the truth set.",
+    "assessment": "The public update motivates restriction of the relation. A singleton announcement tests whether each surviving point can still reach itself. This yields the frame criterion, its specialization to KD45 and the constant-target countermodel outside the original knowledge setting.",
+    "results": [
+      {
+        "name": "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.stable_kd45_iff_s5",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.kd45_unstable",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.success_learns",
+    "source": "ditmarsch-hoek-iliev",
+    "locator": "Manuscript PDF pp. 14 and 16, Definition 6 and Theorem 1 on wh-knowability.",
+    "assessment": "Theorem 1 motivates the whether result. Here a singleton predicate is always available, even when the original language could not name that singleton. The success implication, the Moore-fragment converse and the strict separation rely on the library’s separate learning predicates.",
+    "results": [
+      {
+        "name": "PhilLib.PublicAnnouncement.success_learns",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.settles",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.moore_learn_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PublicAnnouncement.whether_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.balance_iff",
+    "source": "hawthorne-2010",
+    "locator": "Hawthorne and Fitelson, manuscript dated 23 July 2010, PDF pp. 1–2, likelihood decomposition and the special case just before (1).",
+    "assessment": "Raven neutrality is the authors’ special case of the likelihood argument. Lean adds a positive white-raven count and uses cross products to recover black-raven support even at a zero rival likelihood. Balance, the sign exchange and the two exact neutrality criteria use the exhaustive table.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.Scope.balance_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.raven_positive",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.shoe_reversal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.raven_only_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.joint_neutrality",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.neutrality_strict",
+    "source": "quiggin-2025",
+    "locator": "December preprint, p. 2, §§2.1–2.2 on the raven, shoe and observation order. The indexed example supplies context.",
+    "assessment": "The independent-color story motivates one neutral population. The positive-only support profile allows a shoe to disconfirm, which makes neutrality unnecessarily strong. The proper inclusion and the separate deletion tests rely on extra populations absent from that example.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.Scope.neutrality_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.neutrality_minimal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.nonblack_predicts",
+    "source": "fitelson-hawthorne-2010",
+    "locator": "pp. 251–252, conditional versus unconditional Bayesian confirmation and the role of background information.",
+    "assessment": "The authors distinguish confirmation relative to background information. Conditioning first on nonblackness changes the comparison prior. The nonraven prediction, reversal witness and strict inclusion use a particular population with positive white-shoe mass in the hypothesis row.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.Scope.nonblack_predicts",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.selection_reversal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.selection_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.cells_realized",
+    "source": "fitelson-hawthorne-2010",
+    "locator": "pp. 251–252, positive relevance relative to background information.",
+    "assessment": "The two-object world construction independently realizes every occupied cell by multiplicity. Counterfactual changes in the second object allow the law to fail while the first item stays fixed. The opposed and neutral updates illustrate a role for background information without deriving these counts from the text.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.cells_realized",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.all_admissible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.opposed_updates",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.neutral_update",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.contraposition",
+    "source": "hempel-1945",
+    "locator": "Part I, §§3(b) and 4, raven formulations S₁ and S₂, pp. 11–12.",
+    "assessment": "Hempel uses logical equivalence of the raven law and its contrapositive. The formal test is pointwise agreement of arbitrary material predicates on a carrier. Passing from invariance under every such agreement to this one rewrite is an extra restriction argument.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.contraposition",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.invariant_implies_contrapositive",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.matching_properties",
+    "source": "hempel-1945",
+    "locator": "Part I, §5, p. 14, S₁ and S₂ and the consequence for object d.",
+    "assessment": "The reasoning from a nonblack nonraven is recovered twice, with contraposition alone and with the stronger invariance test. Constructing a matching rule and showing it is least in the inclusion order are further deductions. The lower bound needs no exclusion axiom.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.matching_properties",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.support_of_neither",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.matching_least",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.contrapositive_support",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.pointwise_trilemma",
+    "source": "hempel-1945",
+    "locator": "Part I, §§3(b)–4, pp. 11–13 on noninstances and the equivalence condition.",
+    "assessment": "The paradox motivates the incompatible commitments. Lean interprets irrelevance by absence of positive support and supplies separate models for every pair. The precise condition on when an object outside the antecedent exists adds a converse about the fixed domain.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.pointwise_trilemma",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.pointwise_trilemma_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.support_of_satisfaction",
+    "source": "hempel-1945",
+    "locator": "Part I, §5, p. 14, S₃ and the analytic antecedent.",
+    "assessment": "Hempel’s S₃ permits a universally satisfied antecedent and makes every satisfying example positive. Lean generalizes the rewrite to arbitrary predicates. The inhabited separation and converse characterization additionally require a constructed matching rule and an exclusion test respectively.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.support_of_satisfaction",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.invariance_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.material_characterization",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.white_shoe_conflict",
+    "source": "hempel-1945",
+    "locator": "Part I, §§4–5, pp. 12–14, especially object c and S₃ on p. 14.",
+    "assessment": "Hempel derives support from a black nonraven via S₃. The formal shoe uses invariance under every pointwise equivalent presentation. The white-shoe conflict additionally checks realizability on each side, so the source argument alone supplies only part of that comparison.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.white_shoe_conflict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.black_shoe_support",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.circle_repeats",
+    "source": "klein-1999",
+    "locator": "Pages 298–299, PAC, PAA and the conclusion about nonrepeating ancestry.",
+    "assessment": "Klein uses anti-circularity and anti-arbitrariness to motivate unending support. Lean recasts both as conditions on all challenges and adds a third prohibition on fresh infinite chains. The two-cycle and ascending examples help establish the extra pairwise consistency requirements.",
+    "results": [
+      {
+        "name": "PhilLib.Regress.circle_repeats",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Regress.ascending_fresh",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Regress.agrippa",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.termination_iff",
+    "source": "bonjour-1978",
+    "locator": "Pages 3–5, the regress problem and basic empirical beliefs.",
+    "assessment": "The route to a basic belief is the structural analogue of foundational termination. A sink represents a base without modeling independent warrant. The equivalence about repetition and infinite regress, the singleton witness and the example with a competing endless branch test the chosen network conditions.",
+    "results": [
+      {
+        "name": "PhilLib.Regress.termination_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Regress.foundations_of_termination",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Regress.base_terminates",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Regress.termination_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.demon_conflict",
+    "source": "madison-2021",
+    "locator": "Pp. 193–194 on process individuation and same-world reliability, pp. 200–201 on intrinsic duplicates and environments.",
+    "assessment": "The environmental contrast follows the argument about intrinsic duplicates. The binary conflict adds separate realizability of an invariant policy and a locally reliable one. Pooling sample types to obtain incomparability is a further construction using a three-quarter threshold.",
+    "results": [
+      {
+        "name": "PhilLib.Reliability.demon_conflict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Reliability.generality",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.divergence_iff",
+    "source": "conee-2001",
+    "locator": "Opening discussion of accessibilism and mentalism, especially (M) and the discussion on pp. 2–3 of the reprint.",
+    "assessment": "The text distinguishes justification fixed by mental life from access-based internalism. The formal decomposition of failure uses ordered witnesses. Proper inclusion depends on the chosen maps preserving access while hiding a mental difference. That assumption is additional to either definition.",
+    "results": [
+      {
+        "name": "PhilLib.Reliability.divergence_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reliability.access_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.lower_cutoff",
+    "source": "goldman-1979",
+    "locator": "Reprint PDF p. 7, reliability and the discussion of observed frequency versus tendency.",
+    "assessment": "A tendency toward truth motivates the process score. Counting a finite sample including the token under assessment yields threshold monotonicity and an error-free endpoint. The text leaves the type, sample and acceptable degree open.",
+    "results": [
+      {
+        "name": "PhilLib.Reliability.lower_cutoff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reliability.perfect_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Adequacy.belief_implication",
+    "source": "fraassen-the-scientific-image",
+    "locator": "Preface to the Greek edition, PDF pp. 5–6, scientific agnosticism and acceptance.",
+    "assessment": "Van Fraassen allows acceptance with belief in adequacy and suspension about truth. Two alternatives differing only on a hidden question make this possible. Transfer from belief in truth to belief in adequacy uses universal testing over alternatives and does not address pragmatic commitment.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Adequacy.belief_implication",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Adequacy.withholding",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Adequacy.domain",
+    "source": "van-fraassen-1980",
+    "locator": "Chapter 3, PDF p. 24, characterization of empirical adequacy using a single model and its empirical substructures.",
+    "assessment": "The truth-to-adequacy implication reworks the requirement that one model accommodate every appearance. Lean identifies answers by label instead of using arbitrary isomorphisms. Domain monotonicity, full-question fit and observed-data fit use the resulting nested sets of tests.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Adequacy.domain",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Adequacy.truth_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Adequacy.truth_adequate",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Science.Adequacy.adequate_data",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Graph.direct_iff",
+    "source": "pearl-2009",
+    "locator": "Section 3, equation (6) and accompanying intervention diagram, with pp. 133–134 on mediation.",
+    "assessment": "Pearl’s surgery motivates replacing the treatment assignment while leaving the outcome mechanism intact. PhilLib derives its observation and fork consequences in the reduced system. The direct-edge equivalence assumes no intermediate variable in this two-equation model.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Graph.direct_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Graph.record",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Science.Graph.cut",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Mediation.independent",
+    "source": "pearl-2009",
+    "locator": "Pages 133–134, controlled and natural direct effects.",
+    "assessment": "The source distinguishes fixed settings from natural values of a mediator. Binary responses give all four combinations of natural and total effects and an off-range setting separates controlled from natural contrasts. Each test asks for a change at some unit, without averaging.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Mediation.independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Mediation.controlled_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Mediation.reduced_iff",
+    "source": "pearl-2009",
+    "locator": "Pages 133–134, controlled contrast and equation (47) for the natural direct effect.",
+    "assessment": "Substituting a unit’s natural mediator value implements one controlled contrast. This reuses the nested-response construction before averaging. Reduction to a total-effect edge and the equality criterion under a stable mediator are further algebraic comparisons.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Mediation.reduced_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Mediation.natural_controlled",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Science.Mediation.stable_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.StructureFit.fixed",
+    "source": "van-fraassen-1980",
+    "locator": "Chapter 3, pp. 43–46 on embedding, models of motion and appearances.",
+    "assessment": "Structural resemblance motivates comparing literal fit to fit up to renaming. The forward witness is the identity map, the reverse uses closure under permutations and the observable test restricts an existing witness. These steps concern fixed-size domains and leave embedding into larger systems open.",
+    "results": [
+      {
+        "name": "PhilLib.Science.StructureFit.fixed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.StructureFit.closed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.StructureFit.observable",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.StructureFit.loopless_fit",
+    "source": "worrall-1989",
+    "locator": "Linked PDF pp. 9–11, Fresnel, Maxwell and the continuity of equations, particularly PDF p. 11.",
+    "assessment": "Worrall discusses continuity of mathematical relations through a theory change. The test here uses full binary isomorphism in finite networks. Hiding a diagonal element motivates the first two calculations. The incomparability and proper inclusion statements concern this signature alone.",
+    "results": [
+      {
+        "name": "PhilLib.Science.StructureFit.loopless_fit",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.StructureFit.loopless_fails",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.StructureFit.incomparable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.StructureFit.structural_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.consistency",
+    "source": "pearl-2009",
+    "locator": "Definition 2, p. 109, and equation (36), p. 127, with the structural interpretation on p. 128.",
+    "assessment": "Equation (36) gives the consistency identity pointwise and credits Robins. In this implementation both outcomes reduce to one response function. The two Boolean mechanisms agree on every labeled natural observation, a stronger comparison than equality of observational distributions. Their forced responses establish a separate failure of identification.",
+    "results": [
+      {
+        "name": "PhilLib.Science.consistency",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Science.same_observations",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.different_interventions",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.not_identified",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.admissible",
+    "source": "cohen-2005",
+    "locator": "Contextualism Defended, §1, in Contemporary Debates in Epistemology, 2nd ed. (2014), chapter 3, PDF pp. 10–12.",
+    "assessment": "Cohen’s contextualist resolution motivates combining ordinary knowledge with skeptical doubt under changed standards. The model encodes that shift by one extra relevant world. Admissibility of both contexts and strict narrowing of the extension rely on the stipulated policy.",
+    "results": [
+      {
+        "name": "PhilLib.Skepticism.Paddock.admissible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Skepticism.Paddock.shift",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Skepticism.Paddock.scrutiny_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.skeptical_argument",
+    "source": "dretske-1970",
+    "locator": "Pages 1015–1017, zoo case and rejected transmission principle, especially p. 1016.",
+    "assessment": "Dretske identifies and rejects the skeptical transmission principle. The formal argument takes closure with knowledge of validities and uses the contrapositive at one context. Realizing all pairs of the trilemma additionally uses changed contexts and tracking verdicts.",
+    "results": [
+      {
+        "name": "PhilLib.Skepticism.Paddock.skeptical_argument",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Skepticism.Paddock.closure_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.exchange_iff",
+    "source": "lackey-2017",
+    "locator": "Chapter 13, pp. 206–207, creationist teacher and eagle report, indexed chapter text.",
+    "assessment": "Lackey’s creationist teacher motivates a hearer knowing while the immediate source lacks belief. The formal separation assumes the pupil’s verdict and preserves the speaker’s propositional reasons. The one-edge reductions, justification without knowledge and the compulsively trusting listener are separate tests.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.exchange_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.teacher",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Testimony.reasons_without_knowledge",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.trusting",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.generated_iff",
+    "source": "owens-2017",
+    "locator": "Normativity and Control, chapter 10, author’s uncorrected proof p. 228, theorem T and note 20.",
+    "assessment": "Owens discusses which justification travels with testimony in the proof example. Requiring every named ground to travel, and treating its receipt as new only in the absence of prior justification, adds stronger premises. The gap, source, basis, strictness and incompatibility results test those premises alone.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.generated_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.inherits_prior",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.bases_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.inheritance_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.inheritance_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.hybrid_independent",
+    "source": "lackey-2017",
+    "locator": "Chapter 13, pp. 208–210, local reductionism and a weaker reasons requirement with reliable statements, indexed chapter text.",
+    "assessment": "The source motivates allowing modest positive reasons together with reliable testimony. The four combinations and proper inclusions depend on a threshold, chosen samples and the stipulation that strong reasons suffice for modest ones. They classify permissions in these examples.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.hybrid_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.reduction_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.hybrid_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.necessity_iff",
+    "source": "lackey-2017",
+    "locator": "Chapter 13, pp. 205–206, TV-N and TV-S, indexed chapter text.",
+    "assessment": "TV-N and TV-S motivate the two directions of the edge criterion. Lean assumes an undefeated recipient whenever knowledge holds and combines the clauses on each based edge. The two negated counterinstance equivalences are local restatements.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.necessity_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.reasons_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.transmission_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.sharing_strict",
+    "source": "owens-2017",
+    "locator": "Normativity and Control, chapter 10, author’s uncorrected proof p. 228, theorem T and note 20.",
+    "assessment": "Theorem T illustrates the distinction between justificatory force and the experience of acquiring a belief. Sharing one labeled reason and retaining all reasons test two stronger notions of identity. The implications and the single-ground converse concern those sets alone.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.sharing_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.retention",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.sole_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.upstream_strict",
+    "source": "carter-nickel-2014",
+    "locator": "Section 2, author manuscript PDF p. 4, Faulkner’s proposal and the stronger formulation TEP-N*.",
+    "assessment": "The interrupted relay adapts the proposal that someone on the chain can know. TEP-N* specifically requires the first speaker to know non-testimonially. Neither mere reachability nor exclusion of a return route enforces this. The no-relay and acyclicity tests, forgetting priority and the cycle witness concern the graph alone.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.upstream_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Testimony.single_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.prior_upstream",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.acyclic_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.prior_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.conclusion_believed",
+    "source": "dretske-1970",
+    "locator": "Page 1016, knowledge of zebras and failure to know the denial of a disguised mule.",
+    "assessment": "The zoo argument challenges closure under known implication. Lean reproduces that contrast using a ranked tracking test. Belief in the conclusion and the two failures at the nearest disguised mule follow from the supplied perception and ranks. The article does not prescribe these mechanisms.",
+    "results": [
+      {
+        "name": "PhilLib.Tracking.Zoo.conclusion_believed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.conclusion_not_sensitive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.conclusion_not_tracked",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.closure_fails",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.zebra_entails",
+    "source": "dretske-1970",
+    "locator": "Pages 1015–1016, especially the entailment in the opening zoo discussion on p. 1016.",
+    "assessment": "Dretske explicitly identifies the implication from zebra to absence of a disguised mule. The direct safety test and the two tracking results add a radius, a particular observation function and ranks putting the ordinary mule closer. These do not follow from the implication alone.",
+    "results": [
+      {
+        "name": "PhilLib.Tracking.Zoo.zebra_entails",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.zebra_safe_one",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.zebra_tracks",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.implication_tracks",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+    "source": "sosa-apt",
+    "locator": "Oxford handout, PDF p. 1, points 4–6, skepticism, sensitivity and basis-relative safety.",
+    "assessment": "Sosa gives a direction of separation through safety without sensitivity. PhilLib tests both directions together with a common method and radius. The horse and painted-mule cases and their distances supply the two calculations, extending the original contrast.",
+    "results": [
+      {
+        "name": "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.conclusion_safe_two",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.Zoo.sensitivity_safety_separation",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.belief_mp",
+    "source": "nozick-1981",
+    "locator": "Chapter 3, Knowledge and Skepticism, initial conditions (3) and (4), linked excerpt The Analysis of Knowledge.",
+    "assessment": "The initial counterfactual clauses motivate tracking. Representing belief by a single perceived world supplies detachment and acceptance of validities. The two results about a radius and closest alternatives compare an additional safety test absent from those clauses.",
+    "results": [
+      {
+        "name": "PhilLib.Tracking.belief_mp",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.tracks_of_valid",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.safe_antitone",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tracking.sensitive_of_safe",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Virtue.reflective_strict",
+    "source": "sosa-apt",
+    "locator": "Oxford handout, PDF p. 1, point 3, animal knowledge and defensibly apt belief.",
+    "assessment": "Sosa adds an apt assessment of aptness to the first-order requirement and also discusses defense against doubts. The strict comparison retains the former by adding a second performance with a specified target. It leaves out the defense condition.",
+    "results": [
+      {
+        "name": "PhilLib.Virtue.reflective_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Virtue.trial_adroit",
+    "source": "sosa-apt",
+    "locator": "Oxford handout, PDF p. 1, points 1–3, the archer analogy and dimensions of belief.",
+    "assessment": "The proper inclusion tests Sosa’s requirement that success be attributable to competence. The graph marks explanatory links and imposes successful exercise under all normal conditions. The trial calculation, independence and exact rescue criterion rely on those choices.",
+    "results": [
+      {
+        "name": "PhilLib.Virtue.trial_adroit",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Virtue.accuracy_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Virtue.trial_apt",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Virtue.apt_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Virtue.trial_safe",
+    "source": "sosa-apt",
+    "locator": "Oxford handout, PDF pp. 1–2, points 5 and 8, basis-relative safety and its separation from aptness.",
+    "assessment": "Sosa explicitly rejects entailment in either direction. PhilLib tests a stronger four-way independence claim among adroit performances. The radius-one calculation and paired variations of fragility and explanatory rescue supply the additional models.",
+    "results": [
+      {
+        "name": "PhilLib.Virtue.trial_safe",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Virtue.independent",
+        "origin": "adapted"
+      }
+    ]
+  }
+]

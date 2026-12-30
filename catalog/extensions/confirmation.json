@@ -1,0 +1,8 @@
+[
+  {
+    "id": "confirmation",
+    "bridge": "Fix any positive integer pair h and r. Admit every table whose hypothesis and rival row totals have ratio h to r by cross multiplication. Keep the complement as rival and a strict posterior threshold of one half. Witnesses can double both totals.",
+    "result": "All six comparisons omitting the posterior threshold persist. Below prior one half, high posterior strictly implies raising. At one half they coincide, and above it raising strictly implies high posterior. Likelihood advantage follows raising exactly. Only prediction versus high posterior retains independence, precisely below prior one half. Otherwise prediction strictly implies high posterior. Complement confirmation conflicts with high posterior at or below prior one half. Above it they are incomparable and can both hold, but cannot both fail.",
+    "limit": "These are logical comparisons over finite count tables with variable totals and possible zero cells. Fixing sample size, forbidding empty cells, requiring strict evidence novelty throughout or choosing a rival other than the complement changes the available witnesses."
+  }
+]

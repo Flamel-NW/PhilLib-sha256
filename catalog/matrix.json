@@ -1,0 +1,162 @@
+{
+  "premise-tests": {
+    "related": [
+      "PhilLib.FalseLemmas.augmentation_strict",
+      "PhilLib.FalseLemmas.independent_checks"
+    ],
+    "status": "unaligned",
+    "question": "A causal theory needs a production history. Supported premises alone do not identify a causal route."
+  },
+  "process-cutoffs": {
+    "related": [
+      "PhilLib.Standards.compatibility_iff",
+      "PhilLib.Standards.conflict_iff",
+      "PhilLib.Standards.all_cutoffs_iff",
+      "PhilLib.Standards.cutoff_strict"
+    ],
+    "status": "open",
+    "question": "How do the verdicts compare if each case can choose its own process classifier subject to a common evidence constraint?"
+  },
+  "epistemic-frames": {
+    "related": [
+      "PhilLib.Epistemology.FrameScope.strict_of_distinct",
+      "PhilLib.Epistemology.FrameScope.small_agreement"
+    ],
+    "status": "unaligned",
+    "question": "A single accessibility relation does not specify how separate knowledge and belief relations interact."
+  },
+  "mental-bridges": {
+    "related": [
+      "PhilLib.Epistemology.BeliefScope.awareness_iff",
+      "PhilLib.Epistemology.BeliefScope.independent_of_split"
+    ],
+    "status": "open",
+    "question": "Which independence witnesses persist with positive introspection imposed on belief?"
+  },
+  "counterpart-designation": {
+    "related": [
+      "PhilLib.Language.Designation.guarded_iff",
+      "PhilLib.Language.Designation.required_iff",
+      "PhilLib.Language.Designation.stable_conflict",
+      "PhilLib.Language.Designation.required_strict"
+    ],
+    "status": "unaligned",
+    "question": "Term expressibility in a specific syntax requires a language and interpretation. This panel ranges over maps."
+  },
+  "quantified-inventories": {
+    "related": [
+      "PhilLib.Inventory.global_barcan"
+    ],
+    "status": "open",
+    "question": "Which separations survive if all quantifier ranges must be nonempty and accessibility need only be serial?"
+  },
+  "mental-inventory": {
+    "related": [
+      "PhilLib.MindBody.identity_strict",
+      "PhilLib.MindBody.realized_strict"
+    ],
+    "status": "unaligned",
+    "question": "An inventory by itself does not select nomologically possible variations or a direction of explanation."
+  },
+  "theoretical-reference": {
+    "related": [
+      "PhilLib.FolkTheory.joint_strict"
+    ],
+    "status": "unaligned",
+    "question": "A causal chain of acquisition requires information in addition to assignments satisfying the theory."
+  },
+  "weak-recovery": {
+    "related": [
+      "PhilLib.Preferences.complete_iff"
+    ],
+    "status": "open",
+    "question": "How much of an incomplete relation is recoverable if indifference is reported only on selected pairs?"
+  },
+  "utility-information": {
+    "related": [
+      "PhilLib.Preferences.ordinal_conflict",
+      "PhilLib.Preferences.risk_strict",
+      "PhilLib.Preferences.best_iff"
+    ],
+    "status": "open",
+    "question": "Which restricted families of lotteries remove reversals on three or more prizes?"
+  },
+  "distributive-improvement": {
+    "related": [
+      "PhilLib.Distribution.pareto_total"
+    ],
+    "status": "unaligned",
+    "question": "An ordinal ballot alone does not provide the interpersonal scale needed to sum benefits."
+  },
+  "responsibility-alternatives": {
+    "related": [
+      "PhilLib.Agency.pap_conflict"
+    ],
+    "status": "unaligned",
+    "question": "Responsiveness to reasons would require reasons and an account of how they vary across alternatives."
+  },
+  "confirmation": {
+    "related": [
+      "PhilLib.Confirmation.prediction_strict",
+      "PhilLib.Confirmation.bayes_likelihood",
+      "PhilLib.Confirmation.complement_conflict",
+      "PhilLib.Confirmation.probability_independent"
+    ],
+    "status": "open",
+    "question": "Which pairs remain independent if the prior odds are fixed across the admissible tables?"
+  },
+  "explanation": {
+    "related": [
+      "PhilLib.Explanation.direction_strict",
+      "PhilLib.Explanation.law_strict"
+    ],
+    "status": "unaligned",
+    "question": "To compare direction with intervention effects outside the pole example, supply a structural mechanism for each argument."
+  },
+  "temporal-freedom": {
+    "related": [
+      "PhilLib.TemporalOntology.constant_iff"
+    ],
+    "status": "open",
+    "question": "Which independent pairs survive on dense orders with a restriction on when objects can recur?"
+  },
+  "temporal-turnover": {
+    "related": [
+      "PhilLib.TemporalOntology.present_eternal",
+      "PhilLib.TemporalOntology.present_growing",
+      "PhilLib.TemporalOntology.growing_eternal"
+    ],
+    "status": "unaligned",
+    "question": "Temporal parts require a persistence or parthood relation in addition to this temporal inventory."
+  },
+  "waking": {
+    "related": [
+      "PhilLib.SleepingBeauty.waking_trilemma"
+    ],
+    "status": "unaligned",
+    "question": "A policy for betting before sleep needs a payoff for each possible sequence of bets. A waking distribution alone leaves this unspecified."
+  },
+  "positive-tuesday": {
+    "related": [
+      "PhilLib.SleepingBeauty.positive_tuesday_conflict"
+    ],
+    "status": "open",
+    "question": "How do the separations change if the Monday announcement is a fallible signal rather than a restriction of the book?"
+  },
+  "designated-support": {
+    "related": [
+      "PhilLib.ManyValued.k3_lp_independent",
+      "PhilLib.ManyValued.fde_strict_intersection"
+    ],
+    "status": "open",
+    "question": "Which strict inclusions survive on vocabularies restricted to a single atom?"
+  },
+  "speaker-observation": {
+    "related": [
+      "PhilLib.Language.Implicature.opinionated_iff",
+      "PhilLib.Language.Implicature.factive_iff"
+    ],
+    "status": "unaligned",
+    "question": "Agreement on which propositions are believed leaves open the best way to define a distance ordering for sensitivity."
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "module": "PhilLib.Foundations.Regions",
+    "term": "PhilLib.Comparison.constraintAt",
+    "result": "PhilLib.Comparison.matrix_iff",
+    "risk": "levels",
+    "assumption": "Truth of each modeled position is a proposition in the metalanguage. A region records existence of a model with two verdicts.",
+    "probe": "Permit an empty class and jointly false positions. Then keep a strict comparison fixed and vary whether its two positions exhaust the cases."
+  }
+]

@@ -1,0 +1,498 @@
+[
+  {
+    "theorem": "PhilLib.Armchair.reductio",
+    "analysis": "The carrier supplies modus ponens for all available contents. Only the application from the thought and its environmental conditional to the environmental conclusion occurs. General factivity does no work in that application.",
+    "test": "Withhold this step. The premises-only case retains both truths, factivity and separate availability while the environmental conclusion remains unavailable.",
+    "probes": [
+      "ep_armchair_open"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.conditional_expansion",
+    "analysis": "Filtering selected p-worlds always yields joint minima. The reverse uses a best p-world satisfying q to bound the rank of any joint minimum.",
+    "test": "Under natural-number rankings it suffices and is necessary to require a surviving best p-world whenever p and q are jointly possible. Both selections can be empty.",
+    "probes": [
+      "ep_revision_filter"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.vacuity",
+    "analysis": "Every prior minimum satisfying the input survives revision. The reverse uses a surviving prior minimum to bound all revised worlds.",
+    "test": "Agreement is equivalent to requiring a surviving prior world whenever the input is possible. An impossible input gives agreement without any survivor.",
+    "probes": [
+      "ep_revision_prior"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.dogmatic_conflict",
+    "analysis": "Coherence restricts the candidate posterior. A prior zero for the designated atom persists through exact conditioning on positive news by monotonicity of the coherent prior.",
+    "test": "The conflict with positive posterior mass persists over unrestricted posteriors, including individual feasibility. Switching to the flat prior with news and atom fixed gives a coherent joint model.",
+    "probes": [
+      "ep_dogmatic_unrestricted",
+      "ep_dogmatic_prior"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.mixture_iff",
+    "analysis": "From rigidity the mixture requires only splitting posterior prices across the partition. In reverse a zero prior price for the empty event removes cross-terms. Each positive cell price cancels when recovering stability on the opposite cell.",
+    "test": "Forward transfer survives without either positivity premise under the splitting equation. Keep both books coherent and set complementary prior mass to zero. The concentrated prior and flat posterior then satisfy the cleared equation while violating rigidity on news.",
+    "probes": [
+      "ep_mixture_split",
+      "ep_mixture_cancel"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.ratios_iff",
+    "analysis": "Updating forces certainty and the ratio equations on any posterior. Conversely only stability against the whole evidence cell is needed once positivity permits conditioning. Posterior coherence ensures intersecting with certain evidence preserves prices.",
+    "test": "Replace posterior coherence by the intersection property. For a null prior event even a coherent, certain, ratio-preserving posterior can fail to update.",
+    "probes": [
+      "ep_ratios_support",
+      "ep_null_event"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.sharp_iff",
+    "analysis": "For coherent posteriors certainty eliminates all prices in the opposite cell. Reverse transfer uses only stability inside the certain cell, certainty and the fact that intersecting with it preserves prices.",
+    "test": "One-cell stability with support suffices for reconstruction on positive evidence. Dropping prior positivity permits a certain posterior satisfying both cell equations while Update fails.",
+    "probes": [
+      "ep_ratios_support",
+      "ep_null_event"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.sharp_strict",
+    "analysis": "With the flat prior every exact update automatically has a coherent posterior. The rigidity-only witness redistributes mass across cells without reaching certainty.",
+    "test": "Remove posterior coherence. The same witness and a positive update survive and every update remains rigid. Strictness here is for the selected prior and news.",
+    "probes": [
+      "ep_rigid_unrestricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.stable_ratios",
+    "analysis": "Deriving ratio preservation from cell stability cancels the old price of the cell. The reverse compares with the whole event without cancellation.",
+    "test": "The reverse holds at zero. With unconstrained books the whole cell can have price zero while different proper parts carry incompatible prices. Such books violate monotonicity.",
+    "probes": [
+      "ep_ratios_reverse",
+      "ep_ratio_zero"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.update_iff",
+    "analysis": "The conditional book takes the old evidence price as its positive scale. Agreement then restates the update equation in those units. Positivity is part of the type of that book.",
+    "test": "Without constructing the canonical book, existence of any updating book is equivalent to a positive prior price. A zero denominator prevents every exact update.",
+    "probes": [
+      "ep_update_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.weak_iff",
+    "analysis": "Nonemptiness turns a sure loss into a weak loss by furnishing a state of strict loss. The reverse receives that state from the alleged weak book. Regularity matters at that state.",
+    "test": "On the empty space weak loss has no strict witness. A scale-one zero-quote book avoids weak books despite violating normalization.",
+    "probes": [
+      "ep_weak_empty"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.awareness_iff",
+    "analysis": "Knowing one's beliefs requires inclusion of the destination belief row in the source row along each knowledge edge. Equality implies this without KD45. Seriality and equality of rows along belief edges yield equality in the forward direction.",
+    "test": "Symmetry of knowledge suffices for all belief frames. With arbitrary knowledge, a live point admitting a dead point can preserve awareness while changing rows, even with transitive Euclidean belief.",
+    "probes": [
+      "ep_awareness_symmetric",
+      "ep_awareness_dead"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.bounds_iff",
+    "analysis": "The lower bound packages reflexivity and inclusion of belief alternatives without KD45. Only the upper bound uses the step from awareness to equality of rows. Neither bound requires transitive knowledge.",
+    "test": "On a nonserial transitive Euclidean belief frame both bridges and epistemic reflexivity hold yet the upper bound fails. Symmetric knowledge restores row equality independently of the belief frame.",
+    "probes": [
+      "ep_awareness_dead",
+      "ep_awareness_symmetric"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.definition_conflict",
+    "analysis": "With KD45 belief, a reflexive expansion containing belief edges and definable by a belief formula must be true belief. Negative introspection makes it S5. Separate witnesses are the cell relation and the reflexive closure of belief.",
+    "test": "Drop epistemic transitivity and the awareness bridge together. Conflict is equivalent to nonfactivity of belief. Without epistemic reflexivity the belief box suffices. Dropping inclusion admits identity knowledge.",
+    "probes": [
+      "ep_definition_exact",
+      "ep_definition_reflexive",
+      "ep_definition_inclusion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.expresses_iff_lower",
+    "analysis": "For definable knowledge, locality bounds observation by the current point and direct belief alternatives. Transitivity licenses that bound at arbitrary depth. Reflexivity and inclusion give the opposite containment. The true-belief formula needs none of these premises.",
+    "test": "On a reflexive successor frame on natural numbers two boxes define the squared relation, reaching beyond the reflexive closure. The biased frame also separates the two requirements on epistemic candidates.",
+    "probes": [
+      "ep_expression_depth",
+      "ep_definition_reflexive",
+      "ep_definition_inclusion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.inclusion_iff",
+    "analysis": "Two equal nonempty belief rows supply a common successor. Symmetry and transitivity of knowledge link their sources. In reverse every belief edge must lie within a cell, which follows from transitivity and Euclideanness of belief.",
+    "test": "Two dead points share a row but can be distinguished by identity knowledge, which still entails belief. This deletes seriality while retaining transitivity, Euclideanness and S5 knowledge.",
+    "probes": [
+      "ep_cell_dead"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.independent_of_split",
+    "analysis": "A distinct same-cell pair lets identity knowledge violate inclusion. A different cell lets universal knowledge violate awareness. A crossing partition violates both, and the cell partition satisfies both.",
+    "test": "An indiscrete partition rules out even incomparability. The library's split_of_incomparable recovers the entire existential split from two one-sided failures. The named worlds are dispensable.",
+    "probes": [
+      "ep_split_necessary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.reversed_conflict",
+    "analysis": "The reversed bridge uses a belief edge followed by a knowledge edge. With serial belief, S5 knowledge and inclusion, this forces equality. Individual feasibility follows from universal and identity knowledge respectively.",
+    "test": "For any serial belief relation conflict is equivalent to failure of S5. For KD45 this reduces to nonfactivity. Dropping seriality admits empty belief and identity knowledge together.",
+    "probes": [
+      "ep_reversed_exact",
+      "ep_reversed_dead"
+    ],
+    "lemmas": [
+      "PhilLib.Epistemology.BeliefScope.reversed_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.s5_iff_cell",
+    "analysis": "The forward identification combines awareness along symmetric knowledge edges with common-successor inclusion. It uses only seriality of belief. The converse needs every belief edge to preserve the row. Row equality supplies S5 and awareness.",
+    "test": "Empty belief on two points leaves both bridges satisfied by identity knowledge while the cell relation is universal. This breaks uniqueness. Symmetric awareness still holds in that model.",
+    "probes": [
+      "ep_cell_dead",
+      "ep_awareness_symmetric"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.strict_of_nonfactive",
+    "analysis": "Every bridged S5 relation is S4. Nonfactive KD45 belief supplies distinct endpoints. The lower endpoint lacks S5 and the upper realizes it. Factivity forces coincidence.",
+    "test": "On the same bridged carrier with KD45 fixed, strictness is equivalent to nonfactivity. Arbitrary S4 frames could fail symmetry independently of belief if the bridges were removed.",
+    "probes": [
+      "ep_scope_strict"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FitchScope.strongest_iff",
+    "analysis": "A common missed truth gives separate gaps by distribution. To reverse quantifiers the strongest admitted truth implies every missed truth. Weakening then prevents any observer from knowing it.",
+    "test": "One observer at one date suffices for agreement on any vocabulary. With two observers the library's bits_strict gives separate gaps without a common gap.",
+    "probes": [
+      "ep_gap_single",
+      "ep_closure_rule"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FitchScope.weaken",
+    "analysis": "The known premise equals its conjunction with the weaker content extensionally. Eliminating the second conjunct supplies the conclusion. Factivity is unused.",
+    "test": "For arbitrary operators preserving all entailments is equivalent to splitting known conjunctions. This isolates the closure condition without conjunction formation or factivity.",
+    "probes": [
+      "ep_closure_rule"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FrameScope.factive_agreement",
+    "analysis": "The S5 to KD45 implication is unconditional. In reverse only KD45 frames need be factive. Requiring factivity of every candidate may exclude frames failing both positions.",
+    "test": "On the two-point biased frame KD45 holds while S5 fails. The existing background_iff permits arbitrary candidate classes provided no nonfactive KD45 frame remains.",
+    "probes": [
+      "ep_t_remove"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FrameScope.small_agreement",
+    "analysis": "Seriality on a carrier with at most one point forces every successor to equal its source. This repairs the KD45 to S5 direction. Forward inclusion has no size bound.",
+    "test": "Unrestricted agreement characterizes subsingleton carriers, including the empty one. With two distinct points the constant-target relation is a countermodel.",
+    "probes": [
+      "ep_frame_size",
+      "ep_t_remove"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FrameScope.strict_of_distinct",
+    "analysis": "The parameters only witness distinct points. One becomes the sole belief target, the other lacks self-access. A universal relation supplies an S5 witness on every carrier.",
+    "test": "The library's strict_iff removes the choice of designated points. Equivalence on every subsingleton together with strictness on larger types gives the exact size boundary.",
+    "probes": [
+      "ep_frame_size"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.ignorance_implies_unknowable",
+    "analysis": "The unknown content is strengthened to its conjunction with ignorance of that content. Factivity and conjunction splitting exclude knowledge of the resulting proposition. Modal reflexivity is unused.",
+    "test": "It suffices to exclude knowledge of Moore contents at points accessible from the evaluation world. Necessity of that stronger exclusion for every individual ignorance instance remains open.",
+    "probes": [
+      "ep_fitch_local"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.base_iff",
+    "analysis": "Extensional identity of knowledge and evidence turns both determination tests into the same equality of rows. It imposes no direction of explanation between the two sets.",
+    "test": "Dropping one inclusion at a time permits either supervenience test to hold alone. Both countermodels retain factivity of evidence and knowledge.",
+    "probes": [
+      "ep_evidence_decoupled"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.enrichment_strict",
+    "analysis": "Enrichment adds the knowledge set to the base. Equality of enriched descriptions implies equality of the old ones regardless of the evidence rule. Under E = K the enriched test is automatic.",
+    "test": "Forget the evidence identity restriction. Both the separating and the positive witness survive, and projection still proves forward transfer. Automatic satisfaction for every enriched profile was a stronger claim.",
+    "probes": [
+      "ep_enrichment_unrestricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.evidence_trilemma",
+    "analysis": "A narrow duplicate knows a proposition false in its counterpart. Inclusion puts that content in evidence, internal determination transfers it, and factivity yields the contradiction. The three pairwise witnesses vary only the evidence assignment.",
+    "test": "With description, truth and factive knowledge fixed, existence of an internally determined factive assignment containing knowledge is equivalent to absence of twins. Union of knowledge sets within each description class supplies the assignment.",
+    "probes": [
+      "ep_twin_obstruction"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.independent_bounds",
+    "analysis": "Identical narrow descriptions and variation in knowledge are held fixed while the evidence row varies. Universal, empty, matching and opposite evidence realize the four inclusion patterns. These assignments allow nonfactive evidence.",
+    "test": "Forgetting twin status preserves all four witnesses by existential enlargement. Imposing factivity instead would exclude some displayed assignments, so independence on that smaller class needs a new argument.",
+    "probes": [
+      "ep_independent_enlarge"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FalseLemmas.factive_support",
+    "analysis": "The augmented condition projects to JTB on every episode. In reverse the actual normal alternative forces every used premise to be true under the built-in support requirement.",
+    "test": "Either actual normality or actual doxastic accessibility suffices because support requires both boxes. Gettier's hiring inference in augmentation_strict shows why support with neither check does not suffice.",
+    "probes": [
+      "ep_clean_disjunction"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FalseLemmas.independent_checks",
+    "analysis": "The JTB restriction holds the ordinary three conditions fixed while inferential premises and relevant alternatives vary. The direct barn examples pass the premise test through an empty set of used premises.",
+    "test": "The four JTB witnesses also establish unrestricted independence. Requiring a nonempty inference in each episode would instead exclude both direct-perception witnesses and remains a separate test.",
+    "probes": [
+      "ep_independent_enlarge"
+    ]
+  },
+  {
+    "theorem": "PhilLib.InferenceReliability.all_true",
+    "analysis": "Truth of every sampled input ensures the filtered list equals the full list. Both rates can also agree when the lists differ. The eligible-sample requirement gives positive denominators.",
+    "test": "Agreement at every threshold is equivalent to equality of conditional and pooled rates by cross multiplication. Testing each observed rate as a cutoff recovers both inequalities.",
+    "probes": [
+      "ep_filter_rates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.InferenceReliability.independent",
+    "analysis": "The justified-input restriction fixes the target token while the eligible row and three ineligible outputs vary independently at the three-quarters threshold. Actual justification enters neither frequency calculation.",
+    "test": "Dropping actual justification preserves the four witnesses by enlargement. The existing supported_strict further separates actual justification from passing the conditional test.",
+    "probes": [
+      "ep_independent_enlarge"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.announcement_revision",
+    "analysis": "Truth keeps the evaluation point after announcement. Matching its alternatives to prior minima and reflexivity together give a surviving minimum. Ranked expansion then reproduces the restriction.",
+    "test": "Agreement only at input worlds and one surviving alternative suffice together with actual truth. Neither global reflexivity nor agreement off the announced proposition is needed.",
+    "probes": [
+      "ep_announcement_local"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.dynamic_static_iff",
+    "analysis": "Under reflexive epistemic access universal learning excludes edges to distinct worlds via Moore sentences. Reflexivity of possibility makes omniscience sufficient for static knowability. Without reflexive epistemic access a singleton announcement can empty a row.",
+    "test": "Arbitrary-frame tests separately characterize both sides. A loopless two-cycle with identity possibility admits every dynamic learning claim yet fails static knowability. With identity knowledge but empty possibility even one point refutes the transfer.",
+    "probes": [
+      "ep_dynamic_exact",
+      "ep_static_exact",
+      "ep_dynamic_empty",
+      "ep_missing_modality"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.knowability_iff_moore_success",
+    "analysis": "On reflexive epistemic frames, static knowability forces each truth already known. Success of all Moore announcements rules out every edge to a distinct point. Reflexivity of possibility makes knowledge at the original point reachable.",
+    "test": "A singleton with empty possibility admits every Moore success but fails knowability. The arbitrary static test requires an accessible point whose entire epistemic row lies inside the original singleton. Dead rows can therefore change the result.",
+    "probes": [
+      "ep_static_exact",
+      "ep_missing_modality"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.moore_learn_iff",
+    "analysis": "Knowing a Moore sentence after a truthful restriction contradicts it at the surviving point when that point has a loop. The reverse uses success of self-announcement and needs no reflexivity.",
+    "test": "Exact learning requires that any reflexive point satisfying the factual part already know it. In a loopless two-cycle the singleton restriction gives vacuous learning while self-announcement fails.",
+    "probes": [
+      "ep_moore_exact",
+      "ep_dynamic_empty"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.success_learns",
+    "analysis": "The witnessing announcement is the entire initial truth set. Every surviving successor satisfied the original sentence, hence by success satisfies its reevaluation. The current point need not itself be a successor.",
+    "test": "Delete reflexivity for all relations. The proof still supplies both learning-that and knowledge after self-announcement. Allowing fewer than all factual announcements could remove the witness.",
+    "probes": [
+      "ep_success_unrestricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.successful_iff_learned",
+    "analysis": "Success implies post-announcement knowledge at all surviving successors directly. In reverse reflexivity permits testing that knowledge at the point of evaluation.",
+    "test": "The forward statement holds without any frame assumption. With a loopless two-cycle a Moore announcement removes all alternatives at its true point and the post-update box passes vacuously despite loss of truth.",
+    "probes": [
+      "ep_success_unrestricted",
+      "ep_dynamic_empty"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reliability.access_strict",
+    "analysis": "If mental agreement fixes access, every access-determined verdict is mentally determined. A hidden mental difference gives a mentally determined verdict separating access duplicates. Constant verdicts furnish positive instances.",
+    "test": "Both requirements are exact. Test equality to each particular access value to recover determination, then extract the hidden difference from any separating verdict. This uses all propositional verdicts.",
+    "probes": [
+      "ep_access_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reliability.lower_cutoff",
+    "analysis": "Acceptance uses an inclusive rational threshold. A score meeting the higher threshold also meets the lower by transitivity of cross-multiplied comparisons on positive denominators.",
+    "test": "The implication for every score forces the ordering of thresholds by testing the higher cutoff itself. Restriction to realized scores could hide a gap.",
+    "probes": [
+      "ep_cutoff_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Skepticism.Paddock.closure_trilemma",
+    "analysis": "At the zebra the same admissible analysis must sustain all commitments. The contradiction uses only availability of the zebra-to-non-mule conditional and closure. Existing witnesses for each pair retain that conditional.",
+    "test": "Replace full admissibility by availability of the one conditional. Conversely a factive analysis containing only the zebra proposition is closed and retains ordinary knowledge and doubt together. It omits that conditional.",
+    "probes": [
+      "ep_skeptic_link",
+      "ep_skeptic_without_link"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Skepticism.Paddock.skeptical_argument",
+    "analysis": "The skeptical inference needs the relevant conditional at one context. Factivity and availability of every other validity are unused in this application of modus ponens.",
+    "test": "A single admitted link suffices. When the analysis admits only the ordinary claim, it remains factive and closed but no longer licenses skeptical denial of ordinary knowledge.",
+    "probes": [
+      "ep_skeptic_link",
+      "ep_skeptic_without_link"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Skepticism.expansion_strict",
+    "analysis": "Inclusion of the old effective range in the new one transfers attribution in reverse. Freshness supplies a world refuting the old range as a claim under the new standard. A tautology witnesses joint feasibility.",
+    "test": "Strictness characterizes both conditions together. Recover inclusion by preservation and freshness from failure of the converse. The test assumes the entire effective range is expressible.",
+    "probes": [
+      "ep_expansion_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.acyclic_iff",
+    "analysis": "Ignoring priority always leaves an upstream source. In reverse a return route from the hearer to the chosen source would complete a positive-length cycle through that hearer.",
+    "test": "Exclude cycles only through knowing recipients. The existing prior_strict exchange shows the risk of deleting every cycle check. In that case the hearer counts as their own upstream source.",
+    "probes": [
+      "ep_reporting_cycles"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.clauses_independent",
+    "analysis": "A live network has an actual report and no undefeated defeaters. This prevents empty-network witnesses and keeps the hearer-clearance check fixed. The interrupted relay violates necessity and sufficiency on distinct edges.",
+    "test": "All four networks survive unrestricted comparison. Requiring one edge instead of a live network would lose the two separate failures exhibited by the interrupted relay.",
+    "probes": [
+      "ep_independent_enlarge"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.generated_iff",
+    "analysis": "New acquisition from an unjustified source entails a static justification gap. To infer acquisition from the gap one needs the hearer's lack of prior justification only at a relevant gap.",
+    "test": "Checking freshness only on gaps suffices. In a singleton exchange the already justified hearer yields a static gap but no generation when the source lacks justification.",
+    "probes": [
+      "ep_reporting_gap",
+      "ep_prior_justification"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.inheritance_strict",
+    "analysis": "Complete inheritance gives prior reasons on fresh reports. Distinct actual grounds at the source and hearer can satisfy the status requirement while blocking inheritance. Equal grounds provide a positive example.",
+    "test": "Freshness on justification gaps suffices for the implication, so the original witnesses also work there. With a previously justified hearer, inheritance can hold vacuously while prior reasons fails.",
+    "probes": [
+      "ep_reporting_gap",
+      "ep_prior_justification"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.inherits_prior",
+    "analysis": "Inheritance supplies at least one source ground only when the hearer acquires justification. The account field turns this into source justification. Freshness connects the static hearer status to acquisition.",
+    "test": "Restrict freshness to edges carrying a justification gap. Removing that check permits preexisting hearer justification and no acquisition, so inheritance allows an unjustified source.",
+    "probes": [
+      "ep_reporting_gap",
+      "ep_prior_justification"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.single_iff",
+    "analysis": "A knowing immediate speaker is always an upstream source. In reverse the last edge of any earlier chain contradicts the no-relay restriction. Only reports to knowing recipients matter.",
+    "test": "It suffices to exclude a previous incoming edge to speakers addressing knowing recipients. In upstream_strict an interrupted relay otherwise permits an earlier knower to substitute for a nonknowing speaker.",
+    "probes": [
+      "ep_reporting_relay"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.sole_iff",
+    "analysis": "Full inheritance supplies a shared ground without uniqueness. Conversely the one shared ground must exhaust the source's grounds on every acquisition. No uniqueness of the hearer's grounds is needed.",
+    "test": "Require source uniqueness only on actual acquisitions. The library's sharing_strict supplies a partial copy of two grounds when uniqueness fails.",
+    "probes": [
+      "ep_reporting_sole"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.adroit_accurate",
+    "analysis": "The normal-case reliability test in adroitness applies to the actual belief only when actuality is normal. The performance record itself supplies the belief. Exercising the ability alone cannot force accuracy.",
+    "test": "The adverse case retains exercise, true outputs in normal conditions and even a credit path, yet the actual belief is false. The graph alone cannot certify accuracy.",
+    "probes": [
+      "ep_adverse_credit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.antiluck_iff",
+    "analysis": "Anti-luck projects to aptness on every performance. The converse uses only the adroitness component of aptness to control believed claims at nearby normal points. Uniform inclusion of the radius in normality suffices.",
+    "test": "An apt fragile method at a normal actual point still fails safety at distance one. It suffices to check believed outputs at abnormal points in the radius once normal outputs are sound.",
+    "probes": [
+      "ep_abnormal_radius",
+      "ep_residual_local"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.credit_iff",
+    "analysis": "Aptness always yields adroitness and explanatory credit. For the reverse, actual normality combines with belief and reliable normal performance to supply the missing accuracy.",
+    "test": "An abnormal actual world permits adroitness with a path from exercise to outcome even when the outcome is inaccurate. This exposes the limited content of graph-based credit.",
+    "probes": [
+      "ep_adverse_credit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.independent",
+    "analysis": "Adroitness fixes exercise and normal reliability across the four trials. Fragility affects the nearby false case while rescue changes which explanation reaches success. Actual accuracy is fixed in these trials.",
+    "test": "Independence survives dropping adroitness by enlargement. In contrast the nearby-normality assumption would eliminate the apt but unsafe trial.",
+    "probes": [
+      "ep_independent_enlarge",
+      "ep_abnormal_radius"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.normal_nearby",
+    "analysis": "The radius inclusion supplies normality for every nearby world. Adroitness rules out false belief there. Safety never examines nearby points at which the method withholds belief.",
+    "test": "The fragile trial is adroit yet fails safety at a nearby abnormal point. The residual calculation isolates precisely the further test needed at those points.",
+    "probes": [
+      "ep_abnormal_radius",
+      "ep_residual_local"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.residual_iff",
+    "analysis": "Safety always rules out errors at nearby abnormal points. Reverse transfer uses only soundness of believed outputs at nearby normal points. Actual accuracy, exercise and explanatory credit are unused in this direction.",
+    "test": "Replace aptness with soundness restricted to the nearby normal cases. A case split on normality recovers safety from the remaining abnormal-world test.",
+    "probes": [
+      "ep_residual_local"
+    ]
+  }
+]

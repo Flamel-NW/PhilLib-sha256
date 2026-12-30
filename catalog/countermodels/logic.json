@@ -1,0 +1,740 @@
+[
+  {
+    "id": "announcement",
+    "role": "reconstruction",
+    "source": "ditmarsch-2005",
+    "access": "passage",
+    "locator": "pp. 124–126, Moore formula, Figure 9 and Definition 4.",
+    "reading": "A true report combining a fact with the hearer’s ignorance can destroy its own truth. The library takes the hearer’s perspective and omits the speaker’s outer knowledge operator.",
+    "target": "Must the content of a truthful announcement remain true immediately after the update?",
+    "rival": "Announcing the fact alone can teach it. Learning whether the initial report was true also differs from preserving its updated content.",
+    "transfer": "Failure travels along any accessible edge from a point satisfying the fact to one falsifying it. Carrying the Moore result over to unrestricted knowability additionally uses reflexivity assumptions.",
+    "limit": "One such edge suffices even without global reflexivity. The absence of executable announcements makes success vacuous on a fixed relation. The source’s formula-level test quantifies over models.",
+    "proofs": [
+      "PhilLib.PublicAnnouncement.moore_self_refuting",
+      "PhilLib.PublicAnnouncement.moore_success_iff",
+      "PhilLib.PublicAnnouncement.knowability_iff_moore_success"
+    ],
+    "related": [
+      "fitch",
+      "t"
+    ]
+  },
+  {
+    "id": "king",
+    "role": "reconstruction",
+    "source": "russell-1905",
+    "access": "passage",
+    "locator": "p. 490, primary and secondary occurrences under negation.",
+    "reading": "Russell distinguishes denying the entire quantified claim from attributing a negative property to the present king of France.",
+    "target": "Does denying that the king is bald commit one to a uniquely existing nonbald king?",
+    "rival": "A partial analysis leaves both polarities undefined when unique existence fails. Quantified wide negation is true there.",
+    "transfer": "Keeping the denotation of the descriptive predicate and equality fixed transports the scope distinction into the monadic syntax. Restricting the context to one bearer erases it.",
+    "limit": "Failure of uniqueness suffices even with many bearers. No assumption about baldness is required.",
+    "proofs": [
+      "PhilLib.Language.scope_negation",
+      "PhilLib.Language.gap",
+      "PhilLib.Language.negation_agreement",
+      "PhilLib.Language.Monadic.narrow_strict"
+    ],
+    "related": [
+      "filtering",
+      "empty-term"
+    ]
+  },
+  {
+    "id": "venus",
+    "role": "reconstruction",
+    "source": "frege-1892",
+    "access": "passage",
+    "locator": "p. 27, evening and morning star, Kölbel translation.",
+    "reading": "One referent can be presented by different senses. The recognition predicate in Lean illustrates a possible cognitive difference.",
+    "target": "Does sameness of reference alone entail sameness of recognition?",
+    "rival": "Extensional predicates factor through denotation. Recognition attached to a guise can vary over a single denotation fiber.",
+    "transfer": "Distinct guises mapping to one object suffice if the response differs. Co-reference at one world transfers to all worlds for two rigid terms in the fixed domain. Rigidity by itself imposes no restriction on recognition.",
+    "limit": "One object suffices for the guise example. A transworld separation instead requires variation in a denotation.",
+    "proofs": [
+      "PhilLib.Language.Venus.recognition_not_extensional",
+      "PhilLib.Language.substitutable",
+      "PhilLib.Language.contingent_coreference",
+      "PhilLib.Language.necessary_identity"
+    ],
+    "related": [
+      "borrowing",
+      "absent-bearer"
+    ]
+  },
+  {
+    "id": "liar",
+    "role": "reconstruction",
+    "source": "tarski-1944",
+    "access": "passage",
+    "locator": "§§7–8, liar antinomy and semantic closure.",
+    "reading": "Tarski isolates assumptions producing the antinomy in a semantically closed language. The support equation here takes the self-denying content as given.",
+    "target": "Can a self-denying sentence have an exhaustive and consistent fixed value?",
+    "rival": "K3 permits a gap, LP a glut. A classical revision sequence can instead alternate without reaching a fixed value.",
+    "transfer": "Equality of the positive and negative components is invariant under exchanging them. Transport to consistent partial fixed points retains only the gap. Transport to classical two-valued stages loses both solutions.",
+    "limit": "Rejecting either exhaustiveness or consistency restores a solution. A fixed value alone gives no syntactic self-reference construction.",
+    "proofs": [
+      "PhilLib.Truth.liar_trilemma",
+      "PhilLib.Truth.k3_iff",
+      "PhilLib.Truth.lp_iff",
+      "PhilLib.Language.FixedPointTruth.denial_iff"
+    ],
+    "related": [
+      "revision",
+      "truth-hierarchy",
+      "detach"
+    ]
+  },
+  {
+    "id": "sorites",
+    "role": "reconstruction",
+    "source": "wright-1975",
+    "access": "passage",
+    "locator": "On the Coherence of Vague Predicates, discussion of tolerance, PDF pp. 13–14.",
+    "reading": "Wright connects tolerance to small changes that escape ordinary discrimination. Lean tests the stronger premise of unrestricted forward preservation along a finite series.",
+    "target": "Do opposite endpoints imply a single place at which every precisification changes verdict?",
+    "rival": "A precisification can have a sharp transition at its own index. Requiring one common index across all precisifications is stronger.",
+    "transfer": "A shared transition is a uniform witness. The reversal from individual witnesses to one common witness fails with two precisifications and two steps, just as it does for the diagonal relation.",
+    "limit": "Endpoint disagreement alone forces a failed step for each precisification, without monotonicity. With only one step the failure must be shared.",
+    "proofs": [
+      "PhilLib.Vagueness.boundary",
+      "PhilLib.Vagueness.no_uniform_boundary",
+      "PhilLib.Vagueness.borderline_iff"
+    ],
+    "related": [
+      "quantifier-order",
+      "uniform-order"
+    ]
+  },
+  {
+    "id": "t",
+    "role": "local",
+    "source": "benzmuller-2015",
+    "access": "passage",
+    "locator": "§3.1.1, axiom M and reflexivity, and §3.3.8, D over K.",
+    "reading": "The correspondence identifies reflexivity as the frame condition for T. PhilLib uses a dead end and soundness to obtain a syntactic separation.",
+    "target": "Can normal rules by themselves derive that necessity implies actuality?",
+    "rival": "Seriality requires a successor. Factivity requires the point itself to be accessible.",
+    "transfer": "The dead end is excluded by seriality. A serial two-point model with no self-edge at the test world still refutes T by making the atom true just at successors.",
+    "limit": "One missing loop and a separating valuation suffice. Restricting atom valuations can hide the missing loop.",
+    "proofs": [
+      "PhilLib.Modal.valid_T_iff",
+      "PhilLib.Modal.not_provable_T"
+    ],
+    "related": [
+      "axiom-inclusion",
+      "announcement"
+    ]
+  },
+  {
+    "id": "barcan",
+    "role": "boundary",
+    "source": "lyon-2023",
+    "access": "passage",
+    "locator": "§2, Table 1, rows B, BF and CBF, PDF pp. 3–4.",
+    "reading": "Barcan (1946), p. 2, schema 11, uses an existential with possibility and strict implication. The table in Lyon and Orlandelli treats universal box schemata, with decreasing domains for BF and increasing domains for CBF. Lean ranges over arbitrary world-indexed predicates.",
+    "target": "Can the two quantifier shifts be separated without empty local domains?",
+    "rival": "Allowing only constant domains validates both. Symmetry makes the two validity tests coincide even if both fail.",
+    "transfer": "Keep one permanent individual and change membership of another across a one-way edge. Adding the reverse edge exposes the opposite inclusion failure.",
+    "limit": "No change along any edge gives both shifts. Distinct disconnected domains are harmless. Restricting predicates invalidates the automatic use of the correspondence proof.",
+    "proofs": [
+      "PhilLib.Quantified.barcan_independent",
+      "PhilLib.Quantified.symmetric_equivalence",
+      "PhilLib.Quantified.both_iff"
+    ],
+    "related": [
+      "absent-bearer",
+      "inventory"
+    ],
+    "also": [
+      {
+        "source": "barcan-1946",
+        "access": "passage",
+        "locator": "p. 2, axiom schema 11.",
+        "reading": "The original calculus uses strict implication and the existential possibility formulation. The connection to the universal schemata depends on the dualities in the chosen semantics."
+      }
+    ]
+  },
+  {
+    "id": "law-v",
+    "role": "reconstruction",
+    "source": "frege-1893",
+    "access": "passage",
+    "locator": "Grundgesetze I, §§9–10 and §20, law V, transcribed PDF pp. 53 and 73.",
+    "reading": "Frege relates equality of value ranges to pointwise equality of functions. PhilLib restricts the criterion to concepts and tests returning their extensions to the same domain. The diagonal is the objection to this combination.",
+    "target": "Can all concepts on one domain receive codes in that domain that determine their extensions?",
+    "rival": "A concept-valued abstraction satisfies extensionality in a larger codomain. A weaker counting criterion identifies distinct singletons.",
+    "transfer": "The diagonal requires predicate application to the code itself. Changing the output type to predicates blocks that application. Dropping only the direction from coextension to equal codes does not block the argument.",
+    "limit": "Recovering coextension from equal codes suffices for the contradiction given unrestricted predicate formation. Finite cardinality is unnecessary.",
+    "proofs": [
+      "PhilLib.Abstraction.no_basicLawV",
+      "PhilLib.Abstraction.extensional_model",
+      "PhilLib.Abstraction.strict_criteria"
+    ],
+    "related": [
+      "singleton-domain"
+    ]
+  },
+  {
+    "id": "merging",
+    "role": "local",
+    "source": "mossakowski-kutz-2011",
+    "access": "passage",
+    "locator": "Definition 15 and Proposition 16, PDF pp. 10–11.",
+    "reading": "Borrowing across institutions depends on conditions connecting target reducts and source models. Identifying propositional letters is a library test of lost reflection.",
+    "target": "Does preservation of satisfaction by a reduct guarantee reflection of consequence?",
+    "rival": "Free introduction of a fresh letter allows every source valuation to expand. Merging two letters restricts valuations to those agreeing on them.",
+    "transfer": "A separating valuation transfers exactly when the translation admits a suitable reduct witnessing failure. Requiring every model to expand is sufficient and can be stronger than finding one countermodel.",
+    "limit": "For the merged pair, one point with distinct assigned truth values suffices. A class equating the letters from the start has no such witness.",
+    "proofs": [
+      "PhilLib.Semantics.Translation.conservative_of_expansions",
+      "PhilLib.Modal.fresh_conservative",
+      "PhilLib.Modal.merging_not_conservative"
+    ],
+    "related": [
+      "omitted-world"
+    ]
+  },
+  {
+    "id": "quantifier-order",
+    "role": "local",
+    "source": "feferman-if",
+    "access": "passage",
+    "locator": "Author manuscript p. 2, dependence of existential choices.",
+    "reading": "Feferman discusses dependence in semantic games. The ordinary quantifier-order test isolates the role of a choice that can vary with its input.",
+    "target": "Does a witness for every input give one witness for all inputs?",
+    "rival": "A strategy responding to the input can choose that very input on the diagonal. A uniform choice cannot do so on two distinct points.",
+    "transfer": "The diagonal argument transports to any carrier with two distinct elements. In applications to ordering or boundaries one also needs both witness requirements to be realizable in the target vocabulary.",
+    "limit": "On an inhabited singleton both orders coincide. On an empty type the existential-first reading fails while the universal-first reading passes vacuously.",
+    "proofs": [
+      "PhilLib.Language.Monadic.orders",
+      "PhilLib.Language.Monadic.quantifier_strict"
+    ],
+    "related": [
+      "sorites",
+      "uniform-order"
+    ]
+  },
+  {
+    "id": "empty-term",
+    "role": "reconstruction",
+    "source": "assadian-2024",
+    "access": "passage",
+    "locator": "§II, PDF pp. 5–7, empty terms and policies for identity.",
+    "reading": "The positive, negative and neutral evaluations treat the self-identity of an empty term differently. In the library emptiness means falling outside a designated inner range.",
+    "target": "When can a term be used without qualification in universal instantiation and existential generalization?",
+    "rival": "Positive equality can hold between two occurrences of an empty term. Strict negative semantics denies that equality and neutral semantics leaves a gap.",
+    "transfer": "Under positive equality an outsider can be singled out by equality to itself. This probes both quantifier rules. A switch to strict evaluation invalidates that use of the equality matrix.",
+    "limit": "The positive characterization concerns all matrices. A single harmless instance of a rule cannot certify denotation.",
+    "proofs": [
+      "PhilLib.FO.Free.empty_name",
+      "PhilLib.FO.Free.ui_iff",
+      "PhilLib.FO.Free.eg_iff",
+      "PhilLib.FO.Free.ui_eg"
+    ],
+    "related": [
+      "king",
+      "inventory"
+    ]
+  },
+  {
+    "id": "information-growth",
+    "role": "local",
+    "source": "lavicka-2022",
+    "access": "passage",
+    "locator": "PDF p. 17, KC and principally up-directed frames.",
+    "reading": "The account of KC uses common upper bounds above a stage. PhilLib separates extension, comparability and convergence on small preorders.",
+    "target": "Does a common future suffice for prelinearity or excluded middle?",
+    "rival": "A diamond permits incomparable continuations that reunite. An irreconcilable fork defeats even weak excluded middle.",
+    "transfer": "On the same preorder, weak excluded middle and modal convergence agree as frame tests. An individual modal valuation need not be persistent, so pointwise truth cannot simply be reused.",
+    "limit": "Adding a common top repairs convergence without making the two middle stages comparable. One strict increase suffices to threaten excluded middle.",
+    "proofs": [
+      "PhilLib.IPC.linear_strict",
+      "PhilLib.IPC.em_iff",
+      "PhilLib.IPC.weak_convergence",
+      "PhilLib.IPC.branching_conflict"
+    ],
+    "related": [
+      "delayed-witness",
+      "axiom-inclusion"
+    ]
+  },
+  {
+    "id": "axiom-inclusion",
+    "role": "boundary",
+    "source": "benzmuller-2015",
+    "access": "passage",
+    "locator": "§§3.1–3.3, frame correspondences, S5 characterizations and strict inclusions.",
+    "reading": "The source uses independent semantic checks for inclusions between modal systems. The library also uses derivability and soundness to separate formula sets.",
+    "target": "Does either S4 or KD45 contain all theorems of the other?",
+    "rival": "S4 requires reflexivity while KD45 requires seriality and Euclideanness together with transitivity. Both are compatible with an S5 frame.",
+    "transfer": "A dead end refuting T in K cannot serve as the KD45 witness. A serial transitive Euclidean relation lacking a loop can. A reflexive transitive chain failing Euclideanness supplies the other separation.",
+    "limit": "The four regions concern membership of formulas in theorem sets. Common frames are compatible with independence of these predicates.",
+    "proofs": [
+      "PhilLib.Modal.s4_frames",
+      "PhilLib.Modal.kd45_frames",
+      "PhilLib.Modal.systems_independent"
+    ],
+    "related": [
+      "t",
+      "information-growth"
+    ]
+  },
+  {
+    "id": "borrowing",
+    "role": "local",
+    "source": "kripke-1980",
+    "access": "passage",
+    "locator": "Lecture II, pp. 90–93, Feynman and chains of communication.",
+    "reading": "Kripke permits borrowing despite sparse identifying knowledge and cautions against an unrestricted causal criterion. Lean stipulates which edges preserve reference.",
+    "target": "Must a speaker who inherits a name pick out the unique satisfier of an associated description?",
+    "rival": "A descriptive rule can instead initiate a fresh naming. The relay rule follows a stipulated source even when the description is mistaken.",
+    "transfer": "Transfer to the Gödel case requires a fully rooted path and descriptions comparing the same uses. The generic test requires identification at every use. The learner-only test holds the earlier history fixed.",
+    "limit": "A single path ending at a use whose description excludes the inherited bearer suffices for incompatibility. Failure of uniqueness may eliminate the descriptive model entirely, so a conflict of two realizable accounts requires additional witnesses.",
+    "proofs": [
+      "PhilLib.Language.Transmission.mistaken_borrower",
+      "PhilLib.Language.Transmission.descriptive_conflict",
+      "PhilLib.Language.Transmission.descriptive_agreement"
+    ],
+    "related": [
+      "godel-schmidt",
+      "venus"
+    ]
+  },
+  {
+    "id": "filtering",
+    "role": "reconstruction",
+    "source": "schlenker-2010",
+    "access": "passage",
+    "locator": "§3.3, pp. 385–386, (8) and (9a–b).",
+    "reading": "A second conjunct is assessed against a context restricted by its predecessor. The library instantiates the presupposition with unique existence.",
+    "target": "Does equality of positive updates imply equal felicity of the two conjunct orders?",
+    "rival": "A symmetric assessment could use both conjuncts as context. A left-to-right test gives the first conjunct no help from the second.",
+    "transfer": "Empty descriptions yield the same failure of uniqueness as in the king case. A preceding uniqueness assertion can screen off those worlds without changing the positive intersection.",
+    "limit": "Order effects require a live world outside the uniqueness set. Adding prior common ground guaranteeing uniqueness makes both orders licensed.",
+    "proofs": [
+      "PhilLib.Language.Projection.license_asymmetry",
+      "PhilLib.Language.Projection.description_after",
+      "PhilLib.Language.Projection.update_swap"
+    ],
+    "related": [
+      "king",
+      "uniform-order"
+    ]
+  },
+  {
+    "id": "sharing",
+    "role": "local",
+    "source": "standefer-2026",
+    "access": "passage",
+    "locator": "§3, Definition 3.1, PDF pp. 3–4.",
+    "reading": "The variable-sharing test constrains theorems with an implication at the top. The library tests it in a constant-free language with a ternary implication.",
+    "target": "Does a classically valid consequent license an implication from a wholly unrelated atom?",
+    "rival": "Material implication validates such a formula. Sharing is necessary in the relevant frames, but repeating a variable does not guarantee implication.",
+    "transfer": "A singleton fixed-star model interprets the formula materially. To refute the relevant implication one needs the non-normal truth patterns realizable on the larger frame.",
+    "limit": "The disjoint-vocabulary construction uses free choices of atom valuations. A language with constants needs a new argument.",
+    "proofs": [
+      "PhilLib.Relevance.sharing_strict",
+      "PhilLib.Relevance.variable_sharing",
+      "PhilLib.Relevance.relevant_strict_classical"
+    ],
+    "related": [
+      "detach",
+      "mixed-designation"
+    ]
+  },
+  {
+    "id": "detach",
+    "role": "published",
+    "source": "priest-2006",
+    "access": "passage",
+    "locator": "In Contradiction, second edition, §6.1, PDF p. 106, referring to §5.2 Fact 3.",
+    "reading": "Priest uses a dialetheic antecedent to object to detachment for the material conditional. The library tests the same valuation with a false-only consequent.",
+    "target": "Can the rule of detachment preserve positive support when implication abbreviates negation or the consequent?",
+    "rival": "Demanding local consistency at the antecedent repairs that particular step. A conditional gated directly on positive support changes the connective.",
+    "transfer": "Both LP and FDE admit the glut antecedent and false-only consequent. FDE also admits a gappy consequent, which LP excludes. The single-premise correspondence with B does not automatically transport the two-premise rule.",
+    "limit": "A glut at the antecedent is necessary for this failure. Excluding gluts solely there suffices, without global consistency.",
+    "proofs": [
+      "PhilLib.ManyValued.local_detach",
+      "PhilLib.ManyValued.detaches_iff",
+      "PhilLib.Relevance.first_degree"
+    ],
+    "related": [
+      "mixed-designation",
+      "liar"
+    ]
+  },
+  {
+    "id": "ck",
+    "role": "boundary",
+    "source": "olivetti-2004",
+    "access": "passage",
+    "locator": "§2, PDF pp. 4–5, ID and MP selection conditions.",
+    "reading": "ID keeps selected worlds inside the antecedent. MP requires selecting the actual point when the antecedent holds.",
+    "target": "Does either success or weak centering force the other selection restriction?",
+    "rival": "A centered ranking can impose both while still failing antecedent strengthening. The unrestricted selection semantics admits failures in either direction.",
+    "transfer": "An empty selection at a true antecedent keeps success while losing weak centering. Selecting all worlds keeps weak centering but violates success at an empty antecedent.",
+    "limit": "Neither separation requires ties. Demanding a successful nonempty choice only for possible antecedents rules out the first witness but need not restore weak centering.",
+    "proofs": [
+      "PhilLib.CK.selection_independence",
+      "PhilLib.CK.id_iff",
+      "PhilLib.CK.mp_iff",
+      "PhilLib.CK.no_strengthening"
+    ],
+    "related": [
+      "no-selection",
+      "promotion"
+    ]
+  },
+  {
+    "id": "promotion",
+    "role": "local",
+    "source": "lehmann-magidor-1992",
+    "access": "passage",
+    "locator": "§3.4, rule (12), PDF p. 17 and Lemma 13, p. 18.",
+    "reading": "Rational monotonicity restricts conclusions after adding information compatible with the old defaults. The library tests survival and promotion directly on sets.",
+    "target": "If some preferred point survives a restriction, may a formerly defeated point now overturn the conclusion?",
+    "rival": "A ranking retains the surviving best tier. A partial preference can remove the only defeater while leaving an incomparable best point.",
+    "transfer": "The one-edge Makinson order supplies the promotion pattern. Passing to a linear ranking changes either the surviving set or which points were initially best.",
+    "limit": "Refuting the rule with the old selected set as conclusion needs no success assumption when that set is expressible. Success is used to recover the full inclusion in the surviving choice.",
+    "proofs": [
+      "PhilLib.Defeasible.rational_iff",
+      "PhilLib.Defeasible.ranked_rational",
+      "PhilLib.Defeasible.partial_not_rational",
+      "PhilLib.Defeasible.rational_strict"
+    ],
+    "related": [
+      "makinson-edge",
+      "ck"
+    ]
+  },
+  {
+    "id": "final",
+    "role": "reconstruction",
+    "source": "degiacomo-vardi-2013",
+    "access": "passage",
+    "locator": "§2, PDF p. 2, next, weak next, until and Last.",
+    "reading": "The final live index has no successor. The semantics makes strong next fail there and its weak dual hold.",
+    "target": "Do the two next operators remain interchangeable when a trace has a final instant?",
+    "rival": "An infinite trace never reaches this case. A finite trace extended by stuttering supplies a different successor semantics.",
+    "transfer": "The failure transfers to any observed final position. Until at that position reduces to the current right-hand condition. The collapse of recurrence to stabilization cannot be exported to an infinite alternating run.",
+    "limit": "One terminal point suffices for disagreement. A strict implication with a positive witness for strong next also needs a live transition.",
+    "proofs": [
+      "PhilLib.LTL.next_iff",
+      "PhilLib.LTL.next_strict",
+      "PhilLib.LTL.last_until",
+      "PhilLib.LTL.finite_limit",
+      "PhilLib.LTL.infinite_limit"
+    ],
+    "related": [
+      "revision",
+      "disconnected"
+    ]
+  },
+  {
+    "id": "disconnected",
+    "role": "local",
+    "source": "jongh-2004",
+    "access": "passage",
+    "locator": "§2, Lin axiom schemata 5(a)–(b), p. 2.",
+    "reading": "The tense schemata compare occurrences in either direction from a common date. The inventory test introduces disconnected dates to examine a further global claim.",
+    "target": "Do backward and forward linearity suffice to make every occurrence past, present or future relative to every date?",
+    "rival": "A global requirement compares every two dates. A local linearity condition can hold separately in each disconnected component.",
+    "transfer": "A disconnected calendar can hide an occurrence just as a proper image can omit a modal component. A universal time quantifier still reaches the hidden date.",
+    "limit": "Two isolated dates with one individual suffice. Comparability restores coverage, given the stated interpretation of the unrestricted inventory.",
+    "proofs": [
+      "PhilLib.Tense.linearities",
+      "PhilLib.Tense.ever_iff",
+      "PhilLib.Tense.isolated_exchange",
+      "PhilLib.Tense.local_strict"
+    ],
+    "related": [
+      "omitted-world",
+      "block"
+    ]
+  },
+  {
+    "id": "roles",
+    "role": "local",
+    "source": "davidson-1967",
+    "access": "passage",
+    "locator": "Truth and Meaning, PDF pp. 10–11, testing a theory in radical translation.",
+    "reading": "Davidson discusses empirical evidence bearing jointly on interpretation and belief. The library supplies complete sampled answers and separates two tests of an inferential practice.",
+    "target": "Does validating every licensed inference force the practice to license every truth-preserving inference?",
+    "rival": "An identity-only practice can miss semantic consequences. Restricting truth checks to one circumstance can license inferences invalid more generally.",
+    "transfer": "Reconstructing circumstances from the practice can make the tests agree. This need not carry over to an independently fixed collection of worlds or to genuinely joint premises.",
+    "limit": "A separating world omitted from a local test can defeat soundness. Completeness is a distinct inclusion and cannot be obtained from soundness alone.",
+    "proofs": [
+      "PhilLib.Language.TruthConditions.interpretable_iff",
+      "PhilLib.Language.InferentialRole.represented_role",
+      "PhilLib.Language.InferentialRole.sound_strict",
+      "PhilLib.Language.InferentialRole.local_independence"
+    ],
+    "related": [
+      "joint-material-license",
+      "omitted-world"
+    ]
+  },
+  {
+    "id": "truth-hierarchy",
+    "role": "boundary",
+    "source": "kripke-1975",
+    "access": "passage",
+    "locator": "Outline of a Theory of Truth, pp. 704–706, smallest fixed point and groundedness.",
+    "reading": "Kripke distinguishes acquisition of support during construction from mere existence of fixed points. The typed comparison uses a separate copying language.",
+    "target": "Does uniqueness of a consistent fixed point imply grounding of every sentence?",
+    "rival": "A typed copy of a lower-level sentence stabilizes immediately. An untyped self-denial can have a unique consistent solution and still remain ungrounded.",
+    "transfer": "The liar witness needs a negative self-reference edge, excluded by the typed copying discipline. Admitting inconsistent solutions adds the glut and removes uniqueness for this one-name scheme.",
+    "limit": "One name suffices. The finite-stage criterion for grounding is confined to the library language and supplies no uniform finite stage for all names.",
+    "proofs": [
+      "PhilLib.Language.Tarski.unique_fixed",
+      "PhilLib.Language.FixedPointTruth.grounded_iff",
+      "PhilLib.Language.FixedPointTruth.denial_unique",
+      "PhilLib.Language.FixedPointTruth.grounding_strict"
+    ],
+    "related": [
+      "liar",
+      "revision"
+    ]
+  },
+  {
+    "id": "revision",
+    "role": "reconstruction",
+    "source": "campbell-moore-2019",
+    "access": "passage",
+    "locator": "§4.1, PDF p. 6, iterated truth of the arithmetic identity.",
+    "reading": "The source uses a sequence of iterated truth ascriptions and a universal claim over it. Lean represents the report chain and its finite revision stages.",
+    "target": "Does stabilization of every individual report imply one finite stage at which all reports have settled?",
+    "rival": "Pointwise convergence permits arbitrarily late reports. Uniform settling demands a common bound. The separate self-denying sentence need never settle.",
+    "transfer": "The chain converts into a delayed-witness problem by assigning each name its own stage. Restricting to bounded depth recovers a common bound. A classical oscillation cannot be interpreted as a fixed gap without changing semantics.",
+    "limit": "An unbounded supply of names is essential for this chain. No quantified sentence or transfinite revision policy is evaluated here.",
+    "proofs": [
+      "PhilLib.Language.RevisionTruth.pointwise_only",
+      "PhilLib.Language.RevisionTruth.report_revision",
+      "PhilLib.LTL.oscillation_iff",
+      "PhilLib.Language.RevisionTruth.grounded_strict"
+    ],
+    "related": [
+      "liar",
+      "delayed-witness",
+      "final"
+    ]
+  },
+  {
+    "id": "scalar",
+    "role": "local",
+    "source": "sauerland-2004",
+    "access": "passage",
+    "locator": "pp. 383–384, primary and secondary implicatures, (42)–(43).",
+    "reading": "The consistency condition governs strengthening relative to the primary inferences. The library chooses competing alternatives to an existential claim.",
+    "target": "Must failure to be certain of all license certainty that some but not all?",
+    "rival": "Weak exclusion leaves open both ways to satisfy the existential. Strong exclusion of both possibilities defeats the assertion.",
+    "transfer": "With two people the universal and partial cases partition the existential worlds. Removing a competitor can make an exclusion admissible. Retaining both blocks the two simultaneous exclusions.",
+    "limit": "At least one live possibility supporting the assertion is required for the contradiction. With a singleton domain the partial alternative loses its witness.",
+    "proofs": [
+      "PhilLib.Language.Implicature.explicit_cancellation",
+      "PhilLib.Language.Implicature.competitors",
+      "PhilLib.Language.Implicature.symmetry_trilemma"
+    ],
+    "related": [
+      "secondary-competitors"
+    ]
+  },
+  {
+    "id": "delayed-witness",
+    "role": "local",
+    "source": "kripke-1965",
+    "access": "transcript",
+    "locator": "pp. 95–96, quantificational model structures, domain function and clauses (e)–(f).",
+    "reading": "Kripke allows nonempty expanding domains and requires a present witness for existential truth. The library uses a common domain and monotone evidence.",
+    "target": "Does irrefutability of an existential yield a present witness or even one candidate irrefutable on every branch?",
+    "rival": "A chain can postpone verification of one candidate. A fork can verify distinct candidates on different branches with no uniformly irrefutable choice.",
+    "transfer": "Irreconcilable continuations support the fork witness. Directed extensions force a candidate already witnessed on one continuation to remain possible above each other continuation.",
+    "limit": "A single candidate suffices for delay. Separating irrefutable existence from an irrefutable named instance requires at least two candidates.",
+    "proofs": [
+      "PhilLib.Witnesses.dense",
+      "PhilLib.Witnesses.named_irrefutable",
+      "PhilLib.Witnesses.delay_strict",
+      "PhilLib.Witnesses.branch_strict"
+    ],
+    "related": [
+      "information-growth",
+      "quantifier-order"
+    ]
+  },
+  {
+    "id": "no-selection",
+    "role": "local",
+    "source": "lewis-comparative-1973",
+    "access": "passage",
+    "locator": "pp. 421–422, Analysis 1 and the exception for impossible antecedents.",
+    "reading": "Lewis distinguishes the unique closest-world proposal for a possible antecedent from the impossible case. The unrestricted selector in Lean can also return nothing at a possible input.",
+    "target": "Does conditional excluded middle alone entail exactly one selected world?",
+    "rival": "An empty selection validates both universally quantified disjuncts. Requiring a selected world turns the upper bound into uniqueness.",
+    "transfer": "No minimum in a descending similarity order can produce an empty minima set at a possible input. The sphere-threshold semantics does not read this set as vacuous success.",
+    "limit": "A separating consequent for each distinct pair suffices to force the upper bound. Existence of an antecedent world does not by itself give selection.",
+    "proofs": [
+      "PhilLib.Counterfactual.single_strict",
+      "PhilLib.Counterfactual.cem_iff_atMostOne",
+      "PhilLib.Counterfactual.cem_iff_unique"
+    ],
+    "related": [
+      "unattained-minimum",
+      "ck"
+    ]
+  },
+  {
+    "id": "omitted-world",
+    "role": "local",
+    "source": "goranko-otto-2007",
+    "access": "passage",
+    "locator": "Chapter 5, Bounded morphisms, manuscript PDF p. 11.",
+    "reading": "The bounded-morphism clauses support local invariance. The library allows proper images and tests the additional coverage needed for global truth.",
+    "target": "Can a formula true everywhere in a source model fail in a target agreeing pointwise along the map?",
+    "rival": "Surjectivity suffices for global transfer. A proper image can still be adequate if the omitted points repeat truth patterns already represented.",
+    "transfer": "A target point outside the image can be isolated by a fresh atom valuation if valuation choice is free. Fixed valuations must already separate it from the image for this witness.",
+    "limit": "One omitted falsifying point suffices. Merely missing a point does not force a failure in every particular model.",
+    "proofs": [
+      "PhilLib.Modal.BoundedMap.local_iff",
+      "PhilLib.Modal.image_iff",
+      "PhilLib.Modal.strict_of_missed",
+      "PhilLib.Modal.missing_strict"
+    ],
+    "related": [
+      "merging",
+      "disconnected"
+    ]
+  },
+  {
+    "id": "unattained-minimum",
+    "role": "reconstruction",
+    "source": "lewis-comparative-1973",
+    "access": "passage",
+    "locator": "pp. 424–425, heights strictly above seven feet and Analysis 3.",
+    "reading": "Lewis describes arbitrarily small positive excesses with no closest permissible height. The library orders successive changes by natural indices without positing a real-valued metric.",
+    "target": "Does freedom from ties guarantee a closest antecedent world or settle every conditional by a unique selection?",
+    "rival": "The minimum rule vacuously accepts every consequent when no best point exists. The threshold rule requires its truth throughout a sufficiently close antecedent region.",
+    "transfer": "An alternating coloring of arbitrarily close changes defeats both threshold disjuncts. Replacing the order with a natural-valued rank changes the example by forcing a minimum for a possible antecedent.",
+    "limit": "Strict improvement at every candidate defeats attainment. Failure of conditional excluded middle also needs both truth values arbitrarily close.",
+    "proofs": [
+      "PhilLib.Closeness.limit_iff",
+      "PhilLib.Closeness.no_minimum",
+      "PhilLib.Closeness.eventual",
+      "PhilLib.Closeness.alternating"
+    ],
+    "related": [
+      "no-selection",
+      "final"
+    ]
+  },
+  {
+    "id": "mixed-designation",
+    "role": "local",
+    "source": "blomet-egre-2024",
+    "access": "passage",
+    "copy": "https://d-nb.info/1356351433/34",
+    "locator": "p. 1676, Definitions 2.6 and 2.7 on ST and TS satisfaction, PDF p. 4.",
+    "reading": "Blomet and Égré separate standards for premise and conclusion designation. The library fixes a single-conclusion fragment with no constants.",
+    "target": "Can rules be transported by preserving only the connective tables while switching which values count at the conclusion?",
+    "rival": "Strict-to-tolerant consequence agrees here with classical validity. Tolerant-to-strict consequence has an all-gap countervaluation for every sequent in this fragment.",
+    "transfer": "The all-gap assignment transfers by induction when every connective preserves gaps. Adding a truth constant breaks that induction. The alternative detachable conditional is a separate semantic operation.",
+    "limit": "The all-gap countervaluation uses the direction of the two standards. Uniformly tolerant designation also tolerates the conclusion and cannot use the same witness.",
+    "proofs": [
+      "PhilLib.MixedStandards.st_iff",
+      "PhilLib.MixedStandards.ts_empty",
+      "PhilLib.MixedStandards.union_strict",
+      "PhilLib.MixedStandards.detachable_strict"
+    ],
+    "related": [
+      "detach",
+      "liar"
+    ]
+  },
+  {
+    "id": "joint-material-license",
+    "role": "local",
+    "source": "brandom-2000",
+    "access": "passage",
+    "locator": "Articulating Reasons, pp. 86–87, nonmonotonic material inference.",
+    "reading": "Brandom stresses that further premises can defeat material inferences. The library’s generalized cut and premise inclusion instead force monotonicity, isolating a restricted comparison.",
+    "target": "Does a complete list of one-premise permissions determine everything licensed by a set of commitments?",
+    "rival": "The practice generated by individual permissions may omit a consequence requiring both reasons together. Defeasible reasoning can also withdraw a previously licensed conclusion.",
+    "transfer": "Singleton data determine the whole practice if each consequence has a singleton basis. The lower-bound argument fails to transfer when extra information can defeat an inference.",
+    "limit": "Two distinct usable premises can support a genuinely joint license. Requiring all permissions to arise from singletons excludes that witness.",
+    "proofs": [
+      "PhilLib.Language.MaterialInference.monotone",
+      "PhilLib.Language.MaterialInference.representation",
+      "PhilLib.Language.MaterialInference.singles",
+      "PhilLib.Language.MaterialInference.jointly_strict"
+    ],
+    "related": [
+      "roles",
+      "promotion"
+    ]
+  },
+  {
+    "id": "mistaken-force",
+    "role": "local",
+    "source": "austin-uptake",
+    "access": "passage",
+    "locator": "Lecture IX, pp. 115–116, the effect called uptake.",
+    "reading": "Austin distinguishes understanding meaning and force from further effects of an utterance. The command and request with shared content are a local example.",
+    "target": "Can correct identification of the content and subsequent compliance still coexist with mistaken force?",
+    "rival": "A behavioral test can pass when the hearer takes the command for a request. A two-coordinate test also requires identifying the intended force.",
+    "transfer": "Preserving extensional content while changing force yields a separation like that between one referent and two presentations. A translation erasing force cannot reflect recognition.",
+    "limit": "Two admissible force values suffice. Certainty singles out the intended move only with retention of that move among the live readings.",
+    "proofs": [
+      "PhilLib.Language.Uptake.coordinates",
+      "PhilLib.Language.Uptake.certain_iff",
+      "PhilLib.Language.Uptake.misunderstanding",
+      "PhilLib.Language.Uptake.uptake_strict"
+    ],
+    "related": [
+      "venus"
+    ]
+  },
+  {
+    "id": "secondary-competitors",
+    "role": "local",
+    "source": "sauerland-2004",
+    "access": "passage",
+    "locator": "p. 383, consistency condition (43) and discussion continuing on p. 384.",
+    "reading": "The test considers a proposed strengthening against the assertion and all primary implicatures. PhilLib distinguishes testing each proposal from requiring their joint realization.",
+    "target": "Can every exclusion separately satisfy the primary constraints and yet the exclusions together eliminate all live possibilities?",
+    "rival": "A rule for accepting a jointly coherent subset would require an additional choice. The individual admissibility test leaves the witnesses free to vary.",
+    "transfer": "A three-cell partition allows any one cell to be removed while leaving counterexamples to each primary alternative. With two exhaustive disjoint cells, removing either forces the other and defeats its primary condition.",
+    "limit": "Joint failure requires that excluding all alternatives leave no permitted live state. A spare asserted world outside every alternative restores a joint witness.",
+    "proofs": [
+      "PhilLib.Language.SecondaryImplicature.choice",
+      "PhilLib.Language.SecondaryImplicature.consistency_iff",
+      "PhilLib.Language.SecondaryImplicature.separately",
+      "PhilLib.Language.SecondaryImplicature.jointly_impossible"
+    ],
+    "related": [
+      "scalar",
+      "quantifier-order"
+    ]
+  },
+  {
+    "id": "makinson-edge",
+    "role": "published",
+    "source": "lehmann-magidor-1992",
+    "access": "passage",
+    "locator": "§3.4, Lemma 13 attributed to David Makinson, PDF p. 18.",
+    "reading": "The published three states carry distinct atoms. State 1 alone defeats state 2. They correspond to none and some false in Lean, with some true as the incomparable survivor. Every subset of these states can be defined with the original atoms.",
+    "target": "Does disjunctive rationality recover rational monotonicity for regular cumulative choices?",
+    "rival": "Keeping state 0 while removing state 1 promotes state 2. An ordered ranking would prohibit that promotion when a best point survives.",
+    "transfer": "The witness transfers under relabeling preserving the single preference and the tested proposition extensions. Collapsing states 0 and 1 destroys the independent survivor.",
+    "limit": "The survivor, removed defeater and promoted point play distinct roles. The argument does not characterize all preferential models by their cardinality.",
+    "proofs": [
+      "PhilLib.Defeasible.partial_not_rational",
+      "PhilLib.Defeasible.one_edge",
+      "PhilLib.Defeasible.disjunctive_strict"
+    ],
+    "related": [
+      "promotion"
+    ]
+  }
+]

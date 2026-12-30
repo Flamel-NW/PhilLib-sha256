@@ -1,0 +1,29 @@
+[
+  {
+    "theorem": "PhilLib.Language.Designation.guarded_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Designation.GuardedCode",
+    "analysis": "All predications can inspect the candidate graph at every world. Without such tests a twin may be invisible and without access a world can drop out.",
+    "probes": [
+      "des_twins",
+      "des_tests",
+      "des_access"
+    ],
+    "lemmas": [
+      "PhilLib.Language.Designation.graph_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Designation.required_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Designation.RequiredCode",
+    "analysis": "A tautological predication tests for an occupant in addition to the guard on the graph. Empty fibers break agreement.",
+    "probes": [
+      "des_gap",
+      "des_nonempty"
+    ],
+    "lemmas": [
+      "PhilLib.Language.Designation.graph_iff"
+    ]
+  }
+]

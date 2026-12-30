@@ -1,0 +1,624 @@
+[
+  {
+    "name": "Accept",
+    "terms": [
+      "PhilLib.Abduction.Accept",
+      "PhilLib.Complaints.Accept",
+      "PhilLib.Defeasible.Accept",
+      "PhilLib.NormEmbedding.Accept"
+    ],
+    "policy": "mixed",
+    "distinction": "Abduction requires a unique live winner meeting a merit threshold. Complaints excludes an objection stronger than every objection to a rival. Defeasible consequence tests one revision row, while norm embedding tests a sentence at every live fact–standard pair.",
+    "condition": "For the latter two, use the live points as the selected row and admission of the sentence as the conclusion. Empty rows pass vacuously. Neither ranking nor individual complaints are encoded by that translation.",
+    "fingerprint": "002f854ed7ef0294c471525023409664f707ecb7cadaf617c224936b2fcaf69b"
+  },
+  {
+    "name": "Act",
+    "terms": [
+      "PhilLib.Consequences.Act",
+      "PhilLib.Newcomb.Act"
+    ],
+    "policy": "distinct",
+    "distinction": "Newcomb supplies two actions, taking one box or both. Consequences supplies a predicate on actions whose outcomes attain maximal value in the entire menu.",
+    "condition": "Instantiate the menu with the two box choices only after specifying an outcome map and valuation. The choice labels alone settle neither predictions nor the ranking.",
+    "fingerprint": "952e873f0a5f14952f16481edc1fcecfb772cdf1844b5a50bd1ea5224a27d102"
+  },
+  {
+    "name": "Actual",
+    "terms": [
+      "PhilLib.Causation.Actual",
+      "PhilLib.CauseMembership.Actual",
+      "PhilLib.RestrictedFitch.Actual"
+    ],
+    "policy": "mixed",
+    "distinction": "Both causal tests require the positive candidate and positive response at the recorded inputs. Restricted Fitch instead requires every true proposition in a designated class to be known wherever true.",
+    "condition": "CauseMembership.fromSituation preserves both causal conjuncts for Boolean background inputs. Larger backgrounds require their own response tables. No epistemic operator or restriction on propositions follows from actual occurrence.",
+    "fingerprint": "ef7f13d7b75f5c50d2f935ac22d8c00aa9da2c740dfa06281830adb66642a461"
+  },
+  {
+    "name": "Adequate",
+    "terms": [
+      "PhilLib.Language.Tarski.Adequate",
+      "PhilLib.Science.Adequacy.Adequate"
+    ],
+    "policy": "distinct",
+    "distinction": "Tarski tests truth ascriptions against copied object sentences for every formula at a valuation. Science requires one permitted model matching all observable answers, including unobserved ones.",
+    "condition": "Preserve the object language and its truth predicate for the first test. For the second, specify which questions are observable and which assignments the theory permits before assessing fit.",
+    "fingerprint": "39a7a35ee7c7167b04ee13e7a4fd1311896ed0590d6ad64a1a4d2c783a23c23e"
+  },
+  {
+    "name": "Admissible",
+    "terms": [
+      "PhilLib.Ravens.Admissible",
+      "PhilLib.Skepticism.Paddock.Admissible",
+      "PhilLib.SocialChoice.Weak.Admissible"
+    ],
+    "policy": "distinct",
+    "distinction": "Ravens demands realizable positive cells in an evidence table. Paddock requires truth at the zebra world and acceptance of valid propositions. Weak social choice requires ballot representation, Pareto and pairwise independence.",
+    "condition": "Test table support by witnesses, the epistemic analysis by its lower and upper bounds, and the social rule over profiles in both comparison directions. These constraints use different domains.",
+    "fingerprint": "e1172d30083f61671f9389e124e7b3f72f84d22fb5358933b605d43f9830f3c5"
+  },
+  {
+    "name": "Agreement",
+    "terms": [
+      "PhilLib.Laws.Agreement",
+      "PhilLib.Nominalism.Agreement"
+    ],
+    "policy": "distinct",
+    "distinction": "Laws equates best-system and governing verdicts in every scenario. Nominalism equates exact predicate extensions and closed pairwise resemblance classes in one profile.",
+    "condition": "Reuse pointwise equivalence after fixing its domain. Lawhood ranges over generalizations for each study, while resemblance ranges over collections of individuals.",
+    "fingerprint": "4debfa1e7e0130109765855d0b17c3057d21865fb38c777920213c5ac796b22f"
+  },
+  {
+    "name": "Agrees",
+    "terms": [
+      "PhilLib.Ravens.Agrees",
+      "PhilLib.Taste.Agrees"
+    ],
+    "policy": "distinct",
+    "distinction": "Ravens compares a confirmation rule with probability raising on the specific white-shoe case. Taste requires a report function to be constant across judges.",
+    "condition": "Supply the fixed hypothesis, observation and table for Ravens. To compare judges, hold the report coordinate fixed. Unanimous verdicts can differ from unanimous descriptions.",
+    "fingerprint": "ae02b430e421e0cb913e6fbca00f5668d74a630768e2f8015f470ebd308aaac4"
+  },
+  {
+    "name": "Aligned",
+    "terms": [
+      "PhilLib.Decision.Aligned",
+      "PhilLib.Distribution.Aligned"
+    ],
+    "policy": "distinct",
+    "distinction": "Decision requires every row of state-dependent scores to be proportional to one benchmark utility scale, allowing zero rows. Distribution requires the same weak ordering of two recipients in both allocations.",
+    "condition": "Keep utility units and state weights in the first test. Keep recipient identities fixed in the second, where ties can satisfy either orientation.",
+    "fingerprint": "ede3870ea1142034dc22eb8ab12d1867d68032d7caf72d4a92e337cea5e00bb6"
+  },
+  {
+    "name": "Alone",
+    "terms": [
+      "PhilLib.CauseMembership.Alone",
+      "PhilLib.UniversalLaw.Alone"
+    ],
+    "policy": "distinct",
+    "distinction": "Cause membership checks whether removing the candidate at the actual background defeats the actual positive outcome. Universal law asks whether each triggered individual would succeed as sole adopter.",
+    "condition": "Fix other causal inputs at their recorded values for removal. In the maxim model the adopted set is a singleton and success is only required for triggered individuals.",
+    "fingerprint": "23b493a19cb6223211b48d1c87ad3a92ddae2bf183ffbadbf93d36ba195d8e5b"
+  },
+  {
+    "name": "Alternative",
+    "terms": [
+      "PhilLib.Agency.Alternative",
+      "PhilLib.Histories.Alternative"
+    ],
+    "policy": "conditional",
+    "distinction": "Agency varies a Boolean decision and compares final actions after any override. Histories varies a continuation while holding past and laws fixed, then compares its action readout.",
+    "condition": "Match the actual action and the set of reachable actions. Histories.controller gives the binary embedding with a shared past and laws. Encoding the decision in the past can block a genuine decision alternative.",
+    "fingerprint": "d8f776a81075958c4724606582b4988bb8c0f663e7bfe32e2ee05b8a4f3831fd"
+  },
+  {
+    "name": "Analysis",
+    "terms": [
+      "PhilLib.Epistemology.Analysis",
+      "PhilLib.Essence.Analysis"
+    ],
+    "policy": "distinct",
+    "distinction": "Epistemology names the type of predicates on intensions. Essence asserts a biconditional between essential predication and holding wherever the object exists.",
+    "condition": "An epistemic analysis still needs a chosen predicate. The essentialist thesis needs a model of presence and predication, with a separate check for objects present nowhere.",
+    "fingerprint": "091cf55e7cc3f68eb7e0191938718adfeb939f48d6230e1db9069c9a4ec6a07c"
+  },
+  {
+    "name": "Asymmetric",
+    "terms": [
+      "PhilLib.Decision.Urn.Asymmetric",
+      "PhilLib.Dependence.Asymmetric",
+      "PhilLib.SocialChoice.Sen.RightsScope.Asymmetric"
+    ],
+    "policy": "mixed",
+    "distinction": "Urn rankings of acts and rights comparisons of candidates forbid each ordered pair from holding in both directions. Dependence singles out a pair with rigid existential dependence in exactly one direction.",
+    "condition": "Pull strict rankings back along a chosen map of alternatives. For dependence, use the strict part of rigid dependence to obtain an asymmetric relation. Rigid dependence itself is reflexive.",
+    "fingerprint": "f59c19ab5009a8332d7df832afa6312ef3a1972ff8d9fbb8be430011b37e1e3f"
+  },
+  {
+    "name": "Atomic",
+    "terms": [
+      "PhilLib.Credence.Atomic",
+      "PhilLib.Mereology.Atomic"
+    ],
+    "policy": "distinct",
+    "distinction": "Credence requires normalization and reconstruction of every event quote by summing singleton weights over the listed states. Mereology asks for an indivisible part below every object.",
+    "condition": "Mass reconstruction needs a state space and quotes. Parthood needs an atom criterion and permits atoms with no numerical weight or measure.",
+    "fingerprint": "c7bdcd24e38b423408312ffcae4f895f6d0191df7457ecef2cb2a45e7d1d2d51"
+  },
+  {
+    "name": "Attribution",
+    "terms": [
+      "PhilLib.Agency.Attribution",
+      "PhilLib.ChineseRoom.Attribution"
+    ],
+    "policy": "distinct",
+    "distinction": "Agency assigns responsibility verdicts to situations containing a decision and controller. Chinese Room assigns understanding relative to a program, storage arrangement and candidate bearer.",
+    "condition": "Preserve the controller in an agency policy and the operator versus system distinction in an understanding policy. A shared truth value supplies no translation between the bearers.",
+    "fingerprint": "d83db10fdfd19aa445a9d634e2481530c5d32c72a9e584a3a51d59974e102ed0"
+  },
+  {
+    "name": "Avoidable",
+    "terms": [
+      "PhilLib.Causation.Avoidable",
+      "PhilLib.Language.SecondaryImplicature.Avoidable"
+    ],
+    "policy": "distinct",
+    "distinction": "Causation allows one joint input setting that prevents the outcome. Secondary implicature requires a candidate in the alternative set and a joint falsifier of it and each rival compatible with the assertion.",
+    "condition": "In the implicature test let the witness depend on the rival. Requiring one world for all rivals strengthens the test. An intervention that prevents an outcome has no such family of alternatives.",
+    "fingerprint": "0b257a9e768a6d115c21d190935b3c4d11182791da3be72cf4e735aa8d33e202"
+  },
+  {
+    "name": "Background",
+    "terms": [
+      "PhilLib.Armchair.Background",
+      "PhilLib.Persistence.Background",
+      "PhilLib.Science.Graph.Background"
+    ],
+    "policy": "distinct",
+    "distinction": "Armchair assumes actual truth of a thought and its environment claim plus factivity of available claims. Persistence constrains parthood, presence, temporal inclusion and persistence of the subject. Graph detects variation in response as background varies at fixed input.",
+    "condition": "Use the first two as packages of premises in their own models. The graph predicate needs two background assignments witnessing a difference, even if the input stays unchanged.",
+    "fingerprint": "0610f7110a22f1a11854518402e09734c185a0bf906a5143cd71fa7c8b16b268"
+  },
+  {
+    "name": "Basic",
+    "terms": [
+      "PhilLib.CK.Basic",
+      "PhilLib.Civic.Basic"
+    ],
+    "policy": "distinct",
+    "distinction": "CK means derivability with no extra axiom schema. Civic requires the sole modeled liberty for both citizens, independently of the social ranking.",
+    "condition": "Remove only extra axioms when selecting base CK. For the polity test check the liberty assignment, with no assumption about whose preferences prevail.",
+    "fingerprint": "f298fc962bef8936e869aa96dd4d889c5ee061a36af4f5cd95a58c7d8fe7ed6c"
+  },
+  {
+    "name": "Beats",
+    "terms": [
+      "PhilLib.Design.Beats",
+      "PhilLib.Fairness.Beats"
+    ],
+    "policy": "distinct",
+    "distinction": "Design compares pattern frequencies in two nonempty blocks by cross multiplication. Fairness gives liberty and opportunity priority over the welfare floor.",
+    "condition": "Likelihood comparisons require positive block totals. For fairness consult the minimum only after both schemes meet both prior demands, and preserve the possibility of incomparable failures.",
+    "fingerprint": "d8f826c0bcd0cdb0b5c5bbbf8d386af59827c9d9d141df6cd5e94de10f635298"
+  },
+  {
+    "name": "Believes",
+    "terms": [
+      "PhilLib.Language.Implicature.Believes",
+      "PhilLib.Science.Adequacy.Believes",
+      "PhilLib.Tracking.Believes"
+    ],
+    "policy": "conditional",
+    "distinction": "A speaker quantifies over an inhabited view. Science quantifies over possible assignments, allowing an empty set. Tracking evaluates the claim at one presented world.",
+    "condition": "On all propositions, an assignment set has a speaker representation exactly when inhabited. To match tracking after projection, every live assignment must project to the presented world. Neither comparison requires factivity.",
+    "fingerprint": "f81b8537306f48381172dda0a708f3f3337c69d5edd9d7dfb4e88709a1dbacbe"
+  },
+  {
+    "name": "Best",
+    "terms": [
+      "PhilLib.Abduction.Best",
+      "PhilLib.Consequences.Best",
+      "PhilLib.Deontic.Best",
+      "PhilLib.Laws.Best"
+    ],
+    "policy": "mixed",
+    "distinction": "Consequences maximizes a score over the entire menu. Abduction maximizes merit only over live hypotheses. Deontic picks minimum rank from the current world. Laws requires comparison at least as good as every system, with attainment stipulated.",
+    "condition": "Restrict the score domain to live hypotheses to recover abductive optimality. Reverse the numerical order for ranks. Require an order representation before replacing the law ranking by scores. Optimality alone permits ties.",
+    "fingerprint": "46dc2274bfc844381a8ae25f5999987480c5cb2122e61471899e72b9f2268865"
+  },
+  {
+    "name": "Both",
+    "terms": [
+      "PhilLib.Language.Projection.Both",
+      "PhilLib.SocialChoice.Sen.RightsScope.Both"
+    ],
+    "policy": "distinct",
+    "distinction": "Projection requires definedness of each partial truth input. RightsScope requires both voters to rank a specified candidate above another.",
+    "condition": "For projection test each input even when the other settles the compound. For rights preserve the direction of both individual comparisons. Their conjunction records unanimity on that pair.",
+    "fingerprint": "6fde625f36b1842f4f7fb17b8c0ef3b21ddb1a57729dd5e3f82d16856c135108"
+  },
+  {
+    "name": "Can",
+    "terms": [
+      "PhilLib.Deontic.Can",
+      "PhilLib.Prevention.Can"
+    ],
+    "policy": "conditional",
+    "distinction": "Deontic feasibility requires a witness for every obligatory action predicate. Prevention asks whether some action is available to prevent one specified evil.",
+    "condition": "If the code consists exactly of the menu rows for selected evils, feasibility is equivalent to a prevention option for every selected evil. Cost, harm and occurrence are independent of that existence test.",
+    "fingerprint": "2a8ae600625dd6d332d30e15b105e8540b9e7c01f65634fb8afd25d2621d0e6a"
+  },
+  {
+    "name": "Candidate",
+    "terms": [
+      "PhilLib.FalseLemmas.Job.Candidate",
+      "PhilLib.SocialChoice.Condorcet.Candidate"
+    ],
+    "policy": "distinct",
+    "distinction": "The job example ranges over Smith and Jones, one of whom gets the job. Condorcet uses three alternatives in electoral comparisons.",
+    "condition": "Embedding the two applicants into an election leaves a third alternative and requires a profile. Hiring outcomes and coin counts supply no ballots.",
+    "fingerprint": "8a0d44e3aaf53162f5f68eab810eb8da8f7c4d07e1f961a0c97115dddd052569"
+  },
+  {
+    "name": "Case",
+    "terms": [
+      "PhilLib.Armchair.Case",
+      "PhilLib.CauseMembership.Case",
+      "PhilLib.Constitution.Case",
+      "PhilLib.Counterfactual.Case",
+      "PhilLib.DoubleEffect.Case",
+      "PhilLib.PersonalIdentity.Split.Case"
+    ],
+    "policy": "distinct",
+    "distinction": "Armchair records actual thought, environment and available claims. CauseMembership records inputs and a response. Constitution tracks clay, statue and stages. Counterfactual supplies a point and two intensions. DoubleEffect adds a plan, good, harm and moral conditions. Split fixes dates and varies forward connections and person labels.",
+    "condition": "Specify the question before projecting a case. For example, extracting a counterfactual from a causal response requires choosing which inputs the antecedent changes and how worlds are ranked. It preserves no plan, constitution or identity constraints by default.",
+    "fingerprint": "318dcc517a888e5314e243c5dcd58a387f28e781ca753781d3b54bf37ca7ee0f"
+  },
+  {
+    "name": "Causal",
+    "terms": [
+      "PhilLib.ConditionalChoice.Causal",
+      "PhilLib.MathAccess.Causal",
+      "PhilLib.Reasons.Causal"
+    ],
+    "policy": "distinct",
+    "distinction": "ConditionalChoice ranks acts by totals under a mechanism. MathAccess demands contact for each object known. Reasons requires a particular reason to be both taken and causally operative.",
+    "condition": "Retain the act comparison and mechanism, the universal knowledge constraint, or the local relation to an action respectively. Causing an action alone does not establish guidance.",
+    "fingerprint": "77bcf4934f0d786b5b28e60c18a7fb25b452e5e0ddc49417fef19d1ab1f916b3"
+  },
+  {
+    "name": "Center",
+    "terms": [
+      "PhilLib.Counterfactual.Center",
+      "PhilLib.SleepingBeauty.Center"
+    ],
+    "policy": "distinct",
+    "distinction": "Counterfactual centering ranks each world strictly closer to itself than any other world. Sleeping Beauty enumerates three awakening locations in two toss outcomes.",
+    "condition": "To use awakenings as worlds, specify a ranking and prove the strict inequalities. Forgetting the day identifies two Tails locations, which matters for comparisons between them.",
+    "fingerprint": "662553526d5909bb8480503cd78f0af80570a22b751305007b72da9a47030f68"
+  },
+  {
+    "name": "Certain",
+    "terms": [
+      "PhilLib.Credence.Certain",
+      "PhilLib.Language.Uptake.Certain"
+    ],
+    "policy": "distinct",
+    "distinction": "Credence assigns the evidence a quote equal to the scale. Uptake leaves a single live interpretation, which can be the wrong move.",
+    "condition": "A full-price event can contain many possibilities. To obtain recognition from unique uptake, also require the intended move to remain live.",
+    "fingerprint": "a83a9d9bb232cdcfdbc14517f7066415f33adead08fdd0b6a2d152d3c531b8d0"
+  },
+  {
+    "name": "Chain",
+    "terms": [
+      "PhilLib.Regress.Chain",
+      "PhilLib.Title.Chain"
+    ],
+    "policy": "distinct",
+    "distinction": "Regress tests an infinite sequence of claims linked by reasons. Title checks a finite list of licensed transfers starting at a given grantor.",
+    "condition": "A finite prefix supplies no guarantee of endless continuation. Transfer validity needs grantor succession and licenses, while freshness of reasons is a separate constraint.",
+    "fingerprint": "8b51a5552b953138eb45e73db0c415188d36c8e4fbefeb6b700550ca722ab52b"
+  },
+  {
+    "name": "Choice",
+    "terms": [
+      "PhilLib.Language.Implicature.Choice",
+      "PhilLib.SocialChoice.Choice"
+    ],
+    "policy": "distinct",
+    "distinction": "Implicature permits a proposition only if it passes a given test and every relevant strictly stronger rival fails. Social choice maps every admissible voter profile to a single outcome.",
+    "condition": "A filter on utterances can leave multiple incomparable permitted alternatives or none. A resolute choice function needs a winner on every profile.",
+    "fingerprint": "e6deafe97a26dc8a609409406b1ed9d98d936d8ae2b5f3acdef1dfa50198b20d"
+  },
+  {
+    "name": "Closed",
+    "terms": [
+      "PhilLib.Agreement.Closed",
+      "PhilLib.Art.Closed",
+      "PhilLib.Epistemology.Closed",
+      "PhilLib.Exclusion.Closed",
+      "PhilLib.Language.MaterialInference.Closed",
+      "PhilLib.Nominalism.Closed",
+      "PhilLib.RestrictedFitch.Closed",
+      "PhilLib.Science.StructureFit.Closed"
+    ],
+    "policy": "mixed",
+    "distinction": "Agreement propagates membership within information cells. Art includes seeds and follows intentions. Epistemology closes acceptance under modus ponens. Material inference includes every licensed conclusion. Restricted Fitch forms Moore propositions. Nominalism admits anyone resembling all members. StructureFit preserves models under renaming. Exclusion requires a physical sufficient cause.",
+    "condition": "Specify carrier, generating operations and required seeds for each closure. A material practice must license the corresponding rule before its closed sets inherit it. Exclusion instead requires an existence witness and supplies no closure operation.",
+    "fingerprint": "5a8bb907b3380eef5418d667bae8af65a891b26710da4712964240c6817e0730"
+  },
+  {
+    "name": "Code",
+    "terms": [
+      "PhilLib.Consequences.Code",
+      "PhilLib.Deontic.Code",
+      "PhilLib.Positions.Code"
+    ],
+    "policy": "distinct",
+    "distinction": "Consequences pairs two context-specific recommendations. Deontic selects obligatory action predicates. Positions pairs an implementation tag with a natural number.",
+    "condition": "Encoding a recommendation as a duty needs a context and a compliance predicate. Erasing an implementation tag preserves a numeral position but can erase literal identity.",
+    "fingerprint": "57e4f696099f43c6f26a4caae3f96a5cc56ff587ef5b0461b25dd46eb6f4fb32"
+  },
+  {
+    "name": "Coherent",
+    "terms": [
+      "PhilLib.Credence.Coherent",
+      "PhilLib.Language.Transmission.Coherent",
+      "PhilLib.PersonalIdentity.FissionScope.Coherent",
+      "PhilLib.SocialChoice.Sen.RightsScope.Coherent"
+    ],
+    "policy": "distinct",
+    "distinction": "Credence tests normalization and finite additivity. Transmission requires a unique referent whenever origins exist. FissionScope forbids different simultaneous stages in a connected component. RightsScope rules out opposite forced rankings of the free pair at identical votes on it.",
+    "condition": "Preserve each test's scope. Transmission permits unrooted uses, fission tests dates within components, and rights compares profiles across the admitted domain. None supplies a measure for the credence test.",
+    "fingerprint": "acf7a43032d199c653bdec4389a204556c61ecbf32fcab4fbabedd79b35429b7"
+  },
+  {
+    "name": "Common",
+    "terms": [
+      "PhilLib.Agreement.Common",
+      "PhilLib.Civic.Common",
+      "PhilLib.Nominalism.Common"
+    ],
+    "policy": "mixed",
+    "distinction": "Agreement needs an event containing the current point, closed under both partitions and implying the proposition. Civic needs one ground supported by all citizens. Nominalism needs one predicate applying to every member of a collection.",
+    "condition": "Civic and nominalist witnesses match by restricting the individuals to the collection and reading application as support. An exact predicate extension is unnecessary. The epistemic event additionally needs information-cell closure.",
+    "fingerprint": "0d81becf18ba533b31b5352e278dbc04eb8bf3995f8bb77eb7d69fe7a745013e"
+  },
+  {
+    "name": "Complete",
+    "terms": [
+      "PhilLib.Language.InferentialRole.Complete",
+      "PhilLib.Mary.Complete",
+      "PhilLib.Preferences.Complete",
+      "PhilLib.Semantics.Complete",
+      "PhilLib.Substance.Complete"
+    ],
+    "policy": "mixed",
+    "distinction": "Semantic completeness covers consequence from every premise set. Inferential role covers truth-preserving unary steps. Preferences compares every pair. Mary knows all prior physical facts before release. Substance connects same-kind stages with the same bearer by the kind-relative criterion.",
+    "condition": "General completeness gives unary completeness when singleton derivations realize the practice and valuations give satisfaction. The converse needs control of joint premises. Pairwise comparability, prior knowledge and bearer criteria each require their own domain.",
+    "fingerprint": "44e369e73f3733e93addb7355e70fd85896fbc9280f43da7e76aa93f7d075dab"
+  },
+  {
+    "name": "Conditional",
+    "terms": [
+      "PhilLib.ConditionalChoice.Conditional",
+      "PhilLib.Essence.Conditional",
+      "PhilLib.InferenceReliability.Conditional"
+    ],
+    "policy": "distinct",
+    "distinction": "ConditionalChoice compares evidential means for two supported act rows. Essence requires a property at each world where the object exists. InferenceReliability tests the success threshold only on trials with true inputs.",
+    "condition": "Keep the positive row masses and the nonempty true-input sample in their respective calculations. The essentialist condition can hold vacuously for an object present nowhere.",
+    "fingerprint": "660afda120a834959b60c30a066bd5ca7f941e01d8df43dbdb3b784fe5b89f46"
+  },
+  {
+    "name": "Connected",
+    "terms": [
+      "PhilLib.CausalKnowledge.Connected",
+      "PhilLib.Worlds.Connected"
+    ],
+    "policy": "distinct",
+    "distinction": "Causal knowledge allows a directed route from fact to belief or a common source with routes to both. Worlds requires a spatiotemporal tie for every pair of inhabitants of each world.",
+    "condition": "Distinguish direct ties from finite nonempty paths and shared origins. The atlas condition applies even to self-pairs and quantifies over all worlds.",
+    "fingerprint": "e2c212c53b3eb9234f95910a36df05ab800c5a56684a2d741f64fd071b9e4be2"
+  },
+  {
+    "name": "Consequence",
+    "terms": [
+      "PhilLib.ManyValued.Consequence",
+      "PhilLib.Semantics.Consequence"
+    ],
+    "policy": "exact",
+    "distinction": "Many-valued validity preserves positive support under admissible assignments for a list of premises. The general interface quantifies over models of a theory relative to a satisfaction relation.",
+    "condition": "Use ManyValued.supports with the chosen logic and Sequent.context for membership. This preserves and reflects sequent validity independently of list order or repetition. It does not represent every arbitrary theory by a list.",
+    "fingerprint": "337bd0c50dc3aae0567ea1a63312b40c3f917715fb72ff7ad611b29058fdcf5b"
+  },
+  {
+    "name": "Consistent",
+    "terms": [
+      "PhilLib.Coherence.Consistent",
+      "PhilLib.FormalGame.Consistent"
+    ],
+    "policy": "conditional",
+    "distinction": "Coherence requires a world jointly verifying an indexed family. FormalGame asks whether a designated absurdity is underivable in a calculus.",
+    "condition": "Take the range of the family as premises, evaluation at worlds as satisfaction and an everywhere-false absurdity. Soundness at absurdity gives the model-to-consistency implication. Refutation completeness supplies the reverse.",
+    "fingerprint": "6196ef24ca69261c6918aafe096a33c3ac6e8d7429947685e127ab92617701e8"
+  },
+  {
+    "name": "Decisive",
+    "terms": [
+      "PhilLib.BeliefRevision.Decisive",
+      "PhilLib.SocialChoice.Decisive",
+      "PhilLib.SocialChoice.Sen.Decisive"
+    ],
+    "policy": "mixed",
+    "distinction": "Revision settles each proposition or its complement on every output, even an empty one. Arrow tests a coalition against opposed outsiders on every distinct pair. Sen transfers one individual's strict comparisons to a social relation for one pair in both directions.",
+    "condition": "Specify profile coverage, coalition and the opposition condition before comparing the two voting tests. Revision instead needs a separate nonemptiness condition to exclude vacuous settlement.",
+    "fingerprint": "3ccb41361971d72ad178fb032d699c35a80689b54aacc76c6e6a0ba2a79f5896"
+  },
+  {
+    "name": "Derives",
+    "terms": [
+      "PhilLib.CK.Derives",
+      "PhilLib.Explanation.Derives",
+      "PhilLib.Tense.Derives"
+    ],
+    "policy": "mixed",
+    "distinction": "CK generates conditional proofs relative to extra axioms, with antecedent replacement and lifting. Tense generates proofs with past and future rules. Explanation checks truth of the result wherever law and initial conditions hold.",
+    "condition": "Interpret the explanatory claim as semantic consequence of those two conditions. A transfer to either proof system would require a formula translation, semantics and a proof of the relevant soundness or completeness direction.",
+    "fingerprint": "e1ff2b10c696c1744d996df50aa22076dbb05f3b27551f3a4632ff33c70c5caf"
+  },
+  {
+    "name": "Direct",
+    "terms": [
+      "PhilLib.DoubleEffect.Direct",
+      "PhilLib.Language.Character.Direct",
+      "PhilLib.Nicod.Direct",
+      "PhilLib.Science.Graph.Direct"
+    ],
+    "policy": "distinct",
+    "distinction": "Double effect excludes mediation of good by harm. Character requires an object contribution in each context. Nicod requires both attributes of an instance. Graph detects treatment variation that changes response at fixed background.",
+    "condition": "Test the causal pathway, mode of presentation, chosen law presentation or response contrast respectively. A change under intervention by itself says nothing about whether harm mediates a good.",
+    "fingerprint": "b9235e4f92256351829d9845897850e8b6e2eb0166c87db3b6353d1b8d67b412"
+  },
+  {
+    "name": "Disjunctive",
+    "terms": [
+      "PhilLib.Defeasible.Disjunctive",
+      "PhilLib.MindBody.Disjunctive"
+    ],
+    "policy": "distinct",
+    "distinction": "Defeasible acceptance of a conclusion on disjunctive input must yield acceptance on at least one disjunct. MindBody requires a physical kind realizing the union of every nonempty family of physical kinds.",
+    "condition": "The former compares three revision rows for one conclusion. The latter needs a kind in the inventory with the right extension, even for a family larger than a binary disjunction.",
+    "fingerprint": "3aa65ca12572de11443b9211e1a198f272ad2921e90d64f4a6e63bc4bc1708a6"
+  },
+  {
+    "name": "Eligible",
+    "terms": [
+      "PhilLib.Fairness.Eligible",
+      "PhilLib.Language.SpeechActs.Eligible"
+    ],
+    "policy": "distinct",
+    "distinction": "Fairness requires both liberty and opportunity. Speech acts allow any assertion content here, require speaker action for a promise and hearer action for a request or command.",
+    "condition": "Apply the fairness gates before welfare comparisons. Retain force and agent in the speech test, with preparedness and authority evaluated separately.",
+    "fingerprint": "3a8f7cbd0c66a5453a452e31b5616153eb4d634cf445ea5e05058750aceb181d"
+  },
+  {
+    "name": "Empirical",
+    "terms": [
+      "PhilLib.Armchair.Empirical",
+      "PhilLib.Science.StructureFit.Empirical"
+    ],
+    "policy": "distinct",
+    "distinction": "Armchair denies availability of one environmental proposition from the armchair. Structural adequacy asks for agreement on observable answers up to an admissible renaming.",
+    "condition": "Lack of armchair access gives no model of a scientific theory. Structural fit requires one model and one permutation preserving the observable domain for all tested answers.",
+    "fingerprint": "325d0a7355929df7c1575d41e3fea0c929f38406032dffe1fb615fba45df1970"
+  },
+  {
+    "name": "Episode",
+    "terms": [
+      "PhilLib.Exclusion.Episode",
+      "PhilLib.FalseLemmas.Episode",
+      "PhilLib.Mary.Episode",
+      "PhilLib.MethodTracking.Episode",
+      "PhilLib.Reasons.Episode"
+    ],
+    "policy": "distinct",
+    "distinction": "Exclusion classifies sufficient, mental and physical causes. FalseLemmas records a target and supported premises in a belief model. Mary tracks knowledge before and after exposure. MethodTracking marks use of a method including actuality. Reasons separates obtaining, favoring, uptake, causation and guidance.",
+    "condition": "Carry any built-in proofs along a projection. Used premises have belief and normality support, actual method use is required, and guidance entails causation. Neither Mary's prior knowledge nor a physical sufficient cause follows just from the record type.",
+    "fingerprint": "34a85653efdf74823bcd098232fde4062193d1baa7049cf301e6649b49e1be95"
+  },
+  {
+    "name": "Event",
+    "terms": [
+      "PhilLib.CausalKnowledge.Event",
+      "PhilLib.Credence.Event",
+      "PhilLib.Initiation.Event"
+    ],
+    "policy": "distinct",
+    "distinction": "CausalKnowledge enumerates three nodes in a causal example. Credence represents an event as a Boolean membership test on states. Initiation asserts that an event directly produces the target.",
+    "condition": "A probability for a causal node needs a set of states in which it occurs. A claim of event production needs a specific process and incoming link from the event sort.",
+    "fingerprint": "b3a1e6a76436461979ed5433acc5f9d9c51aa4a8f0ed0c8551066632ae325c43"
+  },
+  {
+    "name": "ExcludedMiddle",
+    "terms": [
+      "PhilLib.ManyValued.ExcludedMiddle",
+      "PhilLib.Time.ExcludedMiddle"
+    ],
+    "policy": "distinct",
+    "distinction": "ManyValued asks for positive support of every object-language disjunction of a formula with its negation over two atoms. Time uses classical disjunction about occurrence along an individual history.",
+    "condition": "An admissible gap refutes the object schema. The history test uses metatheoretic negation and holds even on a fork with an unsettled future. Keep both separate from future excluded middle.",
+    "fingerprint": "6f19bef1b81aa9ba0afabf681c96c893fbaf02b7d299c7694bed779853e79ec5"
+  },
+  {
+    "name": "Exclusive",
+    "terms": [
+      "PhilLib.Exclusion.Exclusive",
+      "PhilLib.Initiation.Exclusive"
+    ],
+    "policy": "conditional",
+    "distinction": "Exclusion permits at most one sufficient cause. Initiation permits at most one direct producer across the tagged agent and event sorts. Neither test asserts existence.",
+    "condition": "Use the same tagged carrier and establish that sufficient causes are exactly direct producers of the chosen target. If production can be merely contributory, the identification requires an extra causal premise.",
+    "fingerprint": "661a199cfefc939bdebe87ce97375d01be0b498ebc7a41fefce251ffb33cea67"
+  },
+  {
+    "name": "Explosive",
+    "terms": [
+      "PhilLib.FormalGame.Explosive",
+      "PhilLib.ManyValued.Explosive"
+    ],
+    "policy": "conditional",
+    "distinction": "FormalGame propagates derivability of one distinguished token to every conclusion in any context. ManyValued requires every contradiction of the form A and its negation to entail every formula over the two atoms.",
+    "condition": "Instantiate derivability by positive-support consequence on admissible valuations. Require formal explosion separately for every such conjunction as absurdity. A single arbitrary token or a different calculus need not test the same principle.",
+    "fingerprint": "2287bb0a2619995efa4fc8f2f7b438a570f8e2af1dfa7afe9b48996ecfa0a5fd"
+  },
+  {
+    "name": "Extends",
+    "terms": [
+      "PhilLib.Language.ProjectionOrders.Extends",
+      "PhilLib.Nicod.Extends",
+      "PhilLib.Semantics.Extends"
+    ],
+    "policy": "mixed",
+    "distinction": "ProjectionOrders preserves positive and negative support separately for one partial truth. Nicod includes one support rule in another for every hypothesis and instance. Semantics includes every derivable conclusion at each premise set.",
+    "condition": "Reuse pointwise inclusion only with coordinates fixed. For partial truths use both signs, for confirmation retain the hypothesis presentation, and for calculi use the same sentences and contexts.",
+    "fingerprint": "f8a5de3b8f1e1a93d31321d7cc9366578042f03a066365efc9fb9f6955110e4e"
+  },
+  {
+    "name": "Failed",
+    "terms": [
+      "PhilLib.Falsification.Failed",
+      "PhilLib.FolkTheory.Failed"
+    ],
+    "policy": "distinct",
+    "distinction": "Falsification checks a false prediction at the actual world given a derivation with auxiliaries. FolkTheory denies the existence of any simultaneous realization of the theoretical roles.",
+    "condition": "Check the auxiliary assumptions before inferring that the tested theory is false. Failure of a particular assignment cannot by itself establish that every possible role assignment fails.",
+    "fingerprint": "49c38a74b8aa66ccb135cfaa2b08536d6cc93a13711b21c9db340622e62b448c"
+  },
+  {
+    "name": "Family",
+    "terms": [
+      "PhilLib.Exclusion.Family",
+      "PhilLib.Identity.Family",
+      "PhilLib.Witnesses.Family"
+    ],
+    "policy": "distinct",
+    "distinction": "Exclusion indexes causal episodes together with a selected physical sufficient cause in each. Identity picks admissible unary predicates. Witnesses assigns an intuitionistic formula to each possible witness.",
+    "condition": "A choice of causes includes existence proofs. Comparing witness formulas to admissible predicates would require a valuation and evaluation world before testing membership in the identity family.",
+    "fingerprint": "25b2db69a63e8d445175f1417094e91069d1039dadce4975e9243ce66480ec66"
+  },
+  {
+    "name": "Fits",
+    "terms": [
+      "PhilLib.Language.TruthConditions.Fits",
+      "PhilLib.PersonalIdentity.FissionScope.Fits",
+      "PhilLib.Science.Adequacy.Fits"
+    ],
+    "policy": "mixed",
+    "distinction": "TruthConditions matches a fixed lexicon to every answer in sampled circumstances. Scientific fit seeks a permitted assignment agreeing with actual answers on a chosen domain. FissionScope seeks person labels preserving connections with at most one stage per date per person.",
+    "condition": "For linguistic fit, treat each sampled world's entire answer function as one answer and allow only the assignment induced by the lexicon. For fission, retain the date constraint and preservation of links, with no converse demanded.",
+    "fingerprint": "3d58284a4f9ae57eb839c69b8199648edcaf6fecd9722bc86ed18f81ebfb6dd0"
+  }
+]

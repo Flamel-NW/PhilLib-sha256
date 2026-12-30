@@ -1,0 +1,1064 @@
+[
+  {
+    "key": "PhilLib.FO.all_iff",
+    "basis": "primary",
+    "source": "kracht-2001",
+    "locator": "Section 2, discussion immediately after Definition 2.2, linked PDF p. 6.",
+    "scope": "Kracht and Kutz restrict the classical quantifiers by an existence predicate. The Lean range E plays this role on a single structure. The pointwise universal follows from excluding a counterexample by classical double-negation elimination. No modal transport is required.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.FO.all_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.value_replace",
+    "basis": "primary",
+    "source": "from-2017",
+    "locator": "Formalizing Soundness, substitution lemma for terms and formulas, PDF pp. 54–56.",
+    "scope": "The evaluation arguments transfer to typed binders and simultaneous term replacement. Shifting past a fresh variable is a local helper. Arbitrary quantifier ranges, even the empty range, remain fixed in the formula proof. Single instantiation is its specialized instance.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.FO.value_replace",
+      "PhilLib.FO.value_weaken",
+      "PhilLib.FO.substitution",
+      "PhilLib.FO.instance_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.substitutivity",
+    "basis": "internal",
+    "source": null,
+    "locator": "FO.instance_iff, value_weaken and the equality matrix.",
+    "scope": "Agreement under all substitutions implies co-denotation by comparing the bound variable to the shifted second term. Conversely equality of denotations makes the extended assignments coincide. Attitude or opaque contexts are absent.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FO.substitutivity"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.consistent_atom",
+    "basis": "primary",
+    "source": "pavlovic-2021",
+    "locator": "PDF pp. 1–2, treatments of nondenoting names and the caveat concerning neutral logic.",
+    "scope": "The article distinguishes positive and negative treatments and sets the neutral case aside. Lean additionally gives every term a total outer value, chooses strong three-valued operations for gaps and proves agreement on full ranges.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.FO.Free.consistent_atom",
+      "PhilLib.FO.Free.consistent",
+      "PhilLib.FO.Free.positive_iff",
+      "PhilLib.FO.Free.total_agreement"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.negative_identity",
+    "basis": "primary",
+    "source": "assadian-2024",
+    "locator": "Section II, PDF pp. 5–7, the taxonomy of empty terms and self-identity.",
+    "scope": "Assadian contrasts affirmative empty self-identities in a positive semantics with falsity and lack of value in negative and neutral semantics. Lean realizes these choices by outer identity and strict inner membership.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.FO.Free.negative_identity",
+      "PhilLib.FO.Free.neutral_identity",
+      "PhilLib.FO.Free.empty_name"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.ui_iff",
+    "basis": "primary",
+    "source": "pavlovic-2021",
+    "locator": "Section 2, G3pf, Figures 1–2 and the discussion on PDF pp. 4–5.",
+    "scope": "Lean interprets existence by membership in a chosen inner range. The guarded directions reproduce that restriction. Necessity uses all matrices and outer identity, via inequality for instantiation and equality for generalization. The equivalence of the two safe-term domains follows by composition.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.FO.Free.ui_iff",
+      "PhilLib.FO.Free.eg_iff",
+      "PhilLib.FO.Free.ui_eg"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.intoFO_truth",
+    "basis": "primary",
+    "source": "goguen-burstall-1992",
+    "locator": "Definition 1, pp. 101–102, and Appendix A, Examples 66–67 on first-order logic.",
+    "scope": "The monadic translation proves this pattern with explicit environments under binders. Empty binary relations expand every old model, supplying reflection of consequence. Transport of the quantified description uses the previous uniqueness analysis and is specific to this encoding.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Monadic.intoFO_truth",
+      "PhilLib.Language.Monadic.relational_conservative",
+      "PhilLib.Language.Monadic.relational_description"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.orders",
+    "basis": "internal",
+    "source": null,
+    "locator": "Language.Monadic.uniform and dependent under expandRelations.",
+    "scope": "PhilLib evaluates two first-order binding orders on one binary predicate. One common witness supplies every individual witness. Equality on two elements refutes the converse. This elementary instance uses neither slashed quantifiers nor general strategies.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Monadic.orders",
+      "PhilLib.Language.Monadic.quantifier_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.persistence",
+    "basis": "primary",
+    "source": "sorbi-2015",
+    "locator": "Section 2, PDF p. 2, persistent valuations and the clauses for implication and negation.",
+    "scope": "Sorbi and Terwijn use hereditary valuations and test negation throughout an upper cone. Lean allows preorders and uses classical reasoning to convert failure of persistent refutation into a later witness.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.IPC.persistence",
+      "PhilLib.IPC.dense_iff",
+      "PhilLib.IPC.double_em"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.em_dne",
+    "basis": "internal",
+    "source": null,
+    "locator": "IPC persistence, double_em and principal valuations.",
+    "scope": "The double negation of excluded middle is forced. Applying elimination gives excluded middle, which conversely decides any given formula. A principal upset detects a nonreversible step. Reversibility allows distinct mutually accessible stages, so identity is stronger than the boundary obtained here.",
+    "action": "retain",
+    "members": [
+      "PhilLib.IPC.em_dne",
+      "PhilLib.IPC.em_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.prelinearity_iff",
+    "basis": "primary",
+    "source": "robles-2021",
+    "locator": "pp. 325 and 333–334, the two-formula case of the cyclic schema. For the KC axiom see Jankov (1968), §1, p. 997, indexed excerpt.",
+    "scope": "The two-formula schema is prelinearity. Jankov adds weak excluded middle to intuitionistic logic. The proofs here derive local comparability and directedness for those schemata on arbitrary preorders. They also show that excluded middle implies prelinearity and that prelinearity implies weak excluded middle.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.IPC.prelinearity_iff",
+      "PhilLib.IPC.weak_iff",
+      "PhilLib.IPC.em_linear",
+      "PhilLib.IPC.linear_weak"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.classical_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "IPC.chain, diamond, fork and the two correspondence theorems.",
+    "scope": "The library applies directedness to a four-point diamond and an incompatible fork. It separately uses a proper chain to separate classical validity from prelinearity. The strict comparisons and the conflict include explicit satisfiability witnesses on that fixed carrier.",
+    "action": "retain",
+    "members": [
+      "PhilLib.IPC.classical_strict",
+      "PhilLib.IPC.linear_strict",
+      "PhilLib.IPC.branching_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.interior_atom",
+    "basis": "primary",
+    "source": "almeida-2024",
+    "locator": "Definition 4.10 and Example 4.11, PDF p. 25, the GMT selector.",
+    "scope": "Almeida uses box as the idempotent selector for the translation into S4. Lean supplies a relational truth lemma using the induced persistent valuation and derives box stability of translated formulas.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.IPC.interior_atom",
+      "PhilLib.IPC.goedel_truth",
+      "PhilLib.IPC.stable"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.goedel_conservative",
+    "basis": "primary",
+    "source": "almeida-2024",
+    "locator": "Gödel–McKinsey–Tarski translation, clauses 1–4 and the algebra of open elements, PDF p. 9.",
+    "scope": "The semantic reconstruction expands each persistent valuation on a fixed preorder to recover pointed consequence in both directions. A valuation rising along a four-stage chain separately shows what goes wrong when the box on implication is omitted.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.IPC.goedel_conservative",
+      "PhilLib.IPC.material_fails"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.weak_convergence",
+    "basis": "primary",
+    "source": "lavicka-2022",
+    "locator": "PDF p. 17, convergence axiom and principally up-directed frames, discussion of KC and S4.2.",
+    "scope": "The first equivalence tests the two principles on the same preorder with different valuation ranges. The ordering test uses singletons and the S5 test reversibility of every information increase. Neither of the latter comparisons is attributed to the KC discussion.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.IPC.weak_convergence",
+      "PhilLib.IPC.linear_ordered",
+      "PhilLib.IPC.em_s5"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.possible_iff",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.1.1–3.1.5, axioms M, B, D, 4 and 5.",
+    "scope": "The paper quantifies over propositions directly. Arbitrary assignments to one letter realize each such test in the object language. The direction from frame conditions to arbitrary instances uses their interpreted truth sets.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.possible_iff",
+      "PhilLib.Modal.instance_sound",
+      "PhilLib.Modal.atom_correspondence"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.validates_iff",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.1.1–3.1.5 and 3.2 on correspondence and axiomatizations.",
+    "scope": "For a given frame the induction from valid axioms to valid derivations and the reverse letter test produce a general calculus criterion. Specializing it recovers the S4, KD45 and S5 frame tests in the syntax of this library. This is not completeness for classes of frames.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Modal.validates_iff",
+      "PhilLib.Modal.s4_frames",
+      "PhilLib.Modal.kd45_frames",
+      "PhilLib.Modal.s5_frames"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.replay",
+    "basis": "internal",
+    "source": null,
+    "locator": "Modal.Provable induction, instanceOf and frame validity.",
+    "scope": "Replay replaces added axioms with derivations. Two uses of T yield D by propositional reasoning. A frame validating the second calculus and missing a theorem of the first blocks inclusion of the first theorem set in the second. Reflexive implication gives a common theorem even when inclusion fails.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.replay",
+      "PhilLib.Modal.d_of_t",
+      "PhilLib.Modal.separate",
+      "PhilLib.Modal.reflexive_imp"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.k_kd",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Section 3.3, especially 3.3.8, 3.3.21 and 3.3.24 on D, S5, D45 and S4.",
+    "scope": "The authors verify proper inclusions by frame arguments. Lean compares derivability by embedding proofs and separating with invalid instances. The four S4 and KD45 witnesses concern formula membership.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Modal.k_kd",
+      "PhilLib.Modal.kd_kt",
+      "PhilLib.Modal.kt_s4",
+      "PhilLib.Modal.systems_independent",
+      "PhilLib.Modal.s4_s5",
+      "PhilLib.Modal.kd45_s5"
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.clean_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "FalseLemmas.Episode.supported, Clean, Augmented and Gettier.JTB.",
+    "scope": "Every used premise already satisfies belief and normal support. Thus adding truth for each premise gives the same check as requiring its JTB status. If actuality is normal, support already gives truth and the augmentation adds nothing. This assumption excludes the intended false-premise case.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FalseLemmas.clean_iff",
+      "PhilLib.FalseLemmas.factive_support"
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Job.entailment",
+    "basis": "primary",
+    "source": "gettier-1963",
+    "locator": "Case I, the inference from proposition (d) to proposition (e).",
+    "scope": "Check the change of referent and the explicit inferential dependence on the Jones premise.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FalseLemmas.Job.entailment",
+      "PhilLib.FalseLemmas.Job.case_one"
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Job.relevant_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Job.scene, Job.inference and Gettier.Knows.",
+    "scope": "The Lean variation admits an extra set of possible hiring outcomes. The conclusion holds throughout the relevant set exactly when it survives these additions. A Smith outcome with nine coins defeats the unrestricted policy. The original episode leaves this policy unspecified.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FalseLemmas.Job.relevant_iff",
+      "PhilLib.FalseLemmas.Job.open_alternatives"
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Barn.direct",
+    "basis": "primary",
+    "source": "goldman-1976",
+    "locator": "Page 773, Henry’s actual barn and the surrounding façades.",
+    "scope": "Goldman keeps ordinary justification fixed while withdrawing knowledge when indistinguishable façades abound. Lean adds an empty list of used premises, making the no-false-lemma test vacuous. Relevance is a binary model parameter.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.FalseLemmas.Barn.direct",
+      "PhilLib.FalseLemmas.Barn.relevant_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.augmentation_strict",
+    "basis": "primary",
+    "source": "gettier-1963",
+    "locator": "Pp. 121–122, Case I, Smith’s inference about the successful candidate.",
+    "scope": "This inference separates JTB from JTB with true used premises. The positive witness comes from a separate direct-perception model. Varying both that scenario and the hiring alternatives gives independence within JTB, without attributing a no-false-premises analysis to Gettier.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.FalseLemmas.augmentation_strict",
+      "PhilLib.FalseLemmas.independent_checks"
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.lower_cutoff",
+    "basis": "primary",
+    "source": "goldman-1979",
+    "locator": "Reprint PDF p. 7, reliability and the discussion of observed frequency versus tendency.",
+    "scope": "Goldman describes a tendency to truth and raises the degree question. Lean counts correct outputs of the current process type, includes the current token, and proves cutoff monotonicity and a perfect-score endpoint for that sample.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Reliability.lower_cutoff",
+      "PhilLib.Reliability.perfect_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.divergence_iff",
+    "basis": "primary",
+    "source": "conee-2001",
+    "locator": "Opening distinction between accessibilism and mentalism and the supervenience thesis M.",
+    "scope": "The authors distinguish an access requirement from determination by mental life. Lean models both as invariance of verdict under an observation map. Strictness needs mental states to determine access with some difference hidden from access.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Reliability.divergence_iff",
+      "PhilLib.Reliability.access_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.all_cutoffs_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "SameRate, Meets, lower_cutoff and divergence_iff.",
+    "scope": "PhilLib compares every rational cutoff, including the two rates themselves, to recover rate equality from identical verdicts. One cutoff can hide a difference. A specified process verdict conflicts with internalist invariance precisely when duplicates receive different verdicts, since the prescribed verdict realizes the process analysis alone.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Reliability.all_cutoffs_iff",
+      "PhilLib.Reliability.conflict_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.demon_conflict",
+    "basis": "primary",
+    "source": "madison-2021",
+    "locator": "Pp. 193–194 on process individuation and same-world reliability, pp. 200–201 on intrinsic duplicates and environments.",
+    "scope": "Madison argues that the same process in intrinsic duplicates can differ in reliability across environments. Lean makes their observed internal profiles equal and assesses each sample locally. The three-quarter cutoff and the reversals from pooling two process types are modeling choices.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Reliability.demon_conflict",
+      "PhilLib.Reliability.generality"
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.chain_of_extension",
+    "basis": "internal",
+    "source": null,
+    "locator": "Regress.System.continueAt, Chain and NoBasics.",
+    "scope": "Classical choice selects successive reasons within a class closed under some response at each node. Taking the class of all claims and excluding basics gives a chain from any starting point. Neither construction ensures freshness or actual belief.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Regress.chain_of_extension",
+      "PhilLib.Regress.chain_of_no_basics"
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.termination_iff",
+    "basis": "primary",
+    "source": "bonjour-1978",
+    "locator": "Pages 3–5, the regress problem and basic empirical beliefs.",
+    "scope": "BonJour discusses ending inferential dependence in independently justified beliefs. Lean assumes basic nodes have no outgoing reasons and every other node has a continuation. Termination yields finite access, whereas one good route per node can coexist with an endless branch.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Regress.termination_iff",
+      "PhilLib.Regress.foundations_of_termination",
+      "PhilLib.Regress.base_terminates",
+      "PhilLib.Regress.termination_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.circle_repeats",
+    "basis": "primary",
+    "source": "klein-1999",
+    "locator": "Pages 298–299, PAC, PAA and the conclusion about nonrepeating ancestry.",
+    "scope": "Klein combines the rejection of arbitrary stopping with a ban on circular reasoning for justified claims. Lean quantifies over all offered chains in a nonempty network and adds the denial of a fresh infinite sequence to form its trilemma.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Regress.circle_repeats",
+      "PhilLib.Regress.ascending_fresh",
+      "PhilLib.Regress.agrippa"
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.infinite_of_nonrepetition",
+    "basis": "primary",
+    "source": "klein-1999",
+    "locator": "P. 299, principles of avoiding circularity and arbitrariness (PAC and PAA).",
+    "scope": "PhilLib replaces the principles by continuation at every nonbasic claim, absence of basics and freshness of every endless chain. Conversely a defense at every claim rules out terminal basics. This makes even one finite route per claim to such a base incompatible with universal defense, with singleton and ascending systems as separate witnesses.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Regress.infinite_of_nonrepetition",
+      "PhilLib.Regress.infinite_no_basics",
+      "PhilLib.Regress.regress_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.deletion_iff",
+    "basis": "primary",
+    "source": "rescher-1973",
+    "locator": "Reprint pp. 181–182, condition (i), its redundancy gloss and conditions (ii)–(iii).",
+    "scope": "Lean compares sets of satisfying worlds before and after deletion and includes consistency. Support by one distinct member is sufficient by weakening. Neither test enforces the extra interlinkage condition. Distinct indices can carry equivalent contents.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Coherence.deletion_iff",
+      "PhilLib.Coherence.single_suffices"
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.triple_coherent",
+    "basis": "primary",
+    "source": "rescher-1973",
+    "locator": "Linked reprint pp. 181–182, conditions (i)–(iii), redundancy and deductive interlinkage.",
+    "scope": "Rescher formalizes derivability from the remaining propositions and independently adds consistency. Lean tests those two conditions semantically, omitting interlinkage from his reconstruction of Ewing. The two conjuncts and their conjunction separate collective support from support by a single premise. Replacing the conjunction by a tautology separates mere consistency.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Coherence.triple_coherent",
+      "PhilLib.Coherence.collective_only",
+      "PhilLib.Coherence.single_strict",
+      "PhilLib.Coherence.coherence_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.rival_systems",
+    "basis": "primary",
+    "source": "bonjour-1976",
+    "locator": "Pages 288–289, explanatory connections and objection (I) about equally coherent alternatives.",
+    "scope": "BonJour presents incompatible coherent alternatives as an objection to address. Lean gives two satisfiable but mutually incompatible triples under a deductive test. Their equality under that test leaves explanatory merit and comparative justification unsettled.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Coherence.rival_systems"
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.fixed_closed",
+    "basis": "primary",
+    "source": "cohen-2005",
+    "locator": "§1, pp. 69–70, skeptical paradox (1)–(3).",
+    "scope": "PhilLib generalizes the fixed-context pattern to modus ponens using boxes over belief and relevant alternatives. Their union gives the effective range. Quantification over every intension makes preservation and mixed transfer equivalent to reverse inclusion, tested by the source range and the identity conditional. Equality yields invariance and a genuinely new alternative yields strict loss.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Skepticism.fixed_closed",
+      "PhilLib.Skepticism.attributed_iff",
+      "PhilLib.Skepticism.preservation_iff",
+      "PhilLib.Skepticism.invariance_iff",
+      "PhilLib.Skepticism.transfer_iff",
+      "PhilLib.Skepticism.expansion_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.admissible",
+    "basis": "primary",
+    "source": "cohen-2005",
+    "locator": "Contextualism Defended, §1, second edition (2014), printed pp. 69–71.",
+    "scope": "Cohen allows standards for knowledge attributions to vary with context. Lean holds belief fixed and raises the standard by adding exactly one relevant mule alternative. Strict inclusion concerns the resulting predicates at one actual state.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Skepticism.Paddock.admissible",
+      "PhilLib.Skepticism.Paddock.shift",
+      "PhilLib.Skepticism.Paddock.scrutiny_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.skeptical_argument",
+    "basis": "primary",
+    "source": "dretske-1970",
+    "locator": "Pages 1016–1017, zebra and disguised mule.",
+    "scope": "Dretske challenges transmission of knowledge to a consequence in the zoo. Lean obtains a trilemma by requiring knowledge of validities and representing closure as unrestricted modus ponens at a fixed point. The pairwise witnesses come from additional models.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Skepticism.Paddock.skeptical_argument",
+      "PhilLib.Skepticism.Paddock.closure_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.fit_evidentialist",
+    "basis": "primary",
+    "source": "feldman-1985",
+    "locator": "Page 15, EJ and the application to attitudes toward a proposition.",
+    "scope": "Feldman and Conee use fit to total evidence for a doxastic attitude. Lean treats one justification predicate at a time. Factorization through realized evidence profiles gives an extensional rule without establishing that it is a correct standard of fit.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Evidence.fit_evidentialist",
+      "PhilLib.Evidence.fit_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.identity_iff",
+    "basis": "primary",
+    "source": "williamson-1997",
+    "locator": "Opening account of E = K and the clarification that the equation concerns extensions.",
+    "scope": "Williamson identifies the possessed evidence and known propositions. Lean decomposes extensional equality and uses factivity of knowledge to derive true evidence already from the evidence-to-knowledge half.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evidence.identity_iff",
+      "PhilLib.Evidence.only_factive"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.mentalism_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Evidentialist, InternalEvidence and Determines.trans, tested on the evidence assignment itself.",
+    "scope": "The equivalence uses a stronger quantifier over every verdict determined by evidence. Internal evidence makes the forward transfer compositional. In the converse direction the identity verdict tests total evidence itself. A restricted set of normative standards need not contain that test.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Evidence.mentalism_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.pair_twins",
+    "basis": "internal",
+    "source": null,
+    "locator": "Twins, pair, the known good-case proposition and four assignments to the evidence set.",
+    "scope": "The pair fixes a narrower label while one known proposition is false in the other case. Arbitrary assignments separate both inclusion directions. Transferring the known proposition rules out the triple of inclusion, factivity and label determination. Separate evidence assignments realize each pair. These witnesses require the narrow reading.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Evidence.pair_twins",
+      "PhilLib.Evidence.independent_bounds",
+      "PhilLib.Evidence.twin_obstruction",
+      "PhilLib.Evidence.evidence_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.external_verdict",
+    "basis": "internal",
+    "source": null,
+    "locator": "EvidenceIsKnowledge, Profile.factive, Fit with the identity rule, Twins and Reliability.Diverges.",
+    "scope": "Given equal narrow labels and a difference in knowledge, accepting exactly the evidence yields different verdicts under E = K. This is one possible rule. If the mental profile includes what is known, the stipulated twins cannot arise.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Evidence.external_verdict"
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.rigid_self",
+    "basis": "primary",
+    "source": "koslicki-2018",
+    "locator": "Chapter 5, §5.2.2.1, ND1 and the discussion of necessary coexistence.",
+    "scope": "Koslicki criticizes existential necessitation for admitting too many dependencies. The Lean relation is reflexive and transitive and allows covariance. Taking its asymmetric part restores strict direction but precludes covariance for the same pair.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Dependence.rigid_self",
+      "PhilLib.Dependence.rigid_trans",
+      "PhilLib.Dependence.covary_iff",
+      "PhilLib.Dependence.asymmetric_iff",
+      "PhilLib.Dependence.asymmetric_trans",
+      "PhilLib.Dependence.asymmetric_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.singleton_iff",
+    "basis": "primary",
+    "source": "koslicki-2018",
+    "locator": "Chapter 5, §§5.2.2.1–5.2.2.2, ND1 and ND2.",
+    "scope": "The distinction between a particular requisite and some occupant of a role licenses the quantifier contrast. Lean allows world-sensitive eligibility, so a rigidly required individual can cease to qualify. A singleton role fixed across worlds removes that possibility.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Dependence.singleton_iff",
+      "PhilLib.Dependence.generic_of_rigid",
+      "PhilLib.Dependence.uniform_implies_generic",
+      "PhilLib.Dependence.role_loss"
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.fixed_iff",
+    "basis": "primary",
+    "source": "koslicki-2018",
+    "locator": "Chapter 5, §§5.2.2.1–2, ND1 and ND2, PDF pp. 7–9.",
+    "scope": "The two-world switching model realizes the replacement of one bearer by another. To identify a uniform witness with a rigid class member the proof assumes a possible subject and fixes eligibility across worlds. The strict comparison quantifies over this restricted class.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Dependence.fixed_iff",
+      "PhilLib.Dependence.switching",
+      "PhilLib.Dependence.fixed_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.categorical_implies",
+    "basis": "primary",
+    "source": "plantinga-1976",
+    "locator": "Pp. 105–106, point 1, essential existence versus necessary existence.",
+    "scope": "Plantinga distinguishes existence wherever an object exists from existing in every world. Lean generalizes the example. For a property entailing existence, categorical possession amounts to conditional possession together with necessary existence.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Essence.categorical_implies",
+      "PhilLib.Essence.categorical_iff",
+      "PhilLib.Essence.categorical_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.analysis_invariant",
+    "basis": "internal",
+    "source": null,
+    "locator": "Essence.Analysis, Invariant, PopulatedEssence and Sound.",
+    "scope": "Invariance follows by substitution of labels agreeing on worlds of existence. For the converse soundness and a populated essential profile supply a comparison label. An empty profile and two necessarily matching labels with different verdicts isolate the two failures. Neither extra premise is part of (E).",
+    "action": "retain",
+    "members": [
+      "PhilLib.Essence.analysis_invariant",
+      "PhilLib.Essence.analysis_iff",
+      "PhilLib.Essence.sound_separates",
+      "PhilLib.Essence.empty_separates"
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.membership_necessary",
+    "basis": "primary",
+    "source": "fine-1994",
+    "locator": "Pages 4–5, Socrates and singleton Socrates, including the direction of essential containment.",
+    "scope": "The objection needs just the co-presence implication. The reverse dependence result also uses the setting’s existence condition on containment.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Essence.membership_necessary",
+      "PhilLib.Essence.singleton_objection",
+      "PhilLib.Essence.singleton_requires_member"
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.pair_setting",
+    "basis": "primary",
+    "source": "zalta-2006",
+    "locator": "Author’s preprint, introduction pp. 1–2, derivation from (E) using singleton existence.",
+    "scope": "The inconsistency behind the trilemma reconstructs that derivation. Pairwise compatibility is a further model check. The setting and analysis lemmas vary availability of the singleton and the essentiality judgment, so they do not maintain unrestricted singleton formation throughout.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Essence.pair_setting",
+      "PhilLib.Essence.pair_analysis",
+      "PhilLib.Essence.singleton_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Constitution.historical_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Constitution.tests, HistoricalCriterion and Identity.PII.",
+    "scope": "For every time and optional profile, the unary test records equality to that profile, including absence. Taking the actual value as a test recovers pointwise equality in the reverse direction. The equivalence concerns this designed vocabulary only.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Constitution.historical_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Constitution.identity_at_issue",
+    "basis": "primary",
+    "source": "gibbard-1975",
+    "locator": "Linked PDF p. 6, Goliath and Lumpl, formula (3).",
+    "scope": "Gibbard proposes contingent identity despite possible divergence. Lean uses rigid individual arguments to a single stage function. A difference in either actual history or survival under crushing then refutes literal identity, blocking his intended result.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Constitution.identity_at_issue",
+      "PhilLib.Constitution.identical_modal",
+      "PhilLib.Constitution.modal_actual",
+      "PhilLib.Constitution.temporal_distinct",
+      "PhilLib.Constitution.survival_diverges",
+      "PhilLib.Constitution.survival_distinct"
+    ]
+  },
+  {
+    "key": "PhilLib.Constitution.scenario_at_issue",
+    "basis": "primary",
+    "source": "gibbard-1975",
+    "locator": "Linked PDF p. 6, Goliath and Lumpl, formula (3) and the change to a ball.",
+    "scope": "The gibbard witness reconstructs the survival contrast with fixed labels. Lean equality cannot change worlds. The scenario and criterion lemmas supply the temporal conflict and the three pairwise witnesses for the trilemma. Permitting distinct labels with matching profiles makes identity strictly stronger than modal agreement, itself stronger than actual agreement.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Constitution.scenario_at_issue",
+      "PhilLib.Constitution.scenario_criterion",
+      "PhilLib.Constitution.gibbard",
+      "PhilLib.Constitution.temporal_conflict",
+      "PhilLib.Constitution.identity_strict",
+      "PhilLib.Constitution.modal_strict",
+      "PhilLib.Constitution.history_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.instantiates_iff",
+    "basis": "primary",
+    "source": "williams-1953",
+    "locator": "Linked PDF p. 8, grouping precisely similar tropes.",
+    "scope": "Williams describes grouping exactly similar tropes while leaving a distinction between sets and sums open. Lean takes equivalence classes, recognizes instantiation through a representative and reduces qualitative identity to extensionality of the class inventories.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Qualities.instantiates_iff",
+      "PhilLib.Qualities.common_iff",
+      "PhilLib.Qualities.pii_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.shared_implies",
+    "basis": "primary",
+    "source": "williams-1953",
+    "locator": "Linked PDF pp. 4–6 and 8, distinct color instances and exact resemblance.",
+    "scope": "Williams permits numerically different tropes of the same kind. Lean separates a shared quality from two representatives of one exact kind. Their coincidence uses uniqueness per kind, and actual sharing contradicts exclusive ownership on the same inventory.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Qualities.shared_implies",
+      "PhilLib.Qualities.shared_iff",
+      "PhilLib.Qualities.sharing_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.particular_implies",
+    "basis": "primary",
+    "source": "williams-1953",
+    "locator": "Linked PDF p. 8, concurrency and precise similarity.",
+    "scope": "Williams distinguishes concurrent components from classes of similars. Lean assumes an incidence relation and proves that exclusive ownership identifies nonempty bundles. Equality by qualitative kind becomes equally strong when every kind has a unique representative.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Qualities.particular_implies",
+      "PhilLib.Qualities.pii_implies",
+      "PhilLib.Qualities.bundle_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.replica_failure",
+    "basis": "internal",
+    "source": null,
+    "locator": "Qualities.replicas, contrasted, sharedQuality and sharing_conflict.",
+    "scope": "The two-bearer replica construction varies trope identity while holding every represented kind fixed. This separates bundle identity from qualitative separation. The trilemma further permits different resemblance structures across its witnesses. Its pairwise consistency claims concern incidence in the model, without a modal theory of repeatability.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Qualities.replica_failure",
+      "PhilLib.Qualities.pii_strict",
+      "PhilLib.Qualities.sharing_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Persistence.sliced_fusion",
+    "basis": "primary",
+    "source": "sider-1997",
+    "locator": "Author PDF pp. 9–10, atemporal variant of the definition of an instantaneous temporal part and its fusion consequence.",
+    "scope": "Lifespans are nonempty and included in those of wholes. The proof starts from complete slicing and assumes no general temporal locality principle.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Persistence.sliced_fusion",
+      "PhilLib.Persistence.same_time"
+    ]
+  },
+  {
+    "key": "PhilLib.Persistence.all_parts_unsliced",
+    "basis": "primary",
+    "source": "sider-1997",
+    "locator": "Author PDF pp. 9–10, atemporal definition of an instantaneous temporal part.",
+    "scope": "Sider gives an atemporal version of instantaneous temporal parthood using confinement and overlap. Lean assumes a subject at two distinct times. Requiring every fixed part throughout its career excludes each confined slice and thus excludes full slicing.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Persistence.all_parts_unsliced",
+      "PhilLib.Persistence.persistence_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Persistence.sliced_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Persistence.LocalParts, SliceFusion, history and same_time.",
+    "scope": "The library starts from overlap fusion and adds some confined part per occupied instant to recover complete slicing. The history lemmas fix the order and identify its slices. Partial attachment yields incomplete fusion and the strict comparison because the weaker background permits failure of supplementation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Persistence.sliced_iff",
+      "PhilLib.Persistence.history_background",
+      "PhilLib.Persistence.history_slice",
+      "PhilLib.Persistence.incomplete_fusion",
+      "PhilLib.Persistence.slicing_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.speaker_constant",
+    "basis": "primary",
+    "source": "kaplan-1989",
+    "locator": "Principles 1 and 2, PDF p. 12, and Section IV on rigid designation.",
+    "scope": "Kaplan distinguishes dependence on context from the role of an object in content. Lean treats the speaker as a total function of contexts and fixes the object across circumstances.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Character.speaker_constant",
+      "PhilLib.Language.Character.direct_rigid"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.rigid_descriptive_copy",
+    "basis": "primary",
+    "source": "kaplan-1989",
+    "locator": "§IV, pp. 494–497, especially the modified sense of rigidity on p. 497.",
+    "scope": "The strict implication records this distinction for an inhabited set of contexts and a supplied agent function. The descriptive copy uses a typed constructor to preserve the content difference despite identical denotation. Four Boolean terms independently vary stability across contexts and rigidity at a use. There is no separate object-existence predicate.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Character.rigid_descriptive_copy",
+      "PhilLib.Language.Character.direct_strict",
+      "PhilLib.Language.Character.rigidity_constant_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.descriptive_scope",
+    "basis": "internal",
+    "source": null,
+    "locator": "Character.RigidAtUse and Description.scope_iff_rigid.",
+    "scope": "At a fixed context the descriptive constructor denotes the supplied bearer function. Applying the earlier scope equivalence separately to each context gives the exact test, because all world-indexed properties are available. It does not identify the contents of descriptions in different contexts.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Character.descriptive_scope"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.actuality_agreement",
+    "basis": "primary",
+    "source": "kaplan-1989",
+    "locator": "PDF pp. 19 and 23, context of use and the example involving actually writing now.",
+    "scope": "Kaplan fixes actuality by context. Lean projects a sentence onto the designated world of each context and compares use-site truth with unrestricted truth in one structure. The strict witness concerns this model.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Character.actuality_agreement",
+      "PhilLib.Language.Character.everywhere_atUse",
+      "PhilLib.Language.Character.contingent_atUse"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.coverage_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Character.AtUse, Everywhere and Constant, using the image of actual as a test proposition.",
+    "scope": "PhilLib fixes a structure, imposes constant content and tests coverage by the image of the actuality map itself. The necessity argument uses a context and every intension. Surjectivity supplies the reverse implication and hence equivalence. Kaplan's result (iii) instead introduces modal and temporal operators.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Character.coverage_iff",
+      "PhilLib.Language.Character.constant_equivalence"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.variation_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Externalism.Variation, Joint and Across with Determines.refute.",
+    "scope": "The classical negation of determination supplies duplicate uses differing in meaning. A proposed environmental variable distinguishes such uses only under the added joint determination hypothesis. The equivalence under this hypothesis tests sufficiency of data, without identifying a cause.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Externalism.variation_iff",
+      "PhilLib.Language.Externalism.across_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.twins_variation",
+    "basis": "primary",
+    "source": "putnam-1973",
+    "locator": "Meaning and Reference, pp. 700–702, assumptions (1) and (2) and the 1750 pair in Are Meanings in the Head?",
+    "scope": "Extensions are compared across uses with one equality criterion. The conflict retains the extension principle on both sides.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Externalism.twins_variation",
+      "PhilLib.Language.Externalism.twin_trilemma",
+      "PhilLib.Language.Externalism.twin_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.twins_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "Externalism.twins_variation and the reverse Determines condition from extension to meaning.",
+    "scope": "The two-use profile exploits coextension to separate the tests under forward determination. Adding the reverse dependence suffices for equivalence. That premise would rule out the coextensive meanings in the countermodel, and necessity of that premise is not proved.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Externalism.twins_strict",
+      "PhilLib.Language.Externalism.tests_equivalent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.rigid_fixes",
+    "basis": "primary",
+    "source": "putnam-1973",
+    "locator": "Pp. 709–711, discussion of the indexical account and the choice between two uses of meaning, indexed text.",
+    "scope": "Lean instantiates the twin argument with singular terms. Fixed-use rigidity forces a common contribution to give a common designation, so the direct-reference version transfers the difference. A fixed description with a varying bearer breaks that inference. These are extra semantic bridges.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Externalism.rigid_fixes",
+      "PhilLib.Language.Externalism.direct_variation",
+      "PhilLib.Language.Externalism.descriptive_twins"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.propagation",
+    "basis": "primary",
+    "source": "kripke-1980",
+    "locator": "Lecture II, pp. 96–97, initial baptism and the intention to preserve reference.",
+    "scope": "Kripke sketches transmission and discusses a borrower’s intention. Lean takes accepted links as assignment-preserving and propagates that equation over finite paths. The graph is supplied in advance.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Transmission.propagation"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.local_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Transmission.Origin, Rooted and Coherent, using propagation and choice of originating objects.",
+    "scope": "The graph preselects links expected to preserve reference. With a source at every use, origin agreement recovers each local constraint, coherence of converging origins gives existence, and the source fixes the assignment uniquely. A disconnected edge defeats the first converse. These results presuppose successful links.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Transmission.local_iff",
+      "PhilLib.Language.Transmission.rootless_strict",
+      "PhilLib.Language.Transmission.realization_iff",
+      "PhilLib.Language.Transmission.assignment_unique"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.descriptive_agreement",
+    "basis": "primary",
+    "source": "kripke-1980",
+    "locator": "Lecture II, pp. 81–84 on limited information and misidentification, pp. 96–97 on transmission.",
+    "scope": "The relay combines borrowing with a mistaken identifying description. Its positive error is closer to the Gödel–Schmidt case than to the limited information in the Feynman case. The model fixes successful transmission and omits how the error arose.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Transmission.descriptive_agreement",
+      "PhilLib.Language.Transmission.descriptive_conflict",
+      "PhilLib.Language.Transmission.mistaken_borrower"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.tracking_independent",
+    "basis": "internal",
+    "source": null,
+    "locator": "Transmission.relay and Tracks, Character.speaker and singleton descriptions.",
+    "scope": "The history test observes actual bearers at two uses. Object and description constructors can each realize the same constant bearer or a change at the second use. All four combinations follow because the contribution type is invisible to this tracking test.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Transmission.tracking_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.weak_iff",
+    "basis": "primary",
+    "source": "krahmer-1998",
+    "locator": "Chapter 4, §§4.2.2–4.2.3, Definitions 6 and 8, and the conjunction clauses of Facts 9 and 10 on PDF p. 109.",
+    "scope": "Krahmer gives both the tables and the separate positive and negative translations. The middle rule requires a defined left input and lets a false left input settle the compound. Weak conjunction propagates either gap. Lean treats both third values as missing support and tests both orders on a single pair.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Language.Projection.weak_iff",
+      "PhilLib.Language.Projection.middle_iff",
+      "PhilLib.Language.Projection.order_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.both_orders",
+    "basis": "primary",
+    "source": "krahmer-1998",
+    "locator": "Chapter 4, §§4.2.1–4.2.3, pp. 97–100, strong, middle and weak conjunction.",
+    "scope": "PhilLib makes the intermediate position precise as strictness for definedness in each direction. The conjunction and disjunction of the two order tests characterize weak and strong definedness. Agreement of the extremes then reduces to agreement between the orders. The claims concern passing a test, without identifying all three functions.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Projection.both_orders",
+      "PhilLib.Language.Projection.either_order",
+      "PhilLib.Language.Projection.both_strict",
+      "PhilLib.Language.Projection.forward_strict",
+      "PhilLib.Language.Projection.agreement_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.description_after",
+    "basis": "primary",
+    "source": "schlenker-2010",
+    "locator": "§3.3, pp. 385–386, conditions (8) and (9a–b).",
+    "scope": "Lean instantiates the presupposition with unique existence and the other conjunct with a total assertion. In right position the test becomes conditional on assertion truth. In left position it remains unconditional. Both equivalences use middle conjunction and the specified partial description.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Projection.description_after",
+      "PhilLib.Language.Projection.description_before"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.strong_encode",
+    "basis": "primary",
+    "source": "krahmer-1998",
+    "locator": "§4.2.1, p. 97, Definition 4, clause 4.",
+    "scope": "The two clauses are exactly those checked at each input. The equality to the library's two-atom evaluation is definitional for the chosen encoding. The inputs have disjoint supports and no translation result for other connectives follows.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Projection.strong_encode"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.eval_subst",
+    "basis": "primary",
+    "source": "hodges-2005",
+    "locator": "Indexed manuscript, §1, pp. 3–5, clause (3), Remark 1 and Proposition 2. Page numbers refer to the manuscript.",
+    "scope": "Hodges defines a Fregean cover by interchangeability in target expressions and proves its compositionality. Lean fixes one valuation, takes positive support as the observed value and allows explicitly marked occurrences in one syntactic category. Identity and negated contexts recover both coordinates. The support calculation is specific to this fragment.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Projection.eval_subst",
+      "PhilLib.Language.Projection.substitution_iff",
+      "PhilLib.Language.Projection.positive_insufficient"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.projection_iff",
+    "basis": "primary",
+    "source": "schlenker-2010",
+    "locator": "PDF pp. 6–7, left-to-right processing and computation of the second conjunct’s local context.",
+    "scope": "Schlenker motivates restricting the second conjunct to worlds satisfying the first. Lean recursively applies this update without accommodation. The coincidence of licensing and definedness depends on ordered evaluation.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Language.Projection.projection_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.update_conj",
+    "basis": "internal",
+    "source": null,
+    "locator": "Projection.update and projection_iff with description_before and description_after.",
+    "scope": "Positive update here is intersection, so the sequential and commuted updates coincide. Licensing checks presuppositions even when positive support fails. A uniqueness assertion licenses a following description but can come too late in the other order. This witness uses the incremental policy alone.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Projection.update_conj",
+      "PhilLib.Language.Projection.update_swap",
+      "PhilLib.Language.Projection.license_asymmetry"
+    ]
+  },
+  {
+    "key": "PhilLib.Armchair.reductio",
+    "basis": "primary",
+    "source": "mckinsey-1991",
+    "locator": "Page 15, conceptual implication (2b) and the inconsistent triad (1), (2b), (3).",
+    "scope": "McKinsey relies on conceptual implication and an a priori deduction of E. Lean explicitly grants the availability of the conditional and closure of availability. Its material implication alone cannot establish conceptual accessibility.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Armchair.reductio"
+    ]
+  },
+  {
+    "key": "PhilLib.Armchair.fixes_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Armchair.atUse, split and selective with Language.Externalism.Fixes.",
+    "scope": "Fixing an extension is pointwise entailment in the lexical model. A relational box admits that conditional, whereas a closed selective analysis can omit it. This choice of analyses illustrates the gap without identifying conceptual implication with a box.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Armchair.fixes_iff",
+      "PhilLib.Armchair.box_link",
+      "PhilLib.Armchair.selective_case"
+    ]
+  },
+  {
+    "key": "PhilLib.Armchair.two_closed",
+    "basis": "primary",
+    "source": "mckinsey-1991",
+    "locator": "P. 15, triad (1), (2b), (3) and the deduction of E.",
+    "scope": "PhilLib separates availability of the conditional from closure under modus ponens. The two-point tests and the withheld conclusion witness premise deletion. Minimality for the resulting four demands depends on retaining factivity and truth without fixing a global entailment.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Armchair.two_closed",
+      "PhilLib.Armchair.withheld",
+      "PhilLib.Armchair.four_way"
+    ]
+  }
+]

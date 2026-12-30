@@ -1,0 +1,26 @@
+[
+  {
+    "id": "counterpart-designation",
+    "bridge": "On two worlds interpret names by fixed objects and allow nested terms to branch on one Boolean observation. A chosen name has a bearer only where its object exists. Test all guarded predications under universal access.",
+    "result": "With self-counterparthood, a term exists exactly when a guarded map exists, every counterpart has a name and indistinguishable worlds admit a stable guarded map. Singleton worlds separate missing names from missing discrimination. Two simultaneous counterparts defeat representation even with all names and a separating test.",
+    "limit": "The syntax has one observable test and no descriptive operators. The result concerns the full predication language on a two-world atlas. Restricting predicates can hide the difference between co-present twins."
+  },
+  {
+    "id": "quantified-inventories",
+    "bridge": "Keep inclusion of local occupants and support of counted objects. Vary serial accessibility over two worlds with two labels and inhabited occurrence and quantifier ranges. Also test arbitrary frames with nonempty counted ranges.",
+    "result": "Exactly six truth patterns occur. Comprehensive counting entails Barcan, and invariant occurrence amounts to locality together with comprehensive counting. These constraints suffice. On any frame, Barcan entails comprehensive counting for every inhabited two-label inventory exactly when each world reaches every other by a finite path.",
+    "limit": "The six witnesses can vary the frame. Strong connectivity characterizes the inference across all inventories on one frame. An individual model may satisfy both claims on a disconnected frame."
+  },
+  {
+    "id": "mental-inventory",
+    "bridge": "Select worlds and pool world-subject pairs with common mental and physical kind classifications. Test sufficiency over the pool. Separately require a strict order of kinds whose arrows preserve instantiation and ask for a physical predecessor of each mental instance.",
+    "result": "Pooled realization entails local realization and cross-world profile determination. Switching mental bearers defeats both pooled conclusions despite realization within each world. For disjoint kinds, realization is equivalent to existence of a supporting order. Opposite sound orders can disagree over support, and literal identity can lack a distinct predecessor.",
+    "limit": "The selected worlds and explanatory direction are inputs. An order respecting co-instantiation is only a candidate for explanation. Establishing its existence does not independently justify a law or grounding claim."
+  },
+  {
+    "id": "theoretical-reference",
+    "bridge": "Anchor selected terms to uses in a common dubbing and borrowing history while requiring the original theory to hold. In a further test, keep a borrowing only when a nonempty causal route connects the associated events.",
+    "result": "At a rooted use, denotation amounts to a successful fit and an origin for that object. With all marked uses rooted, joint uniqueness requires precisely success and agreement on the remaining terms. The history may determine one term, settle all terms or rule out a unique descriptive solution. In a two-use relay, causal reachability exactly decides reference while both alternatives retain realizations.",
+    "limit": "Tags, proposed borrowings and event causes are independent inputs. The relay uses an unconstrained theory and no second source. Causal reachability alone supplies no borrowing intention or general criterion of appropriate transmission."
+  }
+]

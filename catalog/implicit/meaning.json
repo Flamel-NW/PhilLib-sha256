@@ -1,0 +1,2075 @@
+[
+  {
+    "theorem": "PhilLib.Language.extensional_iff",
+    "kind": "definition",
+    "term": "PhilLib.Determines",
+    "analysis": "Equality of denotations partitions the signs. The representing predicate can be chosen arbitrarily outside the image.",
+    "probes": [
+      "hm_guise"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.guise_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Venus.recognized",
+    "analysis": "The same object has two distinguishable presentations, so recognition can separate signs that every object predicate identifies.",
+    "probes": [
+      "hm_guise"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Vagueness.uniform_strict",
+    "kind": "model",
+    "term": "PhilLib.Comparison.Strict",
+    "analysis": "Two potential steps allow different precisifications to break tolerance at different indices. A single step forces a common cut.",
+    "probes": [
+      "hm_cut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.speaker_constant",
+    "kind": "definition",
+    "term": "PhilLib.Language.Character.speaker",
+    "analysis": "The object constructor preserves and reflects speaker identity even when no world exists to test denotation.",
+    "probes": [
+      "hm_empty_context"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.direct_rigid",
+    "kind": "definition",
+    "term": "PhilLib.Language.Character.denote",
+    "analysis": "Each object contributes a world-independent individual. Directness places no constraint on how that individual varies with context.",
+    "probes": [
+      "hm_empty_context"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.direct_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Character.Contribution",
+    "analysis": "A rigid description counts as a distinct kind of contribution, and a context is needed to witness that distinction.",
+    "probes": [
+      "hm_empty_context"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.descriptive_scope",
+    "kind": "field",
+    "term": "PhilLib.Language.Description",
+    "analysis": "Each context supplies a unique bearer at every world. Testing predicates that track that bearer detects any change of reference.",
+    "probes": [
+      "hm_scope"
+    ],
+    "lemmas": [
+      "PhilLib.Language.Description.single_test_iff_rigid"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.rigidity_constant_independent",
+    "kind": "model",
+    "term": "PhilLib.Language.Character.RigidAtUse",
+    "analysis": "Contextual constancy compares contributions, whereas rigidity compares world values. Independent variation requires enough contexts and worlds.",
+    "probes": [
+      "hm_empty_context"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.everywhere_atUse",
+    "kind": "definition",
+    "term": "PhilLib.Language.Character.Everywhere",
+    "analysis": "Universal evaluation includes every selected context-world pair, with no requirement that selection cover all worlds.",
+    "probes": [
+      "hm_diagonal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.contingent_atUse",
+    "kind": "model",
+    "term": "PhilLib.Language.Character.actually",
+    "analysis": "Actuality freezes the selected value within each context. Even bijective selection leaves off-diagonal pairs untested.",
+    "probes": [
+      "hm_diagonal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.defined_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.presupposing",
+    "analysis": "Both polarities require uniqueness, and classical decision of the predicate at the sole bearer supplies one of them.",
+    "probes": [
+      "hm_plural"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.negation_agreement",
+    "kind": "definition",
+    "term": "PhilLib.Language.The",
+    "analysis": "Wide negation can succeed through nonuniqueness alone. Narrow negation still requires a bearer with no rivals.",
+    "probes": [
+      "hm_plural"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Description.scope_iff_rigid",
+    "kind": "field",
+    "term": "PhilLib.Language.Description",
+    "analysis": "Existence and uniqueness reduce both readings to predication. Even one direction for the bearer-tracking predicate forces rigidity.",
+    "probes": [
+      "hm_scope"
+    ],
+    "lemmas": [
+      "PhilLib.Language.Description.single_test_iff_rigid"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Description.scope_independent",
+    "kind": "model",
+    "term": "PhilLib.Language.Description.varies",
+    "analysis": "The varying bearer separates the readings only when predicates can distinguish individuals, including across worlds.",
+    "probes": [
+      "hm_scope"
+    ],
+    "lemmas": [
+      "PhilLib.Language.Description.single_test_iff_rigid"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Monadic.positive_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Monadic.description",
+    "analysis": "The inner quantifier compares its witness to the saved outer variable, ruling out rivals even when several objects satisfy both predicates.",
+    "probes": [
+      "hm_syntax_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Monadic.narrow_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Monadic.description",
+    "analysis": "Moving negation inside the final conjunct preserves the no-rival test, so multiple counterinstances do not suffice.",
+    "probes": [
+      "hm_syntax_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Monadic.scope_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Monadic.description",
+    "analysis": "Sentential negation can exploit a failed no-rival test. To recover uniqueness from agreement one uses classical case analysis.",
+    "probes": [
+      "hm_syntax_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.variation_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Externalism.Variation",
+    "analysis": "Failure of state determination yields a disagreeing pair classically, regardless of whether extensions differ.",
+    "probes": [
+      "hm_twins"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.twin_trilemma",
+    "kind": "definition",
+    "term": "PhilLib.Language.Externalism.Fixes",
+    "analysis": "The contradiction uses extension determination only on the actual twin pair. Equal internal states then transfer meaning and extension together.",
+    "probes": [
+      "hm_twins"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.rigid_fixes",
+    "kind": "definition",
+    "term": "PhilLib.Language.Externalism.lexical",
+    "analysis": "Equal contributions are compared at the selected worlds alone. Agreement there suffices even for a globally nonrigid description.",
+    "probes": [
+      "hm_worlds"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.descriptive_twins",
+    "kind": "model",
+    "term": "PhilLib.Language.Externalism.lexical",
+    "analysis": "A fixed description can generate extension twins only by evaluating at different worlds where its bearer changes.",
+    "probes": [
+      "hm_worlds"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Monadic.relational_description",
+    "kind": "definition",
+    "term": "PhilLib.Language.Monadic.intoFO",
+    "analysis": "Translation preserves equality and the saved witness under binding. Binary facts cannot repair a failed unary uniqueness test.",
+    "probes": [
+      "hm_syntax_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Monadic.quantifier_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Monadic.dependent",
+    "analysis": "A separate witness for each input need not be uniform on two individuals. The distinction disappears on a singleton.",
+    "probes": [
+      "hm_dependent"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.FixedPointTruth.grounded_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.FixedPointTruth.stage",
+    "analysis": "Membership in the least support is existential over finite stages, so either polarity has its own finite witness without any global deadline.",
+    "probes": [
+      "hm_delay"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.strong_weak",
+    "kind": "field",
+    "term": "PhilLib.Language.Implicature.View",
+    "analysis": "Universal denial rules out belief only because the live alternatives contain a world.",
+    "probes": [
+      "hm_inhabited"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.opinionated_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Implicature.Settled",
+    "analysis": "The weak-to-strong direction requires a settled opinion. Recovering settlement uses classical case analysis on belief.",
+    "probes": [
+      "hm_inhabited",
+      "hm_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.factive_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Implicature.Strong",
+    "analysis": "Testing the proposition true just at the actual world detects its omission. Testing a fixed alternative alone need not detect it.",
+    "probes": [
+      "hm_factive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.strong_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Implicature.unsure",
+    "analysis": "The two live outcomes disagree on universal performance, so failure to believe all falls short of believing its negation.",
+    "probes": [
+      "hm_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.symmetry_trilemma",
+    "kind": "field",
+    "term": "PhilLib.Language.Implicature.View",
+    "analysis": "The alternatives cover every outcome satisfying some. Simultaneously denying them contradicts the common witness supplied by inhabitation.",
+    "probes": [
+      "hm_inhabited"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.norm_separation",
+    "kind": "model",
+    "term": "PhilLib.Language.Implicature.Choice",
+    "analysis": "The stronger alternative is believed but fails knowledge in the Ford scene. If the two permission tests coincide, the choices coincide.",
+    "probes": [
+      "hm_norms"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.role_iff",
+    "kind": "field",
+    "term": "PhilLib.Language.InferentialRole.Practice",
+    "analysis": "Identity lets matching incoming roles yield mutual permission. Chaining then transports both incoming and outgoing permissions.",
+    "probes": [
+      "hm_preorder"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.semantic_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.InferentialRole.semantic",
+    "analysis": "Pointwise entailment already has identity and chaining, so mutual permission amounts to agreement at every tested world.",
+    "probes": [
+      "hm_preorder"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.representation",
+    "kind": "field",
+    "term": "PhilLib.Language.InferentialRole.Practice",
+    "analysis": "Taking each premise as a world recovers a rule by testing the premise itself. Without identity that test can be vacuous.",
+    "probes": [
+      "hm_preorder"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.represented_role",
+    "kind": "definition",
+    "term": "PhilLib.Language.InferentialRole.fromPremise",
+    "analysis": "Representing worlds by premises records all incoming permissions, and transitivity makes those sufficient for outgoing agreement.",
+    "probes": [
+      "hm_preorder"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.sound_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.InferentialRole.SameRole",
+    "analysis": "Syntactic identity respects content but distinguishes a formula from its conjunction with itself.",
+    "probes": [
+      "hm_roles"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.complete_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.InferentialRole.localPractice",
+    "analysis": "The role test samples one world. Equality throughout implies local agreement, while the unsampled world can distinguish formulas.",
+    "probes": [
+      "hm_roles"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.local_independence",
+    "kind": "model",
+    "term": "PhilLib.Language.InferentialRole.readings",
+    "analysis": "The two atoms distinguish worlds in opposite ways, allowing the two local comparisons to vary independently.",
+    "probes": [
+      "hm_roles"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.MaterialInference.representation",
+    "kind": "field",
+    "term": "PhilLib.Language.MaterialInference.Practice",
+    "analysis": "Closure under composition makes the consequences themselves a closed extension. Without it closed extensions can force extra conclusions.",
+    "probes": [
+      "hm_closure"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.MaterialInference.recovers",
+    "kind": "definition",
+    "term": "PhilLib.Language.MaterialInference.generated",
+    "analysis": "Extracting a singleton from existential generation forces the selected premise to be that singleton, without needing chaining.",
+    "probes": [
+      "hm_singleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.MaterialInference.lower",
+    "kind": "field",
+    "term": "PhilLib.Language.MaterialInference.Practice",
+    "analysis": "Each unary conclusion lifts by monotonicity to any larger premise set. The reverse needs a single sufficient premise.",
+    "probes": [
+      "hm_singleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.MaterialInference.singles",
+    "kind": "model",
+    "term": "PhilLib.Language.MaterialInference.paired",
+    "analysis": "A singleton cannot contain both distinct trigger letters. Thus the extra rule adds no unary permission.",
+    "probes": [
+      "hm_singleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.MaterialInference.jointly_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.MaterialInference.paired",
+    "analysis": "Removing either trigger erases the joint consequence. Unary generation cannot recover a rule needing both at once.",
+    "probes": [
+      "hm_singleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.PartialDesignation.guarded_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.PartialDesignation.Guarded",
+    "analysis": "The fixed reading is guarded by existence too, so a disappearance creates no obligation on either side.",
+    "probes": [
+      "hm_absent"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.PartialDesignation.required_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.PartialDesignation.Required",
+    "analysis": "A constant true predicate tests persistence of reference, and identity with the source bearer tests stability.",
+    "probes": [
+      "hm_absent"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.PartialDesignation.disappearance",
+    "kind": "model",
+    "term": "PhilLib.Language.PartialDesignation.Available",
+    "analysis": "A single possible individual ensures agreement wherever present while leaving disappearance unconstrained.",
+    "probes": [
+      "hm_absent"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.PartialDesignation.total_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.PartialDesignation.Stable",
+    "analysis": "Total designation and unrestricted comparison recover rigidity. The identity frame cannot test changes between worlds.",
+    "probes": [
+      "hm_edges"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.PartialDesignation.local_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.PartialDesignation.Stable",
+    "analysis": "Identity accessibility makes every total designation stable because it compares each world only with itself.",
+    "probes": [
+      "hm_edges"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.weak_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.weak",
+    "analysis": "Weak denial checks definedness of both inputs, so even a false conjunct cannot absorb a gap.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.middle_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.middle",
+    "analysis": "A negative first input settles the result immediately, whereas a positive first input passes the burden to the second.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.both_orders",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.Both",
+    "analysis": "Each order tests its first input unconditionally. Requiring both orders therefore recovers definedness of both inputs.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.either_order",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.Settled",
+    "analysis": "Strong denial accepts a false conjunct on either side. Choosing that side first realizes the sequential test.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.order_independent",
+    "kind": "model",
+    "term": "PhilLib.Language.Projection.Backward",
+    "analysis": "Swapping a false input and a gap reverses which order succeeds. Both-success and both-failure also require admissible input pairs.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.both_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Projection.Both",
+    "analysis": "Forward evaluation can stop after a false first input, leaving the second undefined.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.forward_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Projection.Forward",
+    "analysis": "A false second input settles parallel conjunction even if a missing first input prevents sequential evaluation.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.agreement_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.Settled",
+    "analysis": "The strongest and weakest tests agree exactly when there is no successful order whose reverse fails.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.description_after",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.assertion",
+    "analysis": "A false initial assertion prevents the uniqueness demand from reaching the following description.",
+    "probes": [
+      "hm_description_order"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.description_before",
+    "kind": "definition",
+    "term": "PhilLib.Language.presupposing",
+    "analysis": "A leading description faces an unconditional uniqueness test even when the following assertion is false.",
+    "probes": [
+      "hm_description_order"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.ProjectionOrders.license",
+    "kind": "definition",
+    "term": "PhilLib.Language.ProjectionOrders.parallel",
+    "analysis": "Sequential success preserves both support polarities under parallel evaluation. The extra parallel falsity need not be sequentially licensed.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.ProjectionOrders.adaptive",
+    "kind": "definition",
+    "term": "PhilLib.Language.ProjectionOrders.pair",
+    "analysis": "Parallel definedness for a pair allows the successful order to depend on the world.",
+    "probes": [
+      "hm_adaptive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.ProjectionOrders.uniform_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.ProjectionOrders.Uniform",
+    "analysis": "A single Boolean order is chosen before testing the context. No worldwise switch is available.",
+    "probes": [
+      "hm_adaptive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.ProjectionOrders.singleton",
+    "kind": "definition",
+    "term": "PhilLib.Language.ProjectionOrders.Uniform",
+    "analysis": "In a singleton context one successful order suffices for the whole context. Agreement of inputs also permits larger contexts.",
+    "probes": [
+      "hm_adaptive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.ProjectionOrders.uniform_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.ProjectionOrders.Uniform",
+    "analysis": "The separating context requires two worlds demanding opposite orders. Multiple worlds alone do not suffice.",
+    "probes": [
+      "hm_adaptive",
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.ProjectionOrders.negated_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.ProjectionOrders.parallel",
+    "analysis": "Negation exposes the additional negative support obtained by evaluating the second input despite a gap in the first.",
+    "probes": [
+      "hm_orders"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.substitution_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.Interchangeable",
+    "analysis": "The identity and negated hole already observe both polarities. Extensional evaluation then propagates equality to all frames.",
+    "probes": [
+      "hm_frames"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.projection_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.Licensed",
+    "analysis": "Licensing checks the second conjunct only after filtering by positive first support. A failed first test can still produce an empty update.",
+    "probes": [
+      "hm_updates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.update_conj",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.eval",
+    "analysis": "Positive conjunction is intersection, so sequential filtering agrees with joint filtering even when licensing fails.",
+    "probes": [
+      "hm_updates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Projection.update_swap",
+    "kind": "definition",
+    "term": "PhilLib.Language.Projection.eval",
+    "analysis": "Commuting positive intersection preserves the updated set while the separate definedness tests remain order-sensitive.",
+    "probes": [
+      "hm_updates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.RevisionTruth.constant_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.TruthConditions.crisp",
+    "analysis": "A bivalent hypothesis supplies complementary support. Transparency can then be read from the positive component alone.",
+    "probes": [
+      "hm_teller"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.RevisionTruth.grounded_uniform",
+    "kind": "definition",
+    "term": "PhilLib.Language.FixedPointTruth.stage",
+    "analysis": "Grounded support persists after its first finite witness and bounds every initial revision, without a common bound across names.",
+    "probes": [
+      "hm_delay"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.RevisionTruth.uniform_agreed",
+    "kind": "definition",
+    "term": "PhilLib.Language.RevisionTruth.Uniform",
+    "analysis": "One deadline for the selected name supplies each start with a bound. For the converse, a countable reporting chain can delay a single signal arbitrarily across starts while the same name eventually stays false.",
+    "probes": [
+      "hm_fixed_name"
+    ],
+    "lemmas": [
+      "PhilLib.Language.RevisionTruth.agreed_without_uniform"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.RevisionTruth.agreed_runwise",
+    "kind": "definition",
+    "term": "PhilLib.Language.RevisionTruth.Agreed",
+    "analysis": "Agreement fixes the eventual value across starts. Stability alone permits each start to retain its own answer.",
+    "probes": [
+      "hm_teller"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.RevisionTruth.grounded_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.RevisionTruth.exampleScheme",
+    "analysis": "Classical revision settles excluded middle over the liar, whose partial supports never supply a designated disjunct.",
+    "probes": [
+      "hm_excluded"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.RevisionTruth.agreed_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.RevisionTruth.exampleScheme",
+    "analysis": "A self-affirming name preserves each initial guess forever, so runwise stability cannot identify a common limit.",
+    "probes": [
+      "hm_teller"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.RevisionTruth.transparency_conflict",
+    "kind": "model",
+    "term": "PhilLib.Language.RevisionTruth.exampleScheme",
+    "analysis": "Just the self-denying coordinate blocks classical transparency. No classical requirement on the remaining names is needed.",
+    "probes": [
+      "hm_denial"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SecondaryImplicature.choice",
+    "kind": "definition",
+    "term": "PhilLib.Language.SecondaryImplicature.Primary",
+    "analysis": "The relevance filter must select only strictly stronger competitors. Treating the utterance itself as an alternative spoils the equivalence.",
+    "probes": [
+      "hm_relevance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SecondaryImplicature.consistency_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.SecondaryImplicature.Avoidable",
+    "analysis": "The candidate must be among the alternatives. For each rival there must be a world satisfying the assertion and falsifying both the candidate and that rival. Witnesses may coincide.",
+    "probes": [
+      "hm_cover"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SecondaryImplicature.blocked",
+    "kind": "model",
+    "term": "PhilLib.Language.SecondaryImplicature.Secondary",
+    "analysis": "The two rivals exhaust the asserted possibilities, leaving no world at which one can deny both.",
+    "probes": [
+      "hm_cover"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SecondaryImplicature.candidate_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.SecondaryImplicature.Secondary",
+    "analysis": "Primary compliance allows separate failures of belief, while secondary denial must leave every other rival avoidable.",
+    "probes": [
+      "hm_cover"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SecondaryImplicature.separately",
+    "kind": "model",
+    "term": "PhilLib.Language.SecondaryImplicature.options",
+    "analysis": "In three worlds, a third point avoids any two singleton alternatives. This argument fails with only two worlds.",
+    "probes": [
+      "hm_cover3"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SecondaryImplicature.jointly_impossible",
+    "kind": "field",
+    "term": "PhilLib.Language.Implicature.View",
+    "analysis": "Joint denial removes every world from the live set, violating inhabitation despite each candidate being separately avoidable.",
+    "probes": [
+      "hm_cover3"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.command_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.SpeechActs.Prepared",
+    "analysis": "Requests and commands share the hearer, ability and desire checks. Authority is the sole additional command condition.",
+    "probes": [
+      "hm_authority"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.command_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.SpeechActs.directive",
+    "analysis": "An unauthorized speaker can meet every request condition. Assuming authority removes this separation.",
+    "probes": [
+      "hm_authority"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.directive_independent",
+    "kind": "model",
+    "term": "PhilLib.Language.SpeechActs.directive",
+    "analysis": "The model allows action and authority to vary separately. Fulfillment is checked only at the actual world.",
+    "probes": [
+      "hm_authority"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.promise_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.SpeechActs.Sincere",
+    "analysis": "Assertion and promise sincerity inspect belief and intention respectively. Agreement on one content cannot identify the two attitudes globally.",
+    "probes": [
+      "hm_promise"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.promise_independent",
+    "kind": "model",
+    "term": "PhilLib.Language.SpeechActs.undertaking",
+    "analysis": "Performance varies independently of intention while speaker eligibility and ability are fixed as satisfied.",
+    "probes": [
+      "hm_promise"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.knowledge_implies",
+    "kind": "definition",
+    "term": "PhilLib.Language.SpeechActs.KnowledgeTest",
+    "analysis": "Belief is explicitly included, and truth follows from actual-world relevance. Serial belief alone cannot supply factivity.",
+    "probes": [
+      "hm_reflexive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.norms_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.SpeechActs.KnowledgeTest",
+    "analysis": "Truth plus belief covers exactly actuality and the belief alternatives. Unrestricted propositions can single out any uncovered relevant world.",
+    "probes": [
+      "hm_norms",
+      "hm_reflexive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.knowledge_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.SpeechActs.KnowledgeTest",
+    "analysis": "An alternative outside both the belief set and actuality defeats knowledge without defeating true belief.",
+    "probes": [
+      "hm_norms"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.norms_independent",
+    "kind": "model",
+    "term": "PhilLib.Language.SpeechActs.TruthTest",
+    "analysis": "Actuality outside the belief alternatives permits both false belief and unbelieved truth. Reflexive belief eliminates the former.",
+    "probes": [
+      "hm_reflexive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SemanticSupport.gap_iff",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Gap",
+    "analysis": "The gap test denies each support separately, exactly denying their disjunction even when gluts are allowed.",
+    "probes": [
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SemanticSupport.presupposition_gap",
+    "kind": "definition",
+    "term": "PhilLib.SemanticSupport.encode",
+    "analysis": "Encoding preserves both failures of predication. Uniqueness would supply either affirmation or denial by classical case analysis.",
+    "probes": [
+      "hm_plural",
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SemanticSupport.description_fixed",
+    "kind": "definition",
+    "term": "PhilLib.SemanticSupport.encode",
+    "analysis": "Disjointness excludes a glut, leaving failed uniqueness as the only route to a negation-fixed description value.",
+    "probes": [
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SemanticSupport.negated_support",
+    "kind": "definition",
+    "term": "PhilLib.Vagueness.support",
+    "analysis": "Universal negative support of a negated sentence uses double negation. On an empty domain the fixed value is a glut.",
+    "probes": [
+      "hm_empty_support"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Tarski.adequate_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Tarski.Adequate",
+    "analysis": "The copied object formula never consults the proposed truth predicate. Disquotation therefore fixes its value on every formula.",
+    "probes": [
+      "hm_recursive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Tarski.clauses_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.Tarski.Adequate",
+    "analysis": "Agreement on letters extends to adequate disquotation only through the recursive clauses for every connective.",
+    "probes": [
+      "hm_recursive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Tarski.atomic_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Tarski.Adequate",
+    "analysis": "One atom makes a negated compound available whose value an atom-only test cannot constrain.",
+    "probes": [
+      "hm_recursive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Tarski.unique_fixed",
+    "kind": "definition",
+    "term": "PhilLib.Language.Tarski.typed",
+    "analysis": "Typed copies contain no references to names. A single jump erases arbitrary initial support, even a glut.",
+    "probes": [
+      "hm_typed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Transmission.propagation",
+    "kind": "definition",
+    "term": "PhilLib.Language.Transmission.Origin",
+    "analysis": "Propagation uses finite derivations from a dubbing and preservation on each borrowing edge. It needs no global rootedness.",
+    "probes": [
+      "hm_borrowing"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Transmission.mistaken_borrower",
+    "kind": "model",
+    "term": "PhilLib.Language.Transmission.relay",
+    "analysis": "The borrower description demands a different object from the inherited one. Removing the borrowing edge restores compatibility.",
+    "probes": [
+      "hm_borrowing"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Transmission.tracking_independent",
+    "kind": "model",
+    "term": "PhilLib.Language.Transmission.Tracks",
+    "analysis": "Tracking examines actual denotations only. Even an object contribution can fail to preserve a borrowed reference.",
+    "probes": [
+      "hm_borrowing"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Truth.fixed_iff",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Liar",
+    "analysis": "Negation exchanges the two supports. Extensional equality of their propositions needs agreement in both directions.",
+    "probes": [
+      "hm_one_way"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Truth.solutions",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Gap",
+    "analysis": "Classical decision of positive support separates the two fixed cases once both directions of support transfer hold.",
+    "probes": [
+      "hm_one_way"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Truth.liar_trilemma",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Liar",
+    "analysis": "The conflict needs both directions of support transfer together with exhaustiveness and consistency. Each support restriction alone admits a fixed point.",
+    "probes": [
+      "hm_one_way",
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Truth.k3_iff",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Gap",
+    "analysis": "Consistency removes the jointly supported solution without demanding either polarity, leaving the gap.",
+    "probes": [
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Truth.lp_iff",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Glut",
+    "analysis": "Exhaustiveness removes the unsupported solution while permitting joint support, leaving the glut.",
+    "probes": [
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Truth.classical_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Liar",
+    "analysis": "Bivalence rules out both symmetric support pairs. A one-sided transfer rule still admits an asymmetric classical value.",
+    "probes": [
+      "hm_one_way"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Truth.solvable_iff",
+    "kind": "definition",
+    "term": "PhilLib.Truth.Liar",
+    "analysis": "The classification uses the four specified support regimes. Admitting either symmetric value makes the equation solvable in that regime.",
+    "probes": [
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.TruthConditions.recursive_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.TruthConditions.Recursive",
+    "analysis": "The atom assignment determines compounds by structural induction only when every connective obeys its clause.",
+    "probes": [
+      "hm_recursive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.TruthConditions.fit_iff",
+    "kind": "definition",
+    "term": "PhilLib.Language.TruthConditions.Fits",
+    "analysis": "The record supplies every formula at sampled worlds. Agreement on letters needs recursion there to govern compounds.",
+    "probes": [
+      "hm_sample",
+      "hm_recursive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.TruthConditions.interpretable_iff",
+    "kind": "field",
+    "term": "PhilLib.Language.TruthConditions.Record",
+    "analysis": "Arbitrary world-indexed lexical values permit fitting each sampled world independently. No constraint links sampled to unsampled responses.",
+    "probes": [
+      "hm_sample"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.TruthConditions.sample_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.TruthConditions.Fits",
+    "analysis": "Observing even every sentence in one world leaves an atom free to change elsewhere.",
+    "probes": [
+      "hm_sample"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.FixedPointTruth.grounded_unique",
+    "kind": "definition",
+    "term": "PhilLib.Language.FixedPointTruth.ConsistentFix",
+    "analysis": "Least support constrains every transparent assignment. At a grounded coordinate, consistency alone there prevents further support.",
+    "probes": [
+      "hm_grounded"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.FixedPointTruth.denial_iff",
+    "kind": "model",
+    "term": "PhilLib.Language.FixedPointTruth.denial",
+    "analysis": "The sole name reverses its own supports, leaving exactly the two symmetric assignments under unrestricted transparency.",
+    "probes": [
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.FixedPointTruth.consistent_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.FixedPointTruth.ConsistentFix",
+    "analysis": "A glut solves self-denial transparently and is discarded only when consistency is imposed.",
+    "probes": [
+      "hm_gaps"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.FixedPointTruth.grounding_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.FixedPointTruth.UniqueConsistent",
+    "analysis": "The unique consistent solution to self-denial is a gap, so uniqueness can arise without support at any finite stage.",
+    "probes": [
+      "hm_gaps",
+      "hm_grounded"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Uptake.coordinates",
+    "kind": "field",
+    "term": "PhilLib.Language.Uptake.Hearing",
+    "analysis": "A move has just two coordinates. Sharing the intended force alone leaves room for a different content.",
+    "probes": [
+      "hm_content"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Uptake.certain_iff",
+    "kind": "field",
+    "term": "PhilLib.Language.Uptake.Hearing",
+    "analysis": "Retention of the intended move follows from recognition only when some interpretation is live.",
+    "probes": [
+      "hm_hearing_empty"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Uptake.command_iff",
+    "kind": "model",
+    "term": "PhilLib.Language.Uptake.heard",
+    "analysis": "The sole interpretation already has the intended content, making equality of force sufficient in this family.",
+    "probes": [
+      "hm_content"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Uptake.misunderstanding",
+    "kind": "model",
+    "term": "PhilLib.Language.Uptake.heard",
+    "analysis": "A unique live request may share the fulfilled content of a command while missing its force.",
+    "probes": [
+      "hm_content"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Uptake.independence",
+    "kind": "model",
+    "term": "PhilLib.Language.Uptake.Conditions",
+    "analysis": "Authority governs speaker felicity independently of the live interpretation. Correct uptake is not a field of the situation.",
+    "probes": [
+      "hm_content"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Uptake.uptake_strict",
+    "kind": "model",
+    "term": "PhilLib.Language.Uptake.Conditions",
+    "analysis": "The speaker can meet every condition even if the hearer misses a coordinate, so adding recognition excludes cases.",
+    "probes": [
+      "hm_content"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Vagueness.borderline_iff",
+    "kind": "definition",
+    "term": "PhilLib.Vagueness.support",
+    "analysis": "Failure of both universal supports gives opposite witnesses classically. On an empty domain both supports hold and no witnesses exist.",
+    "probes": [
+      "hm_empty_support"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Vagueness.kleene_implies_super",
+    "kind": "definition",
+    "term": "PhilLib.Vagueness.KleeneOr",
+    "analysis": "A uniformly supported disjunct supplies the same side at every precisification, without any inhabitation assumption.",
+    "probes": [
+      "hm_one_world"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Vagueness.disagreement_iff",
+    "kind": "definition",
+    "term": "PhilLib.Vagueness.SuperOr",
+    "analysis": "Classical excluded middle holds at every point. The compositional test loses it only when neither side is uniform.",
+    "probes": [
+      "hm_one_world"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Vagueness.disjunction_strict",
+    "kind": "model",
+    "term": "PhilLib.Vagueness.SuperOr",
+    "analysis": "Two precisifications can support different disjuncts. A singleton cannot separate pointwise from compositional truth.",
+    "probes": [
+      "hm_one_world"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.absolute_iff",
+    "kind": "definition",
+    "term": "PhilLib.Exclusion.Defeasible",
+    "analysis": "Only distinct sufficient causes trigger the rule. Even unrestricted permission on the diagonal leaves absolute exclusion intact.",
+    "probes": [
+      "hm_diagonal_permission"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.mixed_required",
+    "kind": "definition",
+    "term": "PhilLib.Exclusion.Defeasible",
+    "analysis": "Closure and a nonphysical sufficient mental cause force two distinct causes. Quantifying over ordered pairs demands reciprocal permission.",
+    "probes": [
+      "hm_mixed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.exception_iff",
+    "kind": "definition",
+    "term": "PhilLib.Exclusion.Defeasible",
+    "analysis": "Both permissions suffice because the episode may be constructed with precisely the chosen pair as sufficient. One direction alone cannot work.",
+    "probes": [
+      "hm_mixed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.refers_iff",
+    "kind": "definition",
+    "term": "PhilLib.FolkTheory.Denotes",
+    "analysis": "A successful assignment supplies a candidate referent. Pairwise agreement without success can hold vacuously.",
+    "probes": [
+      "hm_failed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.reduction_strict",
+    "kind": "model",
+    "term": "PhilLib.FolkTheory.Reduced",
+    "analysis": "Reference fixes a denotation without requiring successor-kind recognition. Universal recognition collapses the distinction.",
+    "probes": [
+      "hm_recognized"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.failure_strict",
+    "kind": "model",
+    "term": "PhilLib.FolkTheory.Failed",
+    "analysis": "Even one term can vary across successful assignments. The two-term probe additionally shows that failure of reference at one coordinate can coexist with agreement at another.",
+    "probes": [
+      "hm_tuple"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.reduction_conflict",
+    "kind": "definition",
+    "term": "PhilLib.FolkTheory.Reduced",
+    "analysis": "Recognition cannot rescue a failed theory because reduction requires denotation, which contains a success witness.",
+    "probes": [
+      "hm_failed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.sufficient_physical",
+    "kind": "definition",
+    "term": "PhilLib.Exclusion.Exclusive",
+    "analysis": "Closure supplies one physical cause. Uniqueness of sufficient causes transfers physicality to all of them.",
+    "probes": [
+      "hm_mixed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.distinction_iff",
+    "kind": "definition",
+    "term": "PhilLib.Exclusion.Distinct",
+    "analysis": "The negated existential only constrains mental causes that are sufficient, and recovering positive physicality uses classical reasoning.",
+    "probes": [
+      "hm_mixed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.exclusion_trilemma",
+    "kind": "definition",
+    "term": "PhilLib.Exclusion.Exclusive",
+    "analysis": "Closure conflicts with nonphysical mental sufficiency only under the ban on distinct sufficient causes. Reciprocal exceptions restore compatibility.",
+    "probes": [
+      "hm_mixed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.efficacy_compatible",
+    "kind": "model",
+    "term": "PhilLib.Exclusion.Efficacious",
+    "analysis": "A sufficient cause can be classified as both physical and mental. Requiring disjoint classifications would block this witness.",
+    "probes": [
+      "hm_efficacy"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.uniform_realizer",
+    "kind": "field",
+    "term": "PhilLib.Exclusion.Family",
+    "analysis": "Coincidence of the selected causes uses their sufficiency and eventwise uniqueness. The physical and mental labels play no role in the equality.",
+    "probes": [
+      "hm_uniform"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.uniform_strict",
+    "kind": "model",
+    "term": "PhilLib.Exclusion.substrates",
+    "analysis": "The latch family preserves a mental role across events but changes the unique sufficient substrate, precluding one shared witness.",
+    "probes": [
+      "hm_uniform",
+      "hm_efficacy"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.weak_global_independent",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.fixed",
+    "analysis": "Within-world comparisons fix the world, and global comparisons fix individual labels. Neither alone controls both coordinates.",
+    "probes": [
+      "hm_constant_profile"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.unmatched",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.invariant",
+    "analysis": "A matching is required only for isomorphic physical distributions. A shared individual value need not extend to a whole-world match.",
+    "probes": [
+      "hm_extend"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.shifted",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.joint",
+    "analysis": "Equal labeled profiles and within-world duplicates miss a swap of physical values between worlds.",
+    "probes": [
+      "hm_permutation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.individual_strict_invariant",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.individual",
+    "analysis": "Individual comparisons cover any matched pair, but invariance alone misses cross-world pairs that cannot be extended to a permutation.",
+    "probes": [
+      "hm_extend"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.invariant_strict_joint",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.invariant",
+    "analysis": "Identity and within-world swaps account for the two weaker tests. A cross-world swap adds a further constraint.",
+    "probes": [
+      "hm_permutation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.individual_strict_joint",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.joint",
+    "analysis": "The combined tests can still leave shared physical values between distinct world profiles unchecked.",
+    "probes": [
+      "hm_constant_profile",
+      "hm_extend"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.invariant_strict_shared",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.shared",
+    "analysis": "Existence of a joint matching allows other physical matchings to fail. Within-world physical duplicates permit such ambiguity.",
+    "probes": [
+      "hm_permutation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.Profile.shared_strict_separate",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Profile.separate",
+    "analysis": "Distinct physical and mental permutations need not align. Constant physical profiles would let any mental match serve both.",
+    "probes": [
+      "hm_constant_profile",
+      "hm_permutation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.dual_failure",
+    "kind": "field",
+    "term": "PhilLib.MindBody.Inventory",
+    "analysis": "The physical-carrier field rules out identity already for one immaterial mental subject. The further material witness is unused.",
+    "probes": [
+      "hm_carrier"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.substance_iff",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.Token",
+    "analysis": "Failure of the token thesis leaves open that nothing is material. Dualism adds an actual material particular.",
+    "probes": [
+      "hm_only_mental"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.property_iff",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.Identity",
+    "analysis": "Failure of identity yields an instantiated nonphysical mental kind classically, but supplies no instantiated physical kind.",
+    "probes": [
+      "hm_only_mental"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.identity_realized",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.Identity",
+    "analysis": "Self-realization is permitted. An instantiated mental property classified as physical satisfies the sufficiency clause reflexively.",
+    "probes": [
+      "hm_self_realizer"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.realized_token",
+    "kind": "field",
+    "term": "PhilLib.MindBody.Inventory",
+    "analysis": "Mere physical co-instantiation on the same subject suffices via the carrier field. The realizer need not be sufficient elsewhere.",
+    "probes": [
+      "hm_token"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.identity_strict",
+    "kind": "model",
+    "term": "PhilLib.MindBody.coinstantiated",
+    "analysis": "A distinct physical kind with the same instances can realize a mental kind without reclassifying the latter as physical.",
+    "probes": [
+      "hm_self_realizer",
+      "hm_token"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.realization_determines",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.Realized",
+    "analysis": "Each sufficient physical witness transfers mental instantiation across duplicates. Co-instantiation on the original subject alone cannot.",
+    "probes": [
+      "hm_duplicates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.realized_strict",
+    "kind": "model",
+    "term": "PhilLib.MindBody.duplicates",
+    "analysis": "Material status leaves open physical duplicates differing mentally, defeating the transfer demanded by realization.",
+    "probes": [
+      "hm_duplicates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.dual_realization",
+    "kind": "model",
+    "term": "PhilLib.MindBody.PropertyDual",
+    "analysis": "Distinct classifications permit the mental and physical kinds to be coextensive, so dual kinds need not preclude realization.",
+    "probes": [
+      "hm_self_realizer"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.token_conflict",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.SubstanceDual",
+    "analysis": "The immaterial subject alone contradicts the universal token claim, independently of the positive material witness.",
+    "probes": [
+      "hm_only_mental"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.type_conflict",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.PropertyDual",
+    "analysis": "An instantiated nonphysical mental property contradicts identity even without a second instantiated physical kind.",
+    "probes": [
+      "hm_only_mental"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.joint_iff",
+    "kind": "definition",
+    "term": "PhilLib.FolkTheory.JointDenotes",
+    "analysis": "Joint reference at just one coordinate demands uniqueness of the entire realizing assignment, including other coordinates.",
+    "probes": [
+      "hm_tuple"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.all_iff",
+    "kind": "definition",
+    "term": "PhilLib.FolkTheory.JointRefers",
+    "analysis": "A supplied term ensures a nonempty vocabulary. Otherwise componentwise success can be vacuous with no realizing tuple.",
+    "probes": [
+      "hm_vocabulary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.joint_strict",
+    "kind": "model",
+    "term": "PhilLib.FolkTheory.partialTuple",
+    "analysis": "Multiple terms permit an unfixed coordinate to block joint reference despite agreement at the queried coordinate.",
+    "probes": [
+      "hm_tuple"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.laws_realize",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.LocalLaws",
+    "analysis": "The reverse law is needed at the actual instance to obtain a physical witness. Elsewhere its forward direction suffices.",
+    "probes": [
+      "hm_local"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.single_iff",
+    "kind": "definition",
+    "term": "PhilLib.MindBody.LocalRealized",
+    "analysis": "One common kind makes the local comparison unrestricted. Refining kinds can remove the test on a duplicate.",
+    "probes": [
+      "hm_local",
+      "hm_duplicates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.local_token",
+    "kind": "field",
+    "term": "PhilLib.MindBody.Inventory",
+    "analysis": "The carrier field derives materiality from the physical witness at the original bearer without comparing any other individual.",
+    "probes": [
+      "hm_token"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.law_strict",
+    "kind": "model",
+    "term": "PhilLib.MindBody.splitKinds",
+    "analysis": "Different realizers can suffice for different instances. One biconditional over the whole class demands a common extension.",
+    "probes": [
+      "hm_local"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.local_strict",
+    "kind": "model",
+    "term": "PhilLib.MindBody.duplicates",
+    "analysis": "Singleton classes let each subject pass local sufficiency despite a physically identical counterinstance in another class.",
+    "probes": [
+      "hm_duplicates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Machine.type_iff",
+    "kind": "definition",
+    "term": "PhilLib.Machine.TypeMatch",
+    "analysis": "Excluding collisions yields injectivity classically. The reverse implication from identical states to identical labels is automatic.",
+    "probes": [
+      "hm_latch"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Machine.labels_iff",
+    "kind": "definition",
+    "term": "PhilLib.Machine.Implementation",
+    "analysis": "Only occupied roles need labels. Requiring a total labeling would create an extra existence condition for an empty mental codomain.",
+    "probes": [
+      "hm_unoccupied"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Machine.latch_conflict",
+    "kind": "model",
+    "term": "PhilLib.Machine.latch",
+    "analysis": "Distinct substrates occupy one role. Treating the substrate itself as part of the role removes the conflict with type matching.",
+    "probes": [
+      "hm_latch"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Machine.latch_strict",
+    "kind": "model",
+    "term": "PhilLib.Machine.latch",
+    "analysis": "Multiple realization only requires some label collision. It need not occur along the role partition.",
+    "probes": [
+      "hm_latch",
+      "hm_nonfunctional"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Machine.functional_strong",
+    "kind": "definition",
+    "term": "PhilLib.Machine.Functional",
+    "analysis": "The same labeling function is used at all worlds, so physical state equality suffices even when role determination fails.",
+    "probes": [
+      "hm_nonfunctional"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Machine.strong_strict",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Strong",
+    "analysis": "Within-world comparison permits different labelings of the same physical state in different worlds. A fixed labeling rules this out.",
+    "probes": [
+      "hm_shared_labels"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.match_iff",
+    "kind": "definition",
+    "term": "PhilLib.Supervenience.AgreeWhereShared",
+    "analysis": "Only labels of profiles realized at both worlds can be tested by cross-world duplicates.",
+    "probes": [
+      "hm_missing_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.collapse_iff",
+    "kind": "definition",
+    "term": "PhilLib.Supervenience.Strong",
+    "analysis": "Boolean verdicts separate distinct worlds with a shared physical profile. A one-valued verdict space cannot detect this overlap.",
+    "probes": [
+      "hm_verdict"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.variable_labels",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.classify",
+    "analysis": "The same latch permits different label maps at each world, each respecting its role but disagreeing on a shared role.",
+    "probes": [
+      "hm_shared_labels"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Supervenience.strong_strict",
+    "kind": "model",
+    "term": "PhilLib.Supervenience.Strong",
+    "analysis": "A common first bit across worlds tests more than within-world equality when mental labels may vary by world.",
+    "probes": [
+      "hm_shared_labels"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.realism_strict",
+    "kind": "model",
+    "term": "PhilLib.MathAccess.Platonism",
+    "analysis": "Existence does not force either abstractness or independence. Even independent mathematical objects could remain concrete.",
+    "probes": [
+      "hm_causal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.independent",
+    "kind": "model",
+    "term": "PhilLib.MathAccess.sample",
+    "analysis": "Knowledge can be freely assigned to an abstract object until a contact requirement links knowledge to the ontology.",
+    "probes": [
+      "hm_causal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.access_trilemma",
+    "kind": "field",
+    "term": "PhilLib.MathAccess.Model",
+    "analysis": "A single known abstract object and the isolation field already contradict the causal premise. Mind independence is unused.",
+    "probes": [
+      "hm_isolation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.contact_conflict",
+    "kind": "field",
+    "term": "PhilLib.MathAccess.Model",
+    "analysis": "The conflict is local to an abstract known object. Even its mathematical status is unnecessary once isolation is assumed.",
+    "probes": [
+      "hm_isolation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FormalGame.explosion_iff",
+    "kind": "definition",
+    "term": "PhilLib.FormalGame.Explosive",
+    "analysis": "Underivability of bottom itself witnesses nontriviality. The converse for all premise sets forces explosion by classical reasoning.",
+    "probes": [
+      "hm_explosion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FormalGame.play_iff",
+    "kind": "definition",
+    "term": "PhilLib.FormalGame.Play",
+    "analysis": "Deriving bottom from a contradictory sign pair permits consistent signs to be extended to a Boolean assignment. Copying alone misses this obstruction.",
+    "probes": [
+      "hm_clash"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FormalGame.intended_strict",
+    "kind": "model",
+    "term": "PhilLib.FormalGame.reads",
+    "analysis": "A fixed all-false assignment excludes positive signs that other Boolean assignments satisfy. Without letters the gap vanishes.",
+    "probes": [
+      "hm_intended"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FormalGame.rules_strict",
+    "kind": "model",
+    "term": "PhilLib.FormalGame.Play",
+    "analysis": "The clash rule already refutes the separating pair. Explosion is unnecessary for that refutation.",
+    "probes": [
+      "hm_clash"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Positions.induction_iff",
+    "kind": "definition",
+    "term": "PhilLib.Positions.Induction",
+    "analysis": "The quantified predicates include reachability from the base. Restricting to predicates blind to a second chain can miss failure of generation.",
+    "probes": [
+      "hm_generation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Positions.categorical",
+    "kind": "field",
+    "term": "PhilLib.Positions.System",
+    "analysis": "Preservation fixes each finite iterate, but extending this to every individual needs generation of the source system.",
+    "probes": [
+      "hm_generation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Positions.invariant_iff",
+    "kind": "definition",
+    "term": "PhilLib.Positions.Preserves",
+    "analysis": "Numerical comparison reaches all positions only when every individual is an iterate. An extra chain could go undetected.",
+    "probes": [
+      "hm_generation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Positions.codes_strict",
+    "kind": "model",
+    "term": "PhilLib.Positions.Code",
+    "analysis": "Projection forgets the first coordinate, so equal numbers can label different codes. Within one fixed chain the coordinate is redundant.",
+    "probes": [
+      "hm_generation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.reliable_iff",
+    "kind": "definition",
+    "term": "PhilLib.MathAccess.Reliable",
+    "analysis": "Covering errors by exceptions recovers correctness outside them classically. Neither formulation requires even one unexcepted acceptance.",
+    "probes": [
+      "hm_exception"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.access_independent",
+    "kind": "model",
+    "term": "PhilLib.MathAccess.trial",
+    "analysis": "The recorded answers constrain reliability but leave object knowledge and explainability as independent parameters.",
+    "probes": [
+      "hm_practice"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FregeStep.nonzero_iff",
+    "kind": "definition",
+    "term": "PhilLib.FregeStep.Before",
+    "analysis": "A predecessor requires a member to remove. A nonzero number has a nonempty representative by the equinumerosity quotient and classical reasoning.",
+    "probes": [
+      "hm_saturated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FregeStep.one_iff",
+    "kind": "definition",
+    "term": "PhilLib.FregeStep.Before",
+    "analysis": "A supplied object yields a singleton representative. Functionality identifies all such steps independently of the chosen object.",
+    "probes": [
+      "hm_singleton_number"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FregeStep.room_iff",
+    "kind": "definition",
+    "term": "PhilLib.FregeStep.Before",
+    "analysis": "Successorship requires space outside some representative, which a saturated singleton domain cannot always provide.",
+    "probes": [
+      "hm_saturated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Witnesses.none_iff",
+    "kind": "definition",
+    "term": "PhilLib.Witnesses.NonePossible",
+    "analysis": "Negation ranges over all extensions and the candidate domain is held fixed. Exchanging the two universals survives an empty domain.",
+    "probes": [
+      "hm_empty_witness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Witnesses.dense",
+    "kind": "definition",
+    "term": "PhilLib.Witnesses.Irrefutable",
+    "analysis": "Turning failure of universal refutation into a later witness uses classical reasoning in the metalanguage, without making that witness present.",
+    "probes": [
+      "hm_empty_witness",
+      "hm_terminal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Witnesses.present_named",
+    "kind": "definition",
+    "term": "PhilLib.Witnesses.Present",
+    "analysis": "Persistence keeps the same witness at each extension, where reflexivity prevents its refutation.",
+    "probes": [
+      "hm_terminal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Witnesses.named_irrefutable",
+    "kind": "definition",
+    "term": "PhilLib.Witnesses.Named",
+    "analysis": "The same named candidate can oppose universal refutation on every branch. No common verification stage is needed.",
+    "probes": [
+      "hm_one_candidate"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Witnesses.extract_iff",
+    "kind": "definition",
+    "term": "PhilLib.Witnesses.Extract",
+    "analysis": "Unrestricted extraction tests even singleton families of excluded middles. Restriction to a terminal stage permits extraction locally.",
+    "probes": [
+      "hm_terminal",
+      "hm_one_candidate"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Witnesses.delay_strict",
+    "kind": "model",
+    "term": "PhilLib.Witnesses.delayed",
+    "analysis": "A later persistent verification need not be available at the start. The delay disappears when no new stage is reachable.",
+    "probes": [
+      "hm_terminal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Witnesses.branch_strict",
+    "kind": "model",
+    "term": "PhilLib.Witnesses.split",
+    "analysis": "Incompatible terminal branches verify different candidates. With only one candidate irrefutability already names it.",
+    "probes": [
+      "hm_one_candidate"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Cosmological.psr_iff",
+    "kind": "definition",
+    "term": "PhilLib.Cosmological.Root",
+    "analysis": "A root simply lacks any explainer. Classically, excluding contingent roots recovers an explainer for each contingent item without guaranteeing any roots.",
+    "probes": [
+      "hm_regress"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Cosmological.earlier_founded",
+    "kind": "field",
+    "term": "PhilLib.Cosmological.Account",
+    "analysis": "Strictly earlier natural dates suffice for well-founded explanation. Allowing equal dates permits an infinite regress, although a particular tied relation can still be well-founded.",
+    "probes": [
+      "hm_dates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Cosmological.temporal_strict",
+    "kind": "model",
+    "term": "PhilLib.Cosmological.chain",
+    "analysis": "Well-foundedness concerns explanatory order alone. Independent dates may tie even on strict explanatory edges.",
+    "probes": [
+      "hm_dates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Cosmological.regress_trilemma",
+    "kind": "model",
+    "term": "PhilLib.Cosmological.regress",
+    "analysis": "Well-foundedness supplies a root on a nonempty domain, while universal contingency and PSR jointly forbid one.",
+    "probes": [
+      "hm_regress",
+      "hm_empty_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Design.evidence_iff",
+    "kind": "definition",
+    "term": "PhilLib.Design.table",
+    "analysis": "The pooled rival must constitute the entire complement in the count table. Its likelihood comparison then tracks a change from the prior.",
+    "probes": [
+      "hm_pool"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Design.rivals_strict",
+    "kind": "model",
+    "term": "PhilLib.Design.pool",
+    "analysis": "Pooling weights each rival by its case count. Changing those counts can reverse the aggregate verdict without altering either likelihood.",
+    "probes": [
+      "hm_pool"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Design.prior_matters",
+    "kind": "model",
+    "term": "PhilLib.Design.Each",
+    "analysis": "A likelihood advantage over each rival guarantees an increase but can leave the posterior below half when design has a small prior.",
+    "probes": [
+      "hm_balanced"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.obstacle",
+    "kind": "definition",
+    "term": "PhilLib.Evil.Good",
+    "analysis": "The local policy constrains only known and preventable occurrences. A reasonless occurrence must escape at least one of these checks.",
+    "probes": [
+      "hm_local_power"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.attributes_iff",
+    "kind": "definition",
+    "term": "PhilLib.Evil.Attributes",
+    "analysis": "Full power is retained on both sides, though the exclusion of gratuitous evil only uses power over actual occurrences.",
+    "probes": [
+      "hm_local_power"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.compatible",
+    "kind": "model",
+    "term": "PhilLib.Evil.single",
+    "analysis": "The compatibility witness stipulates a sufficient reason for an occurring evil. Occurrence alone does not deny such a reason.",
+    "probes": [
+      "hm_reason"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.gratuitous_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Evil.Gratuitous",
+    "analysis": "One occurrence without a reason contradicts the policy once knowledge and preventability hold there, regardless of other events.",
+    "probes": [
+      "hm_local_power"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.minimal",
+    "kind": "model",
+    "term": "PhilLib.Evil.clause",
+    "analysis": "The four deletion witnesses keep an occurrence fixed. On this one-event domain power over occurrences already amounts to full power. The weaker local condition matters on larger domains.",
+    "probes": [
+      "hm_reason",
+      "hm_local_power"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.against_iff",
+    "kind": "definition",
+    "term": "PhilLib.Evil.Against",
+    "analysis": "Comparing likelihoods against the entire complement encodes a posterior decrease on a count table with positive marginals.",
+    "probes": [
+      "hm_adverse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.exclusion_strict",
+    "kind": "model",
+    "term": "PhilLib.Evil.Excluded",
+    "analysis": "Zero joint count forces an adverse comparison because hypothesis and evidence remain possible. A positive count can also lower the posterior.",
+    "probes": [
+      "hm_adverse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.majority_compatible",
+    "kind": "model",
+    "term": "PhilLib.Evil.Against",
+    "analysis": "A sufficiently favorable prior leaves a posterior majority after a decrease. Equal prior masses would preclude this combination.",
+    "probes": [
+      "hm_adverse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.pooled_iff",
+    "kind": "definition",
+    "term": "PhilLib.Evil.pooled",
+    "analysis": "Combining the indifferent and residual blocks defines the complement. The adverse comparison weights them by their counts.",
+    "probes": [
+      "hm_residual"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.both_against",
+    "kind": "definition",
+    "term": "PhilLib.Evil.BothRivals",
+    "analysis": "Two strict advantages add, but a neutral residual and one strict advantage already suffice.",
+    "probes": [
+      "hm_residual"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.rival_independent",
+    "kind": "model",
+    "term": "PhilLib.Evil.contest",
+    "analysis": "A sufficiently influential residual block can reverse the specific comparison. Fixing it at neutrality removes this independence.",
+    "probes": [
+      "hm_residual"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.actual_iff_symmetric",
+    "kind": "definition",
+    "term": "PhilLib.Ontological.ToActual",
+    "analysis": "The full schema can test the successor set of each possible witness, forcing an edge back to actuality.",
+    "probes": [
+      "hm_actual_schema"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.necessary_iff_euclidean",
+    "kind": "definition",
+    "term": "PhilLib.Ontological.ToNecessary",
+    "analysis": "Applying the schema to successor sets forces edges between co-successors. A single favored proposition need not detect a missing edge.",
+    "probes": [
+      "hm_necessary_schema"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.actual_iff_B",
+    "kind": "definition",
+    "term": "PhilLib.Ontological.ToActual",
+    "analysis": "The equivalence compares validity for all propositions. Successor tests already force symmetry, which yields B even for singleton propositions.",
+    "probes": [
+      "hm_actual_schema"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.necessary_iff_five",
+    "kind": "definition",
+    "term": "PhilLib.Ontological.ToNecessary",
+    "analysis": "The two schemas recover the same co-successor relation using different test predicates. Seriality is unnecessary.",
+    "probes": [
+      "hm_necessary_schema"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.schemas_independent",
+    "kind": "model",
+    "term": "PhilLib.Ontological.ToNecessary",
+    "analysis": "Serial frames allow both asymmetric sinks and irreflexive cycles. Reflexivity would make the necessity schema imply the actuality schema.",
+    "probes": [
+      "hm_reflexive_frame"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.two_world_trilemma",
+    "kind": "model",
+    "term": "PhilLib.Ontological.universal",
+    "analysis": "Local stability propagates a positive witness to every accessible rival on the universal frame. Directed accessibility alone can leave a negative rival.",
+    "probes": [
+      "hm_stable"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Prevention.cost_iff",
+    "kind": "definition",
+    "term": "PhilLib.Prevention.Costly",
+    "analysis": "Every available intervention must incur at least one cost. With no intervention the universal is vacuous and no free option exists.",
+    "probes": [
+      "hm_unavailable"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Prevention.gratuitous_iff",
+    "kind": "definition",
+    "term": "PhilLib.Prevention.situation",
+    "analysis": "The interpretation counts universal cost as a reason, so a gratuitous occurrence entails an available intervention escaping both costs.",
+    "probes": [
+      "hm_unavailable"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Prevention.knowledge_good",
+    "kind": "definition",
+    "term": "PhilLib.Prevention.situation",
+    "analysis": "The witness to freedom already supplies preventability. Knowledge and the local policy suffice without universal power.",
+    "probes": [
+      "hm_unavailable",
+      "hm_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Prevention.uniform_strict",
+    "kind": "model",
+    "term": "PhilLib.Prevention.crossed",
+    "analysis": "A menu may trade one kind of cost for another across actions. With a sole available option the cost type can be chosen uniformly.",
+    "probes": [
+      "hm_crossed"
+    ]
+  }
+]

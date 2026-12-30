@@ -17,13 +17,17 @@ open Comparison
 
 variable {D A B : Type}
 
+/-- A concept is a predicate on the domain of individuals. -/
 abbrev Concept (D : Type) := D → Prop
 
+/-- The outputs of an abstraction operator coincide precisely on pairs related by the criterion. -/
 def Abstracts (R : Concept D → Concept D → Prop) (f : Concept D → A) :=
   ∀ F G, f F = f G ↔ R F G
 
+/-- The two concepts have exactly the same instances. -/
 def Coextensive (F G : Concept D) := ∀ x, F x ↔ G x
 
+/-- Every pair identified by the first criterion is identified by the second. -/
 def Refines (R S : Concept D → Concept D → Prop) := ∀ F G, R F G → S F G
 
 /-- Comparing identity criteria is equivalent to comparing what their operators determine. -/
@@ -52,7 +56,7 @@ theorem translate_numbers {f : Concept D → A} (hf : Abstracts Equinumerous f) 
 
 /-- The extensional criterion has a model when the codomain may be the type of concepts. -/
 theorem extensional_model : Abstracts (Coextensive (D := D)) id :=
-  fun _ _ => ⟨fun h x => Iff.of_eq (congrFun h x), fun h => funext fun x => propext (h x)⟩
+  fun _ _ => Predication.predicate_eq_iff
 
 /-- Coextensive concepts have the same number of instances. -/
 theorem coextension_refines : Refines (Coextensive (D := D)) Equinumerous :=

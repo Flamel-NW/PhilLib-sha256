@@ -1,0 +1,162 @@
+[
+  {
+    "key": "PhilLib.Semantics.premise",
+    "basis": "primary",
+    "source": "tarski-1936",
+    "locator": "On the Concept of Logical Consequence, English reprint p. 417, model clause.",
+    "scope": "The inclusion of premise models in the truth region is this clause stated for a parameterized satisfaction relation. Premise reflexivity, classical extraction of countermodels, reversal of theory inclusion and mutual entailment are deductions in the library interface.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Semantics.premise",
+      "PhilLib.Semantics.consequence_iff",
+      "PhilLib.Semantics.not_consequence_iff",
+      "PhilLib.Semantics.entails_theory_iff",
+      "PhilLib.Semantics.mutual_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.weaken",
+    "basis": "internal",
+    "source": null,
+    "locator": "Foundations.Semantics — weaken, models_assume, cut, vacuous, strict_iff.",
+    "scope": "For arbitrary satisfaction, weakening restricts the models and adding a sentence intersects their truth conditions. These facts give cut and vacuity. Proper theoretical strength in the library also needs a positive instance, beyond failure of a converse.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Semantics.weaken",
+      "PhilLib.Semantics.models_assume",
+      "PhilLib.Semantics.cut",
+      "PhilLib.Semantics.vacuous",
+      "PhilLib.Semantics.strict_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Sound.refute",
+    "basis": "internal",
+    "source": null,
+    "locator": "Semantics.Sound, Complete and Countermodel.",
+    "scope": "A concrete countermodel contradicts derivability by soundness. Soundness followed by completeness gives inclusion between two calculi for the same semantics. Neither calculus receives a completeness proof here.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Semantics.Sound.refute",
+      "PhilLib.Semantics.Extends.of_correct"
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Translation.models_image",
+    "basis": "primary",
+    "source": "goguen-burstall-1992",
+    "locator": "Definition 1, pp. 101–102, the satisfaction condition for change of signature.",
+    "scope": "The proof quantifies over target models. Additional target axioms may reduce the available reducts, even to an empty set.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Semantics.Translation.models_image",
+      "PhilLib.Semantics.Translation.image_interprets",
+      "PhilLib.Semantics.Translation.interprets_iff",
+      "PhilLib.Semantics.Translation.compose_interprets"
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Translation.relative_satisfiability",
+    "basis": "primary",
+    "source": "mossakowski-kutz-2011",
+    "locator": "Proposition 16 (Borrowing), PDF p. 11.",
+    "scope": "The Lean formulation separates interpretation from expansion and permits a target theory beyond the translated axioms. This adapts both preservation directions and reflection. The explicit countermodel transport uses an expansion of the source witness.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Semantics.Translation.relative_satisfiability",
+      "PhilLib.Semantics.Translation.preserve",
+      "PhilLib.Semantics.Translation.expand_countermodel",
+      "PhilLib.Semantics.Translation.reflect"
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Translation.conservative_of_expansions",
+    "basis": "primary",
+    "source": "mossakowski-kutz-2011",
+    "locator": "Definition 15 and Proposition 16 (Borrowing), PDF pp. 10–11.",
+    "scope": "The image-theory case is exactly the consequence component at one signature. Theory-relative expansion only needs lifts of premise models. Composition and transfer to two sound and complete calculi are additional deductions. The library does not implement the full institution structure.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Semantics.Translation.conservative_of_expansions",
+      "PhilLib.Semantics.Translation.conservative_image",
+      "PhilLib.Semantics.Translation.compose_conservative",
+      "PhilLib.Semantics.Translation.proof_conservative"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.local_to_global",
+    "basis": "primary",
+    "source": "jerabek-2009",
+    "locator": "January 2009 manuscript, p. 5, MP and Nec and the distinction between local and global consequence.",
+    "scope": "Jeřábek admits necessitation in global derivations and excludes it as a local rule. PhilLib also separates semantic consequence at a point from consequence throughout a model with a two-world valuation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.local_to_global",
+      "PhilLib.Modal.sound_global",
+      "PhilLib.Modal.global_nec",
+      "PhilLib.Modal.local_nec_fails"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.substitution",
+    "basis": "internal",
+    "source": null,
+    "locator": "Logic.ModalTranslation — substitution, fresh_conservative, merging_not_conservative.",
+    "scope": "The semantic substitution lemma follows by induction with the accessibility relation fixed. A fresh letter can be assigned arbitrarily, but identifying two letters creates a new implication even with no assumptions, provided the world type is inhabited. The preservation and reflection tests go beyond closure under substitutions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.substitution",
+      "PhilLib.Modal.fresh_conservative",
+      "PhilLib.Modal.merging_not_conservative"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.BoundedMap.local_iff",
+    "basis": "primary",
+    "source": "bacon-2022",
+    "locator": "Manuscript p. 9, Definition 5 and the paragraph immediately following it.",
+    "scope": "Bacon and Fine impose both edge clauses and explain preservation for formulas built from letters whose truth agrees. Lean treats agreement as a model-map hypothesis and adds global equivalence for maps onto the target.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.BoundedMap.local_iff",
+      "PhilLib.Modal.BoundedMap.global_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.rename_eval",
+    "basis": "primary",
+    "source": "goguen-burstall-1992",
+    "locator": "Definition 1, pp. 101–102, and Appendix A, Examples 66–67.",
+    "scope": "Here only predicate letters change. Structural induction also handles open formulas by extending the assignment under the existential binder. Interpreting the added letter as empty supplies an expansion of every interpretation and gives conservativity for the unaxiomatized addition.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Monadic.rename_eval",
+      "PhilLib.Language.Monadic.fresh_conservative"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.no_rival_iff",
+    "basis": "primary",
+    "source": "russell-1905",
+    "locator": "pp. 481–482, the uniqueness clause of the quantified analysis. The binder encoding is local.",
+    "scope": "The inner binder must still refer to the outer witness. Both the empty and multiple-bearer cases falsify the quantified predication.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Monadic.no_rival_iff",
+      "PhilLib.Language.Monadic.positive_iff",
+      "PhilLib.Language.Monadic.narrow_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.scope_iff",
+    "basis": "primary",
+    "source": "russell-1905",
+    "locator": "p. 490, primary and secondary occurrences in the present king example.",
+    "scope": "This formalizes two occurrences of negation. The rival partial semantics is compared separately. The criterion for their agreement is a library deduction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Monadic.scope_iff",
+      "PhilLib.Language.Monadic.narrow_strict"
+    ]
+  }
+]

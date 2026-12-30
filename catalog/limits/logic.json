@@ -1,0 +1,528 @@
+[
+  {
+    "theorem": "PhilLib.Abstraction.criterion_conflict",
+    "analysis": "The commitments give biconditionals for a single identity relation on concepts. Coextension and equinumerosity each realize their own criterion. Two individuals supply distinct singleton extensions of equal size.",
+    "test": "Conflict is equivalent to having at least two individuals. Otherwise a bijection carries any instance to that same individual and coextension realizes both criteria. Encoding extensions as individuals is a separate issue.",
+    "probes": [
+      "abstraction_size"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Abstraction.strict_criteria",
+    "analysis": "Forward refinement holds on every domain. Two empty concepts supply positive satisfiability even on an empty domain. Only failure of the converse requires two individuals.",
+    "test": "Extract a distinct pair from the failed converse. With at most one individual every bijection of instances preserves underlying individuals. This makes the size condition exact.",
+    "probes": [
+      "abstraction_strict"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.cumulative_strict",
+    "analysis": "Regularity guarantees success and a nonempty selection on live unions. Cumulativity restricts both witnesses but is unused in the existing forward proof. A three-state one-edge order remains cumulative while violating rational monotonicity.",
+    "test": "Cumulativity makes every refinement of an empty choice empty. An unrestricted predicate language also lets one retain an outside world while restricting the union to a single disjunct. Thus cumulativity alone alongside rationality suffices for this implication, and the original strictness witnesses survive.",
+    "probes": [
+      "cumulative_void",
+      "disjunction_survival"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.disjunctive_strict",
+    "analysis": "The proof selects a disjunct containing a chosen world. A regular one-edge selection witnesses failure of the reverse and a ranked operation realizes rationality. Success alone need not furnish a selected world in a live union.",
+    "test": "The successful singleton-only selector chooses nothing on the full input, so falsity is accepted after union but fails on both singleton disjuncts. Conversely, upward preservation of nonempty choice suffices with rationality even when success fails.",
+    "probes": [
+      "selection_void",
+      "cumulative_void",
+      "disjunction_survival",
+      "selection_outside"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.monotone_strict",
+    "analysis": "Strengthening by conjunction entails the old input. Monotonicity therefore yields rational monotonicity without using success, existence or even the compatibility guard. Regularity constrains the separation witnesses.",
+    "test": "Forget the regularity proofs on both the ranked counterexample and the positive witness. Strictness survives over unrestricted choice operations on the same three worlds.",
+    "probes": [
+      "unrestricted_monotonicity"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.rational_cautious",
+    "analysis": "To use rational monotonicity for an accepted addition, the proof requires a selected world surviving that addition. Success on the strengthened choice certifies possibility of the old input and regular existence then supplies a world.",
+    "test": "The singleton-only selector accepts falsity on the full input and loses it on restriction to one point. Under rationality the exact condition for cautious monotonicity is that nonempty strengthened choice imply nonempty old choice. This can hold even when success fails.",
+    "probes": [
+      "selection_void",
+      "selection_survival",
+      "survival_necessary",
+      "selection_outside"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.rational_disjunctive",
+    "analysis": "Success places a chosen member of the union in at least one disjunct. Compatibility with that disjunct activates rational monotonicity. Success also disposes of the impossible-union case. The rules concern every predicate on one selection row.",
+    "test": "Singleton-only choice blocks transfer without regular existence. It suffices for nonempty choice to propagate from the strengthened input back to the union. A selected point outside the union can be kept by adjoining the complement of one disjunct to the other. This uses the full predicate language.",
+    "probes": [
+      "selection_void",
+      "cumulative_void",
+      "disjunction_survival"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Defeasible.rational_strict",
+    "analysis": "A one-edge partial order supplies a regular cautious but nonrational choice. Ranked choice realizes rationality. The forward implication has to prevent a nonempty strengthened choice emerging from an empty old choice.",
+    "test": "The survival condition is necessary for cautious monotonicity and is sufficient under rationality. Both original witnesses satisfy it. A singleton-only selector blocks unrestricted transfer even though widening the class preserves both witnesses.",
+    "probes": [
+      "selection_void",
+      "selection_survival",
+      "survival_necessary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FormalGame.model_consistent",
+    "analysis": "Soundness is used only for derivations of the designated absurdity. Uniform falsity then excludes a model of any theory deriving it. Consistency here concerns one token and assumes no explosion rule.",
+    "test": "Given uniform falsity, the implication is equivalent to soundness restricted to absurdity. Two unrestricted games defeat it independently. The always-derivable token can be true everywhere with a sound game or false everywhere with an unsound one.",
+    "probes": [
+      "game_local",
+      "game_true_bot",
+      "game_unsound"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FormalGame.refutation_iff",
+    "analysis": "Given model existence for consistent theories, the existence of an unrefuted model contradicts consequence of absurdity only if absurdity is false there. In the converse direction absence of models suffices to entail every expression.",
+    "test": "Uniform falsity is exact over all calculi. A game deriving every expression precisely on unsatisfiable inputs passes the model-existence test. If a model satisfies absurdity, the singleton theory containing it defeats completeness of that game.",
+    "probes": [
+      "game_refutation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.fitch_collapse",
+    "analysis": "A single relation interprets both knowledge by a box and possibility by a diamond. Reflexivity supplies factivity in the forward proof and an accessible actual point in the reverse. The vocabulary contains all world predicates.",
+    "test": "On a two-cycle every truth can be known at the opposite world and collapse fails. On a dead end every truth is necessary and none is knowable. These failures concern unrestricted transfers. A fixed frame may satisfy the equivalence vacuously.",
+    "probes": [
+      "collapse_cycle",
+      "collapse_dead"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.ties_conflict",
+    "analysis": "Flat similarity forces plausibility ties under the common-ties background. Two distinct worlds then contradict decisiveness. An injection into natural ranks is required to realize the decisive side separately. The existing conflict_iff proves the two size conditions exact.",
+    "test": "For incompatibility one distinct pair and preservation of its tie in one direction at the selected point suffice. Remove that bridge while keeping both size assumptions and flat similarity can coexist with decisive revision. Original witnesses also meet the weaker bridge.",
+    "probes": [
+      "rank_one_tie",
+      "rank_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.ties_decisive",
+    "analysis": "Only ties at the specified point matter. Decisiveness and unrestricted conditional excluded middle each test absence of ties in their own row. The two directions transport ties in opposite directions.",
+    "test": "Agreement at the chosen row alone suffices. A plausibility rank distinguishing two worlds tied by similarity can give a decisive row where conditional excluded middle fails on some antecedent.",
+    "probes": [
+      "rank_local",
+      "rank_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.ties_flat",
+    "analysis": "The global tests respectively ask whether every similarity row and every plausibility row is flat. Forward transfer uses similarity ties implying plausibility ties. The reverse needs the opposite direction.",
+    "test": "A split ranking realizes flat similarity and nonmonotone revision. For an individual pair, agreement of the two global flatness verdicts is exact even without identification of all ties.",
+    "probes": [
+      "rank_split",
+      "rank_flat"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Interactions.untied_independent",
+    "analysis": "Independence permits separate similarity and plausibility rankings. An injective row realizes decisiveness and distinct worlds permit failure of flatness. Mixing the rows supplies both remaining combinations.",
+    "test": "Recover both size conditions from independence. Its joint witness has flat similarity and decisive revision, a combination excluded if the rankings must agree on ties.",
+    "probes": [
+      "rank_split",
+      "rank_size"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Character.constant_equivalence",
+    "analysis": "Truth throughout entails truth at use unconditionally. The reverse uses coverage to visit a circumstance and constancy to carry its content between contexts. On inhabited contexts coverage_iff already probes coverage with an image predicate.",
+    "test": "One context at true misses a false circumstance even for constant content. With actual circumstances given by identity, a diagonal sentence is true at every use and fails off the diagonal. Empty contexts make both universal tests vacuous.",
+    "probes": [
+      "context_coverage"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.across_iff",
+    "analysis": "Across-environment variation immediately gives variation. Only the converse invokes joint determination to exclude a meaning difference when state and environment agree. The comparison concerns a stipulated environmental variable.",
+    "test": "Fix a constant narrow state and environment while lexical meaning copies a Boolean input. Meaning varies and no environments differ. The controls alone do not establish environmental causation.",
+    "probes": [
+      "content_without_reverse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.direct_variation",
+    "analysis": "Direct contribution gives fixed-use rigidity, which ensures that equal contributions have equal actual denotations even at different circumstances of use. The final transfer needs only the extension principle.",
+    "test": "Replace direct contribution with rigidity. This admits rigid descriptions such as those from rigid_descriptive_copy. A nonrigid description with fixed content defeats unrestricted transfer in descriptive_twins.",
+    "probes": [
+      "term_rigidity"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.tests_equivalent",
+    "analysis": "A twin difference yields lexical variation by preservation of extension under equal meaning. The converse needs equal extensions to preserve meaning. The profile keeps narrow state, meaning and extension separate.",
+    "test": "The two bridges suffice on narrow duplicates alone. Fixed meaning with changing extension defeats the first transfer and fixed extension with changing meaning defeats the other, each retaining the opposite bridge.",
+    "probes": [
+      "content_within_state",
+      "content_without_fixes",
+      "content_without_reverse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.twin_conflict",
+    "analysis": "The contradiction chains state-to-meaning determination with meaning-to-extension determination on the twin pair. Both sides have separate witnesses satisfying the extension principle in twin_trilemma.",
+    "test": "Drop the extension principle and two narrow duplicates can share lexical meaning while differing in extension. The model retains determination of meaning by extension. A forward bridge on duplicates alone restores the obstruction.",
+    "probes": [
+      "content_without_fixes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.twins_strict",
+    "analysis": "On the two-use carrier, meaning fixing extension gives the forward direction. Coextensive uses with distinct meanings witness failure of the reverse. Varying both codes supplies a positive instance.",
+    "test": "Dropping the bridge admits internal twins without meaning variation. Imposing the converse determination excludes the original separation witness, while leaving the case where both codes vary admissible.",
+    "probes": [
+      "content_without_fixes",
+      "content_without_reverse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.twins_variation",
+    "analysis": "Only equality of meanings at the two narrow duplicates has to carry over to equality of extension. No general principle about environmental causes enters this implication.",
+    "test": "Allow a constant meaning to have distinct extensions. Twins then coexist with internalism and no meaning variation. The within-state test isolates the direction needed on duplicate pairs.",
+    "probes": [
+      "content_without_fixes",
+      "content_within_state"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.fewer_alternatives",
+    "analysis": "An alternative affects choice only when strictly stronger than the utterance. Full inclusion of relevance sets guarantees the needed direction, but includes irrelevant comparisons.",
+    "test": "For arbitrary permission tests, inclusion on strictly stronger alternatives alone is exact. Permit just the utterance and a missing stronger rival to distinguish the policies.",
+    "probes": [
+      "quantity_filter"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.quantity_iff",
+    "analysis": "Strict strength makes the single alternative a live defeater. Settled opinion turns absence of belief into belief in its negation. Consistency of the view rules out simultaneous belief in the alternative and its negation in the reverse proof.",
+    "test": "For all nonempty views the equivalence holds exactly when the alternative is stronger or the two sentences cannot jointly hold. If they overlap without strict strength, take a single shared world as the entire information state. The utterance is permitted there alongside belief in the rival.",
+    "probes": [
+      "quantity_settled"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.relevance_strict",
+    "analysis": "Removing relevance always relaxes the choice rule. A stronger rival realized somewhere gives a witness blocked by relevance. Failure of converse entailment supplies a world where the weaker utterance remains admissible.",
+    "test": "Strictness recovers both strength and possibility from the failed-converse witness. With no world satisfying the rival, no nonempty information state could believe it. The relevance policy would then have no effect.",
+    "probes": [
+      "quantity_strict"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Implicature.singleton_iff",
+    "analysis": "A salient competitor excludes a choice only if strictly stronger. The reverse implication from permission of the utterance and exclusion of the rival is independent of that ordering.",
+    "test": "Strict strength is necessary when permission tests range freely. A test permitting everything would pass choice for a rival failing the strength condition while violating explicit exclusion.",
+    "probes": [
+      "quantity_singleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.complete_transfer",
+    "analysis": "The implication needs mutual licensing for truth-equivalent sentences. Completeness for all individual truth-preserving inferences supplies more licenses than those pairs require. The preorder converts mutual licensing into full single-premise role agreement.",
+    "test": "Oppositely ordered two-sentence practices can agree on exactly which pairs are equivalent while missing a one-way semantic inference. The identity-only practice in sound_strict shows why even the restricted mutual condition cannot simply be omitted.",
+    "probes": [
+      "role_one_way"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.InferentialRole.sound_transfer",
+    "analysis": "Both licenses in a mutual pair must preserve truth to transport role identity. Soundness on unrelated one-way steps is unnecessary. The preorder assumptions are still used in extracting mutual derivability.",
+    "test": "Invert the truth ordering of a two-sentence practice. Agreement of roles still matches agreement of truth conditions while a one-way license fails soundness. In complete_strict the local practice instead identifies pairs that differ in truth elsewhere.",
+    "probes": [
+      "role_one_way"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.MaterialInference.monotone",
+    "analysis": "The inclusion proof uses generalized cut and the license to repeat any premise. Actual containment of the smaller stock in the larger is sufficient even if many additional commitments can be derived.",
+    "test": "The exact condition is that the larger stock licenses every premise of the smaller one. The necessity direction uses premise inclusion and the converse uses composition alone. This concerns sets of premises in the structural practice.",
+    "probes": [
+      "material_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Monadic.narrow_strict",
+    "analysis": "Narrow negation still asserts a unique bearer. Nonemptiness supplies a positive example with that bearer. The implication itself and its failed converse on an empty restriction require no domain member.",
+    "test": "Strictness yields an individual by unpacking the narrow witness. On an empty domain wide negation always succeeds and narrow always fails, so the positive witness disappears even though the converse still fails.",
+    "probes": [
+      "description_domain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.SpeechActs.belief_felicity",
+    "analysis": "The assertion clauses make preparation and content automatic, leaving the stipulated belief predicate as the full felicity test. The alignment condition identifies that predicate with belief in a separate relational model.",
+    "test": "Functional and propositional extensionality recover the stated equality from equivalence for all contents. This tests calibration of the two belief encodings and cannot independently justify a philosophical assertion norm.",
+    "probes": [
+      "speaker_alignment"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Transmission.descriptive_agreement",
+    "analysis": "A rooted use has an inherited object. Local preservation plus unique descriptive accuracy makes it the identified referent. Conversely an identifying assignment agrees with each inherited object by uniqueness, then with each link by rooting.",
+    "test": "In the relay a universally true description applies to every origin but identifies nothing uniquely. The historical assignment survives. Replacing it with a description uniquely selecting the inherited object permits both assignments to coincide.",
+    "probes": [
+      "transmission_ambiguity",
+      "transmission_matching"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Transmission.descriptive_conflict",
+    "analysis": "An origin excluded by the description rules out a common assignment through finite propagation. Local and descriptive realizability supply the separate witnesses required for conflict. The obstruction itself uses neither existence premise nor global rooting.",
+    "test": "Under rootedness and separate realizability, conflict is equivalent to some excluded inherited object. Test each antecedent separately. Accurate descriptions in the relay allow a shared assignment. Unconnected dubbings permit an excluded non-origin. Conflicting dubbings or empty descriptions remove one witness each.",
+    "probes": [
+      "transmission_mismatch",
+      "transmission_matching",
+      "transmission_ambiguity",
+      "transmission_no_description",
+      "transmission_no_history",
+      "transmission_no_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Transmission.local_iff",
+    "analysis": "Local preservation implies inheritance by induction on finite chains. The converse needs a known origin at the lending endpoint to force agreement across an edge. Dubbing constraints already follow by chains of length zero.",
+    "test": "Requiring origins only for lenders suffices. This admits disconnected isolated uses. The rootless_strict example with an unanchored edge shows why leaving arbitrary disconnected borrowing links unchecked defeats the converse.",
+    "probes": [
+      "transmission_agents"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Transmission.realization_iff",
+    "analysis": "A local assignment forces agreement of converging chains without any existence premise. The other direction chooses an origin at each use and uses rooting again to recover the individual links. Coherence checks directed chains only.",
+    "test": "A lender with no origin lends to two recipients dubbed differently. Each recipient has one origin, so all convergent chains agree. The two outgoing links nonetheless demand distinct referents for the same lender. This failure persists with a nonempty referent domain.",
+    "probes": [
+      "transmission_rootless"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ManyValued.restrict_values",
+    "analysis": "A valuation admitted by the target logic must be admissible for the source validity proof. This reverses the direction of sequent inclusion. Necessity of that condition depends on expressiveness of the sequent language.",
+    "test": "With two atoms and these four matrices, the converse follows by testing explosion and excluded middle. These recognize exclusion of gluts and gaps respectively. This exact result need not extend to other connectives or vocabularies.",
+    "probes": [
+      "matrix_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.explanatory_trilemma",
+    "analysis": "A reliable record with at least one unexcepted acceptance ensures the examples concern genuine successes. The contradiction uses only justified platonism, the demand and the barrier. Each pair has a realization on the stronger background.",
+    "test": "Forget the record proofs in the three witnesses and rederive the contradiction directly. The trilemma survives on all practices, including ones with no successful acceptances. Retain the record when interpreting the result as a challenge about actual reliability.",
+    "probes": [
+      "explanatory_scope"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MathAccess.undercut",
+    "analysis": "Justification would trigger the explanatory demand and platonism would block its conclusion. The nonempty successful record keeps this objection substantive but enters neither of these two steps.",
+    "test": "The final implication in the unrestricted trilemma works for an arbitrary practice of the given types, without reliability evidence. A direct polymorphic test removes the record even when there are no statements to accept.",
+    "probes": [
+      "undercut_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.image_iff",
+    "analysis": "A bounded map gives pointwise preservation and reflection. Forth and back handle the two directions of the box step and the atom condition stabilizes valuations. Only truth on the image is compared.",
+    "test": "Use identity between a one-point dead frame and a one-point loop with the same valuation. One edge condition holds in each orientation and boxed falsity changes truth. The test also separates the reverse truth direction by negating boxed falsity.",
+    "probes": [
+      "bounded_direction"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.replay",
+    "analysis": "Target derivability of each extra source axiom is the only nonstructural premise in replay. The base rules are shared and necessitation treats the axioms globally.",
+    "test": "The converse holds for arbitrary axiom predicates because an axiom is already provable in the source. Equality of axiom sets is unnecessary. Requiring even one unreproducible source axiom would defeat inclusion.",
+    "probes": [
+      "replay_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.separate",
+    "analysis": "Target validity on the chosen frame transfers every target derivation to validity there. Failure of source validity then excludes theorem-set inclusion. This tests an existential difference of theorems and makes no completeness assumption.",
+    "test": "Both frame facts are needed for this unrestricted argument. With the two systems identical to S4 a reflexive singleton satisfies the positive premise and a dead singleton satisfies the negative premise separately. The identical theorem sets cannot be separated.",
+    "probes": [
+      "frame_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Modal.strict_of_missed",
+    "analysis": "A bounded map transfers all target global truths. A source truth failing in the target supplies separation, while self-implication realizes the stronger side. A missed world alone provides no formula distinguishing it.",
+    "test": "An inclusion missing a duplicate dead component is bounded and non-surjective, yet projection back proves equal global theories. The loop test keeps a distinguishing formula but loses forward inclusion when edge preservation fails.",
+    "probes": [
+      "bounded_duplicate",
+      "bounded_direction"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Quantified.symmetric_equivalence",
+    "analysis": "Domain decrease and increase can each be transported along finite paths. The symmetric-frame proof reverses every edge in one step. Its universal quantification over domain assignments permits a reachability cone as a test domain.",
+    "test": "For any inhabited outer domain the schema equivalence is exact when each edge has a finite return path. A directed three-cycle meets this weaker condition without symmetry. Necessity uses potentially empty local domains. The existing step examples with a permanent object also separate the two schemata on populated domains.",
+    "probes": [
+      "barcan_return",
+      "barcan_cycle"
+    ],
+    "lemmas": [
+      "PhilLib.Quantified.equivalence_iff_return"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.collateral_iff",
+    "analysis": "A grave defect is one way to block authority. It enters only the deduction of a collateral requirement from an unbarred required act. A collateral obligation without a bar suffices independently.",
+    "test": "Across all circumstances absence of authority is exact. Test necessity by setting collateral demands and bars both empty. An unsourced act can meet the weaker condition even without a grave defect.",
+    "probes": [
+      "authority_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.incorporation_conflict",
+    "analysis": "The two rules compete for the same membership predicate. Each can be realized separately by its own extension. A sourced enactment failing the moral condition makes those extensions disagree.",
+    "test": "The failing enactment is necessary as well as sufficient. Without it, source status itself realizes both criteria. An incorporated norm need not exist for the conflict between criteria to hold.",
+    "probes": [
+      "membership_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.pedigree_strict",
+    "analysis": "Incorporated status implies source status by projection. The passing rule witnesses the stronger side and the failing rule witnesses breakdown of the converse. These demands are distinct from disagreement between two possible membership definitions.",
+    "test": "Extract both witnesses from strictness. If every sourced rule fails, the criteria can still disagree but positive realization of incorporation fails. If none fails, the reverse implication also holds.",
+    "probes": [
+      "pedigree_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.RestrictedFitch.closure",
+    "analysis": "Closure under the Moore construction is fixed on both sides. Factivity and conjunction elimination yield unknowledgeability of each Moore sentence in the forward argument. Reflexivity provides witnesses only in the reverse direction.",
+    "test": "It suffices to block knowledge of admissible Moore constructions and require an accessible truth-preserving point for each admissible truth. This leaves knowledge on unrelated contents unconstrained. The dead-end example defeats reverse transfer for the full vocabulary with identity knowledge.",
+    "probes": [
+      "closure_local",
+      "closure_dead"
+    ]
+  },
+  {
+    "theorem": "PhilLib.RestrictedFitch.restricted_strict",
+    "analysis": "Restriction to factual propositions weakens the knowability demand by inclusion. S5 makes the separation informative even for introspective factive knowledge. The separating model distinguishes the observed and unobserved copies of a fact.",
+    "test": "Both S5 witnesses remain available after forgetting the frame proofs. The implication is independent of the frame restriction, so strictness persists over arbitrary epistemic relations on the same four states.",
+    "probes": [
+      "restricted_all"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SemanticSupport.borderline_fixed",
+    "analysis": "The fixed-point equation allows gaps and gluts. A nonempty space of precisifications prevents universal truth and universal falsity from coinciding positively. Borderline status itself already supplies witnesses in both directions of evaluation.",
+    "test": "The uniform equivalence forces a nonempty carrier. Otherwise the constantly true proposition also receives universal negative support, making its support fixed without any disagreeing precisifications.",
+    "probes": [
+      "support_empty"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SemanticSupport.consistent_fixed",
+    "analysis": "Consistency removes the glut solution from the fixed-point equation. A gap gives a fixed point independently of consistency. The equation classifies support pairs and assumes no account of how self-reference arises.",
+    "test": "Uniform equivalence on the range of the support assignment forces consistency there. Any glut gives a negation-fixed value violating the gap criterion. Values outside the range remain unrestricted.",
+    "probes": [
+      "support_glut"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Semantics.Translation.expansion_iff",
+    "analysis": "Expansions plus interpretation always imply conservativity. In the converse proof, conservativity transfers a countermodel for a single sentence. Isolation makes its reduct the specified premise model, which is stronger than pairwise distinction.",
+    "test": "Deleting any one premise model changes some consequence exactly when each premise model is isolable. This tests why the fragment in expansion_strict may lose its all-true model without gaining a consequence. Isolation is sufficient for the uniform proof and may be unnecessary for a particular translation.",
+    "probes": [
+      "isolation_deletion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.anchor_iff",
+    "analysis": "A qualified anchor lets pairwise consensus identify the value reported by the designated judge. Agreement with one judge implies pairwise consensus without requiring that judge to qualify.",
+    "test": "For proposition-valued reports the exact condition requires the anchor to qualify whenever any judge does. With a nonempty panel use qualification itself as the report. With an empty panel both tests pass vacuously.",
+    "probes": [
+      "anchor_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.consensus_iff",
+    "analysis": "When all descriptions coincide, determination forces all verdicts to coincide. Agreed verdicts are determined by any descriptions. The reverse test for necessity depends on the expressive range available to verdicts.",
+    "test": "When verdicts can use the description type, take the description itself as the verdict. This forces consensus of descriptions. For a singleton verdict type there is no such separating test for distinct descriptions.",
+    "probes": [
+      "consensus_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.correctness_conflict",
+    "analysis": "Disagreement prevents a panel from both repeating its responses and reporting a fixed verdict everywhere. The two individually realizable prescriptions need only differ at one judge. Fixing the target verdict matters.",
+    "test": "For a given target, conflict is equivalent to at least one response differing from it. Unanimous responses can therefore suffice for conflict, and unanimous agreement with the target yields a common verdict function.",
+    "probes": [
+      "verdict_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.eternal_iff",
+    "analysis": "Comparability gives every occurrence a past, present or future location relative to each date. To recover the tensed range from eternalism the model's support field also excludes counts of individuals occurring nowhere.",
+    "test": "For the implication from tensed counting to eternalism, one possible individual already forces comparability uniformly over models. Place it at a single date and count it exactly at comparable dates. A fixed occurrence pattern may be less discriminating.",
+    "probes": [
+      "tense_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Tense.linearities",
+    "analysis": "The four witnesses satisfy both irreflexivity and transitivity, so the two local linearity tests can vary independently even in strict flows. The antichain meets both local tests vacuously without global comparability.",
+    "test": "Erase the strict-flow certificates and all four witnesses remain on the same four dates. This preserves independence for unrestricted relations. Requiring global comparability instead would force both local tests.",
+    "probes": [
+      "linearity_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Vagueness.sorites",
+    "analysis": "Propagation through the finite series conflicts with opposing endpoint requirements. Positive length is needed only to realize the endpoints together when tolerance is dropped. The two other pairs have constant witnesses.",
+    "test": "At length zero the endpoint pair alone is contradictory. Recover strict positivity from the endpoint witness in the trilemma converted from the minimal family. This is a constraint on series length rather than on local cut placement.",
+    "probes": [
+      "sorites_length"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Vagueness.sorites_minimal",
+    "analysis": "The deletion test concerns a family with three members. Tolerance through all steps is one member. Removing it must restore satisfiability of the two endpoints on the same series.",
+    "test": "Positivity is equivalent to minimal conflict for that grouping. Separating tolerance into individual steps changes the test. A cut immediately after any omitted step realizes all the remaining individual steps together with both endpoints.",
+    "probes": [
+      "sorites_length",
+      "sorites_step"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.cemFor_equivalent",
+    "analysis": "The restricted-to-full direction uses separation of worlds by the entire test profile. Full-to-restricted uses only instantiation. A test for each singleton would be stronger than necessary.",
+    "test": "A single positive Boolean test succeeds. Replace it by a constant test without changing the input or the selector class and the converse fails.",
+    "probes": [
+      "cem_separating",
+      "cem_constant"
+    ],
+    "lemmas": [
+      "PhilLib.Counterfactual.cemFor_recovery_iff",
+      "PhilLib.Counterfactual.cemFor_of_cem"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterfactual.cemFor_strict",
+    "analysis": "Distinct worlds with identical test results can be selected together regardless of the antecedent. The positive witness selects a single world. Both steps depend on the choice of selector class.",
+    "test": "Hold the constant test fixed and require success. A singleton antecedent restores the converse. For an impossible antecedent success still allows an empty selection and prevents a singleton witness.",
+    "probes": [
+      "cem_constant",
+      "cem_success",
+      "cem_success_impossible"
+    ],
+    "lemmas": [
+      "PhilLib.Counterfactual.cemFor_success_iff",
+      "PhilLib.Counterfactual.cemFor_pair_iff"
+    ]
+  }
+]

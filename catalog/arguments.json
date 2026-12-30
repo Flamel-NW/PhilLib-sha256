@@ -1,0 +1,1049 @@
+{
+  "newcomb": {
+    "title": "Newcomb's boxes",
+    "groups": [
+      "PhilLib.Newcomb.statewise_gain",
+      "PhilLib.Newcomb.evidential_one",
+      "PhilLib.Newcomb.reversal_iff",
+      "PhilLib.Newcomb.recommendation_conflict",
+      "PhilLib.Newcomb.forecast_payoff",
+      "PhilLib.Newcomb.recover_forecast",
+      "PhilLib.Newcomb.correctness_value",
+      "PhilLib.ConditionalChoice.mechanism_reversal"
+    ]
+  },
+  "agreement": {
+    "title": "Agreement with a common prior",
+    "groups": [
+      "PhilLib.Agreement.common_iff_all_levels",
+      "PhilLib.Agreement.Example.mutual_disagreement",
+      "PhilLib.Agreement.Original.four_state"
+    ]
+  },
+  "gettier": {
+    "title": "Gettier Case II",
+    "groups": [
+      "PhilLib.Gettier.jtb_of_knows",
+      "PhilLib.Gettier.Ford.false_lemma",
+      "PhilLib.FalseLemmas.Cities.three_inferences",
+      "PhilLib.FalseLemmas.Cities.knowledge_iff",
+      "PhilLib.FalseLemmas.step_jtb",
+      "PhilLib.Epistemology.relevant_iff_covered",
+      "PhilLib.CausalKnowledge.report_bare",
+      "PhilLib.FalseLemmas.least_basis"
+    ]
+  },
+  "fitch": {
+    "title": "Knowability and the Moore conjunction",
+    "groups": [
+      "PhilLib.Epistemology.of_reflexive",
+      "PhilLib.Epistemology.moore_unknowable",
+      "PhilLib.Epistemology.knowable_iff_omniscient"
+    ]
+  },
+  "knowledge": {
+    "title": "Implicit versus explicit definition of knowledge",
+    "groups": [
+      "PhilLib.Epistemology.BeliefScope.lower_admissible",
+      "PhilLib.Epistemology.BeliefScope.locality",
+      "PhilLib.Epistemology.BeliefScope.expresses_cell_iff"
+    ]
+  },
+  "zoo": {
+    "title": "The zebra and the disguised mule",
+    "groups": [
+      "PhilLib.Tracking.Zoo.zebra_entails",
+      "PhilLib.Tracking.Zoo.conclusion_believed",
+      "PhilLib.Tracking.Zoo.zebra_not_safe_two"
+    ]
+  },
+  "announcement": {
+    "title": "The self-defeating announcement",
+    "groups": [
+      "PhilLib.PublicAnnouncement.persistent_implies_successful",
+      "PhilLib.PublicAnnouncement.moore_self_refuting"
+    ]
+  },
+  "frankfurt": {
+    "title": "The standby intervener",
+    "groups": [
+      "PhilLib.Agency.frankfurt",
+      "PhilLib.Agency.pap_conflict",
+      "PhilLib.Agency.missed_alarm_iff",
+      "PhilLib.Agency.standby_trilemma",
+      "PhilLib.Agency.eligible_conflict_iff"
+    ]
+  },
+  "chisholm": {
+    "title": "The contrary-to-duty puzzle",
+    "groups": [
+      "PhilLib.Deontic.no_ideal"
+    ]
+  },
+  "addition": {
+    "title": "The Repugnant Conclusion",
+    "groups": [
+      "PhilLib.Population.total_addition",
+      "PhilLib.Population.average_uniform"
+    ]
+  },
+  "sen": {
+    "title": "The book profile and political rights",
+    "groups": [
+      "PhilLib.SocialChoice.Sen.same_constraints",
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_safe",
+      "PhilLib.SocialChoice.Sen.RightsScope.trilemma_iff"
+    ]
+  },
+  "condorcet": {
+    "title": "A majority cycle",
+    "groups": [
+      "PhilLib.SocialChoice.StrictRanking.asym",
+      "PhilLib.SocialChoice.Condorcet.individual_orders"
+    ]
+  },
+  "king": {
+    "title": "Empty descriptions and negation",
+    "groups": [
+      "PhilLib.Language.defined_iff",
+      "PhilLib.Language.the_iff",
+      "PhilLib.Language.Monadic.no_rival_iff",
+      "PhilLib.Language.Monadic.scope_iff"
+    ]
+  },
+  "venus": {
+    "title": "The morning and evening star",
+    "groups": [
+      "PhilLib.Language.necessary_identity",
+      "PhilLib.Language.substitutable"
+    ]
+  },
+  "liar": {
+    "title": "The liar sentence",
+    "groups": [
+      "PhilLib.Truth.fixed_iff",
+      "PhilLib.Truth.k3_iff",
+      "PhilLib.Language.FixedPointTruth.fixed_on_grounded"
+    ]
+  },
+  "sorites": {
+    "title": "A shifting boundary",
+    "groups": [
+      "PhilLib.Vagueness.consistent",
+      "PhilLib.Vagueness.boundary"
+    ]
+  },
+  "t": {
+    "title": "Normality alone does not yield reflexivity",
+    "groups": [
+      "PhilLib.Modal.eval_propositional",
+      "PhilLib.Modal.valid_T_iff"
+    ]
+  },
+  "barcan": {
+    "title": "Barcan and converse directions",
+    "groups": [
+      "PhilLib.Quantified.barcan_iff",
+      "PhilLib.Quantified.symmetric_equivalence"
+    ]
+  },
+  "spheres": {
+    "title": "Two qualitatively symmetric spheres",
+    "groups": [
+      "PhilLib.Identity.leibniz",
+      "PhilLib.Identity.Spheres.exchange",
+      "PhilLib.Identity.Spheres.pii_strict_leibniz"
+    ]
+  },
+  "memory": {
+    "title": "Memory links and persistence",
+    "groups": [
+      "PhilLib.PersonalIdentity.continuous_transitive",
+      "PhilLib.PersonalIdentity.memory_strict"
+    ]
+  },
+  "fission": {
+    "title": "One predecessor and two successors",
+    "groups": [
+      "PhilLib.PersonalIdentity.Split.branches",
+      "PhilLib.PersonalIdentity.Fusion.no_split_insufficient",
+      "PhilLib.PersonalIdentity.DelayedSplit.local_failure"
+    ]
+  },
+  "law-v": {
+    "title": "The diagonal objection to unrestricted extensions",
+    "groups": [
+      "PhilLib.Abstraction.no_basicLawV",
+      "PhilLib.Abstraction.extensional_model"
+    ]
+  },
+  "ontological": {
+    "title": "Possible necessity and competing possibilities",
+    "groups": [
+      "PhilLib.Ontological.actual_iff_symmetric",
+      "PhilLib.Ontological.local_of_stable",
+      "PhilLib.Ontological.premises_conflict"
+    ]
+  },
+  "confounding": {
+    "title": "Observational agreement with different interventions",
+    "groups": [
+      "PhilLib.Science.consistency",
+      "PhilLib.Science.identified"
+    ]
+  },
+  "ravens": {
+    "title": "The white shoe and the black raven",
+    "groups": [
+      "PhilLib.Ravens.contraposition",
+      "PhilLib.Ravens.contraposition_trilemma",
+      "PhilLib.Ravens.white_shoe_conflict",
+      "PhilLib.Ravens.cells_realized",
+      "PhilLib.Ravens.Scope.nonblack_predicts"
+    ]
+  },
+  "merging": {
+    "title": "Conservativity under vocabulary change",
+    "groups": [
+      "PhilLib.Semantics.Translation.conservative_of_expansions",
+      "PhilLib.Modal.substitution"
+    ]
+  },
+  "quantifier-order": {
+    "title": "A shared witness and the diagonal relation",
+    "groups": [
+      "PhilLib.Language.Monadic.orders"
+    ]
+  },
+  "empty-term": {
+    "title": "An empty name and the two quantifier rules",
+    "groups": [
+      "PhilLib.FO.Free.negative_identity",
+      "PhilLib.FO.Free.ui_iff"
+    ]
+  },
+  "information-growth": {
+    "title": "The chain, the diamond and the fork",
+    "groups": [
+      "PhilLib.IPC.em_dne",
+      "PhilLib.IPC.prelinearity_iff",
+      "PhilLib.IPC.classical_strict",
+      "PhilLib.IPC.weak_convergence"
+    ]
+  },
+  "axiom-inclusion": {
+    "title": "Comparing S4 and KD45 theorem sets",
+    "groups": [
+      "PhilLib.Modal.validates_iff",
+      "PhilLib.Modal.k_kd"
+    ]
+  },
+  "gettier-one": {
+    "title": "Gettier Case I and the job applicant",
+    "groups": [
+      "PhilLib.FalseLemmas.Job.entailment",
+      "PhilLib.FalseLemmas.Job.relevant_iff",
+      "PhilLib.FalseLemmas.step_jtb",
+      "PhilLib.FalseLemmas.Job.vary_count",
+      "PhilLib.FalseLemmas.augmentation_strict",
+      "PhilLib.FalseLemmas.least_basis"
+    ]
+  },
+  "barn": {
+    "title": "A real barn among façades",
+    "groups": [
+      "PhilLib.FalseLemmas.Barn.direct",
+      "PhilLib.FalseLemmas.augmentation_strict",
+      "PhilLib.FalseLemmas.Barn.cue_reduction"
+    ]
+  },
+  "demon": {
+    "title": "Internal duplicates and reliability",
+    "groups": [
+      "PhilLib.Reliability.demon_conflict"
+    ]
+  },
+  "regress": {
+    "title": "Stopping points, repetition and infinite defense",
+    "groups": [
+      "PhilLib.Regress.termination_iff",
+      "PhilLib.Regress.circle_repeats",
+      "PhilLib.Regress.infinite_of_nonrepetition"
+    ]
+  },
+  "rivals": {
+    "title": "Rival coherent systems",
+    "groups": [
+      "PhilLib.Coherence.triple_coherent",
+      "PhilLib.Coherence.rival_systems"
+    ]
+  },
+  "paddock": {
+    "title": "A disguised alternative and closure",
+    "groups": [
+      "PhilLib.Skepticism.Paddock.admissible",
+      "PhilLib.Skepticism.Paddock.skeptical_argument"
+    ]
+  },
+  "evidence-twins": {
+    "title": "Evidence as knowledge under a shared narrow description",
+    "groups": [
+      "PhilLib.Evidence.mentalism_iff",
+      "PhilLib.Evidence.pair_twins",
+      "PhilLib.Evidence.external_verdict",
+      "PhilLib.Evidence.base_iff"
+    ]
+  },
+  "singleton": {
+    "title": "Socrates and his singleton",
+    "groups": [
+      "PhilLib.Essence.membership_necessary",
+      "PhilLib.Essence.pair_setting"
+    ]
+  },
+  "statue": {
+    "title": "A statue and its clay",
+    "groups": [
+      "PhilLib.Constitution.identity_at_issue",
+      "PhilLib.Constitution.scenario_at_issue"
+    ]
+  },
+  "replicas": {
+    "title": "Resembling qualities in distinct bundles",
+    "groups": [
+      "PhilLib.Qualities.instantiates_iff",
+      "PhilLib.Qualities.replica_failure"
+    ]
+  },
+  "slices": {
+    "title": "A fusion missing a temporal slice",
+    "groups": [
+      "PhilLib.Persistence.sliced_fusion",
+      "PhilLib.Persistence.sliced_iff"
+    ]
+  },
+  "twin-earth": {
+    "title": "Twin Earth and the extension of a natural kind term",
+    "groups": [
+      "PhilLib.Language.Externalism.twins_variation",
+      "PhilLib.Language.Externalism.twins_strict",
+      "PhilLib.Language.Externalism.Water.extension_iff",
+      "PhilLib.Language.Externalism.Water.chemical_variation",
+      "PhilLib.Language.Externalism.rigid_fixes"
+    ]
+  },
+  "borrowing": {
+    "title": "Borrowed names and identifying descriptions",
+    "groups": [
+      "PhilLib.Language.Transmission.descriptive_agreement",
+      "PhilLib.Language.Transmission.tracking_independent"
+    ]
+  },
+  "filtering": {
+    "title": "Conjunct order and a definite description",
+    "groups": [
+      "PhilLib.Language.Projection.description_after",
+      "PhilLib.Language.Projection.update_conj"
+    ]
+  },
+  "mckinsey": {
+    "title": "The McKinsey reductio and its four removable commitments",
+    "groups": [
+      "PhilLib.Armchair.reductio",
+      "PhilLib.Armchair.fixes_iff",
+      "PhilLib.Armchair.two_closed"
+    ]
+  },
+  "sharing": {
+    "title": "A valid consequent with an unrelated letter",
+    "groups": [
+      "PhilLib.Relevance.twin_pattern",
+      "PhilLib.Relevance.material"
+    ]
+  },
+  "detach": {
+    "title": "Material detachment with a glut",
+    "groups": [
+      "PhilLib.ManyValued.local_detach",
+      "PhilLib.ManyValued.premise_inclusion",
+      "PhilLib.Relevance.signed_truth"
+    ]
+  },
+  "ck": {
+    "title": "CK with success or weak centering",
+    "groups": [
+      "PhilLib.CK.id_iff",
+      "PhilLib.CK.selection_independence"
+    ]
+  },
+  "promotion": {
+    "title": "Removing a defeater while one best alternative remains",
+    "groups": [
+      "PhilLib.Defeasible.compatible_iff",
+      "PhilLib.Defeasible.partial_smooth"
+    ]
+  },
+  "final": {
+    "title": "Next, until and recurrence at a terminal instant",
+    "groups": [
+      "PhilLib.LTL.trace_ext",
+      "PhilLib.LTL.until_step",
+      "PhilLib.LTL.finite_limit"
+    ]
+  },
+  "disconnected": {
+    "title": "Both tenses on disconnected dates",
+    "groups": [
+      "PhilLib.Tense.lin_iff",
+      "PhilLib.Tense.ever_iff",
+      "PhilLib.Tense.isolated_exchange"
+    ]
+  },
+  "causal-chain": {
+    "title": "A flawed report and a common-cause prediction",
+    "groups": [
+      "PhilLib.CausalKnowledge.report_bare",
+      "PhilLib.CausalKnowledge.prediction_fork"
+    ]
+  },
+  "apt": {
+    "title": "Success through competence and nearby risk",
+    "groups": [
+      "PhilLib.Virtue.trial_adroit",
+      "PhilLib.Virtue.trial_safe",
+      "PhilLib.Virtue.reflective_strict"
+    ]
+  },
+  "dutch": {
+    "title": "Sure loss and weak sure loss",
+    "groups": [
+      "PhilLib.Credence.dutch_iff",
+      "PhilLib.Credence.weak_iff"
+    ]
+  },
+  "updating": {
+    "title": "Conditionalization, certainty and zero prior mass",
+    "groups": [
+      "PhilLib.Credence.update_iff",
+      "PhilLib.Credence.update_strict"
+    ]
+  },
+  "teacher": {
+    "title": "Testimony and the generation of knowledge",
+    "groups": [
+      "PhilLib.Testimony.exchange_iff",
+      "PhilLib.Testimony.generated_iff"
+    ]
+  },
+  "roles": {
+    "title": "Inferential role and truth across interpretations",
+    "groups": [
+      "PhilLib.Language.TruthConditions.fit_iff",
+      "PhilLib.Language.InferentialRole.representation",
+      "PhilLib.Language.InferentialRole.sound_strict"
+    ]
+  },
+  "truth-hierarchy": {
+    "title": "Typed truth, a partial fixed point and classical revision",
+    "groups": [
+      "PhilLib.Language.Tarski.conservative",
+      "PhilLib.Language.Tarski.revision_one",
+      "PhilLib.Language.FixedPointTruth.grounded_iff",
+      "PhilLib.Language.FixedPointTruth.fixed_on_grounded"
+    ]
+  },
+  "revision": {
+    "title": "The liar, the truth teller and delayed reports",
+    "groups": [
+      "PhilLib.Language.RevisionTruth.report_delay",
+      "PhilLib.Language.RevisionTruth.report_stage",
+      "PhilLib.LTL.limit_dual"
+    ]
+  },
+  "assertion": {
+    "title": "A Gettier case under rival assertion norms",
+    "groups": [
+      "PhilLib.Language.SpeechActs.knowledge_strict"
+    ]
+  },
+  "scalar": {
+    "title": "Scalar alternatives and symmetry",
+    "groups": [
+      "PhilLib.Language.Implicature.relevance_strict",
+      "PhilLib.Language.Implicature.competitors"
+    ]
+  },
+  "block": {
+    "title": "Two dates and the growing block",
+    "groups": [
+      "PhilLib.TemporalOntology.scope_iff",
+      "PhilLib.TemporalOntology.present_growing"
+    ]
+  },
+  "inventory": {
+    "title": "Local and unrestricted modal quantifiers",
+    "groups": [
+      "PhilLib.Inventory.all_iff",
+      "PhilLib.Inventory.range_conflict"
+    ]
+  },
+  "worlds": {
+    "title": "Worldmates and accessibility",
+    "groups": [
+      "PhilLib.Worlds.worldbound",
+      "PhilLib.Worlds.singles_iff"
+    ]
+  },
+  "twin-counterparts": {
+    "title": "Two counterparts and a conjunction",
+    "groups": [
+      "PhilLib.Counterpart.possibility_strict",
+      "PhilLib.Counterpart.conjunction_iff"
+    ]
+  },
+  "resemblance-triangle": {
+    "title": "The imperfect community of resembling objects",
+    "groups": [
+      "PhilLib.Nominalism.triangle_sharing",
+      "PhilLib.Nominalism.no_nesting"
+    ]
+  },
+  "substances": {
+    "title": "Sortal criteria and changing properties",
+    "groups": [
+      "PhilLib.Substance.careers_some",
+      "PhilLib.Substance.profile_iff"
+    ]
+  },
+  "laws": {
+    "title": "Tied best systems and governing relations",
+    "groups": [
+      "PhilLib.Laws.inference_needed",
+      "PhilLib.Laws.study_theorem",
+      "PhilLib.Laws.supervenes"
+    ]
+  },
+  "mental-kinds": {
+    "title": "A realized mental property distinct from its physical realizer",
+    "groups": [
+      "PhilLib.MindBody.identity_realized",
+      "PhilLib.MindBody.transfer",
+      "PhilLib.MindBody.dual_realization"
+    ]
+  },
+  "latch": {
+    "title": "A latch implemented by two distinct substrates",
+    "groups": [
+      "PhilLib.Machine.trace_role",
+      "PhilLib.Machine.type_iff",
+      "PhilLib.Machine.functional_strong"
+    ]
+  },
+  "exclusion-causes": {
+    "title": "Physical closure, mental sufficiency and exclusion",
+    "groups": [
+      "PhilLib.Exclusion.sufficient_physical",
+      "PhilLib.Exclusion.uniform_realizer",
+      "PhilLib.Machine.type_iff"
+    ]
+  },
+  "hidden-question": {
+    "title": "One hidden answer and one unmeasured observable",
+    "groups": [
+      "PhilLib.Science.Adequacy.recovery_iff",
+      "PhilLib.Science.Adequacy.belief_implication"
+    ]
+  },
+  "failed-package": {
+    "title": "Retaining a hypothesis and auxiliaries after a failed prediction",
+    "groups": [
+      "PhilLib.Falsification.disjunction",
+      "PhilLib.Falsification.counterinstance"
+    ]
+  },
+  "pole-orientation": {
+    "title": "Reversing a deduction between a flagpole and its shadow",
+    "groups": [
+      "PhilLib.Explanation.testability",
+      "PhilLib.Explanation.pole_iff",
+      "PhilLib.Explanation.records"
+    ]
+  },
+  "abductive-choice": {
+    "title": "A winning explanation with a false hidden prediction",
+    "groups": [
+      "PhilLib.Abduction.wins_best",
+      "PhilLib.Abduction.both_fit",
+      "PhilLib.Science.Adequacy.recovery_iff"
+    ]
+  },
+  "stratified-response": {
+    "title": "A treatment observed globally but missing in a stratum",
+    "groups": [
+      "PhilLib.Science.Graph.edges_independent",
+      "PhilLib.Science.Graph.overlap_sufficient"
+    ]
+  },
+  "contingent-chain": {
+    "title": "A regress of contingent existents and a simultaneous two-root network",
+    "groups": [
+      "PhilLib.Cosmological.psr_iff",
+      "PhilLib.Cosmological.earlier_founded"
+    ]
+  },
+  "pooled-rivals": {
+    "title": "An individual rival that beats design while the mixture loses",
+    "groups": [
+      "PhilLib.Design.odds",
+      "PhilLib.Design.evidence_iff"
+    ]
+  },
+  "permission-and-evidence": {
+    "title": "Four removable premises and an evidential challenge",
+    "groups": [
+      "PhilLib.Evil.obstacle",
+      "PhilLib.Evil.removal",
+      "PhilLib.Evil.against_iff"
+    ]
+  },
+  "uniform-code": {
+    "title": "A uniform code sacrificing the local optimum in one circumstance",
+    "groups": [
+      "PhilLib.Consequences.invariant",
+      "PhilLib.Consequences.separable"
+    ]
+  },
+  "addition-menu": {
+    "title": "One extra life and disjoint maximizing sets",
+    "groups": [
+      "PhilLib.Consequences.total_iff",
+      "PhilLib.Consequences.welfare_conflict"
+    ]
+  },
+  "distributed-burdens": {
+    "title": "Five units of burden on one person or three units on each of two",
+    "groups": [
+      "PhilLib.Complaints.matched",
+      "PhilLib.Complaints.reversal",
+      "PhilLib.Complaints.utility_iff"
+    ]
+  },
+  "loan-in-need": {
+    "title": "A deceptive promise under general adoption and under a private welfare ranking",
+    "groups": [
+      "PhilLib.UniversalLaw.viable_iff",
+      "PhilLib.UniversalLaw.welfare_conflict"
+    ]
+  },
+  "unseen-motives": {
+    "title": "Reliable conduct and the unobserved motive of an opportunist",
+    "groups": [
+      "PhilLib.Character.motive_strict",
+      "PhilLib.Character.coverage"
+    ]
+  },
+  "illuminating": {
+    "title": "Operating a switch with a foreseen signal outside the plan",
+    "groups": [
+      "PhilLib.Intention.least",
+      "PhilLib.Intention.aim_strict"
+    ]
+  },
+  "mistaken-mediation": {
+    "title": "A foreseen harm and two kinds of mistake about causal mediation",
+    "groups": [
+      "PhilLib.DoubleEffect.means_block",
+      "PhilLib.DoubleEffect.routes_side",
+      "PhilLib.DoubleEffect.proportion_strict"
+    ]
+  },
+  "deviant-guidance": {
+    "title": "A disturbing thought and an overlooked good reason",
+    "groups": [
+      "PhilLib.Reasons.nondeviance",
+      "PhilLib.Reasons.overlap_strict",
+      "PhilLib.Reasons.plan_iff"
+    ]
+  },
+  "joint-production": {
+    "title": "Direct agent production with an earlier event as a contributing cause",
+    "groups": [
+      "PhilLib.Initiation.event_iff",
+      "PhilLib.Initiation.independent"
+    ]
+  },
+  "branch-readout": {
+    "title": "The same final act on two branches and an idle controller",
+    "groups": [
+      "PhilLib.Histories.settled_iff",
+      "PhilLib.Histories.controller",
+      "PhilLib.Histories.source_strict"
+    ]
+  },
+  "stance-dependent": {
+    "title": "Successful predication under one standard and failure under another",
+    "groups": [
+      "PhilLib.MoralClaims.error_iff",
+      "PhilLib.MoralClaims.invariant_iff"
+    ]
+  },
+  "norm-embedding": {
+    "title": "A normative antecedent with unchanged meaning under embedding",
+    "groups": [
+      "PhilLib.MoralClaims.components",
+      "PhilLib.NormEmbedding.states_iff",
+      "PhilLib.NormEmbedding.shift_iff"
+    ]
+  },
+  "norm-correlation": {
+    "title": "A normative update that settles a factual question",
+    "groups": [
+      "PhilLib.NormEmbedding.factual_iff"
+    ]
+  },
+  "liberty-schedule": {
+    "title": "Common guarantees and independent personal decisions",
+    "groups": [
+      "PhilLib.Civic.scheme_iff",
+      "PhilLib.Civic.common_strict",
+      "PhilLib.Civic.decisive_independent"
+    ]
+  },
+  "priority-gates": {
+    "title": "An unequal scheme that improves both positions",
+    "groups": [
+      "PhilLib.Fairness.eligible_iff",
+      "PhilLib.Fairness.total_reversal",
+      "PhilLib.Fairness.currency_iff"
+    ]
+  },
+  "chain-of-title": {
+    "title": "Two paths to the same holding with different claims to entitlement",
+    "groups": [
+      "PhilLib.Title.initial",
+      "PhilLib.Title.consent_strict"
+    ]
+  },
+  "unjust-rule": {
+    "title": "A sourced enactment with a grave defect",
+    "groups": [
+      "PhilLib.Recognition.incorporation_iff",
+      "PhilLib.Recognition.authority_strict"
+    ]
+  },
+  "contested-reading": {
+    "title": "A broad purpose and a narrow attributed intent",
+    "groups": [
+      "PhilLib.Statute.scope_iff",
+      "PhilLib.Statute.opposed_conflict"
+    ]
+  },
+  "art-lineage": {
+    "title": "An archive with one first work and four later candidates",
+    "groups": [
+      "PhilLib.Art.least_iff",
+      "PhilLib.Art.agreement_iff"
+    ]
+  },
+  "critical-category": {
+    "title": "Formally identical objects assigned to different critical categories",
+    "groups": [
+      "PhilLib.Taste.formal_context",
+      "PhilLib.Taste.standard_iff",
+      "PhilLib.Taste.disagreement_independent"
+    ]
+  },
+  "singleton-domain": {
+    "title": "Zero and one with no successor of one",
+    "groups": [
+      "PhilLib.FregeStep.remove",
+      "PhilLib.FregeStep.extend_inverse",
+      "PhilLib.FregeStep.room_iff"
+    ]
+  },
+  "arithmetic-transport": {
+    "title": "The same numerical position in two presentations",
+    "groups": [
+      "PhilLib.Positions.induction_iff",
+      "PhilLib.Positions.terms",
+      "PhilLib.Positions.invariant_iff"
+    ]
+  },
+  "delayed-witness": {
+    "title": "Delayed evidence and branch-dependent witnesses",
+    "groups": [
+      "PhilLib.Witnesses.none_iff",
+      "PhilLib.Witnesses.extract_iff"
+    ]
+  },
+  "signed-tokens": {
+    "title": "Clashing signs under different production rules",
+    "groups": [
+      "PhilLib.FormalGame.explosion_iff",
+      "PhilLib.FormalGame.play_sound"
+    ]
+  },
+  "abstract-access": {
+    "title": "De re knowledge under a causal condition",
+    "groups": [
+      "PhilLib.MathAccess.sample_iff",
+      "PhilLib.MathAccess.obstruction"
+    ]
+  },
+  "no-selection": {
+    "title": "An empty selection and conditional excluded middle",
+    "groups": [
+      "PhilLib.Counterfactual.single_iff",
+      "PhilLib.Counterfactual.cem_iff_atMostOne"
+    ]
+  },
+  "omitted-world": {
+    "title": "A component outside a bounded map’s image",
+    "groups": [
+      "PhilLib.Modal.image_iff",
+      "PhilLib.Modal.BoundedMap.local_iff"
+    ]
+  },
+  "two-atoms": {
+    "title": "Two atoms without a joint fusion",
+    "groups": [
+      "PhilLib.Mereology.recover_iff",
+      "PhilLib.Mereology.extensionality"
+    ]
+  },
+  "two-bases": {
+    "title": "Evidence twins with different grounds for belief",
+    "groups": [
+      "PhilLib.Evidence.standard_iff",
+      "PhilLib.Evidence.based_iff",
+      "PhilLib.Evidence.external_verdict"
+    ]
+  },
+  "squaring": {
+    "title": "A sure three versus an even chance of five",
+    "groups": [
+      "PhilLib.Decision.certain_iff",
+      "PhilLib.Decision.affine_total"
+    ]
+  },
+  "benchmark": {
+    "title": "Identifying state weights with benchmark bets",
+    "groups": [
+      "PhilLib.Decision.induced_iff",
+      "PhilLib.Decision.isolate",
+      "PhilLib.Decision.representation"
+    ]
+  },
+  "ellsberg": {
+    "title": "Common yellow payoff in the Ellsberg urn",
+    "groups": [
+      "PhilLib.Decision.risk_iff",
+      "PhilLib.Decision.Urn.ambiguity",
+      "PhilLib.Decision.Urn.sure_conflict",
+      "PhilLib.Decision.Urn.bag_score"
+    ]
+  },
+  "arrowsplit": {
+    "title": "Finding a decisive voter by splitting a coalition",
+    "groups": [
+      "PhilLib.SocialChoice.ArrowRule.divide",
+      "PhilLib.SocialChoice.Agenda.spare",
+      "PhilLib.SocialChoice.arrow"
+    ]
+  },
+  "promotion-vote": {
+    "title": "From individual incentives to a collective order",
+    "groups": [
+      "PhilLib.SocialChoice.reduction",
+      "PhilLib.SocialChoice.gibbard",
+      "PhilLib.SocialChoice.range_iff",
+      "PhilLib.SocialChoice.arrow"
+    ]
+  },
+  "veto": {
+    "title": "Two voters, two attainable alternatives and a veto",
+    "groups": [
+      "PhilLib.SocialChoice.range_iff",
+      "PhilLib.SocialChoice.binary_exception"
+    ]
+  },
+  "collateral-reason": {
+    "title": "An unjust directive and a separate reason to prevent harm",
+    "groups": [
+      "PhilLib.Recognition.authority_strict",
+      "PhilLib.Recognition.collateral_iff"
+    ]
+  },
+  "true-input": {
+    "title": "Pooled accuracy versus accuracy on true inputs",
+    "groups": [
+      "PhilLib.InferenceReliability.all_true",
+      "PhilLib.InferenceReliability.supported_strict"
+    ]
+  },
+  "method-switch": {
+    "title": "A new method at the nearest counterexample",
+    "groups": [
+      "PhilLib.MethodTracking.constant_iff",
+      "PhilLib.MethodTracking.safety"
+    ]
+  },
+  "observable-network": {
+    "title": "A hidden loop and a reversal of vertex labels",
+    "groups": [
+      "PhilLib.Science.StructureFit.fixed",
+      "PhilLib.Science.StructureFit.reversed_fit",
+      "PhilLib.Science.StructureFit.loopless_fit"
+    ]
+  },
+  "transferred-shoe": {
+    "title": "Direct irrelevance of the shoe and transferred confirmation",
+    "groups": [
+      "PhilLib.Nicod.extensive",
+      "PhilLib.Nicod.strict"
+    ]
+  },
+  "unbalanced-newcomb": {
+    "title": "A larger row and a change in the mechanism",
+    "groups": [
+      "PhilLib.ConditionalChoice.mass",
+      "PhilLib.ConditionalChoice.natural",
+      "PhilLib.ConditionalChoice.mechanism_reversal"
+    ]
+  },
+  "unattained-minimum": {
+    "title": "Tie-free changes approaching the center",
+    "groups": [
+      "PhilLib.Closeness.limit_iff",
+      "PhilLib.Closeness.no_minimum",
+      "PhilLib.Closeness.no_ties"
+    ]
+  },
+  "mixed-designation": {
+    "title": "Changing only the conclusion standard",
+    "groups": [
+      "PhilLib.MixedStandards.strict_iff",
+      "PhilLib.MixedStandards.st_iff",
+      "PhilLib.MixedStandards.closed"
+    ]
+  },
+  "absent-bearer": {
+    "title": "A bearer that disappears without changing identity",
+    "groups": [
+      "PhilLib.Language.PartialDesignation.guarded_iff",
+      "PhilLib.Language.PartialDesignation.required_iff",
+      "PhilLib.Language.PartialDesignation.total_iff"
+    ]
+  },
+  "joint-material-license": {
+    "title": "A joint commitment invisible in the unary profile",
+    "groups": [
+      "PhilLib.Language.MaterialInference.monotone",
+      "PhilLib.Language.MaterialInference.recovers"
+    ]
+  },
+  "mistaken-force": {
+    "title": "A command taken for a request",
+    "groups": [
+      "PhilLib.Language.Uptake.coordinates",
+      "PhilLib.Language.Uptake.command_iff",
+      "PhilLib.Language.Uptake.independence"
+    ]
+  },
+  "mediated-response": {
+    "title": "Natural, controlled and total contrasts",
+    "groups": [
+      "PhilLib.Science.Mediation.reduced_iff",
+      "PhilLib.Science.Mediation.independent"
+    ]
+  },
+  "reporting-route": {
+    "title": "Earlier sources and shared grounds",
+    "groups": [
+      "PhilLib.Testimony.upstream_strict",
+      "PhilLib.Testimony.sharing_strict"
+    ]
+  },
+  "uncertain-answer": {
+    "title": "Conditional distributions under uncertain evidence",
+    "groups": [
+      "PhilLib.Credence.mixture_iff",
+      "PhilLib.Credence.sharp_strict"
+    ]
+  },
+  "factual-ignorance": {
+    "title": "An unobserved fact known in the observed copy",
+    "groups": [
+      "PhilLib.RestrictedFitch.unrestricted",
+      "PhilLib.RestrictedFitch.complement",
+      "PhilLib.RestrictedFitch.learnable"
+    ]
+  },
+  "secondary-competitors": {
+    "title": "Individually consistent but jointly impossible exclusions",
+    "groups": [
+      "PhilLib.Language.SecondaryImplicature.choice",
+      "PhilLib.Language.SecondaryImplicature.blocked",
+      "PhilLib.Language.SecondaryImplicature.separately"
+    ]
+  },
+  "uniform-order": {
+    "title": "Two worlds requiring opposite orders",
+    "groups": [
+      "PhilLib.Language.ProjectionOrders.preserves",
+      "PhilLib.Language.ProjectionOrders.adaptive",
+      "PhilLib.Language.ProjectionOrders.uniform_strict"
+    ]
+  },
+  "makinson-edge": {
+    "title": "Makinson’s one-edge counterexample to rational monotonicity",
+    "groups": [
+      "PhilLib.Defeasible.partial_smooth",
+      "PhilLib.Defeasible.rational_disjunctive"
+    ]
+  },
+  "godel-schmidt": {
+    "title": "Gödel and Schmidt",
+    "groups": [
+      "PhilLib.Language.GodelSchmidt.common_history",
+      "PhilLib.Language.GodelSchmidt.description_iff",
+      "PhilLib.Language.GodelSchmidt.public_credit",
+      "PhilLib.Language.GodelSchmidt.fresh_naming_iff",
+      "PhilLib.Language.Transmission.descriptive_agreement"
+    ]
+  },
+  "sleeping-beauty": {
+    "title": "Sleeping Beauty",
+    "groups": [
+      "PhilLib.SleepingBeauty.waking_coherent",
+      "PhilLib.SleepingBeauty.monday_increase_iff",
+      "PhilLib.SleepingBeauty.fair_weights",
+      "PhilLib.SleepingBeauty.both_halves_iff"
+    ]
+  },
+  "mary": {
+    "title": "Mary’s room",
+    "groups": [
+      "PhilLib.Mary.missing_fact",
+      "PhilLib.Mary.tomato_release",
+      "PhilLib.Mary.knowledge_trilemma"
+    ]
+  },
+  "chinese-room": {
+    "title": "The Chinese room",
+    "groups": [
+      "PhilLib.ChineseRoom.rules_strict",
+      "PhilLib.ChineseRoom.internalization",
+      "PhilLib.ChineseRoom.systems_trilemma"
+    ]
+  },
+  "theseus": {
+    "title": "The ship of Theseus",
+    "groups": [
+      "PhilLib.Theseus.one_at_a_time",
+      "PhilLib.Theseus.disjoint_hulls",
+      "PhilLib.Theseus.service_model",
+      "PhilLib.Theseus.reassembly_trilemma"
+    ]
+  }
+}

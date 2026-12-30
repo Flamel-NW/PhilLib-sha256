@@ -1,0 +1,1840 @@
+[
+  {
+    "key": "PhilLib.Evidence.base_iff",
+    "context": {
+      "source": "williamson-1997",
+      "locator": "P. 722, note 11 on mental states and knowledge."
+    },
+    "passage": "Williamson allows evidence to supervene on mental states if knowledge itself is a mental state.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.base_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.enriched",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.no_twins",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.base_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.enrichment_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Translation.conservative_iff",
+    "context": {
+      "source": "mossakowski-kutz-2011",
+      "locator": "Proposition 16 (Borrowing), PDF p. 11."
+    },
+    "passage": "Surjective model translation suffices to reflect consequence in the stated institution setting.",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Translation.conservative_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.expansion_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.distinguish",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.expansion_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Defeasible.rational_disjunctive",
+    "source": "lehmann-magidor-1992",
+    "passage": "Lehmann and Magidor derive disjunctive rationality for rational relations. Lemma 13 credits Makinson with the converse counterexample on three states with a single preference.",
+    "results": [
+      {
+        "name": "PhilLib.Defeasible.rational_disjunctive",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Defeasible.one_edge",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Defeasible.disjunctive_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Defeasible.cumulative_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.FixedPointTruth.fixed_on_grounded",
+    "source": "kripke-1975",
+    "passage": "The minimal fixed point determines the grounded sentences. Its truth and falsity assignments persist in extensions.",
+    "results": [
+      {
+        "name": "PhilLib.Language.FixedPointTruth.fixed_on_grounded",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.grounded_unique",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.denial_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.consistent_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.denial_unique",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.grounding_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.ties_flat",
+    "results": [
+      {
+        "name": "PhilLib.Interactions.ties_flat",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Interactions.ties_decisive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Interactions.conflict_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Interactions.ties_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Interactions.untied_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.stable_along",
+    "results": [
+      {
+        "name": "PhilLib.Ontological.stable_along",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.premises_conflict_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.possibility_necessity_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.stable_forward_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.stable_reverse_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.recommendation_conflict_iff",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.recommendation_conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Population.critical_total_reversal_iff",
+    "results": [
+      {
+        "name": "PhilLib.Population.critical_total_reversal_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.larger_critical_total_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Nicod.white_shoe_conflict_iff",
+    "results": [
+      {
+        "name": "PhilLib.Nicod.white_shoe_conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Quantified.equivalence_iff_return",
+    "results": [
+      {
+        "name": "PhilLib.Quantified.equivalence_iff_return",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.reversed_conflict_iff",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.reversed_conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Inventory.joint_range_iff",
+    "results": [
+      {
+        "name": "PhilLib.Inventory.joint_range_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.preserves_iff",
+    "results": [
+      {
+        "name": "PhilLib.Intention.preserves_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Agency.eligible_conflict_iff",
+    "results": [
+      {
+        "name": "PhilLib.Agency.eligible_conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.teaching_conflict_iff",
+    "results": [
+      {
+        "name": "PhilLib.Consequences.teaching_conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Complaints.rescue_strict_iff",
+    "results": [
+      {
+        "name": "PhilLib.Complaints.rescue_strict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.UniversalLaw.borrowing_conflict_iff",
+    "results": [
+      {
+        "name": "PhilLib.UniversalLaw.borrowing_conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Statute.narrowing_iff",
+    "results": [
+      {
+        "name": "PhilLib.Statute.narrowing_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Recognition.authority_strict_iff",
+    "results": [
+      {
+        "name": "PhilLib.Recognition.authority_strict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.no_success_iff",
+    "results": [
+      {
+        "name": "PhilLib.MoralClaims.no_success_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Description.single_test_iff_rigid",
+    "results": [
+      {
+        "name": "PhilLib.Language.Description.single_test_iff_rigid",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.LTL.finite_endpoint",
+    "results": [
+      {
+        "name": "PhilLib.LTL.finite_endpoint",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Mediation.effects_of_subsingleton",
+    "results": [
+      {
+        "name": "PhilLib.Science.Mediation.effects_of_subsingleton",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.strategy_iff_finite_changes",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.strategy_iff_finite_changes",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.strategy_of_monotone",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.strategy_iff_monotone",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.infinite_separation",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.infinite_separation",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.agreed_without_uniform",
+    "results": [
+      {
+        "name": "PhilLib.Language.RevisionTruth.agreed_without_uniform",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.step_jtb",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.step_jtb",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.Job.description_only",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "gettier-1963",
+      "locator": "Gettier (1963), pp. 121–122, second preliminary and inference from (d) to (e)."
+    },
+    "passage": "Gettier suggests that the company president assured Smith of Jones’s appointment and that Smith counted Jones’s coins ten minutes earlier. Smith draws the conclusion about whoever gets the job. Gettier requires acceptance on the basis of the deduction and allows justification for a false premise."
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Job.vary_count",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.Job.vary_count",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "gettier-1963",
+      "locator": "Gettier (1963), p. 122, final paragraph of Case I."
+    },
+    "passage": "Gettier suggests that the company president assured Smith of Jones’s appointment and that Smith counted Jones’s coins ten minutes earlier. Smith draws the conclusion about whoever gets the job. Gettier requires acceptance on the basis of the deduction and allows justification for a false premise."
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Cities.three_inferences",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.Cities.three_inferences",
+        "origin": "adapted"
+      }
+    ],
+    "passage": "Jones’s earlier Fords and his present offer of a ride support ownership. Smith has no idea where Brown is. He deduces and accepts three disjunctions. The car is rented and Brown is in Barcelona by coincidence.",
+    "source": "gettier-1963"
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Cities.knowledge_iff",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.Cities.knowledge_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.Cities.collapse_preserves",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "gettier-1963",
+      "locator": "Gettier (1963), p. 123, accidental truth of (h)."
+    },
+    "passage": "Jones’s earlier Fords and his present offer of a ride support ownership. Smith has no idea where Brown is. He deduces and accepts three disjunctions. The car is rented and Brown is in Barcelona by coincidence."
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Barn.cue_reduction",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.Barn.cue_reduction",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "goldman-1976",
+      "locator": "Goldman (1976), pp. 772–773, 783 and 785–786, Henry and (3C)."
+    },
+    "passage": "Henry is looking at a genuine barn and has not yet seen a replica. Goldman distinguishes causally operative features from other aspects of a percept and leaves the selection of relevant alternatives open."
+  },
+  {
+    "key": "PhilLib.Language.Externalism.Water.extension_iff",
+    "results": [
+      {
+        "name": "PhilLib.Language.Externalism.Water.extension_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Externalism.Water.twin_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "putnam-1973",
+      "locator": "Putnam (1973), pp. 701–703, the two local liquids."
+    },
+    "passage": "Speakers can match psychologically in the narrow sense and defer to their local samples despite ignorance of the underlying chemistry. The classification of samples as the same liquid depends on the kind of substance involved."
+  },
+  {
+    "key": "PhilLib.Language.Externalism.Water.chemical_variation",
+    "results": [
+      {
+        "name": "PhilLib.Language.Externalism.Water.chemical_variation",
+        "origin": "adapted"
+      }
+    ],
+    "passage": "Speakers can match psychologically in the narrow sense and defer to their local samples despite ignorance of the underlying chemistry. The classification of samples as the same liquid depends on the kind of substance involved.",
+    "source": "putnam-1973"
+  },
+  {
+    "key": "PhilLib.Newcomb.forecast_payoff",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.forecast_payoff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.bonus_iff_fixed_forecast",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.delayed_gain",
+        "origin": "adapted"
+      }
+    ],
+    "passage": "Nozick presents both arguments, returns to influence in two delayed versions and favors dominance in cell III. His notes distinguish partitions by box contents and by prediction accuracy.",
+    "source": "nozick-1969"
+  },
+  {
+    "key": "PhilLib.Newcomb.recover_forecast",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.recover_forecast",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.correctness_crossing",
+        "origin": "adapted"
+      }
+    ],
+    "passage": "Nozick presents both arguments, returns to influence in two delayed versions and favors dominance in cell III. His notes distinguish partitions by box contents and by prediction accuracy.",
+    "source": "nozick-1969"
+  },
+  {
+    "key": "PhilLib.Newcomb.correctness_value",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.correctness_value",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.both_partitions_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "nozick-1969",
+      "locator": "Nozick (1969), pp. 143–144 nn. 6–8 on the partitions and probabilistic independence"
+    },
+    "passage": "Nozick presents both arguments, returns to influence in two delayed versions and favors dominance in cell III. His notes distinguish partitions by box contents and by prediction accuracy."
+  },
+  {
+    "key": "PhilLib.Agency.missed_alarm_iff",
+    "results": [
+      {
+        "name": "PhilLib.Agency.missed_alarm_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "frankfurt-1969",
+      "locator": "Frankfurt (1969), pp. 835–836, Jones₄ and n. 3."
+    },
+    "passage": "Black is ready to intervene before a contrary decision. Jones acts for his own reasons. Frankfurt asks why the presence of this idle mechanism should change an otherwise favorable responsibility judgment."
+  },
+  {
+    "key": "PhilLib.Agency.standby_trilemma",
+    "results": [
+      {
+        "name": "PhilLib.Agency.standby_trilemma",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Agency.routes_compatible",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "frankfurt-1969",
+      "locator": "Frankfurt (1969), pp. 835–836, comparison with Black absent."
+    },
+    "passage": "Black is ready to intervene before a contrary decision. Jones acts for his own reasons. Frankfurt asks why the presence of this idle mechanism should change an otherwise favorable responsibility judgment. The objection considers a finer description of what the agent is responsible for. Distinguishing acting on one’s own from acting through interference need not posit two action tokens.",
+    "supplement": "capes-swenson-2017"
+  },
+  {
+    "key": "PhilLib.Language.GodelSchmidt.common_history",
+    "results": [
+      {
+        "name": "PhilLib.Language.GodelSchmidt.common_history",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.GodelSchmidt.learner_origin",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.GodelSchmidt.relay_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "kripke-1980",
+      "locator": "Kripke (1980), Lecture II, p. 91 on chains of communication and pp. 96–97 on the qualifications"
+    },
+    "passage": "Kripke asks whether a mistaken description transfers reference to the actual discoverer. He distinguishes deliberate private naming from ordinary transmission and cautions that a causal connection alone may fail."
+  },
+  {
+    "key": "PhilLib.Language.GodelSchmidt.description_iff",
+    "results": [
+      {
+        "name": "PhilLib.Language.GodelSchmidt.description_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.GodelSchmidt.agreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.GodelSchmidt.conflict_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.GodelSchmidt.discovery_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.GodelSchmidt.opposite_verdicts",
+        "origin": "adapted"
+      }
+    ],
+    "passage": "Kripke asks whether a mistaken description transfers reference to the actual discoverer. He distinguishes deliberate private naming from ordinary transmission and cautions that a causal connection alone may fail.",
+    "source": "kripke-1980"
+  },
+  {
+    "key": "PhilLib.Language.GodelSchmidt.public_credit",
+    "results": [
+      {
+        "name": "PhilLib.Language.GodelSchmidt.public_credit",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.GodelSchmidt.no_discoverer",
+        "origin": "adapted"
+      }
+    ],
+    "passage": "Kripke asks whether a mistaken description transfers reference to the actual discoverer. He distinguishes deliberate private naming from ordinary transmission and cautions that a causal connection alone may fail.",
+    "source": "kripke-1980"
+  },
+  {
+    "key": "PhilLib.Language.GodelSchmidt.fresh_naming_iff",
+    "results": [
+      {
+        "name": "PhilLib.Language.GodelSchmidt.fresh_naming_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "kripke-1980",
+      "locator": "Kripke (1980), Lecture II, p. 91 on private reference fixing and p. 96 n. 42 on descriptive baptism"
+    },
+    "passage": "Kripke asks whether a mistaken description transfers reference to the actual discoverer. He distinguishes deliberate private naming from ordinary transmission and cautions that a causal connection alone may fail."
+  },
+  {
+    "key": "PhilLib.SleepingBeauty.waking_coherent",
+    "results": [
+      {
+        "name": "PhilLib.SleepingBeauty.waking_coherent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.monday_update",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.heads_rates",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "elga-2000",
+      "locator": "Elga (2000), §2 on H₁, T₁ and T₂. Lewis (2001), pp. 171–173, §§1–2, equations (2)–(5)"
+    },
+    "passage": "Elga distinguishes three awakenings, gives equal weight to the Tails locations and considers a fair toss after the first awakening to motivate one half upon learning Monday. Lewis shares the Tails symmetry and Monday update. He takes the centered evidence on awakening to be irrelevant to the toss, retains the Sunday half and derives two thirds after the announcement.",
+    "supplement": "lewis-2001"
+  },
+  {
+    "key": "PhilLib.SleepingBeauty.monday_increase_iff",
+    "results": [
+      {
+        "name": "PhilLib.SleepingBeauty.monday_increase_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "lewis-2001",
+      "locator": "Lewis (2001), p. 174, (E6) and (L7), with the conditional fraction from p. 173 (3)"
+    },
+    "passage": "Lewis shares the Tails symmetry and Monday update. He takes the centered evidence on awakening to be irrelevant to the toss, retains the Sunday half and derives two thirds after the announcement."
+  },
+  {
+    "key": "PhilLib.SleepingBeauty.fair_weights",
+    "results": [
+      {
+        "name": "PhilLib.SleepingBeauty.fair_weights",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.elga_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.lewis_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "elga-2000",
+      "locator": "Elga (2000), §2, methods 1–2. Lewis (2001), pp. 173–174, (1), (E1)–(E5) and (L1)–(L6)"
+    },
+    "passage": "Elga distinguishes three awakenings, gives equal weight to the Tails locations and considers a fair toss after the first awakening to motivate one half upon learning Monday. Lewis shares the Tails symmetry and Monday update. He takes the centered evidence on awakening to be irrelevant to the toss, retains the Sunday half and derives two thirds after the announcement.",
+    "supplement": "lewis-2001"
+  },
+  {
+    "key": "PhilLib.SleepingBeauty.both_halves_iff",
+    "results": [
+      {
+        "name": "PhilLib.SleepingBeauty.both_halves_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.waking_trilemma",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.positive_tuesday_conflict",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "lewis-2001",
+      "locator": "Lewis (2001), p. 174, §5 opening paragraph on the incompatible premises, following §§2–4"
+    },
+    "passage": "Lewis shares the Tails symmetry and Monday update. He takes the centered evidence on awakening to be irrelevant to the toss, retains the Sunday half and derives two thirds after the announcement."
+  },
+  {
+    "key": "PhilLib.Mary.missing_fact",
+    "results": [
+      {
+        "name": "PhilLib.Mary.missing_fact",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Mary.missed_not_prior",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mary.only_new_events",
+        "origin": "local"
+      }
+    ],
+    "passage": "The relevant ignorance concerns facts about other people that already held in the room. A new fact about Mary’s own first experience does not by itself reveal such ignorance.",
+    "source": "jackson-1986"
+  },
+  {
+    "key": "PhilLib.Mary.tomato_release",
+    "results": [
+      {
+        "name": "PhilLib.Mary.tomato_release",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mary.tomato_complete",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mary.tomato_prior",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mary.skills_only",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "jackson-1982",
+      "locator": "Jackson (1982), §I, p. 130, and Lewis (1988), 2004 reprint, pp. 98–102, on the three abilities and mixed gains."
+    },
+    "passage": "Jackson gives Mary the physical information about color vision and asks whether her first experience of color reveals something missing from that information. Lewis describes remembering, imagining and recognizing experiences as abilities. He allows ordinary information to accompany these gains while disputing the need for a special kind of phenomenal information.",
+    "supplement": "lewis-experience-1988"
+  },
+  {
+    "key": "PhilLib.Mary.knowledge_trilemma",
+    "results": [
+      {
+        "name": "PhilLib.Mary.knowledge_trilemma",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mary.prior_strict",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "jackson-1986",
+      "locator": "Jackson (1986), §II(i), pp. 293–294, formulation of the argument and challenge to premise (2′)."
+    },
+    "passage": "The relevant ignorance concerns facts about other people that already held in the room. A new fact about Mary’s own first experience does not by itself reveal such ignorance."
+  },
+  {
+    "key": "PhilLib.ChineseRoom.rules_strict",
+    "results": [
+      {
+        "name": "PhilLib.ChineseRoom.rules_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ChineseRoom.room_runs",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "searle-1980",
+      "locator": "Searle (1980), pp. 417–418, Schank’s restaurant examples and the distinction between matching outputs and instantiating formal principles."
+    },
+    "passage": "Searle distinguishes correct answers from following a specified program. He grants the operator both while denying understanding. The systems reply changes the bearer, and Searle responds by moving the records and calculations inside the person."
+  },
+  {
+    "key": "PhilLib.ChineseRoom.internalization",
+    "results": [
+      {
+        "name": "PhilLib.ChineseRoom.internalization",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "searle-1980",
+      "locator": "Searle (1980), p. 419, response to the systems reply, where the operator memorizes records and performs the calculations mentally."
+    },
+    "passage": "Searle distinguishes correct answers from following a specified program. He grants the operator both while denying understanding. The systems reply changes the bearer, and Searle responds by moving the records and calculations inside the person."
+  },
+  {
+    "key": "PhilLib.ChineseRoom.systems_trilemma",
+    "results": [
+      {
+        "name": "PhilLib.ChineseRoom.systems_trilemma",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ChineseRoom.operator_failure",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ChineseRoom.system_failure",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ChineseRoom.systems_reply",
+        "origin": "local"
+      }
+    ],
+    "passage": "Searle distinguishes correct answers from following a specified program. He grants the operator both while denying understanding. The systems reply changes the bearer, and Searle responds by moving the records and calculations inside the person.",
+    "source": "searle-1980"
+  },
+  {
+    "key": "PhilLib.Theseus.one_at_a_time",
+    "results": [
+      {
+        "name": "PhilLib.Theseus.one_at_a_time",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Theseus.repair_path",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Theseus.repair_successor",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "plutarch-theseus",
+      "locator": "Plutarch, Life of Theseus 23.1, Perrin translation, removal and replacement of timbers"
+    },
+    "passage": "The Athenians periodically replace old timbers. Plutarch records disagreement over whether the vessel remains the same. The account leaves the number and order of replacements open."
+  },
+  {
+    "key": "PhilLib.Theseus.disjoint_hulls",
+    "results": [
+      {
+        "name": "PhilLib.Theseus.disjoint_hulls",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Theseus.hull_inventory",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Theseus.timber_exact",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Theseus.timber_successor",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "hobbes-1655",
+      "locator": "Hobbes (1655), De Corpore II.11, PDF p. 1, saving and reassembling planks in the original order"
+    },
+    "passage": "Hobbes imagines complete replacement and a second ship assembled from the saved planks in their original order. Accepting both claims to numerical identity would identify the two ships."
+  },
+  {
+    "key": "PhilLib.Theseus.service_model",
+    "results": [
+      {
+        "name": "PhilLib.Theseus.service_model",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Theseus.timber_model",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Theseus.repair_only",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "plutarch-theseus",
+      "locator": "Plutarch, Life of Theseus 23.1, Perrin translation, opposing judgments about the vessel"
+    },
+    "passage": "The Athenians periodically replace old timbers. Plutarch records disagreement over whether the vessel remains the same. The account leaves the number and order of replacements open."
+  },
+  {
+    "key": "PhilLib.Theseus.reassembly_trilemma",
+    "results": [
+      {
+        "name": "PhilLib.Theseus.reassembly_trilemma",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "hobbes-1655",
+      "locator": "Hobbes (1655), De Corpore II.11, PDF p. 1, the inference from two claims of numerical identity"
+    },
+    "passage": "Hobbes imagines complete replacement and a second ship assembled from the saved planks in their original order. Accepting both claims to numerical identity would identify the two ships."
+  },
+  {
+    "key": "PhilLib.FalseLemmas.least_basis",
+    "source": "gettier-1963",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.least_basis",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.Cities.selective_case",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.Cities.selective_strict",
+        "origin": "local"
+      }
+    ],
+    "passage": "Gettier allows a justified belief to be false and transfers justification to an entailed conclusion when the subject deduces and accepts it on that basis. His second case explicitly lists the three steps."
+  },
+  {
+    "key": "PhilLib.Comparison.separation_iff_hits",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.separation_iff_hits",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.strict_iff_hits",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.conflict_iff_hits",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.trilemma_iff_hits",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.all_separations_iff",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.all_separations_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.transfer_at",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.transfer_pair",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.transfer_pair",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.transfer_failure",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Agreement.Original.four_state",
+    "results": [
+      {
+        "name": "PhilLib.Agreement.Original.four_state",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Agreement.Original.not_common",
+        "origin": "local"
+      }
+    ],
+    "source": "aumann-1976",
+    "passage": "Aumann partitions four equiprobable states first into two pairs and then into a triple and singleton. The event includes the first and last states. Each agent knows the other report at the first state."
+  },
+  {
+    "key": "PhilLib.Decision.Urn.bag_score",
+    "results": [
+      {
+        "name": "PhilLib.Decision.Urn.bag_score",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.Urn.pattern_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "ellsberg-1961",
+      "locator": "Ellsberg (1961), pp. 653–654, the three-color urn and actions I–IV."
+    },
+    "passage": "Thirty balls are red. The remaining sixty have an unknown black and yellow split. The two pairs of bets change their common payoff on yellow."
+  },
+  {
+    "key": "PhilLib.Semantics.Alignment.forward_iff",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Alignment.forward_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Alignment.agreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Alignment.conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Alignment.representable_iff",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Alignment.representable_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Alignment.unique_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Alignment.join_forward",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Alignment.join_forward",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Alignment.translated_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Standards.extension_iff",
+    "results": [
+      {
+        "name": "PhilLib.Standards.extension_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Standards.compatibility_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Standards.conflict_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "feldman-1985",
+      "locator": "p. 15, EJ and attitudes toward a proposition."
+    },
+    "passage": "An evidence-based test motivates the duplicate constraint. Matching sampled process verdicts on one content is a separate condition.",
+    "supplement": "goldman-1979"
+  },
+  {
+    "key": "PhilLib.Standards.all_cutoffs_iff",
+    "results": [
+      {
+        "name": "PhilLib.Standards.all_cutoffs_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Standards.cutoff_strict",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "goldman-1979",
+      "locator": "Reprint PDF p. 7, reliability, frequencies and tendencies."
+    },
+    "passage": "The proof uses finite success frequencies. It quantifies over thresholds without attributing a threshold or sampling method to Goldman.",
+    "supplement": "feldman-1985"
+  },
+  {
+    "key": "PhilLib.Language.Designation.graph_iff",
+    "results": [
+      {
+        "name": "PhilLib.Language.Designation.graph_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Designation.guarded_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Designation.required_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "lewis-1968",
+      "locator": "pp. 114–115, P2 and P5–P6, and p. 118, T2i–T2j."
+    },
+    "passage": "Candidate quantification supplies one side of the test. A partial function that reproduces every guarded or required verdict is a library construction."
+  },
+  {
+    "key": "PhilLib.Language.Designation.stable_iff",
+    "results": [
+      {
+        "name": "PhilLib.Language.Designation.stable_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Designation.joint_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Designation.stable_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Designation.required_strict",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "kripke-1980",
+      "locator": "Lecture I, pp. 48–49 and p. 62 n. 25 on rigidity."
+    },
+    "passage": "Constancy of a bearer where defined is the restricted stability requirement. The disjoint inventory and the representation conflict are further choices.",
+    "supplement": "lewis-1968"
+  },
+  {
+    "key": "PhilLib.Preferences.complete_iff",
+    "results": [
+      {
+        "name": "PhilLib.Preferences.complete_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Preferences.ballot_order",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "arrow-1950",
+      "locator": "PDF pp. 4–5, Axioms I and II and Definition 1."
+    },
+    "passage": "For a complete ranking the absence of a reverse comparison suffices for strict preference. Testing incomplete inputs motivates retaining the forward comparison explicitly."
+  },
+  {
+    "key": "PhilLib.Preferences.sure_above",
+    "results": [
+      {
+        "name": "PhilLib.Preferences.sure_above",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Preferences.best_iff",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "portmore-2007",
+      "locator": "Manuscript p. 7, conditions (1) and (2)."
+    },
+    "passage": "The maximization test uses a fixed ranking. It omits the separate requirement about fitting reasons to prefer an outcome.",
+    "supplement": "anscombe-1963"
+  },
+  {
+    "key": "PhilLib.Preferences.risk_strict",
+    "results": [
+      {
+        "name": "PhilLib.Preferences.risk_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Preferences.ordinal_iff_two",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Preferences.ordinal_conflict",
+        "origin": "local"
+      }
+    ],
+    "context": {
+      "source": "anscombe-1963",
+      "locator": "§3, p. 201, (i)–(iii) on roulette utilities."
+    },
+    "passage": "The paper supplies a setting for expected utility comparisons. Invariance under all strict-order-preserving changes and the exact prize-count boundary are local questions."
+  },
+  {
+    "key": "PhilLib.Language.BeliefContent.profile_iff",
+    "results": [
+      {
+        "name": "PhilLib.Language.BeliefContent.profile_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.BeliefContent.speaker_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.BeliefContent.projected_iff",
+    "results": [
+      {
+        "name": "PhilLib.Language.BeliefContent.projected_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.BeliefContent.tracking_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.BeliefContent.decisive_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.supports_iff",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.supports_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.countermodel_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.exclusion_iff",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.exclusion_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.exhaustiveness_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Standards.rate_roundtrip",
+    "results": [
+      {
+        "name": "PhilLib.Standards.rate_roundtrip",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Standards.rate_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.all_glut",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.all_glut",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.failure_consistent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.no_second_atom",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.two_letter_explosion",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.two_letter_explosion",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.one_letter_middle",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.consistency_threshold",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.independence_threshold",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SleepingBeauty.announcement_specializes",
+    "results": [
+      {
+        "name": "PhilLib.SleepingBeauty.announcement_specializes",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.signal_boundary",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.imperfect_half",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SleepingBeauty.schedule_ratio",
+    "results": [
+      {
+        "name": "PhilLib.SleepingBeauty.schedule_ratio",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SleepingBeauty.offer_frequency",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.matrix_iff",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.matrix_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.realize_regions",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.matrix_sharp",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.matrix_transfer",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.matrix_transfer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.region_coverage",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.box_elim_iff_edge",
+    "results": [
+      {
+        "name": "PhilLib.box_elim_iff_edge",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.diamond_intro_iff_edge",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.box_transfer_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.diamond_transfer_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.diamond_mp",
+    "results": [
+      {
+        "name": "PhilLib.diamond_mp",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.box_chain_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.box_diamond_return_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Determines.pullback",
+    "results": [
+      {
+        "name": "PhilLib.Determines.pullback",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.pair_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.pointwise_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.context_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.predicate_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Determines.not_iff",
+    "results": [
+      {
+        "name": "PhilLib.Determines.not_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.refute_verdict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Preference.asym_of_irrefl_trans",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Preference.asym_of_irrefl_trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.StrictRanking.reverse_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.StrictRanking.pullback",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Preference.undefeated_on_iff",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Preference.undefeated_on_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Preference.undefeated_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Compatible.congr",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.Compatible.congr",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Equivalent.strict_conj_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.equivalent_and_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Strict.congr",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Strict.weaker",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Separates.weaken",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.conflict_iff_of_instances",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.conflict_iff_of_instances",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Conflict.symm",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Conflict.transfer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Conflict.strict_of_common",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.conflict_criterion_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.universal_iff_subset",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.universal_iff_subset",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.strict_universal_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.minimalSufficient_pair_iff",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.minimalSufficient_pair_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.minimalSufficient_pair_iff_of_exact",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.MinimalConflict.pullback_iff",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.MinimalConflict.pullback_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.MinimalSufficient.pullback_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.CoversRegions.of_surjective",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.CoversRegions.of_surjective",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.CoversRegions.compare",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.matrix_agreement_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Alignment.compare",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Alignment.compare",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Alignment.translated_claim",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Predication.predicate_eq_iff",
+    "results": [
+      {
+        "name": "PhilLib.Predication.predicate_eq_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Predication.profile_determines_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Predication.indexed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Predication.readings_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Predication.relation_iff",
+    "results": [
+      {
+        "name": "PhilLib.Predication.relation_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Predication.blocks_relation",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.Spheres.no_invariant_representation",
+    "results": [
+      {
+        "name": "PhilLib.Identity.Spheres.no_invariant_representation",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.relation_of_pii",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Time.during_followedBy",
+    "results": [
+      {
+        "name": "PhilLib.Time.during_followedBy",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.during_total_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.during_next_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.during_comparable",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Time.during_map_iff",
+    "results": [
+      {
+        "name": "PhilLib.Time.during_map_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.during_occurrences",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.during_exchange_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.boxAt_eq_iff",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.boxAt_eq_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Gettier.knows_iff_box",
+    "results": [
+      {
+        "name": "PhilLib.Gettier.knows_iff_box",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Gettier.relevance_alone_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Gettier.knows_transfer_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Gettier.jtb_iff_box",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Gettier.jtb_of_supported_entailment",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.evidentialist_box_iff",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.evidentialist_box_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.ofGettier_evidence_eq_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.support_evidentialist_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.based_of_known_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.Intended.map_iff",
+    "results": [
+      {
+        "name": "PhilLib.Intention.Intended.map_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.Intended.map",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.Intended.reflect",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.realizes_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Agency.attribution_iff",
+    "results": [
+      {
+        "name": "PhilLib.Agency.attribution_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Agency.attribution_conflict_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Agency.pair_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.Reach.propagate",
+    "results": [
+      {
+        "name": "PhilLib.Frame.Reach.propagate",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Frame.Reach.reflect",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Frame.Reach.trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Frame.Reach.iff_invariants",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Quantified.equivalence_iff_return_if_inhabited",
+    "results": [
+      {
+        "name": "PhilLib.Quantified.equivalence_iff_return_if_inhabited",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.cemFor_iff",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.cemFor_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.cemFor_of_cem",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.cemFor_pair_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.cemFor_recovery_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.cemFor_success_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.cemFor_equivalent",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.cemFor_equivalent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.cemFor_strict",
+        "origin": "local"
+      }
+    ]
+  }
+]

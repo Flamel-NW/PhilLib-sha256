@@ -1,0 +1,480 @@
+{
+  "presupposition": {
+    "result": "PhilLib.Language.negation_agreement",
+    "basis": "primary",
+    "work": "P. F. Strawson, 1950, On Referring",
+    "url": "https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/strawson50.pdf",
+    "locator": "Page 330, the response to the present king utterance.",
+    "finding": "Strawson discusses failure to make a true or false assertion on a particular occasion. The equivalence of two negations exactly under uniqueness uses a stronger, uniform semantic gap policy in Lean.",
+    "rival": "If context supplies a salient referent among many, the contextualized utterance can be true or false even though the unqualified predicate fails uniqueness.",
+    "action": "qualify"
+  },
+  "scope": {
+    "result": "PhilLib.Language.Description.scope_iff_rigid",
+    "basis": "primary",
+    "work": "Saul A. Kripke, 1980, Naming and Necessity",
+    "url": "https://warwick.ac.uk/fac/soc/philosophy/news/seminars/consciousness/kripke_nn_lectures_i_ii.pdf",
+    "locator": "Lecture I, note 25 on the teacher of Alexander, p. 62.",
+    "finding": "The example supports a modal scope distinction. The converse from scope agreement to rigidity assumes a unique bearer everywhere, all world-indexed predicates and unrestricted access.",
+    "rival": "Quantifying only over accessible worlds can hide a change of bearer on another component. Requiring designation at each accessible point adds an existence condition.",
+    "action": "revise",
+    "repair": "PhilLib.Language.PartialDesignation.required_iff"
+  },
+  "rigid": {
+    "result": "PhilLib.Language.Character.rigidity_constant_independent",
+    "basis": "primary",
+    "work": "Saul A. Kripke, 1980, Naming and Necessity",
+    "url": "https://warwick.ac.uk/fac/soc/philosophy/news/seminars/consciousness/kripke_nn_lectures_i_ii.pdf",
+    "locator": "Lecture I, pp. 48–49 on Nixon and possible nonexistence.",
+    "finding": "Kripke allows the bearer to be contingent. Independence of rigidity from character constancy is a two-axis result for total maps in PhilLib. Total denotation carries no information about existence.",
+    "rival": "A semantics leaving a term without a bearer where its object is absent can preserve identity across jointly defined worlds while failing persistence of designation.",
+    "action": "revise",
+    "repair": "PhilLib.Language.PartialDesignation.disappearance"
+  },
+  "sense": {
+    "result": "PhilLib.Language.guise_strict",
+    "basis": "primary",
+    "work": "Gottlob Frege, 1892, On Sense and Reference, translated by Max Kölbel",
+    "url": "https://www.ub.edu/grc_logos/wp-content/uploads/files_publication/1263459298-Sense%26Reference.pdf",
+    "locator": "PDF pp. 3–4, the two names of Venus and indirect reference.",
+    "finding": "The same referent may be presented in different ways. Strictness compares tests factoring through Venus with arbitrary tests on the presentation tokens, whose identity is finer than sameness of sense.",
+    "rival": "Identifying two distinct expressions as synonymous would block the witness if they were the only distinct presentations of a referent.",
+    "action": "qualify"
+  },
+  "descriptions": {
+    "result": "PhilLib.Language.Monadic.positive_iff",
+    "basis": "primary",
+    "work": "Bertrand Russell, 1905, On Denoting",
+    "url": "https://www2.lawrence.edu/fast/ryckmant/On%20Denoting.pdf",
+    "locator": "PDF p. 7, analysis of the author of Waverley.",
+    "finding": "The positive analysis combines existence, uniqueness and predication. The monadic formula realizes those three requirements using identity at a fixed interpretation.",
+    "rival": "Taking existence as presupposed changes negative and embedded uses, although the positive truth condition may agree.",
+    "action": "retain"
+  },
+  "liar": {
+    "result": "PhilLib.Truth.liar_trilemma",
+    "basis": "primary",
+    "work": "Alfred Tarski, 1944, The Semantic Conception of Truth and the Foundations of Semantics",
+    "url": "https://inters.org/files/tarski1944.pdf",
+    "locator": "Sections 7–8 on the liar and semantic closure.",
+    "finding": "Tarski derives inconsistency under classical assumptions. PhilLib separates exhaustive support from consistency and makes self-denial a fixed-point equation. Pairwise compatibility uses an expanded four-value space.",
+    "rival": "A typed object language blocks the self-ascription. A partial account can solve the equation with a gap while rejecting exhaustiveness.",
+    "action": "qualify"
+  },
+  "supervaluation": {
+    "result": "PhilLib.Vagueness.disjunction_strict",
+    "basis": "primary",
+    "work": "Bas C. van Fraassen, 1966, Singular Terms, Truth-Value Gaps, and Free Logic",
+    "url": "https://homepages.uc.edu/~martinj/History_of_Logic/Aristotle/De_interpretatione/van-fraassen-gaps-and-singular-terms.pdf",
+    "locator": "Definition 10, PDF p. 8 on all classical valuations over a model.",
+    "finding": "The universal valuation clause motivates supertruth. PhilLib applies it to arbitrary precisifications of a vague proposition. The disjunction separation is an application, with no theory of admissibility taken from Fine.",
+    "rival": "If precisifications all agree on both disjuncts, each supertrue disjunction has a supertrue disjunct. The borderline counterexample depends on allowing disagreement.",
+    "action": "qualify"
+  },
+  "sorites": {
+    "result": "PhilLib.Vagueness.sorites_minimal",
+    "basis": "primary",
+    "work": "Crispin Wright, 1975, On the Coherence of Vague Predicates",
+    "url": "https://crispinjwright.com/wp-content/uploads/2019/04/wright-1975-on-the-coherence-of-vague-predicates.pdf",
+    "locator": "PDF pp. 10–14 on tolerance to marginal change.",
+    "finding": "Wright motivates the importance of small changes. The minimal conflict uses exact forward propagation over a finite, nonempty chain and treats all steps together as one removable commitment.",
+    "rival": "A tolerance policy preserving approximate confidence can lose a little at each step. It need not transport categorical truth to the endpoint.",
+    "action": "qualify"
+  },
+  "normal": {
+    "result": "PhilLib.Modal.k_kd",
+    "basis": "primary",
+    "work": "Lorenz Demey, Logic-Sensitivity of Aristotelian Diagrams in Non-Normal Modal Logics (2021)",
+    "url": "https://www.fondationuniversitaire.be/sites/default/files/demey_2021_logic-sensitivity_of_aristotelian_diagrams_in_non-normal_modal_logics.pdf",
+    "locator": "Definitions 1–3 and the ensuing specification of K and KD",
+    "finding": "Demey uses unrestricted frames for K and serial frames for KD, adding D to the least normal system. PhilLib employs axiom schemata, embeds proofs and uses one dead end to separate theorem sets without assuming completeness.",
+    "rival": "If normal frames must already be reflexive, as in one early usage, every point has a successor and this semantic separation disappears.",
+    "action": "qualify"
+  },
+  "conditional": {
+    "result": "PhilLib.Counterfactual.ThreeWorlds.strict_to_ranked",
+    "basis": "primary",
+    "work": "David Lewis, 1973, Counterfactuals and Comparative Possibility",
+    "url": "https://paperzz.com/doc/7162530/counterfactuals-and-comparative-possibility",
+    "locator": "Pages 428–429, spherical modalities and variable strictness.",
+    "finding": "Lewis allows the relevant threshold of closeness to depend on the antecedent. Lean proves strict inclusion using universal strict accessibility and one fixed three-world distance function. These choices exhibit a separation without characterizing all strict conditionals.",
+    "rival": "Flat rankings make every antecedent world closest, restoring equivalence. Restricting strict accessibility can even remove worlds needed by the ranked test.",
+    "action": "qualify"
+  },
+  "stalnaker": {
+    "result": "PhilLib.Counterfactual.single_iff",
+    "basis": "primary",
+    "work": "Robert Stalnaker, 2011, Conditional Propositions and Conditional Assertions (earlier draft)",
+    "url": "https://fitelson.org/few/few_06/stalnaker.pdf",
+    "locator": "Section II, PDF p. 10, selection function and truth clause.",
+    "finding": "Stalnaker evaluates a consequent at a selected world. Lean recovers singleton selection from conditional excluded middle over all consequents plus a nonempty selection. This local cardinality criterion does not ensure antecedent success or minimal change.",
+    "rival": "With consequents confined to an impoverished language, two selected worlds can agree on every expressible test. Conditional excluded middle would then tolerate ties.",
+    "action": "qualify"
+  },
+  "lewis": {
+    "result": "PhilLib.Interactions.revision_conditional",
+    "basis": "primary",
+    "work": "David Lewis, 1973, Counterfactuals and Comparative Possibility",
+    "url": "https://paperzz.com/doc/7162530/counterfactuals-and-comparative-possibility",
+    "locator": "Pages 424–425, the seven-foot example and Analysis 3.",
+    "finding": "Lewis rejects guaranteed nearest antecedent worlds and uses a witness closer than every counterexample. The original revision comparison quantifies over natural ranks, which always reach a minimum for realized antecedents. It covers only the attained case.",
+    "rival": "In a descending sequence without a closest antecedent world, the minima test accepts every consequent. Requiring a sufficiently close antecedent witness rejects even some consequents that minima accept.",
+    "action": "revise",
+    "repair": "PhilLib.Closeness.limit_iff"
+  },
+  "frames": {
+    "result": "PhilLib.Modal.atom_correspondence",
+    "basis": "primary",
+    "work": "Christoph Benzmüller, Maximilian Claus and Nik Sultana, Systematic Verification of the Modal Logic Cube in Isabelle/HOL (2015)",
+    "url": "https://arxiv.org/pdf/1507.08717",
+    "locator": "§§3.1.1–3.1.5, M, B, D, 4 and 5",
+    "finding": "The Isabelle/HOL development checks all five correspondences using predicates on worlds. PhilLib tests one letter of the formula language over every valuation, allowing the letter to express any such predicate. M is called T here.",
+    "rival": "Fixing a valuation can conceal a missing reflexive edge. A true atom everywhere validates its T instance even on a dead end.",
+    "action": "retain"
+  },
+  "s4": {
+    "result": "PhilLib.Modal.s4_frames",
+    "basis": "primary",
+    "work": "Saul A. Kripke, 1963, Semantical Analysis of Modal Logic I: Normal Modal Propositional Calculi",
+    "url": "https://www.filosoficas.unam.mx/~morado/Cursos/17Modal/Kripke1963I.pdf",
+    "locator": "Section 2, opening definition and transitivity argument, PDF pp. 2–4.",
+    "finding": "Kripke takes a nonempty reflexive model structure with a distinguished point and adds transitivity for S4. Lean characterizes frames validating the whole T and 4 calculus globally with a letter available. The empty carrier is allowed and validates it vacuously.",
+    "rival": "At a designated point, a disconnected failure of transitivity cannot be detected by modal formulas there. The global converse would therefore fail for pointed validity.",
+    "action": "qualify"
+  },
+  "s5": {
+    "result": "PhilLib.Modal.s5_frames",
+    "basis": "primary",
+    "work": "Saul A. Kripke, 1963, Semantical Analysis of Modal Logic I: Normal Modal Propositional Calculi",
+    "url": "https://www.filosoficas.unam.mx/~morado/Cursos/17Modal/Kripke1963I.pdf",
+    "locator": "Section 2, S5 model structures and the characteristic axiom, PDF pp. 2–4.",
+    "finding": "The paper uses equivalence relations for S5. Over unrestricted valuations, validation of the library’s S5 rules and axioms requires exactly that frame property. This characterizes validating frames without establishing proof completeness.",
+    "rival": "Universal accessibility would connect different equivalence classes. Two isolated reflexive points satisfy the theorem and refute this stronger requirement.",
+    "action": "retain"
+  },
+  "kd45": {
+    "result": "PhilLib.Epistemology.s5_iff_factive_kd45",
+    "basis": "primary",
+    "work": "Joseph Y. Halpern, Dov Samet and Ella Segev, 2009, Defining Knowledge in Terms of Belief: The Modal Logic Perspective",
+    "url": "https://www.cs.cornell.edu/home/halpern/papers/definability2.pdf",
+    "locator": "PDF pp. 6–7, the belief axioms and conditions on accessibility.",
+    "finding": "The authors adopt KD45 belief. Lean proves a single-relation frame equivalence after adding universal factivity. It does not settle the paper’s problem of defining a separate knowledge modality.",
+    "rival": "With separate accessibility relations for knowledge and belief, the former can be reflexive while the latter omits the actual world. Factivity of knowledge then fails to upgrade belief to S5.",
+    "action": "qualify"
+  },
+  "fde": {
+    "result": "PhilLib.ManyValued.fde_strict_intersection",
+    "basis": "primary",
+    "work": "Allen P. Hazen and Francis Jeffry Pelletier, 2019, K3, Ł3, LP, RM3, A3, FDE, M: How to Make Many-Valued Logics Work for You",
+    "url": "https://www.uni-log.org/prize/Canada.pdf",
+    "locator": "PDF pp. 14–15, the inference separating FDE from the intersection M.",
+    "finding": "The authors exhibit a contradiction implying excluded middle on a different atom in both three-valued logics, with a mixed glut-and-gap countervaluation in FDE. Lean proves strict inclusion on two-atom single-conclusion sequents. The theorem does not axiomatize M.",
+    "rival": "A restriction forbidding mixed gap-and-glut valuations recovers the intersection of K3 and LP consequence. The strict gap requires allowing both defects in one valuation.",
+    "action": "retain"
+  },
+  "k3": {
+    "result": "PhilLib.ManyValued.k3_strict_classical",
+    "basis": "primary",
+    "work": "Quentin Blomet and Paul Égré, 2024, ST and TS as Product and Sum",
+    "url": "https://d-nb.info/1356351433/34",
+    "locator": "Definitions 2.1–2.5, PDF p. 3.",
+    "finding": "The strict standard requires full truth of the conclusion when all premises are fully true. Lean uses consistent pairs of support bits for this matrix. A gap refutes excluded middle and witnesses strictness for single conclusions.",
+    "rival": "Tolerating the middle value solely at the conclusion restores excluded middle. The same truth operations then give a different consequence relation.",
+    "action": "retain"
+  },
+  "lp": {
+    "result": "PhilLib.ManyValued.lp_strict_classical",
+    "basis": "primary",
+    "work": "Quentin Blomet and Paul Égré, 2024, ST and TS as Product and Sum",
+    "url": "https://d-nb.info/1356351433/34",
+    "locator": "Definitions 2.3–2.7, PDF pp. 3–4.",
+    "finding": "The article presents LP by tolerant satisfaction in the three-valued matrix. The original Lean comparison uses glut-permitting pairs, with explosion as a classical sequent refuted in LP. The representation change deserves its own proof.",
+    "rival": "Encoding the middle value as a gap requires reading tolerance as absence of negative support. Keeping the positive-support test on gaps instead validates explosion and yields K3.",
+    "action": "revise",
+    "repair": "PhilLib.MixedStandards.tolerant_iff"
+  },
+  "classical": {
+    "result": "PhilLib.ManyValued.union_strict_classical",
+    "basis": "primary",
+    "work": "Quentin Blomet and Paul Égré, 2024, ST and TS as Product and Sum",
+    "url": "https://d-nb.info/1356351433/34",
+    "locator": "Definitions 2.4–2.8 and discussion of ST validity, PDF pp. 3–5.",
+    "finding": "The source distinguishes uniform from mixed standards. Lean separates classical consequence from the set-theoretic union of LP and K3 sequents. This union is neither a deductive closure nor the strict-to-tolerant standard.",
+    "rival": "Requiring strict truth for premises and only tolerant truth for the conclusion recovers classical consequence in this constant-free object language. This does not identify the metainferences.",
+    "action": "revise",
+    "repair": "PhilLib.MixedStandards.st_iff"
+  },
+  "quantified": {
+    "result": "PhilLib.Quantified.barcan_iff",
+    "basis": "primary",
+    "work": "Ruth C. Barcan, 1946, A Functional Calculus of First Order Based on Strict Implication",
+    "url": "https://www.informationphilosopher.com/solutions/philosophers/marcus/Barcan_Calculus.pdf",
+    "locator": "PDF p. 3, axiom schema 11.",
+    "finding": "Barcan’s existential-possibility schema motivates the dual universal-box direction. The characterization by decreasing domains is a separate semantic result for a common outer domain and all world-relative predicates.",
+    "rival": "Quantifying over all possible individuals at every world forces both directions even when an independent predicate of local existence varies. The converse to decreasing local existence would be lost.",
+    "action": "qualify"
+  },
+  "branching": {
+    "result": "PhilLib.Time.Examples.determinacy_strict_excludedMiddle",
+    "basis": "primary",
+    "work": "Richmond H. Thomason, Truth After the Fact in Indeterminist Tense Logic (2007)",
+    "url": "https://web.eecs.umich.edu/~rthomaso/documents/indeterminism/indettns.pdf",
+    "locator": "March 24 manuscript, Definitions 2.2(2,4,5) and 2.3",
+    "finding": "Thomason evaluates future claims along a history and uses all histories through the moment for unqualified truth. For node events at a fixed present, the Lean fork validates excluded middle along every history while histories disagree on eventual occurrence.",
+    "rival": "Moving the history quantifier inside a disjunction asks for agreement across histories. The fork can then refute the disjunction that was valid on each history separately.",
+    "action": "qualify"
+  },
+  "modal-maps": {
+    "result": "PhilLib.Modal.image_iff",
+    "basis": "primary",
+    "work": "Andrew Bacon and Kit Fine, The Logic of Logical Necessity (2022 manuscript)",
+    "url": "https://andrew-bacon.github.io/papers/The%20Logic%20of%20Logical%20Necessity.pdf",
+    "locator": "Definition 5 and the preservation statement immediately following it, p. 9",
+    "finding": "The map preserves truth at corresponding points for formulas built from preserved letters. Lean quantifies over a language whose entire valuation is respected, then lifts pointwise preservation to the image of the original model. The check concerns this formulation of the lemma, leaving historical priority open.",
+    "rival": "Requiring truth in the entire target needs coverage. An isolated target point outside the image can falsify an otherwise globally true atom.",
+    "action": "retain"
+  },
+  "monadic": {
+    "result": "PhilLib.Language.Monadic.relational_description",
+    "basis": "primary",
+    "work": "Bertrand Russell, 1905, On Denoting",
+    "url": "https://www2.lawrence.edu/fast/ryckmant/On%20Denoting.pdf",
+    "locator": "PDF p. 7, expansion of the author of Waverley predication.",
+    "finding": "The quantificational paraphrase supports this example. Preservation on embedding it in a relational syntax follows from PhilLib’s translation with unchanged unary assignments and ordinary equality.",
+    "rival": "Adding relation symbols to the description itself permits dependence on other individuals that the original unary restriction cannot express without parameters.",
+    "action": "qualify"
+  },
+  "first-order": {
+    "result": "PhilLib.Language.Monadic.quantifier_strict",
+    "basis": "primary",
+    "work": "Solomon Feferman, What Kind of Logic Is Independence Friendly Logic?",
+    "url": "https://math.stanford.edu/~feferman/papers/hintikka_iia.pdf",
+    "locator": "p. 2, formulas (1)–(2) and the discussion of the first response",
+    "finding": "In Feferman’s four-quantifier example the first existential move may depend on the initial universal choice. Lean isolates that pair of moves and uses equality on two objects to separate a uniform answer from a dependent one. It does not encode the full game.",
+    "rival": "On a singleton domain every dependent choice has a uniform witness. Strictness cannot be inferred for each domain.",
+    "action": "retain"
+  },
+  "intuitionistic": {
+    "result": "PhilLib.IPC.em_iff",
+    "basis": "primary",
+    "work": "Saul A. Kripke, Semantical Analysis of Intuitionistic Logic I (1965)",
+    "url": "https://www.princeton.edu/~hhalvors/restricted/kripke_intuitionism.pdf",
+    "locator": "Section 1, p. 94, indexed excerpt defining model structures and persistence",
+    "finding": "The model has a distinguished point, reflexive transitive access and persistent atomic assignments. Lean tests excluded middle at all points using all persistent valuations. A principal upset detects any irreversible edge. Symmetry characterizes validity in this class.",
+    "rival": "On antisymmetric frames this amounts to the identity order. If valuations are instead forced to be constant, even strict growth cannot refute excluded middle.",
+    "action": "qualify"
+  },
+  "relevance": {
+    "result": "PhilLib.Relevance.sharing_strict",
+    "basis": "primary",
+    "work": "Greg Restall, 1993, Simplified Semantics for Relevant Logics (and Some of Their Rivals)",
+    "url": "https://consequently.org/papers/simpsem.pdf",
+    "locator": "Page 484, revised interpretation clause, and Section 6.1, PDF p. 26, involution for B.",
+    "finding": "Restall sets the ternary relation at the base point to the diagonal and requires an involutive star for B. Using these clauses in a constant-free language, Lean proves variable sharing necessary but insufficient for validity. It makes no claim about every relevant calculus.",
+    "rival": "Adding a truth constant that holds everywhere produces a valid implication from any atom to that constant, defeating the same unrestricted sharing criterion.",
+    "action": "qualify"
+  },
+  "free": {
+    "result": "PhilLib.FO.Free.ui_iff",
+    "basis": "primary",
+    "work": "Marcus Kracht and Oliver Kutz, The Semantics of Modal Predicate Logic I. Counterpart-Frames (2001)",
+    "url": "https://www.inf.unibz.it/~okutz/resources/counterparts_2000.pdf",
+    "locator": "September 3 manuscript, §2, Definitions 2.1 (E! 2) and 2.2, pp. 3–4",
+    "finding": "Kracht and Kutz guard instantiation by existence and treat identity in a variable-only language. Lean extends the test to terms. The converse recovers inner-domain membership using the matrix x ≠ t and outer-domain equality.",
+    "rival": "With no equality and predicates unable to distinguish an outsider from an insider, universal instantiation can hold for that outsider. The converse requires expressive resources.",
+    "action": "qualify"
+  },
+  "linear-time": {
+    "result": "PhilLib.LTL.next_strict",
+    "basis": "primary",
+    "work": "Giuseppe De Giacomo and Moshe Y. Vardi, 2013, Linear Temporal Logic and Linear Dynamic Logic on Finite Traces",
+    "url": "https://www.cs.rice.edu/~vardi/papers/ijcai13.pdf",
+    "locator": "Section 2, PDF p. 2, next-time operator and Last.",
+    "finding": "The paper’s next operator needs a successor. The proof compares it with dual weak next at live positions of finite traces with at least two instants. The final instant witnesses failure of the converse.",
+    "rival": "On an infinite trace with a successor everywhere, strong and weak next coincide. The strictness proof depends on the endpoint.",
+    "action": "retain"
+  },
+  "prior": {
+    "result": "PhilLib.Tense.converse_iff",
+    "basis": "primary",
+    "work": "Frank Wolter, On Logics with Coimplication (1998)",
+    "url": "https://cgi.csc.liv.ac.uk/~frank/publ/paper8.pdf",
+    "locator": "§6, manuscript p. 15, definition of S4.t and tense frames",
+    "finding": "Wolter includes p → GPp and p → HFp and works with a quasi-order and its converse. PhilLib isolates the two interaction axioms. Their validity over all predicates forces independently given relations to be converses even without reflexivity or transitivity.",
+    "rival": "Keeping only one interaction axiom forces one inclusion of edges. The independently given reverse relation may still have extra edges.",
+    "action": "retain"
+  },
+  "conditional-calculi": {
+    "result": "PhilLib.CK.extensions_independent",
+    "basis": "primary",
+    "work": "Andreas Herzig, 1996, SCAN and Systems of Conditional Logic",
+    "url": "https://pure.mpg.de/rest/items/item_1825041_4/component/file_2578236/content?download=true",
+    "locator": "RCK on PDF p. 8 and Sections 3.5.1–3.5.2, CK + ID and CK + CMP.",
+    "finding": "Herzig identifies success and inclusion of the actual antecedent world as separate constraints. The Lean MP axiom corresponds to CMP. Soundness and separating selection models prove independence of the two extended theorem sets.",
+    "rival": "Selecting just the nearest antecedent worlds under strong centering enforces both constraints together. The independent countermodels need the wider class of selections.",
+    "action": "retain"
+  },
+  "paraconsistent": {
+    "result": "PhilLib.ManyValued.detachment_conflict",
+    "basis": "primary",
+    "work": "Graham Priest, 2006, In Contradiction: A Study of the Transconsistent, second edition",
+    "url": "https://eclass.uoa.gr/modules/document/file.php/PHILOSOPHY1048/Graham%20Priest%20-%20In%20Contradiction_%20A%20Study%20of%20the%20Transconsistent%20.pdf",
+    "locator": "Section 6.1, PDF p. 106, material implication and modus ponens, referring to Section 5.2, Fact 3.",
+    "finding": "Priest rejects the material conditional as a general account of implication because it fails detachment in LP. Lean proves a conflict with non-explosion across four specific value regimes. The new truth operation is an independent illustration, without attributing it to Priest.",
+    "rival": "A conditional that passes the consequent through when the antecedent has positive support and returns truth otherwise permits detachment in LP while retaining a counterexample to explosion.",
+    "action": "revise",
+    "repair": "PhilLib.MixedStandards.detachable_strict"
+  },
+  "direct-reference": {
+    "result": "PhilLib.Language.Character.direct_strict",
+    "basis": "primary",
+    "work": "David Kaplan, 1989, Demonstratives",
+    "url": "https://andrewmbailey.com/kap/Kaplan1989D.pdf",
+    "locator": "Section IV, pp. 492–495, especially rigid descriptive example (1).",
+    "finding": "Kaplan distinguishes contribution of an object from a description with constant denotation. The strict implication follows in the tagged model with a context witness. Its strictness depends on retaining those tags.",
+    "rival": "If contributions are identified whenever their intensions agree, the singleton description and the object become indistinguishable by this test.",
+    "action": "retain"
+  },
+  "names": {
+    "result": "PhilLib.Language.Transmission.mistaken_borrower",
+    "basis": "primary",
+    "work": "Saul A. Kripke, 1980, Naming and Necessity",
+    "url": "https://warwick.ac.uk/fac/soc/philosophy/news/seminars/consciousness/kripke_nn_lectures_i_ii.pdf",
+    "locator": "Lecture II, pp. 81–82 on Feynman and pp. 96–97 on baptism and borrowing.",
+    "finding": "The acquisition story permits a borrower to refer without adequate identifying knowledge. This conflict uses a stipulated reference-preserving edge and a rival requiring the borrower’s own uniquely identifying description.",
+    "rival": "A causal description referring back to the source, or a link used to rename someone, evades the fixed two-use conflict.",
+    "action": "qualify"
+  },
+  "semantic-externalism": {
+    "result": "PhilLib.Language.Externalism.twin_conflict",
+    "basis": "primary",
+    "work": "Hilary Putnam, 1975, The Meaning of “Meaning”, excerpt",
+    "url": "https://courses.edx.org/asset-v1%3AMITx%2B24.09x%2B3T2015%2Btype%40asset%2Bblock/16_putnam_meaning_of__meaning_.pdf",
+    "locator": "PDF pp. 4–5, Oscar and his Twin Earth counterpart in 1750.",
+    "finding": "The argument compares narrow duplicates with different extensions. In PhilLib the extension and state identities are data. Their conflict with narrow determination of meaning assumes that meaning determines extension across uses.",
+    "rival": "Treat extension as a joint function of narrow content and environment. Matching narrow content then allows different extensions without contradiction.",
+    "action": "retain"
+  },
+  "kaplan": {
+    "result": "PhilLib.Language.Character.contingent_atUse",
+    "basis": "primary",
+    "work": "David Kaplan, 1989, Demonstratives",
+    "url": "https://andrewmbailey.com/kap/Kaplan1989D.pdf",
+    "locator": "Discussion of (6) and (8), PDF pp. 28–29, I am here now.",
+    "finding": "Kaplan distinguishes truth at every proper context from necessity of the content. The two-point diagonal illustrates that distinction in a fixed structure with identity as its actual-circumstance map.",
+    "rival": "If each content is evaluated only at its own circumstance, diagonal truth and truth over all admitted evaluations coincide.",
+    "action": "retain"
+  },
+  "compositional": {
+    "result": "PhilLib.Language.Projection.substitution_iff",
+    "basis": "primary",
+    "work": "David Kaplan, 1989, Demonstratives",
+    "url": "https://andrewmbailey.com/kap/Kaplan1989D.pdf",
+    "locator": "PDF pp. 26–27, compositional principles (F1) and (F2).",
+    "finding": "Kaplan motivates dependence of complex character on its parts. The Lean converse recovering equality from replacement tests is specific to positive observations with a hole and its negation in the projection grammar.",
+    "rival": "Remove negated tests and positive support alone may fail to distinguish falsity from a gap. Character across contexts also requires a richer equality than local support.",
+    "action": "qualify"
+  },
+  "truth-conditional": {
+    "result": "PhilLib.Language.TruthConditions.recursive_iff",
+    "basis": "primary",
+    "work": "Donald Davidson, 1967, Truth and Meaning",
+    "url": "https://www.uh.edu/~garson/Truth%20and%20Meaning.pdf",
+    "locator": "PDF pp. 7–8 on recursion and Tarski’s Convention T.",
+    "finding": "A recursive truth theory motivates the assignment of sentence conditions from parts. The equivalence here is uniqueness on a fixed propositional grammar, given atomic verdicts and classical truth functions.",
+    "rival": "Alternative atomic interpretations can fit all observations at a sampled circumstance while differing elsewhere. The recursion theorem supplies no empirical identification of the interpretation.",
+    "action": "qualify"
+  },
+  "speech": {
+    "result": "PhilLib.Language.SpeechActs.command_strict",
+    "basis": "primary",
+    "work": "John R. Searle, 1976, A Classification of Illocutionary Acts",
+    "url": "https://pdfcoffee.com/searle-j-a-classification-of-illocutionary-acts-pdf-free.html",
+    "locator": "Dimension (5) of variation, the general and the private, with the cross-reference to preparatory conditions.",
+    "finding": "Searle treats relative status as relevant to classifying a directive and describes the examples probabilistically. Lean turns authority into a necessary condition for commands and holds the remaining tests fixed. The resulting strict implication compares these tests, without reclassifying every command as a request.",
+    "rival": "Requiring the hearer to recognize force and content adds uptake. An authorized and sincere command may be taken for a request even when the action is carried out.",
+    "action": "revise",
+    "repair": "PhilLib.Language.Uptake.uptake_strict"
+  },
+  "grice": {
+    "result": "PhilLib.Language.Implicature.strong_strict",
+    "basis": "primary",
+    "work": "H. P. Grice, 1975, Logic and Conversation",
+    "url": "https://lawandlogic.org/wp-content/uploads/2018/07/grice1975logic-and-conversation.pdf",
+    "locator": "PDF pp. 4–5, maxims of Quantity and Quality.",
+    "finding": "Grice motivates reasoning about informativeness and evidence. The ordering of strong and weak exclusion is deduced from a nonempty possibility set in PhilLib, without deriving a scalar inference from cooperation alone.",
+    "rival": "Assuming the speaker has settled the stronger alternative makes weak and strong exclusion equivalent. Ignorance makes the converse fail.",
+    "action": "qualify"
+  },
+  "inferentialism": {
+    "result": "PhilLib.Language.InferentialRole.representation",
+    "basis": "primary",
+    "work": "Robert B. Brandom, 2000, Articulating Reasons",
+    "url": "https://pages.jh.edu/rrynasi1/HealeySeminar/literature/Brandom2000ArticulatingReasons.pdf",
+    "locator": "Chapter 1, section V on material inference, PDF p. 63.",
+    "finding": "Material inferential connections can determine a conceptual role. The principal-theory representation reconstructs only a preorder of single-premise licenses. It does not recover joint commitments from that preorder.",
+    "rival": "A practice licensing c only from a and b together agrees with the unary fragment but differs on the pair. Quantifying over all closed sets recovers these extra licenses given generalized cut.",
+    "action": "revise",
+    "repair": "PhilLib.Language.MaterialInference.jointly_strict"
+  },
+  "tarski": {
+    "result": "PhilLib.Language.Tarski.adequate_iff",
+    "basis": "primary",
+    "work": "Alfred Tarski, 1944, The Semantic Conception of Truth and the Foundations of Semantics",
+    "url": "https://inters.org/files/tarski1944.pdf",
+    "locator": "Sections 4, 9 and 12 on the T-equivalences, metalanguage and adequacy.",
+    "finding": "Tarski asks that a definition imply every appropriate T-instance. The Lean theorem is extensional uniqueness under all instances at one valuation in a typed propositional fragment.",
+    "rival": "Derivability in a particular formal metatheory or a quantified satisfaction definition needs coding and proof theory beyond the extensional test.",
+    "action": "qualify"
+  },
+  "kripke-truth": {
+    "result": "PhilLib.Language.FixedPointTruth.grounded_iff",
+    "basis": "primary",
+    "work": "Saul A. Kripke, 1975, Outline of a Theory of Truth",
+    "url": "https://www.impan.pl/~kz/truthseminar/Kripke_Outline.pdf",
+    "locator": "pp. 704–706, limit construction, minimality and groundedness.",
+    "finding": "Kripke defines groundedness at the least fixed point and allows ordinal stages. The finite-stage biconditional uses continuity of a grammar in which each expression has finite syntax and no quantifiers over names.",
+    "rival": "A universal sentence over infinitely many individually grounded reports may first receive support after their limit. The proof of a joint finite stage no longer applies.",
+    "action": "qualify"
+  },
+  "revision-truth": {
+    "result": "PhilLib.Language.RevisionTruth.agreed_strict",
+    "basis": "primary",
+    "work": "P. D. Welch, 2001, On Gupta-Belnap Revision Theories of Truth, Kripkean Fixed Points, and the Next Stable Set",
+    "url": "https://people.maths.bris.ac.uk/~mapdw/bslgb.pdf",
+    "locator": "PDF pp. 9 and 13, stably categorical sentences and discussion immediately before Theorem 6.3.",
+    "finding": "Welch distinguishes agreement across all starting hypotheses from studying stability relative to each hypothesis. Lean proves strictness for natural-number iterations with Boolean verdicts. Welch’s varied transfinite sequences and their complexity are outside the model.",
+    "rival": "A truth-teller keeps its initial assignment on successor runs. A transfinite revision policy can impose constraints at limits that the present recurrence does not express.",
+    "action": "qualify"
+  },
+  "lc": {
+    "result": "PhilLib.IPC.prelinearity_iff",
+    "basis": "primary",
+    "work": "Gemma Robles and José M. Méndez, A Note on Gödel-Dummet Logic LC (2021)",
+    "url": "https://czasopisma.uni.lodz.pl/bulletin/article/download/10010/9719",
+    "locator": "pp. 325 and 333–334, cyclic disjunctions and relational semantics",
+    "finding": "The paper includes the two-formula case of its odd-indexed cycle schema, exactly prelinearity. Lean proves the frame test directly for that case using comparability above each node. The paper’s higher cyclic formulas and Dummett’s original matrix argument are outside this check.",
+    "rival": "With a least root, all points lie above it and become comparable. Without it two disconnected chains validate the schema despite global incomparability.",
+    "action": "qualify"
+  },
+  "kc": {
+    "result": "PhilLib.IPC.weak_iff",
+    "basis": "primary",
+    "work": "V. A. Jankov, The Calculus of the Weak Law of Excluded Middle (1968, English translation)",
+    "url": "https://doi.org/10.1070/IM1968v002n05ABEH000690",
+    "locator": "Section 1, p. 997, indexed excerpt on the added axiom and algebraic models",
+    "finding": "Jankov adds the disjunction of a negation and its double negation to intuitionistic logic. The indexed result supplies a relational characterization by local common extensions on preorders. This is a different semantic presentation from the algebraic one in the paper.",
+    "rival": "A finite rooted partial order with that property has a greatest point. The natural-number chain has common extensions without a greatest point, blocking the same conclusion in general.",
+    "action": "qualify"
+  },
+  "goedel-modal": {
+    "result": "PhilLib.IPC.stable",
+    "basis": "primary",
+    "work": "Rodrigo Nicolau Almeida, 2024, Polyatomic Logics and Generalized Blok–Esakia Theory",
+    "url": "https://pure.uva.nl/ws/files/310368946/exad043.pdf",
+    "locator": "Definition 4.10 and Example 4.11, PDF p. 25, the GMT selector.",
+    "finding": "Almeida treats the box as an idempotent selector in S4 and uses the fixed elements as the context for translation. Lean proves stability of every translated formula at the level of relational models, using persistence and reflexivity. This covers one part of the algebraic account.",
+    "rival": "Leaving atoms unboxed allows an atom true now to fail later. Stability of the translation already fails on that atom unless valuations persist independently.",
+    "action": "retain"
+  }
+}

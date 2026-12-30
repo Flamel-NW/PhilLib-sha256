@@ -54,7 +54,8 @@ theorem known_equivalent_reconstruction (obs : X → B) :
       (fun t => ∃ f : {b : B // ∃ x, obs x = b} → C, ∀ x, f ⟨obs x, x, rfl⟩ = t x) :=
   fun t => (determination_equivalent_known obs t).symm.trans (Determines.iff_factor obs t)
 
-/-- One measurement determines another exactly when it preserves everything the latter reveals. -/
+/-- A finer measurement determines the coarser one exactly when every proposition
+known from the coarser measurement at a point is known from the finer one there. -/
 theorem refinement_equivalent_knowledge (fine : X → B) :
     Equivalent (Determines (C := C) fine)
       (fun coarse => ∀ p, Entails (Box (Indistinguishable coarse) p)
@@ -65,7 +66,9 @@ theorem refinement_equivalent_knowledge (fine : X → B) :
 /-- Collecting extra observations preserves identification, regardless of their content. -/
 theorem known_with_extra (obs : X → B) {D : Type} (extra : X → D) :
     Implies (Known (C := C) obs) (Known (fun x => (obs x, extra x))) :=
-  fun _ h x y he => h x y (congrArg Prod.fst he)
+  fun t h => (determination_equivalent_known _ t).mp
+    ((Determines.post (fun x => (obs x, extra x)) Prod.fst).trans
+      ((determination_equivalent_known obs t).mpr h))
 
 /-- In the direct-cause model, observations leave the forced-true outcome at false background open. -/
 theorem direct_ignorance :
@@ -107,16 +110,9 @@ theorem strong_equivalent_known (physical : W → I → P) :
 theorem weak_equivalent_known (physical : W → I → P) :
     Equivalent (Supervenience.Weak (M := M) physical)
       (fun mental => Known (fun z : W × I => (z.1, physical z.1 z.2))
-        (fun z => mental z.1 z.2)) := by
-  intro mental
-  refine Iff.trans ?_ (determination_equivalent_known
-    (fun z : W × I => (z.1, physical z.1 z.2)) (fun z => mental z.1 z.2))
-  constructor
-  · rintro h ⟨w, i⟩ ⟨v, j⟩ he
-    have same : w = v := congrArg Prod.fst he
-    subst v
-    exact h w i j (congrArg Prod.snd he)
-  · exact fun h w i j he => h (w, i) (w, j) (congrArg (Prod.mk w) he)
+        (fun z => mental z.1 z.2)) :=
+  fun mental => (Determines.context_iff physical mental).symm.trans
+    (determination_equivalent_known _ _)
 
 /-- Fixed-label global supervenience concerns knowing the whole mental distribution. -/
 theorem global_equivalent_known (physical : W → I → P) :

@@ -1,0 +1,1430 @@
+[
+  {
+    "title": "Proposition and predicate",
+    "terms": [
+      "PhilLib.Intension",
+      "PhilLib.Valid",
+      "PhilLib.Entails"
+    ],
+    "scope": "An intension is a predicate on worlds. Coextensive predicates cannot encode distinct senses here."
+  },
+  {
+    "title": "Binary relation and modality",
+    "terms": [
+      "PhilLib.Relation",
+      "PhilLib.Box",
+      "PhilLib.Diamond"
+    ],
+    "scope": "A box is universal over successors. Existence requires a separate seriality premise."
+  },
+  {
+    "title": "Sentence and theory",
+    "terms": [
+      "PhilLib.Semantics.Theory",
+      "PhilLib.Semantics.Satisfaction",
+      "PhilLib.Semantics.Models"
+    ],
+    "scope": "A sentence type can be syntactic or semantic. A theory selects premises without closing them under inference."
+  },
+  {
+    "title": "Inference",
+    "terms": [
+      "PhilLib.Semantics.Calculus",
+      "PhilLib.Semantics.Sound",
+      "PhilLib.Semantics.Complete",
+      "PhilLib.Semantics.Consequence",
+      "PhilLib.Semantics.Countermodel"
+    ],
+    "scope": "Proof and model consequence use separate judgments. An empty model class validates every sentence."
+  },
+  {
+    "title": "Translation",
+    "terms": [
+      "PhilLib.Semantics.Translation",
+      "PhilLib.Semantics.Translation.Interprets",
+      "PhilLib.Semantics.Translation.Expands",
+      "PhilLib.Semantics.Translation.Conservative",
+      "PhilLib.Semantics.Translation.ProofConservative",
+      "PhilLib.Semantics.Translation.Isolates"
+    ],
+    "scope": "Check the direction of the reduct and specify which axioms are added."
+  },
+  {
+    "title": "Comparison",
+    "terms": [
+      "PhilLib.Comparison.Implies",
+      "PhilLib.Comparison.Equivalent",
+      "PhilLib.Comparison.Strict",
+      "PhilLib.Comparison.Conflict",
+      "PhilLib.Comparison.Independent"
+    ],
+    "scope": "The two positions share a carrier. A theorem comparing frame predicates alone does not compare calculi."
+  },
+  {
+    "title": "Background and deletions",
+    "terms": [
+      "PhilLib.Comparison.restrict",
+      "PhilLib.Comparison.MinimalConflict",
+      "PhilLib.Comparison.MinimalSufficient"
+    ],
+    "scope": "Retained premises differ by index. The background stays fixed."
+  },
+  {
+    "title": "Modal syntax",
+    "terms": [
+      "PhilLib.Modal.Formula",
+      "PhilLib.Modal.Model",
+      "PhilLib.Modal.eval",
+      "PhilLib.Modal.Provable",
+      "PhilLib.Modal.global",
+      "PhilLib.Modal.localTruth"
+    ],
+    "scope": "A whole-model axiom is stronger than a premise true only at a designated world."
+  },
+  {
+    "title": "Individual and domain",
+    "terms": [
+      "PhilLib.Quantified.Domain",
+      "PhilLib.Quantified.All",
+      "PhilLib.Language.Monadic.Sentence",
+      "PhilLib.Language.Monadic.holds"
+    ],
+    "scope": "The varying predicate of existence in modal logic differs from a fixed monadic domain."
+  },
+  {
+    "title": "Property and identity",
+    "terms": [
+      "PhilLib.Identity.Family",
+      "PhilLib.Identity.Indiscernible",
+      "PhilLib.Identity.Thisnesses",
+      "PhilLib.Language.Rigid"
+    ],
+    "scope": "Specify the available properties before concluding that duplicates must coincide."
+  },
+  {
+    "title": "Descriptions",
+    "terms": [
+      "PhilLib.Language.The",
+      "PhilLib.Language.Unique",
+      "PhilLib.Language.presupposing",
+      "PhilLib.Language.Monadic.description"
+    ],
+    "scope": "Distinguish uniqueness as an assertion from uniqueness as a presupposition."
+  },
+  {
+    "title": "Truth and evidence",
+    "terms": [
+      "PhilLib.Language.PartialTruth",
+      "PhilLib.ManyValued.Value",
+      "PhilLib.Truth.Gap",
+      "PhilLib.Truth.Glut"
+    ],
+    "scope": "An explicit disjointness field excludes a glut in the partial account. Four-valued support need not be disjoint."
+  },
+  {
+    "title": "Fact and ground",
+    "terms": [
+      "PhilLib.Grounding.Strict",
+      "PhilLib.Grounding.Fundamental"
+    ],
+    "scope": "The fact type is a parameter. A binary edge does not express joint grounding by a plurality."
+  },
+  {
+    "title": "Parts and wholes",
+    "terms": [
+      "PhilLib.Mereology.Parthood",
+      "PhilLib.Mereology.Overlap",
+      "PhilLib.Mereology.Fusion"
+    ],
+    "scope": "Existence of a fusion needs its own premise."
+  },
+  {
+    "title": "Time and persistence",
+    "terms": [
+      "PhilLib.Time.Cone",
+      "PhilLib.Time.Inevitable",
+      "PhilLib.PersonalIdentity.Continuous",
+      "PhilLib.PersonalIdentity.Single",
+      "PhilLib.Time.During",
+      "PhilLib.Time.followedBy",
+      "PhilLib.Time.occurrences"
+    ],
+    "scope": "Represented histories and date-labeled stages support different notions of time."
+  },
+  {
+    "title": "Agent and information",
+    "terms": [
+      "PhilLib.Epistemology.Operator",
+      "PhilLib.Epistemology.KD45",
+      "PhilLib.Agreement.Partition",
+      "PhilLib.Agreement.Common"
+    ],
+    "scope": "A partition models one information structure. Nonfactive belief requires a more permissive relation."
+  },
+  {
+    "title": "Belief change",
+    "terms": [
+      "PhilLib.BeliefRevision.Change",
+      "PhilLib.BeliefRevision.expand",
+      "PhilLib.BeliefRevision.harper",
+      "PhilLib.BeliefRevision.levi"
+    ],
+    "scope": "More live worlds usually mean fewer accepted propositions."
+  },
+  {
+    "title": "Action and responsibility",
+    "terms": [
+      "PhilLib.Agency.Situation",
+      "PhilLib.Agency.Alternative",
+      "PhilLib.Agency.PAP"
+    ],
+    "scope": "An alternative outcome by varying a decision does not itself determine responsibility."
+  },
+  {
+    "title": "Obligation",
+    "terms": [
+      "PhilLib.Deontic.Monadic",
+      "PhilLib.Deontic.Dyadic"
+    ],
+    "scope": "Compare unconditional ideal access with conditional selection under an antecedent."
+  },
+  {
+    "title": "Preference and social choice",
+    "terms": [
+      "PhilLib.SocialChoice.Preference",
+      "PhilLib.SocialChoice.StrictRanking",
+      "PhilLib.SocialChoice.majority"
+    ],
+    "scope": "A relation is a candidate output. A rule additionally ranges over profiles."
+  },
+  {
+    "title": "Event and probability",
+    "terms": [
+      "PhilLib.Agreement.Prior",
+      "PhilLib.Agreement.Posterior",
+      "PhilLib.Confirmation.Table",
+      "PhilLib.Confirmation.Raises"
+    ],
+    "scope": "Weighted event counts and a two-by-two table are different representations. Check normalization before moving between them."
+  },
+  {
+    "title": "Intervention and causal relevance",
+    "terms": [
+      "PhilLib.Science.Model",
+      "PhilLib.Science.observe",
+      "PhilLib.Science.intervene",
+      "PhilLib.Causation.Situation",
+      "PhilLib.Causation.ButFor"
+    ],
+    "scope": "An observation fixes an actual treatment. An intervention varies it holding the stated background fixed."
+  },
+  {
+    "title": "Dependence",
+    "terms": [
+      "PhilLib.Determines",
+      "PhilLib.Supervenience.Profile",
+      "PhilLib.Supervenience.Global"
+    ],
+    "scope": "Extensional determination does not imply explanatory or causal priority."
+  },
+  {
+    "title": "Terms, binders and assignments",
+    "terms": [
+      "PhilLib.FO.Signature",
+      "PhilLib.FO.Term",
+      "PhilLib.FO.Formula",
+      "PhilLib.FO.extend",
+      "PhilLib.FO.substitute",
+      "PhilLib.FO.instantiate",
+      "PhilLib.Language.Monadic.intoFO"
+    ],
+    "scope": "Arity is typed. Each binder adds its own variable and shifts the older variables."
+  },
+  {
+    "title": "Range and denotation",
+    "terms": [
+      "PhilLib.FO.evalOn",
+      "PhilLib.FO.Free.Policy",
+      "PhilLib.FO.Free.assess",
+      "PhilLib.FO.Free.UI",
+      "PhilLib.FO.Free.EG"
+    ],
+    "scope": "Compare an outer term value with inner quantifier eligibility. The two rule tests use positive semantics."
+  },
+  {
+    "title": "Information and persistence",
+    "terms": [
+      "PhilLib.IPC.Base",
+      "PhilLib.IPC.Valuation",
+      "PhilLib.IPC.forces",
+      "PhilLib.IPC.EM",
+      "PhilLib.IPC.Prelinearity",
+      "PhilLib.IPC.WeakEM"
+    ],
+    "scope": "Heredity constrains atomic information. Implication considers all future extensions of a stage."
+  },
+  {
+    "title": "Modal interpretation",
+    "terms": [
+      "PhilLib.IPC.goedel",
+      "PhilLib.IPC.interior",
+      "PhilLib.IPC.embedding",
+      "PhilLib.IPC.Convergence",
+      "PhilLib.IPC.OrderedPossibilities"
+    ],
+    "scope": "Use the same preorder on the two sides. The target permits arbitrary modal valuations."
+  },
+  {
+    "title": "Axioms and theorem sets",
+    "terms": [
+      "PhilLib.Modal.Schema",
+      "PhilLib.Modal.System",
+      "PhilLib.Modal.axioms",
+      "PhilLib.Modal.derives",
+      "PhilLib.Modal.Validates"
+    ],
+    "scope": "The first comparison is on formulas and the second asks which frames validate every derivation."
+  },
+  {
+    "title": "Basing and false lemmas",
+    "terms": [
+      "PhilLib.FalseLemmas.Episode",
+      "PhilLib.FalseLemmas.Clean",
+      "PhilLib.FalseLemmas.Augmented"
+    ],
+    "scope": "Actual use of a premise matters even when the conclusion is true for other reasons."
+  },
+  {
+    "title": "Reliability and duplicates",
+    "terms": [
+      "PhilLib.Reliability.Sample",
+      "PhilLib.Reliability.Rate",
+      "PhilLib.Reliability.Reliable",
+      "PhilLib.Reliability.Internal"
+    ],
+    "scope": "Compare a cutoff on a fixed population of process tokens with invariance among mental duplicates."
+  },
+  {
+    "title": "Total evidence",
+    "terms": [
+      "PhilLib.Evidence.Profile",
+      "PhilLib.Evidence.EvidenceIsKnowledge",
+      "PhilLib.Evidence.Evidentialist",
+      "PhilLib.Evidence.InternalEvidence",
+      "PhilLib.Evidence.FixesKnowledge",
+      "PhilLib.Evidence.enrich",
+      "PhilLib.Evidence.ofGettier"
+    ],
+    "scope": "Test determination by a chosen description before and after adding what is known."
+  },
+  {
+    "title": "Reasons and coherence",
+    "terms": [
+      "PhilLib.Regress.System",
+      "PhilLib.Regress.Foundations",
+      "PhilLib.Regress.InfiniteDefense",
+      "PhilLib.Coherence.Deductive",
+      "PhilLib.Coherence.Redundant"
+    ],
+    "scope": "Chains of reasons and holistic support by a set of claims use distinct models."
+  },
+  {
+    "title": "Contextual knowledge attribution",
+    "terms": [
+      "PhilLib.Skepticism.Policy",
+      "PhilLib.Skepticism.Effective",
+      "PhilLib.Skepticism.Attributed",
+      "PhilLib.Skepticism.Transfer"
+    ],
+    "scope": "Distinguish closure in a single context from inference across changing alternatives."
+  },
+  {
+    "title": "Existential dependence",
+    "terms": [
+      "PhilLib.Dependence.Rigid",
+      "PhilLib.Dependence.Generic",
+      "PhilLib.Dependence.Uniform",
+      "PhilLib.Dependence.Asymmetric"
+    ],
+    "scope": "A role may have different bearers across worlds. Existential requirements alone do not specify explanation."
+  },
+  {
+    "title": "Essence and necessity",
+    "terms": [
+      "PhilLib.Essence.Categorical",
+      "PhilLib.Essence.Conditional",
+      "PhilLib.Essence.Analysis",
+      "PhilLib.Essence.Invariant"
+    ],
+    "scope": "Essentiality and modal properties have separate interpretations."
+  },
+  {
+    "title": "Material constitution",
+    "terms": [
+      "PhilLib.Constitution.AtIssue",
+      "PhilLib.Constitution.Identical",
+      "PhilLib.Constitution.ActualAgreement",
+      "PhilLib.Constitution.ModalAgreement"
+    ],
+    "scope": "Actual and possible material histories provide distinct tests of identity."
+  },
+  {
+    "title": "Qualities and resemblance",
+    "terms": [
+      "PhilLib.Qualities.Particular",
+      "PhilLib.Qualities.Shared",
+      "PhilLib.Qualities.BundleIdentity",
+      "PhilLib.Qualities.QualitativePII",
+      "PhilLib.Qualities.classes"
+    ],
+    "scope": "Compare inventories of qualities with inventories of resemblance classes."
+  },
+  {
+    "title": "Instantaneous parts",
+    "terms": [
+      "PhilLib.Persistence.Slice",
+      "PhilLib.Persistence.SliceFusion",
+      "PhilLib.Persistence.Sliced",
+      "PhilLib.Persistence.AllPartsPresent"
+    ],
+    "scope": "The part relation is atemporal. The lifespan of a part is recorded separately."
+  },
+  {
+    "title": "Character and content",
+    "terms": [
+      "PhilLib.Language.Character.Term",
+      "PhilLib.Language.Character.Contribution",
+      "PhilLib.Language.Character.RigidAtUse",
+      "PhilLib.Language.Character.AtUse"
+    ],
+    "scope": "Context fixes a contribution before assessment at a circumstance."
+  },
+  {
+    "title": "Environment and name transmission",
+    "terms": [
+      "PhilLib.Language.Externalism.Variation",
+      "PhilLib.Language.Externalism.Internal",
+      "PhilLib.Language.Transmission.History",
+      "PhilLib.Language.Transmission.Inherits"
+    ],
+    "scope": "Environmental variation and a history of name borrowing test different determinants of reference."
+  },
+  {
+    "title": "Presupposition projection",
+    "terms": [
+      "PhilLib.Language.Projection.Forward",
+      "PhilLib.Language.Projection.strong",
+      "PhilLib.Language.Projection.Formula",
+      "PhilLib.Language.Projection.Licensed",
+      "PhilLib.Language.Projection.update"
+    ],
+    "scope": "A connective can pass its left conjunct to the local context of its right conjunct."
+  },
+  {
+    "title": "Thought and armchair access",
+    "terms": [
+      "PhilLib.Armchair.Case",
+      "PhilLib.Armchair.Self",
+      "PhilLib.Armchair.Link",
+      "PhilLib.Armchair.Empirical",
+      "PhilLib.Armchair.Deduction"
+    ],
+    "scope": "Availability of a particular conditional is a separate premise from general closure under modus ponens."
+  },
+  {
+    "title": "Relevant implication",
+    "terms": [
+      "PhilLib.Relevance.Frame",
+      "PhilLib.Relevance.Formula",
+      "PhilLib.Relevance.eval",
+      "PhilLib.Relevance.Occurs",
+      "PhilLib.Relevance.Shares",
+      "PhilLib.Relevance.signs"
+    ],
+    "scope": "Normality constrains the ternary relation. A site and its twin recover the two kinds of support."
+  },
+  {
+    "title": "Explosion and detachment",
+    "terms": [
+      "PhilLib.ManyValued.Paraconsistent",
+      "PhilLib.ManyValued.Detaches",
+      "PhilLib.ManyValued.DisjunctiveSyllogism",
+      "PhilLib.ManyValued.material"
+    ],
+    "scope": "The conditional here abbreviates a disjunction. The comparison ranges over four support regimes."
+  },
+  {
+    "title": "Conditional proof",
+    "terms": [
+      "PhilLib.CK.Formula",
+      "PhilLib.CK.Derives",
+      "PhilLib.CK.Validates",
+      "PhilLib.CK.Success",
+      "PhilLib.CK.Centered"
+    ],
+    "scope": "RCEA and RCK are inference rules. ID and MP impose different selection constraints."
+  },
+  {
+    "title": "Defeasible inference",
+    "terms": [
+      "PhilLib.Defeasible.Accept",
+      "PhilLib.Defeasible.Cut",
+      "PhilLib.Defeasible.Cautious",
+      "PhilLib.Defeasible.Rational",
+      "PhilLib.Defeasible.Smooth",
+      "PhilLib.Defeasible.Disjunctive"
+    ],
+    "scope": "A fixed selection row licenses consequences. Accepted and merely compatible additions differ."
+  },
+  {
+    "title": "Direction of tense",
+    "terms": [
+      "PhilLib.Tense.F",
+      "PhilLib.Tense.P",
+      "PhilLib.Tense.G",
+      "PhilLib.Tense.H",
+      "PhilLib.Tense.LinF",
+      "PhilLib.Tense.Ever",
+      "PhilLib.Tense.Exchange"
+    ],
+    "scope": "The past reverses the temporal relation. Global comparability can fail even if both directions are locally linear."
+  },
+  {
+    "title": "Trace and eventual fulfillment",
+    "terms": [
+      "PhilLib.LTL.Horizon",
+      "PhilLib.LTL.Next",
+      "PhilLib.LTL.WeakNext",
+      "PhilLib.LTL.Until",
+      "PhilLib.LTL.Recurs",
+      "PhilLib.LTL.Stabilizes"
+    ],
+    "scope": "Finite and infinite runs share an inclusive future and differ in the availability of a final step."
+  },
+  {
+    "title": "Epistemic causation",
+    "terms": [
+      "PhilLib.CausalKnowledge.History",
+      "PhilLib.CausalKnowledge.Path",
+      "PhilLib.CausalKnowledge.Connected",
+      "PhilLib.CausalKnowledge.Appropriate"
+    ],
+    "scope": "A directed link and a common cause give different kinds of connection. Admissible paths constrain the account."
+  },
+  {
+    "title": "Apt performance",
+    "terms": [
+      "PhilLib.Virtue.Performance",
+      "PhilLib.Virtue.Accurate",
+      "PhilLib.Virtue.Adroit",
+      "PhilLib.Virtue.Apt",
+      "PhilLib.Virtue.Reflective"
+    ],
+    "scope": "Separate success, competence, credit and higher-order appraisal."
+  },
+  {
+    "title": "Probabilistic coherence",
+    "terms": [
+      "PhilLib.Credence.Space",
+      "PhilLib.Credence.Book",
+      "PhilLib.Credence.Coherent",
+      "PhilLib.Credence.NoBook",
+      "PhilLib.Credence.NoWeakBook"
+    ],
+    "scope": "The event space is finite. Avoiding uniform loss and avoiding weak loss differ on null possibilities."
+  },
+  {
+    "title": "Bayesian change",
+    "terms": [
+      "PhilLib.Credence.Update",
+      "PhilLib.Credence.condition",
+      "PhilLib.Credence.Ratios",
+      "PhilLib.Credence.Certain"
+    ],
+    "scope": "Conditionalization relates two books under a specified observation of positive prior weight."
+  },
+  {
+    "title": "Testimonial support",
+    "terms": [
+      "PhilLib.Testimony.Reception",
+      "PhilLib.Testimony.Inherits",
+      "PhilLib.Testimony.Generated",
+      "PhilLib.Testimony.Reduction",
+      "PhilLib.Testimony.Presumption"
+    ],
+    "scope": "A recipient may gain reasons or knowledge. The source and recipient are assessed separately."
+  },
+  {
+    "title": "Truth and inferential role",
+    "terms": [
+      "PhilLib.Language.TruthConditions.Recursive",
+      "PhilLib.Language.TruthConditions.Fits",
+      "PhilLib.Language.InferentialRole.Practice",
+      "PhilLib.Language.InferentialRole.SameRole",
+      "PhilLib.Language.InferentialRole.SameTruth"
+    ],
+    "scope": "Compare a recursive interpretation with an inferential practice on a shared language."
+  },
+  {
+    "title": "Levels and fixed points of truth",
+    "terms": [
+      "PhilLib.Language.Tarski.Meta",
+      "PhilLib.Language.Tarski.Adequate",
+      "PhilLib.Language.FixedPointTruth.Scheme",
+      "PhilLib.Language.FixedPointTruth.Transparent",
+      "PhilLib.Language.FixedPointTruth.least",
+      "PhilLib.Language.FixedPointTruth.ConsistentFix",
+      "PhilLib.Language.FixedPointTruth.UniqueConsistent"
+    ],
+    "scope": "Quotation has a level in the typed model. Named sentences in the partial model may refer to one another."
+  },
+  {
+    "title": "Revision of truth assignments",
+    "terms": [
+      "PhilLib.Language.RevisionTruth.run",
+      "PhilLib.Language.RevisionTruth.Stable",
+      "PhilLib.Language.RevisionTruth.Agreed",
+      "PhilLib.Language.RevisionTruth.Uniform",
+      "PhilLib.LTL.stream"
+    ],
+    "scope": "Keep one run distinct from agreement across initial hypotheses or a bound uniform in the hypothesis."
+  },
+  {
+    "title": "Illocutionary force",
+    "terms": [
+      "PhilLib.Language.SpeechActs.Move",
+      "PhilLib.Language.SpeechActs.Force",
+      "PhilLib.Language.SpeechActs.Felicitous",
+      "PhilLib.Language.SpeechActs.Satisfied"
+    ],
+    "scope": "The conditions for making a move and the conditions under which its content is realized are separate."
+  },
+  {
+    "title": "Implicature and alternatives",
+    "terms": [
+      "PhilLib.Language.Implicature.View",
+      "PhilLib.Language.Implicature.Stronger",
+      "PhilLib.Language.Implicature.Weak",
+      "PhilLib.Language.Implicature.Strong"
+    ],
+    "scope": "The alternative set, expectations about belief and the conversational setting affect the inference."
+  },
+  {
+    "title": "Existence and quantifier range",
+    "terms": [
+      "PhilLib.Inventory.Model",
+      "PhilLib.Inventory.ActualistAt",
+      "PhilLib.Inventory.PossibilistAt",
+      "PhilLib.Inventory.BroadAt"
+    ],
+    "scope": "Occurrence at an index and eligibility as a quantifier witness are distinct."
+  },
+  {
+    "title": "Worlds and counterparts",
+    "terms": [
+      "PhilLib.Worlds.Atlas",
+      "PhilLib.Worlds.Concrete",
+      "PhilLib.Worlds.Mates",
+      "PhilLib.Counterpart.Could",
+      "PhilLib.Counterpart.Must",
+      "PhilLib.Counterpart.UniqueAt"
+    ],
+    "scope": "World membership, accessibility and counterpart relations play different roles."
+  },
+  {
+    "title": "Temporal inventory",
+    "terms": [
+      "PhilLib.TemporalOntology.Presentism",
+      "PhilLib.TemporalOntology.Growing",
+      "PhilLib.TemporalOntology.Eternalism",
+      "PhilLib.TemporalOntology.Tensed",
+      "PhilLib.TemporalOntology.Witness"
+    ],
+    "scope": "A time-indexed range does not by itself determine a view about persistence."
+  },
+  {
+    "title": "Nominalist grouping",
+    "terms": [
+      "PhilLib.Nominalism.Profile",
+      "PhilLib.Nominalism.Predicable",
+      "PhilLib.Nominalism.Cluster",
+      "PhilLib.Nominalism.Common"
+    ],
+    "scope": "Compare application of predicates and grouping by resemblance without presupposing universals."
+  },
+  {
+    "title": "Substance and sortals",
+    "terms": [
+      "PhilLib.Substance.History",
+      "PhilLib.Substance.SomeSortal",
+      "PhilLib.Substance.AllSortals",
+      "PhilLib.Substance.ByProfile"
+    ],
+    "scope": "Different criteria for tracking a bearer over time can agree about which qualities it has."
+  },
+  {
+    "title": "Regularity, system and governance",
+    "terms": [
+      "PhilLib.Laws.Study",
+      "PhilLib.Laws.Regular",
+      "PhilLib.Laws.Best",
+      "PhilLib.Laws.Law",
+      "PhilLib.Laws.Governs"
+    ],
+    "scope": "Candidate systems, standards and facts of governance are explicit model inputs."
+  },
+  {
+    "title": "Mental properties and bearers",
+    "scope": "Separate physical particulars from physical properties and the sufficiency of their instantiation.",
+    "terms": [
+      "PhilLib.MindBody.Inventory",
+      "PhilLib.MindBody.Token",
+      "PhilLib.MindBody.Identity",
+      "PhilLib.MindBody.Realized",
+      "PhilLib.MindBody.SubstanceDual",
+      "PhilLib.MindBody.PropertyDual"
+    ]
+  },
+  {
+    "title": "Functional organization",
+    "scope": "Compare roles, state partitions and finite output traces of physical implementations.",
+    "terms": [
+      "PhilLib.Machine.Implementation",
+      "PhilLib.Machine.trace",
+      "PhilLib.Machine.Functional",
+      "PhilLib.Machine.Multiple",
+      "PhilLib.Machine.TypeMatch"
+    ]
+  },
+  {
+    "title": "Reduction and reference",
+    "scope": "Separate a lack of admissible assignments from disagreement among assignments and successor recognition.",
+    "terms": [
+      "PhilLib.FolkTheory.Theory",
+      "PhilLib.FolkTheory.Denotes",
+      "PhilLib.FolkTheory.Reduced",
+      "PhilLib.FolkTheory.Failed"
+    ]
+  },
+  {
+    "title": "Empirical adequacy",
+    "scope": "The sample, observable domain and complete assignment support different tests of success and belief.",
+    "terms": [
+      "PhilLib.Science.Adequacy.Inquiry",
+      "PhilLib.Science.Adequacy.TrueTheory",
+      "PhilLib.Science.Adequacy.Adequate",
+      "PhilLib.Science.Adequacy.ConfirmedData",
+      "PhilLib.Science.Adequacy.Believes"
+    ]
+  },
+  {
+    "title": "Deductive prediction",
+    "scope": "Separate the possibility of refutation, actual disagreement and the revision of a specific auxiliary.",
+    "terms": [
+      "PhilLib.Falsification.Test",
+      "PhilLib.Falsification.Risk",
+      "PhilLib.Falsification.Failed",
+      "PhilLib.Falsification.Broken",
+      "PhilLib.Falsification.Essential"
+    ]
+  },
+  {
+    "title": "Law and explanation",
+    "scope": "Separate essential use of a law from causal orientation and compare orientations using interventions.",
+    "terms": [
+      "PhilLib.Explanation.Argument",
+      "PhilLib.Explanation.Needed",
+      "PhilLib.Explanation.DN",
+      "PhilLib.Explanation.DirectedDN",
+      "PhilLib.Explanation.manipulation"
+    ]
+  },
+  {
+    "title": "Explanatory competition",
+    "scope": "Control the available candidates, rank order and minimum quality before inferring acceptance.",
+    "terms": [
+      "PhilLib.Abduction.Pool",
+      "PhilLib.Abduction.Live",
+      "PhilLib.Abduction.Best",
+      "PhilLib.Abduction.Wins",
+      "PhilLib.Abduction.Accept"
+    ]
+  },
+  {
+    "title": "Structural edges and support",
+    "scope": "Compare changes under intervention with the coverage needed to recover all stratum responses.",
+    "terms": [
+      "PhilLib.Science.Graph.Direct",
+      "PhilLib.Science.Graph.Background",
+      "PhilLib.Science.Graph.Fork",
+      "PhilLib.Science.Graph.surgery",
+      "PhilLib.Science.Graph.Overlap",
+      "PhilLib.Science.Graph.Identifies"
+    ]
+  },
+  {
+    "title": "Contingency and explanation",
+    "scope": "Compare explanatory grounds, temporal precedence and a restricted principle of sufficient reason.",
+    "terms": [
+      "PhilLib.Cosmological.Account",
+      "PhilLib.Cosmological.PSR",
+      "PhilLib.Cosmological.Root",
+      "PhilLib.Cosmological.Founded",
+      "PhilLib.Cosmological.Prior"
+    ]
+  },
+  {
+    "title": "Design likelihoods",
+    "scope": "Compare an evidential pattern under separate rivals and their weighted disjunction.",
+    "terms": [
+      "PhilLib.Design.Block",
+      "PhilLib.Design.Beats",
+      "PhilLib.Design.Contest",
+      "PhilLib.Design.Each",
+      "PhilLib.Design.Aggregate"
+    ]
+  },
+  {
+    "title": "Logical and evidential challenges",
+    "scope": "Compare a reason-sensitive prevention requirement with adverse likelihoods for theism.",
+    "terms": [
+      "PhilLib.Evil.Situation",
+      "PhilLib.Evil.Attributes",
+      "PhilLib.Evil.Gratuitous",
+      "PhilLib.Evil.Excluded",
+      "PhilLib.Evil.Against"
+    ]
+  },
+  {
+    "title": "Feasible acts and optimal codes",
+    "scope": "Separate the value of an act from full compliance with a policy prescribing acts in two contexts.",
+    "terms": [
+      "PhilLib.Consequences.Act",
+      "PhilLib.Consequences.Extensional",
+      "PhilLib.Consequences.Code",
+      "PhilLib.Consequences.Optimal",
+      "PhilLib.Consequences.Unbeaten"
+    ]
+  },
+  {
+    "title": "Individual objections and collective burdens",
+    "scope": "Compare individual grounds for opposing principles with aggregate welfare from the same burdens.",
+    "terms": [
+      "PhilLib.Complaints.Reject",
+      "PhilLib.Complaints.Accept",
+      "PhilLib.Complaints.MaxBetter",
+      "PhilLib.Complaints.SumBetter",
+      "PhilLib.Complaints.welfare"
+    ]
+  },
+  {
+    "title": "Universalization and practical self-defeat",
+    "scope": "Vary adoption of a maxim while keeping its circumstances and end fixed.",
+    "terms": [
+      "PhilLib.UniversalLaw.Maxim",
+      "PhilLib.UniversalLaw.Viable",
+      "PhilLib.UniversalLaw.Alone",
+      "PhilLib.UniversalLaw.SelfDefeat"
+    ]
+  },
+  {
+    "title": "Stable character and motivation",
+    "scope": "Compare sampled conduct with a disposition to act knowingly for the appropriate reason.",
+    "terms": [
+      "PhilLib.Character.Profile",
+      "PhilLib.Character.Conforms",
+      "PhilLib.Character.ActsWell",
+      "PhilLib.Character.Disposed"
+    ]
+  },
+  {
+    "title": "Adopted means and foreseen effects",
+    "scope": "Distinguish an effect included in a plan from a causal intermediary and a merely anticipated effect.",
+    "terms": [
+      "PhilLib.Intention.Plan",
+      "PhilLib.Intention.Intended",
+      "PhilLib.DoubleEffect.Case",
+      "PhilLib.DoubleEffect.Side",
+      "PhilLib.DoubleEffect.Direct",
+      "PhilLib.DoubleEffect.Permitted"
+    ]
+  },
+  {
+    "title": "Reason, motive and guidance",
+    "scope": "Distinguish considerations that favor an act, guide the agent or explain a movement.",
+    "terms": [
+      "PhilLib.Reasons.Episode",
+      "PhilLib.Reasons.Norm",
+      "PhilLib.Reasons.Motive",
+      "PhilLib.Reasons.Causal",
+      "PhilLib.Reasons.Factive",
+      "PhilLib.Reasons.Rationalized"
+    ]
+  },
+  {
+    "title": "Sources and direct causes",
+    "scope": "Track an agent contribution through event paths and test exclusion of direct co-causes.",
+    "terms": [
+      "PhilLib.Initiation.Process",
+      "PhilLib.Initiation.Agent",
+      "PhilLib.Initiation.Event",
+      "PhilLib.Initiation.Source",
+      "PhilLib.Initiation.Exclusive"
+    ]
+  },
+  {
+    "title": "Historical alternatives and accountability",
+    "scope": "Vary the granularity of actions with past and laws fixed, then compare requirements for responsibility.",
+    "terms": [
+      "PhilLib.Histories.Model",
+      "PhilLib.Histories.Deterministic",
+      "PhilLib.Histories.Alternative",
+      "PhilLib.Histories.Settled",
+      "PhilLib.Histories.Requires",
+      "PhilLib.Histories.OwnSource"
+    ]
+  },
+  {
+    "title": "Moral reports and practical attitudes",
+    "scope": "Separate the type of commitment from actual truth and from invariance under a change of standards.",
+    "terms": [
+      "PhilLib.MoralClaims.Practice",
+      "PhilLib.MoralClaims.Cognitive",
+      "PhilLib.MoralClaims.Expressive",
+      "PhilLib.MoralClaims.Pure",
+      "PhilLib.MoralClaims.Minimal",
+      "PhilLib.MoralClaims.Robust",
+      "PhilLib.MoralClaims.Error"
+    ]
+  },
+  {
+    "title": "Embedding a normative judgment",
+    "scope": "Track the content of an utterance in mixed arguments and its effect on factual commitments.",
+    "terms": [
+      "PhilLib.NormEmbedding.Point",
+      "PhilLib.NormEmbedding.admits",
+      "PhilLib.NormEmbedding.Accept",
+      "PhilLib.NormEmbedding.AtStates",
+      "PhilLib.NormEmbedding.update",
+      "PhilLib.NormEmbedding.factual"
+    ]
+  },
+  {
+    "title": "Basic liberties and public support",
+    "scope": "Separate a common minimum of liberties from pairwise social rights and shared grounds of support.",
+    "terms": [
+      "PhilLib.Civic.Scheme",
+      "PhilLib.Civic.Overlap",
+      "PhilLib.Civic.Common",
+      "PhilLib.Civic.Basic"
+    ]
+  },
+  {
+    "title": "Institutional priority and equality",
+    "scope": "Compare priority constraints, the minimum of primary goods and equality under conversion to welfare.",
+    "terms": [
+      "PhilLib.Fairness.Scheme",
+      "PhilLib.Fairness.Eligible",
+      "PhilLib.Fairness.Beats",
+      "PhilLib.Fairness.Chosen",
+      "PhilLib.Fairness.Same"
+    ]
+  },
+  {
+    "title": "Chain of title",
+    "scope": "Track an original acquisition and a sequence of transfers for a single holding.",
+    "terms": [
+      "PhilLib.Title.Transfer",
+      "PhilLib.Title.History",
+      "PhilLib.Title.Chain",
+      "PhilLib.Title.Entitled",
+      "PhilLib.Title.Valid"
+    ]
+  },
+  {
+    "title": "Systemic membership and authority",
+    "scope": "Separate recognition conventions from a presumptive reason for action.",
+    "terms": [
+      "PhilLib.Recognition.System",
+      "PhilLib.Recognition.Incorporated",
+      "PhilLib.Recognition.Authority"
+    ]
+  },
+  {
+    "title": "Admissible readings",
+    "scope": "Compare holdings secure on all readings selected by a given method.",
+    "terms": [
+      "PhilLib.Statute.Method",
+      "PhilLib.Statute.Secure",
+      "PhilLib.Statute.purpose",
+      "PhilLib.Statute.intent"
+    ]
+  },
+  {
+    "title": "Institutional and historical artwork status",
+    "scope": "Track acts of conferral and legitimate modes of attention to previous works.",
+    "terms": [
+      "PhilLib.Art.Archive",
+      "PhilLib.Art.Institutional",
+      "PhilLib.Art.Follows",
+      "PhilLib.Art.Historical"
+    ]
+  },
+  {
+    "title": "Aesthetic value and judgment",
+    "scope": "Separate formal bases, critical categories and variation in judgments across observers.",
+    "terms": [
+      "PhilLib.Taste.Formal",
+      "PhilLib.Taste.Contextual",
+      "PhilLib.Taste.Panel",
+      "PhilLib.Taste.Shared"
+    ]
+  },
+  {
+    "title": "Predecessor by deletion",
+    "scope": "Remove a member of a representative concept and compare the two abstract numbers.",
+    "terms": [
+      "PhilLib.FregeStep.zero",
+      "PhilLib.FregeStep.erase",
+      "PhilLib.FregeStep.Before"
+    ]
+  },
+  {
+    "title": "Simply infinite systems",
+    "scope": "Transport the base and successor structure by counting steps to a point.",
+    "terms": [
+      "PhilLib.Positions.System",
+      "PhilLib.Positions.Generated",
+      "PhilLib.Positions.Induction",
+      "PhilLib.Positions.transport",
+      "PhilLib.Positions.Preserves"
+    ]
+  },
+  {
+    "title": "Witness verification",
+    "scope": "Distinguish a witness now from a specific irrefutable instance and irrefutable existence.",
+    "terms": [
+      "PhilLib.Witnesses.Present",
+      "PhilLib.Witnesses.Named",
+      "PhilLib.Witnesses.Irrefutable",
+      "PhilLib.Witnesses.Extract"
+    ]
+  },
+  {
+    "title": "Consistency in a formal game",
+    "scope": "Compare absence of absurdity, nontriviality, solvability and truth under an intended interpretation.",
+    "terms": [
+      "PhilLib.FormalGame.Consistent",
+      "PhilLib.FormalGame.Nontrivial",
+      "PhilLib.FormalGame.Explosive",
+      "PhilLib.FormalGame.Play"
+    ]
+  },
+  {
+    "title": "Mathematical existence and access",
+    "scope": "Relate abstraction and mind independence to a separate criterion of de re knowledge.",
+    "terms": [
+      "PhilLib.MathAccess.Platonism",
+      "PhilLib.MathAccess.Access",
+      "PhilLib.MathAccess.Causal"
+    ]
+  },
+  {
+    "title": "Fit and basing",
+    "terms": [
+      "PhilLib.Evidence.Evidentialist",
+      "PhilLib.Evidence.Fit",
+      "PhilLib.Evidence.Based"
+    ],
+    "scope": "Holding a belief on an appropriate basis adds a condition to propositional fit."
+  },
+  {
+    "title": "Selection cardinality",
+    "terms": [
+      "PhilLib.Counterfactual.CEM",
+      "PhilLib.Counterfactual.Single",
+      "PhilLib.Counterfactual.CEMFor"
+    ],
+    "scope": "All consequents can detect any pair of distinct alternatives. Restricted tests need only agree on the selected set. Neither test requires a witness."
+  },
+  {
+    "title": "Fusion and overlap",
+    "terms": [
+      "PhilLib.Mereology.Fusion",
+      "PhilLib.Mereology.Overlap",
+      "PhilLib.Mereology.StrongSupplementation"
+    ],
+    "scope": "Overlap tests can identify a fusion without guaranteeing that there is one."
+  },
+  {
+    "title": "Objective risk",
+    "terms": [
+      "PhilLib.Decision.Lottery",
+      "PhilLib.Decision.EU",
+      "PhilLib.Decision.pool"
+    ],
+    "scope": "Normalized utilities are compared by cross multiplication on nonempty ticket lists."
+  },
+  {
+    "title": "Subjective representation",
+    "terms": [
+      "PhilLib.Decision.Scores",
+      "PhilLib.Decision.Scale",
+      "PhilLib.Decision.Aligned",
+      "PhilLib.Decision.Represents"
+    ],
+    "scope": "Single-state acts recover weights in benchmark units from a supplied additive score."
+  },
+  {
+    "title": "Ambiguity and sure-thing cancellation",
+    "terms": [
+      "PhilLib.Decision.Ambiguity",
+      "PhilLib.Decision.maxmin",
+      "PhilLib.Decision.SureThing",
+      "PhilLib.Decision.Urn.Ellsberg"
+    ],
+    "scope": "Varying a common payoff can change which distribution is worst for each act."
+  },
+  {
+    "title": "Arrow conditions",
+    "terms": [
+      "PhilLib.SocialChoice.Ballot",
+      "PhilLib.SocialChoice.Welfare",
+      "PhilLib.SocialChoice.Ordered",
+      "PhilLib.SocialChoice.IIA",
+      "PhilLib.SocialChoice.Pareto",
+      "PhilLib.SocialChoice.Decisive"
+    ],
+    "scope": "Unrestricted strict individual rankings supply comparison profiles. Social ties remain possible in the definition."
+  },
+  {
+    "title": "Choice and manipulation",
+    "terms": [
+      "PhilLib.SocialChoice.Choice",
+      "PhilLib.SocialChoice.StrategyProof",
+      "PhilLib.SocialChoice.Manipulable",
+      "PhilLib.SocialChoice.RangeTop",
+      "PhilLib.SocialChoice.narrow"
+    ],
+    "scope": "Only attainable outcomes enter the range-relative dictatorship conclusion."
+  },
+  {
+    "title": "Presumptive authority and practical requirement",
+    "terms": [
+      "PhilLib.Recognition.Authority",
+      "PhilLib.Recognition.Circumstances",
+      "PhilLib.Recognition.Required"
+    ],
+    "scope": "A grave defect may defeat a rule’s own authority even if an independent reason still requires the same action."
+  },
+  {
+    "title": "Conditional calibration",
+    "scope": "Calibration conditions on truth while the support test asks separately about justification of the actual premises.",
+    "terms": [
+      "PhilLib.InferenceReliability.Trial",
+      "PhilLib.InferenceReliability.Inference",
+      "PhilLib.InferenceReliability.Conditional",
+      "PhilLib.InferenceReliability.Unconditional",
+      "PhilLib.InferenceReliability.Supported"
+    ]
+  },
+  {
+    "title": "Continuity of method",
+    "scope": "A world can host belief based on a different method. The actual basis can be held fixed in two distinct counterfactual tests.",
+    "terms": [
+      "PhilLib.MethodTracking.Episode",
+      "PhilLib.MethodTracking.Detects",
+      "PhilLib.MethodTracking.Retains",
+      "PhilLib.MethodTracking.Through",
+      "PhilLib.MethodTracking.SafeBy"
+    ]
+  },
+  {
+    "title": "Empirical structure",
+    "scope": "One permutation must align all tested answers in one model. Closure under relabeling restores literal fit.",
+    "terms": [
+      "PhilLib.Science.StructureFit.Renaming",
+      "PhilLib.Science.StructureFit.FitsUpTo",
+      "PhilLib.Science.StructureFit.Structural",
+      "PhilLib.Science.StructureFit.Empirical",
+      "PhilLib.Science.StructureFit.Closed"
+    ]
+  },
+  {
+    "title": "Two relations of support",
+    "scope": "Direct instances and pointwise-equivalence closure can be assessed separately.",
+    "terms": [
+      "PhilLib.Nicod.Direct",
+      "PhilLib.Nicod.Transfer",
+      "PhilLib.Nicod.Extends"
+    ]
+  },
+  {
+    "title": "Act conditionals and interventions",
+    "scope": "Separate observational row means, the sampling distribution and the mechanism used to evaluate interventions.",
+    "terms": [
+      "PhilLib.ConditionalChoice.Data",
+      "PhilLib.ConditionalChoice.Conditional",
+      "PhilLib.ConditionalChoice.Mechanism",
+      "PhilLib.ConditionalChoice.Causal",
+      "PhilLib.ConditionalChoice.balanced"
+    ]
+  },
+  {
+    "title": "Attainment of a counterfactual threshold",
+    "scope": "Contrast an accessible witness with universal quantification over nearest alternatives.",
+    "terms": [
+      "PhilLib.Closeness.Order",
+      "PhilLib.Closeness.Sphere",
+      "PhilLib.Closeness.Nearest",
+      "PhilLib.Closeness.Minima",
+      "PhilLib.Closeness.Limit"
+    ]
+  },
+  {
+    "title": "Standards for many-valued consequence",
+    "scope": "Vary designation and the choice of conditional while keeping the support values available for inspection.",
+    "terms": [
+      "PhilLib.MixedStandards.strictTruth",
+      "PhilLib.MixedStandards.tolerant",
+      "PhilLib.MixedStandards.Mixed",
+      "PhilLib.MixedStandards.dual",
+      "PhilLib.MixedStandards.arrow",
+      "PhilLib.MixedStandards.SupportsMP"
+    ]
+  },
+  {
+    "title": "Designation at accessible circumstances",
+    "scope": "Compare identity where defined with continued designation and two treatments of missing bearers.",
+    "terms": [
+      "PhilLib.Language.PartialDesignation.Stable",
+      "PhilLib.Language.PartialDesignation.Available",
+      "PhilLib.Language.PartialDesignation.Guarded",
+      "PhilLib.Language.PartialDesignation.Fixed",
+      "PhilLib.Language.PartialDesignation.Required"
+    ]
+  },
+  {
+    "title": "Material inference from sets of commitments",
+    "scope": "Compare all closed sets with the fragment generated by one premise at a time.",
+    "terms": [
+      "PhilLib.Language.MaterialInference.Practice",
+      "PhilLib.Language.MaterialInference.unary",
+      "PhilLib.Language.MaterialInference.Closed",
+      "PhilLib.Language.MaterialInference.generated"
+    ]
+  },
+  {
+    "title": "Recognition of an intended speech act",
+    "scope": "Track possibilities retained by the hearer and distinguish understanding from performance.",
+    "terms": [
+      "PhilLib.Language.Uptake.Hearing",
+      "PhilLib.Language.Uptake.Content",
+      "PhilLib.Language.Uptake.ForceKnown",
+      "PhilLib.Language.Uptake.Recognized",
+      "PhilLib.Language.Uptake.Conditions",
+      "PhilLib.Language.Uptake.Certain"
+    ]
+  },
+  {
+    "title": "Natural, controlled and total contrasts",
+    "scope": "Separate a direct intervention contrast from a total change after substituting a mediator equation.",
+    "terms": [
+      "PhilLib.Science.Mediation.System",
+      "PhilLib.Science.Mediation.reduced",
+      "PhilLib.Science.Mediation.fixed",
+      "PhilLib.Science.Mediation.Total",
+      "PhilLib.Science.Mediation.Controlled",
+      "PhilLib.Science.Mediation.Natural"
+    ]
+  },
+  {
+    "title": "Earlier sources and shared grounds",
+    "scope": "Vary the location of the required knower and the number of speaker grounds retained by the hearer.",
+    "terms": [
+      "PhilLib.Testimony.UpstreamSource",
+      "PhilLib.Testimony.NoRelay",
+      "PhilLib.Testimony.Shared"
+    ]
+  },
+  {
+    "title": "Conditional distributions under uncertain evidence",
+    "scope": "Compare learning one certain answer with revising the weights of two answers while retaining both conditional distributions.",
+    "terms": [
+      "PhilLib.Credence.StableCell",
+      "PhilLib.Credence.Rigid",
+      "PhilLib.Credence.Mixture"
+    ]
+  },
+  {
+    "title": "Restricting a knowability principle",
+    "scope": "Keep Boolean closure while varying admission of claims about knowledge.",
+    "terms": [
+      "PhilLib.RestrictedFitch.Possible",
+      "PhilLib.RestrictedFitch.Actual",
+      "PhilLib.RestrictedFitch.Closed",
+      "PhilLib.RestrictedFitch.Factual",
+      "PhilLib.RestrictedFitch.sees"
+    ]
+  },
+  {
+    "title": "Layers of scalar inference",
+    "scope": "Separate nonbelief, consistency of a stronger belief and joint realization.",
+    "terms": [
+      "PhilLib.Language.SecondaryImplicature.Primary",
+      "PhilLib.Language.SecondaryImplicature.Secondary",
+      "PhilLib.Language.SecondaryImplicature.Avoidable",
+      "PhilLib.Language.SecondaryImplicature.options"
+    ]
+  },
+  {
+    "title": "Context-wide presupposition checks",
+    "scope": "Change the scope of an order choice relative to the live worlds.",
+    "terms": [
+      "PhilLib.Language.ProjectionOrders.parallel",
+      "PhilLib.Language.ProjectionOrders.Extends",
+      "PhilLib.Language.ProjectionOrders.Symmetric",
+      "PhilLib.Language.ProjectionOrders.input",
+      "PhilLib.Language.ProjectionOrders.pair",
+      "PhilLib.Language.ProjectionOrders.Uniform"
+    ]
+  },
+  {
+    "title": "Shared and individual ignorance",
+    "scope": "Vary the order of quantification over observers, dates and admitted truths.",
+    "terms": [
+      "PhilLib.Epistemology.FitchScope.CommonGap",
+      "PhilLib.Epistemology.FitchScope.SeparateGaps",
+      "PhilLib.Epistemology.FitchScope.Bits"
+    ]
+  },
+  {
+    "title": "Similarity and plausibility rankings",
+    "scope": "Vary ties separately from the direction of an ordering to test a connection between revision and counterfactuals.",
+    "terms": [
+      "PhilLib.Interactions.Rankings",
+      "PhilLib.Interactions.SameTies",
+      "PhilLib.Interactions.FlatReading",
+      "PhilLib.Interactions.DecidesAt"
+    ]
+  },
+  {
+    "title": "Alignment of model classes",
+    "scope": "Keep two projections and an explicit class of joint cases. Test preservation of each verdict on the represented range.",
+    "terms": [
+      "PhilLib.Semantics.Alignment",
+      "PhilLib.Semantics.Alignment.someMatch",
+      "PhilLib.Semantics.Alignment.everyMatch",
+      "PhilLib.Semantics.Alignment.join"
+    ]
+  },
+  {
+    "title": "Token assessment and propositional verdict",
+    "scope": "An aligned observation links a particular token to a case and a proposition. The existence of a common verdict can fail.",
+    "terms": [
+      "PhilLib.Standards.observations",
+      "PhilLib.Standards.Matches",
+      "PhilLib.Standards.SplitOn",
+      "PhilLib.Standards.Clash"
+    ]
+  },
+  {
+    "title": "Counterpart representation by a term",
+    "scope": "Test functional representation separately from stability and a requirement to designate.",
+    "terms": [
+      "PhilLib.Language.Designation.GuardedCode",
+      "PhilLib.Language.Designation.RequiredCode",
+      "PhilLib.Language.Designation.StableCode"
+    ]
+  },
+  {
+    "title": "Preference information at certainty and under risk",
+    "scope": "Read the comparison direction and prize domain before transporting a ranking.",
+    "terms": [
+      "PhilLib.Preferences.atLeast",
+      "PhilLib.Preferences.strictPart",
+      "PhilLib.Preferences.Rule",
+      "PhilLib.Preferences.Ordinal",
+      "PhilLib.Preferences.Expected"
+    ]
+  },
+  {
+    "title": "Belief as universal support or a presented world",
+    "scope": "Compare a point observation with live alternatives only after specifying which propositions distinguish worlds.",
+    "terms": [
+      "PhilLib.Tracking.Believes",
+      "PhilLib.Language.Implicature.Believes",
+      "PhilLib.Science.Adequacy.Believes",
+      "PhilLib.Language.BeliefContent.projected"
+    ]
+  },
+  {
+    "title": "Positive designation and consequence",
+    "scope": "Valuation restrictions stay inside the model type. Designation by truth support leaves negative support independent.",
+    "terms": [
+      "PhilLib.ManyValued.Consequence",
+      "PhilLib.Semantics.Consequence",
+      "PhilLib.ManyValued.supports"
+    ]
+  },
+  {
+    "title": "Numerical rates across interpretations",
+    "scope": "Preserve a numerator and denominator separately from their explanatory role.",
+    "terms": [
+      "PhilLib.Agreement.Rate",
+      "PhilLib.Reliability.Rate",
+      "PhilLib.Standards.asReport",
+      "PhilLib.Standards.asCutoff"
+    ]
+  },
+  {
+    "title": "Vocabulary size and admissible valuations",
+    "scope": "A vocabulary restriction can erase a distinction in consequence even while changing the set of valuations.",
+    "terms": [
+      "PhilLib.ManyValued.TwoLetters",
+      "PhilLib.ManyValued.Allows",
+      "PhilLib.ManyValued.Consequence"
+    ]
+  },
+  {
+    "title": "Reports and ticket schedules",
+    "scope": "Updating a centered book and counting tickets across a trial require different inputs.",
+    "terms": [
+      "PhilLib.SleepingBeauty.Weights",
+      "PhilLib.SleepingBeauty.DaySignal",
+      "PhilLib.SleepingBeauty.received",
+      "PhilLib.SleepingBeauty.EvenTicket"
+    ]
+  },
+  {
+    "title": "Evidence for a binary comparison",
+    "scope": "A pair of verdicts names a region of models. The same pair of predicates can satisfy multiple comparisons.",
+    "terms": [
+      "PhilLib.Comparison.BinaryClaim",
+      "PhilLib.Comparison.VerdictPair",
+      "PhilLib.Comparison.constraintAt",
+      "PhilLib.Comparison.occupies",
+      "PhilLib.Comparison.Strict",
+      "PhilLib.Comparison.CoversRegions"
+    ]
+  },
+  {
+    "title": "Ranges of modal judgments",
+    "scope": "Knowledge and justified true belief inspect different unions of alternatives. Equality of all box judgments determines a row when every predicate is available.",
+    "terms": [
+      "PhilLib.Epistemology.boxAt",
+      "PhilLib.Gettier.Model.knowledgeRange",
+      "PhilLib.Gettier.Model.jtbRange"
+    ]
+  },
+  {
+    "title": "Finite directed reachability",
+    "terms": [
+      "PhilLib.Frame.Reach",
+      "PhilLib.Ontological.Stable",
+      "PhilLib.Quantified.Increasing",
+      "PhilLib.Quantified.Decreasing"
+    ],
+    "scope": "Transfer one predicate along a given path. Forward stability and backwards preservation have different directions. The source can reach itself in zero steps."
+  }
+]

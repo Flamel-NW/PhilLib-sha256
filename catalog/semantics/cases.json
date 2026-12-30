@@ -1,0 +1,42 @@
+[
+  {
+    "module": "PhilLib.Language.GodelSchmidt",
+    "term": "PhilLib.Language.GodelSchmidt.relay",
+    "result": "PhilLib.Language.GodelSchmidt.discovery_conflict",
+    "risk": "definition",
+    "assumption": "The initial naming picks out Gödel. Both readings accept a teacher’s borrowing. One also treats the learner’s borrowing as successful. The other requires a unique satisfier of one description at the learner’s use. Discovery and public credit are separate facts.",
+    "probe": "Describing the person who receives public credit restores agreement until credit shifts to Schmidt. If nobody discovers the result, the descriptive test lacks an assignment while the relay continues to name Gödel."
+  },
+  {
+    "module": "PhilLib.Decision.SleepingBeauty",
+    "term": "PhilLib.SleepingBeauty.Weights",
+    "result": "PhilLib.SleepingBeauty.waking_trilemma",
+    "risk": "domain",
+    "assumption": "Sunday assigns equal mass to the toss outcomes. Waking weights h, t and u on H₁, T₁ and T₂ are nonnegative integers with h + t positive. Learning Monday conditions on H₁ or T₁, so the Heads fraction changes from h/(h + t + u) to h/(h + t). Both authors accept t = u.",
+    "probe": "With unequal Tails weights, (1, 1, 2) gives a waking quarter and a Monday half. Both stages can give one half together exactly when h = t and u = 0. Positive Tuesday weight rules out that combination even without Tails symmetry."
+  },
+  {
+    "module": "PhilLib.Mind.Mary",
+    "term": "PhilLib.Mary.PriorGain",
+    "result": "PhilLib.Mary.knowledge_trilemma",
+    "risk": "strength",
+    "assumption": "The comparisons preserve what Mary already knows and give her all three skills. Completeness covers prior physical facts. Informational physicalism classifies every represented fact as physical. A gain about others requires a fact already true before release.",
+    "probe": "Recording Mary’s own first sight of red adds a fact without exposing any earlier gap. If she instead learns how red looked to others, either her physical education was incomplete or that fact falls outside the physical inventory."
+  },
+  {
+    "module": "PhilLib.Mind.ChineseRoom",
+    "term": "PhilLib.ChineseRoom.Transfer",
+    "result": "PhilLib.ChineseRoom.systems_trilemma",
+    "risk": "rival",
+    "assumption": "The same formal rules apply with a ledger or with memorized records. The operator’s ignorance at both locations is a premise. The disputed transfer principle says that understanding by the internalized system would entail understanding by the person.",
+    "probe": "Memorizing the records preserves outputs on every finite input list. If transfer holds, ignorance after memorization refutes sufficiency for the system. Allowing the operator to understand after memorization removes that conflict."
+  },
+  {
+    "module": "PhilLib.Metaphysics.Theseus",
+    "term": "PhilLib.Theseus.Repair",
+    "result": "PhilLib.Theseus.reassembly_trilemma",
+    "risk": "domain",
+    "assumption": "Each visit replaces one original plank in a fixed sequence. The model observes the completed repair and the reconstruction together. Ship labels can recur across dates. A separate constraint forbids sharing a label between distinct simultaneous stages.",
+    "probe": "With repairs alone, two labelings disagree about survival and both respect the date constraint. Adding the reconstruction leaves every repair intact. Each pair of identity demands still has a model, but all three together force a collision."
+  }
+]

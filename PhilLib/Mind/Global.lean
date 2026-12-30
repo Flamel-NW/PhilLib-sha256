@@ -96,12 +96,19 @@ abbrev Profile := (Bool → Bool → Bool) × (Bool → Bool → Bool)
 
 namespace Profile
 
+/-- Compare each individual across all worlds and individuals. -/
 def individual (s : Profile) := Strong s.1 s.2
+/-- Every physically admissible matching must preserve mental profiles. -/
 def invariant (s : Profile) := Isomorphic s.1 s.2
+/-- Compare individual profiles within each world. -/
 def within (s : Profile) := Weak s.1 s.2
+/-- Compare whole profiles while keeping individual labels fixed. -/
 def fixed (s : Profile) := Global s.1 s.2
+/-- Require both within-world and fixed-label global supervenience. -/
 def joint (s : Profile) := within s ∧ fixed s
+/-- Require the existence of a matching that preserves both kinds of profile when physical matching is possible. -/
 def shared (s : Profile) := Intermediate s.1 s.2
+/-- Allow distinct physical and mental matchings of whole worlds. -/
 def separate (s : Profile) := WeakGlobal s.1 s.2
 
 /-- With constant physical profiles, mental values can vary with either label, both, or neither. -/

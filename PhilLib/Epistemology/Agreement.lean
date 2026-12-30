@@ -45,6 +45,7 @@ structure Rate where
   positive : 0 < den
   bounded : num ≤ den
 
+/-- Equality of reports by cross multiplication, allowing unreduced fractions. -/
 def Same (a b : Rate) := a.num * b.den = b.num * a.den
 
 /-- Sum the given weights on the states passing the test. -/
@@ -203,6 +204,7 @@ inductive State where
 
 open State
 
+/-- Six states with double weight on the two endpoints. -/
 def prior : Prior State where
   states := [left, west, middle, twin, east, right]
   nodup := by decide
@@ -212,25 +214,31 @@ def prior : Prior State where
     | _ => 1
   positive x := by cases x <;> decide
 
+/-- Alice groups middle, twin and east in one information cell. -/
 def alice : Partition State := observe fun x =>
   match x with
   | left | west => 0
   | middle | twin | east => 1
   | right => 2
 
+/-- Bob groups west, middle and twin in one information cell. -/
 def bob : Partition State := observe fun x =>
   match x with
   | left => 0
   | west | middle | twin => 1
   | east | right => 2
 
+/-- The event consisting of the left, middle and east states. -/
 def target : State → Bool
   | left | middle | east => true
   | _ => false
 
+/-- The higher posterior report of two thirds. -/
 def high : Rate := ⟨2, 3, by decide, by decide⟩
+/-- The lower posterior report of one third. -/
 def low : Rate := ⟨1, 3, by decide, by decide⟩
 
+/-- Alice reports the higher rate and Bob the lower rate for the same event. -/
 def reports : Intension State :=
   fun y => Posterior prior alice target high y ∧ Posterior prior bob target low y
 
@@ -266,6 +274,7 @@ def biased (favor : Bool) : Prior Bool where
   weight x := if x = favor then 2 else 1
   positive x := by cases x <;> cases favor <;> decide
 
+/-- A constant signal that leaves both states possible. -/
 def uninformative : Partition Bool := observe fun _ => ()
 
 /-- With different priors the reports can be common knowledge and unequal
@@ -280,5 +289,59 @@ theorem different_priors :
   exact ⟨rfl, rfl⟩
 
 end Example
+
+
+namespace Original
+
+/-- Aumann (1976, p. 1237) uses four equally likely states. -/
+inductive World where
+  | alpha | beta | gamma | delta
+  deriving DecidableEq
+
+open World
+
+/-- The uniform prior on the four states in the printed example. -/
+def uniform : Prior World :=
+  ⟨[alpha,beta,gamma,delta],by decide,fun x => by cases x <;> decide,
+    fun _ => 1,fun _ => by decide⟩
+
+/-- Agent one distinguishes the first pair from the second pair. -/
+def first : Partition World := observe fun w => w == alpha || w == beta
+
+/-- Agent two distinguishes the last state from the other three. -/
+def second : Partition World := observe fun w => w == delta
+
+/-- The event contains just the first and last states. -/
+def event (w : World) := w == alpha || w == delta
+
+/-- One half is the first agent's posterior in either cell. -/
+def half : Rate := ⟨1,2,by decide,by decide⟩
+
+/-- The two report values jointly at issue at alpha. -/
+def reports : Intension World :=
+  fun w => Posterior uniform first event half w ∧ Posterior uniform second event Example.low w
+
+/-- Mutual knowledge of the reports coexists with disagreement at alpha.
+Gamma remains live for agent two, and at gamma agent one considers delta possible. -/
+theorem four_state :
+    Mutual first second reports alpha ∧ ¬ Same half Example.low ∧
+    second.cell alpha gamma = true ∧ first.cell gamma delta = true ∧ ¬ reports delta := by
+  refine ⟨⟨?_,?_⟩,?_,rfl,rfl,?_⟩
+  · intro y
+    unfold reports Posterior Balanced
+    cases y <;> decide
+  · intro y
+    unfold reports Posterior Balanced
+    cases y <;> decide
+  · unfold Same
+    decide
+  · unfold reports Posterior Balanced
+    decide
+
+/-- The disagreement already excludes common knowledge in the four-state model. -/
+theorem not_common : ¬ Common first second reports alpha :=
+  fun h => four_state.2.1 (agreement uniform first second event half Example.low h)
+
+end Original
 
 end PhilLib.Agreement

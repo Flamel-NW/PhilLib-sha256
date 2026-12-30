@@ -1,0 +1,742 @@
+[
+  {
+    "id": "fitch",
+    "role": "reconstruction",
+    "source": "fitch-1963",
+    "access": "passage",
+    "locator": "pp. 138–139, Theorems 2 and 4 including note 5, linked scan transcription.",
+    "reading": "Fitch derives a true unknowable proposition for a nonomniscient agent. Note 5 credits an earlier referee. The Lean argument separates the possibility relation from the knowledge operator.",
+    "target": "Can every truth be knowable while a particular truth remains unknown?",
+    "rival": "A restricted language may admit the fact yet exclude its conjunction with its own being unknown.",
+    "transfer": "Transport the witness only if the target admits that conjunction and knowledge there is factive and distributes downward over conjunction. Boolean closure of a fact vocabulary need not suffice.",
+    "limit": "One true unknown proposition already provides the crucial instance. No introspection or reflexivity of possibility is needed to refute unrestricted knowability. The general constructive conclusion is double negation.",
+    "proofs": [
+      "PhilLib.Epistemology.moore_unknowable",
+      "PhilLib.Epistemology.fitch_constructive",
+      "PhilLib.Epistemology.knowable_iff_omniscient"
+    ],
+    "related": [
+      "factual-ignorance",
+      "announcement"
+    ]
+  },
+  {
+    "id": "knowledge",
+    "role": "boundary",
+    "source": "halpern-samet-segev-2009",
+    "access": "passage",
+    "locator": "Authors’ manuscript §4.1, Theorems 4.1 and 4.4.",
+    "reading": "The joint logic with KD45 belief, S5 knowledge and the two links distinguishes failure of explicit definition from successful implicit determination. PhilLib studies expansions of one fixed belief frame.",
+    "target": "Must a uniquely determined knowledge relation be expressible by a formula of belief?",
+    "rival": "Weakening negative introspection permits another endpoint. Restricting belief to factive frames makes the cell expansion explicitly expressible.",
+    "transfer": "Preserve the belief edges, bridge conditions and full range of valuations. A language that inspects remote worlds directly can bypass the locality argument.",
+    "limit": "On a KD45 frame explicit cell definition coincides with equality of the two endpoints. A single nonreflexive belief point blocks it. General syntactic undefinability concerns a class of frames.",
+    "proofs": [
+      "PhilLib.Epistemology.BeliefScope.expresses_cell_iff",
+      "PhilLib.Epistemology.BeliefScope.endpoints_iff",
+      "PhilLib.Epistemology.BeliefScope.definition_conflict"
+    ],
+    "related": [
+      "agreement"
+    ]
+  },
+  {
+    "id": "zoo",
+    "role": "reconstruction",
+    "source": "dretske-1970",
+    "access": "passage",
+    "locator": "pp. 1015–1016, zoo discussion, especially the disguised mule question on p. 1016.",
+    "reading": "Dretske challenges transmission from identifying zebras to excluding a cleverly disguised mule. The ranked ordinary mule, striped horse and safety radii are features of the reconstruction.",
+    "target": "Does knowing the zebra claim transmit across the recognized entailment to the denial of disguise?",
+    "rival": "A fixed relevant-alternatives test can retain closure by withholding the zebra attribution under scrutiny. Safety and sensitivity also disagree at radius two.",
+    "transfer": "Moving to another tracking model requires preserving the nearest counterexamples for both claims and the reports there. The entailment alone transfers no ranking.",
+    "limit": "For the mule denial, the exact safety boundary here is radius three. The zebra judgment is already unsafe at two. Neither cutoff is part of Dretske’s argument.",
+    "proofs": [
+      "PhilLib.Tracking.Zoo.zebra_tracks",
+      "PhilLib.Tracking.Zoo.conclusion_not_sensitive",
+      "PhilLib.Tracking.Zoo.closure_fails",
+      "PhilLib.Tracking.Zoo.sensitivity_safety_separation"
+    ],
+    "related": [
+      "paddock",
+      "method-switch",
+      "barn"
+    ]
+  },
+  {
+    "id": "spheres",
+    "role": "published",
+    "source": "black-1952",
+    "access": "passage",
+    "locator": "p. 156, speaker B’s symmetric two-sphere universe, linked PDF p. 2.",
+    "reading": "Black’s pair agrees on intrinsic and symmetrically described relational features. The formal test retains unary predicates invariant under interchange.",
+    "target": "Does agreement on all admissible qualitative tests force numerical identity?",
+    "rival": "Weak relational discernibility uses a symmetric irreflexive relation. Identity-sensitive predicates give a different unary vocabulary.",
+    "transfer": "The unary counterexample transports across a symmetry moving one object to another if every test respects that symmetry. A named reference point can destroy invariance.",
+    "limit": "Two distinct objects in one orbit suffice. On the two-element domain a single test true of just one makes the property profile separating again.",
+    "proofs": [
+      "PhilLib.Identity.Spheres.weakly_discernible",
+      "PhilLib.Identity.Spheres.invariant_failure",
+      "PhilLib.Identity.Spheres.invariant_conflict"
+    ],
+    "related": [
+      "replicas",
+      "substances"
+    ]
+  },
+  {
+    "id": "memory",
+    "role": "reconstruction",
+    "source": "reid-1785",
+    "access": "passage",
+    "locator": "Essay III, ch. 6, brave officer example, linked excerpt PDF p. 2.",
+    "reading": "The officer remembers the childhood punishment. The general remembers capturing the standard but has forgotten the punishment. The arrows go from the remembered stage to its later rememberer.",
+    "target": "Can exact direct memory agreement represent identity across the three times?",
+    "rival": "A chain of connections permits indirect continuity without recall of the earliest episode. Treating memory as sufficient leaves room for more identifications.",
+    "transfer": "Preserve the two positive links and the missing endpoint link. Replacing memory by its transitive closure eliminates this discrepancy while preserving all constraints of the form that links must share labels.",
+    "limit": "Three ordered stages are enough. On forward pairs alone an exact criterion already conflicts with transitivity of label equality. Causal conditions on memory remain open.",
+    "proofs": [
+      "PhilLib.PersonalIdentity.memory_strict",
+      "PhilLib.PersonalIdentity.direct_iff_transitive",
+      "PhilLib.PersonalIdentity.preserves_iff"
+    ],
+    "related": [
+      "fission",
+      "theseus"
+    ]
+  },
+  {
+    "id": "fission",
+    "role": "reconstruction",
+    "source": "parfit-1984",
+    "access": "passage",
+    "locator": "Ch. 12, §89, pp. 254–256, My Division.",
+    "reading": "Parfit imagines the two brain halves functioning in different bodies, each successor seeming to remember the earlier life. PhilLib uses links between dated stages as inputs.",
+    "target": "Can both continuers be numerically identical with their predecessor while remaining distinct simultaneous people?",
+    "rival": "One may preserve psychological survival without numerical identity, insist on nonbranching, or allow overlapping people represented by multiple labels per stage.",
+    "transfer": "The collision also applies to rival ship successors when both paths force one label. Forward uniqueness alone misses two earlier coeval stages merging into one. A prohibition of mergers changes that result.",
+    "limit": "The local contradiction requires two distinct coeval endpoints, a common label forced by preservation, and uniqueness at that date. Direct links and a strict temporal ordering of the root do no extra work there.",
+    "proofs": [
+      "PhilLib.PersonalIdentity.Split.branches",
+      "PhilLib.PersonalIdentity.Split.fission_trilemma",
+      "PhilLib.PersonalIdentity.Fusion.no_split_insufficient",
+      "PhilLib.PersonalIdentity.DelayedSplit.no_identity_representation"
+    ],
+    "related": [
+      "memory",
+      "theseus"
+    ]
+  },
+  {
+    "id": "demon",
+    "role": "reconstruction",
+    "source": "cohen-1984",
+    "access": "passage",
+    "locator": "pp. 281–283 and pp. 293–294 nn. 5–6, scan transcription.",
+    "reading": "Cohen holds available reasons and experiences fixed while reliability varies without the subject’s knowledge. His cross-world case tests necessity for justification. The threshold model uses extreme samples and a shared internal label. The separate contrast between reasoners within a demon world remains open.",
+    "target": "Can a verdict fixed by a narrow internal profile agree throughout with reliability assessed in each subject’s own environment?",
+    "rival": "Calibration in a shared normal environment or allowing an environment-dependent internal base can remove the divergence.",
+    "transfer": "Keep the common internal label and the difference in verdicts. Moving to inference reliability also requires selecting trials by input truth and can change the rates.",
+    "limit": "Perfect and wholly erroneous samples separate at every positive admissible threshold. At zero the contrast disappears. The model does not identify sample frequencies with propensities.",
+    "proofs": [
+      "PhilLib.Reliability.demon_conflict",
+      "PhilLib.Reliability.generality"
+    ],
+    "related": [
+      "true-input",
+      "evidence-twins"
+    ],
+    "also": [
+      {
+        "source": "madison-2021",
+        "access": "passage",
+        "locator": "pp. 200–201 on intrinsic duplicates and external variation in reliability.",
+        "reading": "Madison argues that intrinsic duplicates using the same processes can differ in reliability across environments. This is a later formulation of the demon challenge. PhilLib assigns extreme success frequencies."
+      }
+    ]
+  },
+  {
+    "id": "regress",
+    "role": "reconstruction",
+    "source": "klein-1999",
+    "access": "transcript",
+    "locator": "pp. 298–299, PAC and the account of evidential ancestry immediately after it.",
+    "reading": "Klein treats evidential ancestry as potentially branching and rejects circular support. The graph imposes demands on every node, including that an unsupported stopping point is basic.",
+    "target": "Can a system without basic claims exclude both repeated and indefinitely fresh defenses?",
+    "rival": "A foundational policy may require access to one basic route rather than termination along every route. An infinitist can allow potential indefinitely extendible defense.",
+    "transfer": "Preserve inhabitedness, the ability to continue from each nonbasic node, and the distinction between revisiting a claim and finding a new one. Deductive coherence of a family does not supply this directed structure.",
+    "limit": "Termination already yields some basic claim. Mere existence of a basic route for each node leaves open a second endless route. The model treats offered reasons singly.",
+    "proofs": [
+      "PhilLib.Regress.termination_strict",
+      "PhilLib.Regress.agrippa",
+      "PhilLib.Regress.infinite_of_nonrepetition"
+    ],
+    "related": [
+      "rivals",
+      "contingent-chain"
+    ]
+  },
+  {
+    "id": "rivals",
+    "role": "local",
+    "source": "bonjour-1976",
+    "access": "transcript",
+    "locator": "pp. 288–289, objection (I), and the two-part reply on observation, PDF pp. 9 and 22.",
+    "reading": "BonJour distinguishes constructing initial systems from maintaining equally coherent alternatives under continuing observation. PhilLib tests consistency plus entailment of each member by the rest.",
+    "target": "Can deductive coherence alone select which of two incompatible systems is true?",
+    "rival": "Diachronic empirical constraints or explanatory coherence may favor one system. BonJour’s reply questions whether unconstrained alternatives persist.",
+    "transfer": "Preserve simultaneous satisfiability within each family and incompatibility between families. Adding a possible observation entailing one family rules out the other on the observed domain.",
+    "limit": "The example requires no claim that either system is justified. The triples permit collective support and omit tests for explanatory or observational integration.",
+    "proofs": [
+      "PhilLib.Coherence.triple_coherent",
+      "PhilLib.Coherence.collective_only",
+      "PhilLib.Coherence.rival_systems"
+    ],
+    "related": [
+      "regress"
+    ]
+  },
+  {
+    "id": "paddock",
+    "role": "local",
+    "source": "cohen-2005",
+    "access": "passage",
+    "locator": "Contextualism Defended, §1, second edition (2014), linked PDF pp. 10–12.",
+    "reading": "Cohen permits standards for knowledge ascriptions to change with the context. The paddock applies this strategy to the zoo case by admitting a particular disguised rival.",
+    "target": "Can ordinary zebra knowledge and failure to exclude the disguised mule coexist with closure?",
+    "rival": "A tracking criterion allows the two verdicts at one evaluation by giving up closure. A skeptic can withhold both knowledge claims under the higher standard.",
+    "transfer": "Retaining the ordinary attribution and the skeptical denial while collapsing contexts into a single standard is impossible if transmission holds for this one entailment. Both contextual policies separately preserve closure.",
+    "limit": "Only local transmission from the species claim to the denial is needed for the obstruction. Context dependence of a numerical justification threshold remains unmodeled.",
+    "proofs": [
+      "PhilLib.Skepticism.Paddock.shift",
+      "PhilLib.Skepticism.Paddock.scrutiny_strict",
+      "PhilLib.Skepticism.Paddock.closure_trilemma"
+    ],
+    "related": [
+      "zoo",
+      "barn"
+    ]
+  },
+  {
+    "id": "evidence-twins",
+    "role": "reconstruction",
+    "source": "williamson-1997",
+    "access": "passage",
+    "locator": "p. 722, Henry V and note 11.",
+    "reading": "Williamson allows a difference in evidence between internal physical duplicates under E = K. Note 11 explicitly allows supervenience on mental states when knowledge counts as mental.",
+    "target": "Does equality of a narrow description force equality of evidence when a known fact can fail at the matching case?",
+    "rival": "Enriching the description by knowledge blocks the very pair. A justification rule that ignores some evidence can also agree despite different evidence.",
+    "transfer": "The demon analogy transfers only if the good case actually knows a proposition false at the duplicate. Different reliability scores alone do not establish this.",
+    "limit": "It suffices that this one known proposition enters the first evidence set and is subject to factivity at the second. No reverse evidence inclusion is needed.",
+    "proofs": [
+      "PhilLib.Evidence.pair_twins",
+      "PhilLib.Evidence.twin_obstruction",
+      "PhilLib.Evidence.evidence_trilemma",
+      "PhilLib.Evidence.enrichment_strict"
+    ],
+    "related": [
+      "demon",
+      "two-bases"
+    ]
+  },
+  {
+    "id": "singleton",
+    "role": "reconstruction",
+    "source": "fine-1994",
+    "access": "passage",
+    "locator": "pp. 4–5 and 7, Socrates and his singleton, including the reverse dependence.",
+    "reading": "Fine questions whether necessary predication captures essence, contrasting the singleton’s dependence on Socrates with Socrates’ relation to the set. The inessentiality judgment is supplied to the model.",
+    "target": "Does a property that Socrates has whenever he exists have to belong to his essence?",
+    "rival": "Reject the inessentiality verdict, vary the rule of singleton availability or distinguish constitutive essence from its consequences.",
+    "transfer": "Under co-presence membership, preserve existence of this singleton whenever its member exists. Moving to variable domains can block that entailment. Mereological fusion existence is a separate assumption.",
+    "limit": "With the negative essence judgment and the modal analysis fixed there must be a world with the member present and the singleton absent. No global set comprehension is required.",
+    "proofs": [
+      "PhilLib.Essence.membership_necessary",
+      "PhilLib.Essence.singleton_objection",
+      "PhilLib.Essence.singleton_trilemma"
+    ],
+    "related": [
+      "inventory",
+      "two-atoms"
+    ],
+    "copy": "https://www.researchgate.net/publication/259861636_Essence_and_Modality_The_Second_Philosophical_Perspectives_Lecture"
+  },
+  {
+    "id": "statue",
+    "role": "reconstruction",
+    "source": "gibbard-1975",
+    "access": "passage",
+    "locator": "Linked PDF p. 6, Goliath and Lumpl, formula (3) and squeezing the clay into a ball.",
+    "reading": "Gibbard proposes a contingent identity involving two names and asks how persistence under reshaping affects it. PhilLib represents names by fixed objects, with stages varying across scenarios.",
+    "target": "Does coincident actual history license identity when one candidate would survive reshaping and the other would not?",
+    "rival": "Gibbard’s contingent identity and counterpart-dependent survival require a different treatment of identification across worlds.",
+    "transfer": "Carry the modal difference into another rigid model only with a common object domain and the same profile test for both candidates. With counterparts, one actual object may have different representatives under different sortals.",
+    "limit": "Just one unequal stage profile blocks identity on the fixed-object reading. The challenge to the historical rule requires only its application to the disputed pair. The full crushing story is one way to obtain inequality.",
+    "proofs": [
+      "PhilLib.Constitution.gibbard",
+      "PhilLib.Constitution.survival_distinct",
+      "PhilLib.Constitution.modal_strict",
+      "PhilLib.Constitution.history_trilemma"
+    ],
+    "related": [
+      "twin-counterparts",
+      "substances",
+      "theseus"
+    ]
+  },
+  {
+    "id": "replicas",
+    "role": "local",
+    "source": "williams-1953",
+    "access": "passage",
+    "locator": "On the Elements of Being I, lollipops and partial similarity, linked PDF p. 3.",
+    "reading": "Williams uses partly similar objects to distinguish shared features from their instances. The two replica bearers and the quotient by exact resemblance are a separate formal experiment.",
+    "target": "Does separation by particular quality tokens imply separation by kinds of qualities?",
+    "rival": "Repeatable universals permit one item to be shared by bearers. A trope theory can keep token incidence distinct even with complete qualitative similarity.",
+    "transfer": "The map from tokens to resemblance classes preserves instantiation via representatives. It can identify two different bundles. A separation argument using token identity then fails for kind tests.",
+    "limit": "The replica witness needs two bearers and coincident class profiles despite different tokens. If each resemblance class contains at most one token, this source of information loss vanishes.",
+    "proofs": [
+      "PhilLib.Qualities.instantiates_iff",
+      "PhilLib.Qualities.replica_failure",
+      "PhilLib.Qualities.pii_strict",
+      "PhilLib.Qualities.sharing_trilemma"
+    ],
+    "related": [
+      "spheres",
+      "resemblance-triangle"
+    ]
+  },
+  {
+    "id": "slices",
+    "role": "local",
+    "source": "sider-1997",
+    "access": "passage",
+    "locator": "Author manuscript pp. 9–10, atemporal temporal locality, notes 18–20.",
+    "reading": "Sider draws a fusion consequence from instantaneous temporal parts under background mereological assumptions. PhilLib tests a converse on a weaker order.",
+    "target": "Does being the overlap fusion of one’s slices guarantee a slice at every occupied time?",
+    "rival": "A theorist using time-indexed parthood can reject the atemporal formulation. A stronger part theory may also forbid the partial attachment witness.",
+    "transfer": "A transfer to a stronger order must verify all supplementation conditions there. Under the stated background plus local confined parts the converse follows and the counterexample cannot persist.",
+    "limit": "A failed converse must have an occupied instant with no confined part of the subject. This necessity for failure does not say that every such absence produces a fusion.",
+    "proofs": [
+      "PhilLib.Persistence.sliced_fusion",
+      "PhilLib.Persistence.sliced_iff",
+      "PhilLib.Persistence.incomplete_fusion",
+      "PhilLib.Persistence.slicing_strict"
+    ],
+    "related": [
+      "two-atoms",
+      "block"
+    ]
+  },
+  {
+    "id": "mckinsey",
+    "role": "reconstruction",
+    "source": "mckinsey-1991",
+    "access": "transcript",
+    "locator": "p. 15, conceptual implication (2b) and the argument from (1) and (2b) against (3).",
+    "reading": "McKinsey makes a conceptual connection between Oscar’s water thought and an environmental condition do inferential work. PhilLib distinguishes a semantic implication from the subject’s access to it.",
+    "target": "Do first-person access and external individuation permit armchair knowledge of the environment?",
+    "rival": "Retain semantic externalism while withholding armchair access to the conditional. A stronger idealization admits all validities and blocks this reply.",
+    "transfer": "Transporting the water contrast supplies an extensional constraint only. The reductio also needs the conditional among the available propositions and a way to detach its consequent.",
+    "limit": "Detachment at this one pair suffices. The four-deletion result treats closure as a separate commitment and keeps the conditional’s availability distinct from its global truth.",
+    "proofs": [
+      "PhilLib.Armchair.selective_case",
+      "PhilLib.Armchair.reductio",
+      "PhilLib.Armchair.four_way"
+    ],
+    "related": [
+      "twin-earth",
+      "knowledge"
+    ],
+    "copy": "https://philpapers.org/archive/MCKAAP.pdf"
+  },
+  {
+    "id": "causal-chain",
+    "role": "reconstruction",
+    "source": "goldman-1967",
+    "access": "passage",
+    "locator": "pp. 363–365, Figure 2, the misprinted report and the downtown prediction.",
+    "reading": "Goldman requires accurate reconstruction of the important links and warranted inference in the report example. A common cause can connect a prediction to the event without an event-to-belief path.",
+    "target": "Is causal connection enough, or must the fact itself initiate a properly reconstructed route?",
+    "rival": "Bare reachability permits compensating errors. A directed chain requirement rules out predictions supported by a common cause.",
+    "transfer": "Transport the report obstruction only if no independent qualifying path bypasses its defective link. An upstream testimonial knower by itself supplies neither accurate reconstruction nor inferential warrant.",
+    "limit": "On the single report route either defect suffices even when the other test succeeds. Both must be repaired to restore appropriateness.",
+    "proofs": [
+      "PhilLib.CausalKnowledge.report_iff",
+      "PhilLib.CausalKnowledge.prediction_fork",
+      "PhilLib.CausalKnowledge.directed_strict",
+      "PhilLib.CausalKnowledge.appropriate_strict"
+    ],
+    "related": [
+      "gettier",
+      "reporting-route"
+    ]
+  },
+  {
+    "id": "apt",
+    "role": "local",
+    "source": "sosa-apt",
+    "access": "passage",
+    "locator": "Oxford handout, PDF p. 1, points 1–5, the archer, aptness and basis-relative safety.",
+    "reading": "Sosa distinguishes success because of competence from accurate skilled performance. PhilLib supplies a credit graph and a separate nearby error parameter.",
+    "target": "Does success through competence require safety, and can safety supply credit for success?",
+    "rival": "A safety account tests errors under relevantly similar conditions. A credit account asks whether skill explains success even if a nearby abnormal attempt would fail.",
+    "transfer": "A tracking scene supplies possible reports but no credit relation. To preserve aptness as well as safety one must also preserve the explanatory path and the normal range.",
+    "limit": "In the fixed trial family at radius one the two verdicts agree exactly when the rescue and fragility bits match. Universal absence of nearby error is stronger than a likelihood condition.",
+    "proofs": [
+      "PhilLib.Virtue.trial_apt",
+      "PhilLib.Virtue.trial_safe",
+      "PhilLib.Virtue.independent",
+      "PhilLib.Virtue.apt_strict"
+    ],
+    "related": [
+      "method-switch",
+      "zoo"
+    ]
+  },
+  {
+    "id": "teacher",
+    "role": "reconstruction",
+    "source": "lackey-2017",
+    "access": "transcript",
+    "locator": "Ch. 13, pp. 206–207, creationist teacher and bald eagle report, PDF pp. 4–5.",
+    "reading": "Lackey contrasts a reliable lesson delivered without the instructor’s belief with a true report the speaker would also give in error. PhilLib takes the knowledge verdicts as inputs.",
+    "target": "Must the immediate speaker know what the hearer learns, and does an undefeated report from a knower suffice?",
+    "rival": "A defender of transmission can seek an earlier knower in the teaching chain. A generative account can ask what grounds the hearer acquires independently.",
+    "transfer": "Mapping a single exchange into a longer chain preserves the failure of immediate necessity only if the same uptake and knowledge judgments remain. It may restore an upstream source.",
+    "limit": "In the one-edge model with speaker grounds and the additional source condition fixed true, the two transmission directions jointly require agreement of speaker belief with recipient knowledge. Reliability of the lesson is not derived.",
+    "proofs": [
+      "PhilLib.Testimony.teacher",
+      "PhilLib.Testimony.trusting",
+      "PhilLib.Testimony.exchange_iff",
+      "PhilLib.Testimony.inheritance_conflict"
+    ],
+    "related": [
+      "reporting-route",
+      "causal-chain"
+    ]
+  },
+  {
+    "id": "assertion",
+    "role": "local",
+    "source": "gettier-1963",
+    "access": "passage",
+    "locator": "pp. 122–123, Case II, disjunction (h).",
+    "reading": "Gettier presents reasoning and belief about the Ford and Barcelona. No assertion or assertion norm is attributed to Smith. The transfer to a norm for speakers is PhilLib’s application.",
+    "target": "Would a true assertion sincerely expressing this lucky belief also satisfy a knowledge requirement?",
+    "rival": "Truth plus belief can license the utterance where a knowledge rule bars it. Other accounts may impose justification or context-specific requirements.",
+    "transfer": "Retaining truth and belief in the richer city model preserves the weak verdict. The negative knowledge verdict also requires an admitted world with neither disjunct true.",
+    "limit": "For this particular disjunction, existence of that one rival is necessary and sufficient for failure of the relevant-alternatives requirement. No normative ranking of the tests follows.",
+    "proofs": [
+      "PhilLib.Language.SpeechActs.knowledge_strict",
+      "PhilLib.Language.SpeechActs.norms_independent"
+    ],
+    "related": [
+      "gettier",
+      "paddock"
+    ]
+  },
+  {
+    "id": "block",
+    "role": "local",
+    "source": "loss-2021",
+    "access": "passage",
+    "locator": "Figure 2 and preceding account of pictures of temporal passage.",
+    "reading": "Loss contrasts successive pictures on presentist, growing-block and moving-spotlight accounts. PhilLib isolates ranges over occupants at two dates. Its eternalist test does not encode a privileged moving present.",
+    "target": "Can the same temporal domain policy identify what exists with both current occupants and all occupants to date?",
+    "rival": "A growing block retains past occupants. A fully inclusive range also counts future-only occupants. The drawing of temporal stages alone does not choose an interpretation of quantifiers.",
+    "transfer": "The inventory argument transfers to an ordered index set if counts and occupation are kept distinct. Recovering an all-dates range from both tense tests requires reaching the relevant dates. Incomparable branches can escape them.",
+    "limit": "A single earlier occupant missing later refutes simultaneous presentism and growth. Neither general turnover nor a finite or linear chronology is needed for that incompatibility.",
+    "proofs": [
+      "PhilLib.TemporalOntology.scope_iff",
+      "PhilLib.TemporalOntology.both_iff",
+      "PhilLib.TemporalOntology.present_growing",
+      "PhilLib.TemporalOntology.growing_eternal"
+    ],
+    "related": [
+      "inventory",
+      "slices"
+    ],
+    "copy": "https://link.springer.com/article/10.1007/s11229-021-03419-7"
+  },
+  {
+    "id": "inventory",
+    "role": "boundary",
+    "source": "linsky-1994",
+    "access": "passage",
+    "locator": "Linked PDF pp. 1–2 and 13–14 on contingently nonconcrete objects and the actualist reading of quantifiers.",
+    "reading": "Linsky and Zalta allow an object to be concrete in some worlds and nonconcrete elsewhere. Equating the represented occurrence predicate with existence is a further reading.",
+    "target": "Does reaching one nonlocal individual amount to quantifying over all possible individuals?",
+    "rival": "A fixed domain can include contingently nonconcrete objects. A local domain policy with varying occupation instead restricts the quantifier.",
+    "transfer": "Under a comprehensive range the possibility of a missing local occupant exactly witnesses failure of locality. Moving to time indices preserves the range argument if occurrence has the corresponding interpretation.",
+    "limit": "One missing object suffices for conflict at a comprehensive range. Separating partial from comprehensive reach requires another possible object still excluded. The universal scope test allows arbitrary predicates.",
+    "proofs": [
+      "PhilLib.Inventory.witness_iff",
+      "PhilLib.Inventory.broad_iff",
+      "PhilLib.Inventory.range_conflict",
+      "PhilLib.Inventory.broad_strict"
+    ],
+    "related": [
+      "block",
+      "absent-bearer",
+      "singleton"
+    ]
+  },
+  {
+    "id": "worlds",
+    "role": "boundary",
+    "source": "lewis-1986",
+    "access": "passage",
+    "locator": "§1.6, pp. 69–70, worldmates and maximal sums, linked transcription.",
+    "reading": "Lewis treats worlds as maximal sums unified by a suitable relation. The atlas retains membership, coverage, extensionality and a tie. A separate modal accessibility relation is left free.",
+    "target": "Do membership and isolation conditions on worlds determine an S5 accessibility relation?",
+    "rival": "Unrestricted quantification over worlds can supply universal accessibility by design. The atlas comparison allows the modal relation to vary independently.",
+    "transfer": "The independence witness carries over only when the accessibility policy can vary at fixed world structure. A counterpart interpretation further needs an individual comparison relation.",
+    "limit": "On a concrete atlas an identity tie constrains each world to at most one inhabitant. Even this restriction leaves the independently supplied accessibility relation free.",
+    "proofs": [
+      "PhilLib.Worlds.concrete_iff",
+      "PhilLib.Worlds.singles_iff",
+      "PhilLib.Worlds.access_independent"
+    ],
+    "related": [
+      "twin-counterparts",
+      "inventory"
+    ]
+  },
+  {
+    "id": "twin-counterparts",
+    "role": "reconstruction",
+    "source": "lewis-1968",
+    "access": "passage",
+    "locator": "pp. 115–116, discussions of nontransitivity and twins at a single world.",
+    "reading": "Lewis permits multiple counterparts at a foreign world. PhilLib chooses symmetric matching and labels the two candidates separately to test conjunction at one target.",
+    "target": "Does having some counterpart satisfying each predicate ensure one satisfying both?",
+    "rival": "A functional counterpart assignment restores the step. Indistinguishable candidates could also agree on all predicates in a restricted vocabulary.",
+    "transfer": "Transfer requires two target candidates and predicates with disjoint witness sets. The test differs from using two possible worlds and moving conjunction across possibility. Home-world uniqueness remains intact.",
+    "limit": "At a fixed target, uniqueness is necessary and sufficient for unrestricted conjunction transfer. Necessity uses the availability of singleton predicates.",
+    "proofs": [
+      "PhilLib.Counterpart.lawful_twins",
+      "PhilLib.Counterpart.multiple",
+      "PhilLib.Counterpart.conjunction_iff",
+      "PhilLib.Counterpart.nontransitive"
+    ],
+    "related": [
+      "worlds",
+      "statue",
+      "spheres"
+    ]
+  },
+  {
+    "id": "resemblance-triangle",
+    "role": "published",
+    "source": "rodriguez-pereyra-1999",
+    "access": "transcript",
+    "locator": "§1.2, Table 2, rows d, e and f, columns F, G and H.",
+    "reading": "Rodriguez-Pereyra gives exactly this incidence matrix. Number d, e, f and F, G, H from zero. Each object lacks only the predicate with its own index. The cluster proof adds an explicit maximality check.",
+    "target": "Can one replace pairwise sharing by sharing one property throughout the collection?",
+    "rival": "A theory may impose stronger constraints on admissible resemblance classes or admit a higher-order explanatory relation. The triangle tests the initial difficulty.",
+    "transfer": "Transfer requires a predicate for every pair and no predicate covering the whole group. Adding a universal predicate defeats this witness even if every old resemblance judgment remains.",
+    "limit": "In any nonempty group where every pair including repetitions shares a predicate, failure of commonality needs at least three members and three predicates. Table 2 attains both bounds. Every proper subcollection here has a common predicate.",
+    "proofs": [
+      "PhilLib.Nominalism.triangle_sharing",
+      "PhilLib.Nominalism.imperfect",
+      "PhilLib.Nominalism.common_strict"
+    ],
+    "related": [
+      "replicas"
+    ]
+  },
+  {
+    "id": "substances",
+    "role": "local",
+    "source": "wiggins-1967",
+    "access": "passage",
+    "locator": "Linked PDF p. 13, substance concepts and phase sortals.",
+    "reading": "Wiggins distinguishes sortals answering what something fundamentally is from phase descriptions that need not apply throughout its career. PhilLib turns this into a test on dated records of a bearer.",
+    "target": "Does the availability of some adequate reidentification sortal guarantee that every initially applicable kind remains adequate?",
+    "rival": "Restrict the demanded tests to substance sortals. A purely qualitative snapshot criterion instead needs profiles separating bearers, and possibly dates.",
+    "transfer": "The phase counterexample requires preserving bearer identity across records while a kind ceases to apply. A quotient identifying records just by current qualities may erase either the date or the relevant bearer.",
+    "limit": "With complete reidentification among matching instances, universal success amounts to absence of a lost kind. Without completeness a stable kind might still miss a reidentification.",
+    "proofs": [
+      "PhilLib.Substance.sortal_strict",
+      "PhilLib.Substance.profile_iff",
+      "PhilLib.Substance.bundle_iff"
+    ],
+    "related": [
+      "statue",
+      "replicas",
+      "memory"
+    ]
+  },
+  {
+    "id": "laws",
+    "role": "local",
+    "source": "lewis-1994",
+    "access": "passage",
+    "locator": "pp. 478–479 on theoremhood in a best system, balance and robustness.",
+    "reading": "Lewis balances simplicity against strength and considers whether nature provides a robust optimum. PhilLib compares common theoremhood across all winners with membership in some winner. Rankings are supplied.",
+    "target": "Does theoremhood in one best system settle the law status of a generalization when systems tie?",
+    "rival": "A governing relation might decide the law independently. It needs a further inference principle to entail actual regularity. A robust unique winner also removes this ambiguity.",
+    "transfer": "The tied-system witness transfers if the new ranking still selects winners that disagree on the target. Supervenience on data additionally requires fixing the candidates and their ranking across matching data.",
+    "limit": "Disagreement on this particular generalization matters. Unique optimality is stronger than necessary. If every optimum agrees on its status then the existential and universal tests coincide.",
+    "proofs": [
+      "PhilLib.Laws.study_law",
+      "PhilLib.Laws.tie_strict",
+      "PhilLib.Laws.independent",
+      "PhilLib.Laws.governance_conflict"
+    ],
+    "related": [
+      "rivals"
+    ]
+  },
+  {
+    "id": "two-atoms",
+    "role": "local",
+    "source": "blumson-2021",
+    "access": "passage",
+    "locator": "Archive of Formal Proofs, Mereology outline §5, p. 8, strong supplementation, with closure treated separately in §6.",
+    "reading": "Blumson distinguishes supplementation assumptions from closure. PhilLib uses the equality order to separate uniqueness by overlap from the existence of a fusion.",
+    "target": "Does at most one possible fusion for each collection entail that a fusion exists?",
+    "rival": "Unrestricted composition supplies existence for nonempty collections. A more austere ontology can retain strong supplementation and reject composite objects.",
+    "transfer": "Use the same overlap definition and check the ontology admits no object realizing the joint overlap profile. Adjoining a suitable whole can destroy the example. A missing temporal part is a different failure.",
+    "limit": "In an equality order an object fuses a collection exactly when the collection consists of that object alone. Any two distinct atoms therefore suffice, with no restriction to a Boolean universe.",
+    "proofs": [
+      "PhilLib.Mereology.fusion_strict",
+      "PhilLib.Mereology.fusion_unique",
+      "PhilLib.Mereology.recover_iff"
+    ],
+    "related": [
+      "slices",
+      "singleton"
+    ]
+  },
+  {
+    "id": "two-bases",
+    "role": "reconstruction",
+    "source": "feldman-1985",
+    "access": "passage",
+    "locator": "pp. 24–25, Alfred and the definition WF, linked PDF pp. 10–11.",
+    "reading": "Feldman and Conee distinguish an attitude fitting one’s evidence from its being well-founded. The Alfred example raises the possibility of evidence against modus ponens. PhilLib holds total evidence fixed while varying proper basing.",
+    "target": "Does determination of propositional fit by evidence guarantee determination of well-founded belief?",
+    "rival": "Holding a belief on an appropriate basis adds a dependence condition. Varying evidence about the inference itself could change the fit verdict before any basing test.",
+    "transfer": "An evidence-twin model transfers only if the two cases agree on total evidence. Narrow internal similarity alone does not ensure this under E = K. A difference in basing matters only if holding and fit permit it to matter.",
+    "limit": "For all fit rules the exact condition is determination of the conjunction of holding and appropriate basing. With no held beliefs, arbitrary variation of basing is invisible.",
+    "proofs": [
+      "PhilLib.Evidence.standard_iff",
+      "PhilLib.Evidence.based_iff",
+      "PhilLib.Evidence.basing_separates"
+    ],
+    "related": [
+      "evidence-twins",
+      "gettier-one"
+    ]
+  },
+  {
+    "id": "true-input",
+    "role": "local",
+    "source": "goldman-1979",
+    "access": "passage",
+    "locator": "Reprint PDF pp. 8–9, conditional reliability and clauses (6A)–(6B).",
+    "reading": "Goldman distinguishes truth production conditional on true inputs from unrestricted reliability and adds justified inputs for the belief-dependent route. The trial frequencies and threshold are library choices.",
+    "target": "Do pooled success and success on true inputs always deliver the same verdict for an inference?",
+    "rival": "Process scoring on all trials treats false inputs as part of the calibration. A justification rule may independently require justified inputs for the token.",
+    "transfer": "Pooling transfers to the one-type reliability score using the same trial multiplicities. Filtering by truth can reverse the verdict. A nonempty true-input stratum is built into the comparison.",
+    "limit": "With one true-input trial and three copies of the other output, the three-quarter tests agree exactly at matching output bits. If every input is true, agreement holds at any threshold.",
+    "proofs": [
+      "PhilLib.InferenceReliability.all_true",
+      "PhilLib.InferenceReliability.pooled",
+      "PhilLib.InferenceReliability.independent",
+      "PhilLib.InferenceReliability.supported_strict"
+    ],
+    "related": [
+      "demon"
+    ]
+  },
+  {
+    "id": "method-switch",
+    "role": "local",
+    "source": "nozick-1981",
+    "access": "transcript",
+    "locator": "The Analysis of Knowledge, Ways and Methods, conditions (1)–(4), the grandmother and the second situation.",
+    "reading": "Nozick evaluates counterfactual tracking relative to a method and discusses the difficulty of identifying that method across situations. The two ordered error candidates are a library test.",
+    "target": "Can tracking without a method restriction replace tracking among worlds where the subject continues to use the actual method?",
+    "rival": "A fixed-radius safety test filters beliefs inside a neighborhood. Removing worlds from that test need not shift a selected counterexample as it can in tracking.",
+    "transfer": "Retaining all method uses recovers ordinary tracking. A changed method at the nearest false world can move the test to a different report. Preserve both the ranking and relevant reports to transport the zoo contrast.",
+    "limit": "In the switch family, the verdicts agree exactly when the two test outcomes agree. The general account leaves method identity as a predicate and omits competing simultaneous methods.",
+    "proofs": [
+      "PhilLib.MethodTracking.constant_iff",
+      "PhilLib.MethodTracking.independent",
+      "PhilLib.MethodTracking.safeguard",
+      "PhilLib.MethodTracking.safety_strict"
+    ],
+    "related": [
+      "zoo",
+      "apt"
+    ]
+  },
+  {
+    "id": "absent-bearer",
+    "role": "local",
+    "source": "kripke-1980",
+    "access": "passage",
+    "locator": "Naming and Necessity, Lecture I, pp. 48–49, rigidity and possible nonexistence of Nixon.",
+    "reading": "Kripke separates rigidity from necessary existence. PhilLib compares two readings of predication under partial designation. The choice to encode absence by failure of designation is an extra step.",
+    "target": "Does sameness of bearer wherever designation succeeds guarantee agreement of narrow and wide scope?",
+    "rival": "Guard both tests by designation, require a local bearer, or retain an actual object as semantic value even where it does not exist. These policies treat absence differently.",
+    "transfer": "Transport across a variable-domain inventory only after fixing a link between occurrence and designation. A total bearer map removes the partiality witness even if occurrence still varies.",
+    "limit": "One accessible missing bearer defeats required predication even for a predicate true of everything. Stable identity suffices for the jointly guarded comparison under the full predicate vocabulary.",
+    "proofs": [
+      "PhilLib.Language.PartialDesignation.guarded_iff",
+      "PhilLib.Language.PartialDesignation.required_iff",
+      "PhilLib.Language.PartialDesignation.disappearance"
+    ],
+    "related": [
+      "inventory",
+      "singleton"
+    ]
+  },
+  {
+    "id": "reporting-route",
+    "role": "reconstruction",
+    "source": "carter-nickel-2014",
+    "access": "passage",
+    "locator": "§2, manuscript PDF p. 4, Faulkner’s suggestion and TEP-N*.",
+    "reading": "Carter and Nickel distinguish a knower somewhere along a chain from an original source with non-testimonial knowledge. Reachability in the graph captures only the former.",
+    "target": "Does the presence of an upstream knower force the immediate speaker to know or guarantee that the source is prior?",
+    "rival": "A relay may pass on another person’s information. Requiring a prior source rules out circular witnesses. Requiring non-testimonial acquisition would go further.",
+    "transfer": "The immediate-source counterexample needs a relay. Acyclicity promotes an upstream source to a prior one without identifying the grounds used. Shared identifiers alone do not establish causal transmission.",
+    "limit": "Without relays the immediate and upstream tests coincide. In an acyclic network the upstream and prior tests coincide. These are sufficient structural guarantees, without a claim that every unrelated cycle matters.",
+    "proofs": [
+      "PhilLib.Testimony.upstream_strict",
+      "PhilLib.Testimony.single_iff",
+      "PhilLib.Testimony.acyclic_iff",
+      "PhilLib.Testimony.prior_strict"
+    ],
+    "related": [
+      "teacher",
+      "causal-chain"
+    ]
+  },
+  {
+    "id": "factual-ignorance",
+    "role": "local",
+    "source": "tennant-2001",
+    "access": "passage",
+    "locator": "PDF p. 2, unrestricted and Cartesian knowability, including the consistency criterion.",
+    "reading": "Tennant’s restriction appeals to consistency of knowing the proposition. PhilLib instead uses a factual vocabulary whose truth ignores an observation coordinate. The four-state construction is a different test of restricted knowability.",
+    "target": "Can every admitted truth be learnable while some admitted truth is unknown, even for S5 knowledge?",
+    "rival": "Allowing the relevant Moore propositions restores the collapse. A logical consistency test would require a separate account of admissibility.",
+    "transfer": "Maintain an observed copy for each fact and an unobserved situation with an epistemic rival. Universal possibility connects the copies, independently of S5 epistemic access. Identifying the two relations can invalidate this construction.",
+    "limit": "At a particular unknown truth its Moore conjunction must be excluded from any learnable vocabulary under factivity and conjunction elimination. Closure under ordinary conjunction and negation can survive.",
+    "proofs": [
+      "PhilLib.RestrictedFitch.learnable",
+      "PhilLib.RestrictedFitch.unknown",
+      "PhilLib.RestrictedFitch.not_closed",
+      "PhilLib.RestrictedFitch.restricted_strict"
+    ],
+    "related": [
+      "fitch",
+      "announcement"
+    ]
+  }
+]

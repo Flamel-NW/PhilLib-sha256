@@ -6,6 +6,8 @@ All rankings in these modules are strict. An absent strict preference can mean i
 
 ## Sen's liberal paradox
 
+For a classification across profiles, see [rights, unanimity and independence](RightsScope.md).
+
 In the [two-person model](../PhilLib/Ethics/LiberalParadox.lean), alternative **a** means Prude reads the book, **b** means Lewd reads it, and **c** means neither reads it. Lewd ranks a above b above c, while Prude ranks c above a above b. Unanimity requires society to respect every strict comparison on which the two agree. Each right makes its holder decisive about reading versus neither person reading.
 
 | Commitments retained | Admissible social order | Dropped requirement |
@@ -25,7 +27,7 @@ This is the illustrative profile from Sen (1970), *The Impossibility of a Pareti
 - A Pareto improvement strictly raises both total welfare and the leximin ranking. Either converse can fail.
 - Strict maximin comparisons imply strict leximin comparisons. At fixed total they coincide because the lower level determines the upper level.
 - A Pareto gain need not raise the minimum. A gain for the worse-off can also impose a loss on the better-off. `pareto_maximin_independent` supplies examples of all four combinations.
-- The transfer from (0, 2) to (1, 1) cannot be both a strict improvement and a tie. `transfer_conflict` provides a model for each principle separately.
+- The transfer from (0, 2) to (1, 1) cannot be both a strict improvement and a tie. `transfer_conflict` provides a model for each principle separately. Here `PigouDalton` covers every fixed-total increase in the minimum, including allocations where the person in the lower rank changes.
 
 The discrete prioritarian comparison assumes an additive score with a strictly increasing transformation on levels 0 through n. `diminishing_iff_transfers` characterizes approval of every rank-preserving one-unit transfer by strictly decreasing increments. For levels 0 through 5, the concrete scores are 0, 5, 9, 12, 14, 15. This transformation prefers (2, 2) to (0, 5), against the total criterion, and (1, 5) to (2, 2), against leximin. The bounded domain supports strictly diminishing integer increments. The argument does not require a calculus of continuous utility.
 
@@ -42,6 +44,8 @@ These rules abstract from institutional constraints. In particular, the minimum 
 | Critical level | w > c |
 
 At equal sizes all three rankings agree. When the proposal has a larger population, raising the critical level from zero to any positive level strictly strengthens the improvement test. Adding a life exactly at that threshold separates the two rules.
+
+Adding one life with positive integer welfare below c gives a strict reversal when c exceeds one. With unrestricted pairs a reversal is already possible at c = 1. A population of three with total welfare four beats a population of one with total welfare three by total value, but their critical-level scores are one and two, respectively.
 
 In `uniform_reversal`, an initial population of n people at level H > 1 is compared with Hn + 1 people at level 1. The larger population wins on total welfare and loses on average welfare. This is a discrete homogeneous instance of the Repugnant Conclusion. Level 1 is the lowest positive value in this model. The result does not quantify over welfare arbitrarily close to zero. The model ignores identities, negative welfare and distribution within a population. See Parfit (1984), *Reasons and Persons*, Part IV, and [The Repugnant Conclusion](https://plato.stanford.edu/entries/repugnant-conclusion/).
 

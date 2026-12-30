@@ -1,0 +1,34 @@
+import PhilLib.Epistemology.Standards
+import PhilLib.Epistemology.Agreement
+import PhilLib.Epistemology.Armchair
+import PhilLib.Epistemology.Basing
+import PhilLib.Epistemology.BeliefRevision
+import PhilLib.Epistemology.BeliefScope
+import PhilLib.Epistemology.CausalKnowledge
+import PhilLib.Epistemology.Closure
+import PhilLib.Epistemology.Coherence
+import PhilLib.Epistemology.Conditionalization
+import PhilLib.Epistemology.Credence
+import PhilLib.Epistemology.DutchBook
+import PhilLib.Epistemology.Evidence
+import PhilLib.Epistemology.EvidenceBase
+import PhilLib.Epistemology.FalseLemmas
+import PhilLib.Epistemology.FitchScope
+import PhilLib.Epistemology.FrameScope
+import PhilLib.Epistemology.Gettier
+import PhilLib.Epistemology.InferentialReliability
+import PhilLib.Epistemology.Jeffrey
+import PhilLib.Epistemology.Knowledge
+import PhilLib.Epistemology.KnowledgeBelief
+import PhilLib.Epistemology.Learning
+import PhilLib.Epistemology.MethodTracking
+import PhilLib.Epistemology.PublicAnnouncement
+import PhilLib.Epistemology.Regress
+import PhilLib.Epistemology.Reliability
+import PhilLib.Epistemology.Skepticism
+import PhilLib.Epistemology.Testimony
+import PhilLib.Epistemology.Tracking
+import PhilLib.Epistemology.Transmission
+import PhilLib.Epistemology.Virtue
+
+/-! Public imports for the epistemology collection. -/

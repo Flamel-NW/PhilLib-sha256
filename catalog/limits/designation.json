@@ -1,0 +1,27 @@
+[
+  {
+    "theorem": "PhilLib.Language.Designation.required_strict",
+    "analysis": "The two singleton populations allow gaps without allowing multiple candidates at a world. Self-representation then permits a gap only away from home.",
+    "test": "Collapse the world type to a singleton. Every self-representing subject with a guarded code then has a required code.",
+    "probes": [
+      "des_collapse"
+    ],
+    "lemmas": [
+      "PhilLib.Language.Designation.guarded_iff",
+      "PhilLib.Language.Designation.required_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Designation.stable_conflict",
+    "analysis": "A lawful relation supplies self-representation. In the disjoint inventory the original bearer cannot occupy the other world. A stable bearer and an everywhere defined bearer therefore cannot both reproduce the same tests.",
+    "test": "Allow overlapping populations to restore a shared bearer. Dropping self-representation separately allows a displaced stable partial bearer.",
+    "probes": [
+      "des_overlap",
+      "des_self"
+    ],
+    "lemmas": [
+      "PhilLib.Language.Designation.joint_iff",
+      "PhilLib.Language.Designation.stable_iff"
+    ]
+  }
+]

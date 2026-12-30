@@ -1,0 +1,34 @@
+[
+  {
+    "theorem": "PhilLib.Mary.knowledge_trilemma",
+    "analysis": "Release fixes first color experience, skill changes and retention for the pairwise witnesses. The negative argument only uses the common fact inventory, prior completeness, physicalism and gain of a fact already obtaining.",
+    "test": "Drop the release condition altogether and derive the contradiction for an arbitrary episode.",
+    "probes": [
+      "cc_inventory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mary.prior_strict",
+    "analysis": "A gain of a newly obtaining fact can separate factual gain from learning a prior fact. The space of admissible episodes must leave room for that distinction.",
+    "test": "Require every fact known afterward to have obtained before release. The two tests then coincide.",
+    "probes": [
+      "cc_prior"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SleepingBeauty.positive_tuesday_conflict",
+    "analysis": "A positive Tuesday weight rules out a shared half. Other restrictions can do so too, including exclusion of all assignments with equal Monday weights.",
+    "test": "For an arbitrary background, characterize compatibility exactly by an admitted equal Monday split with zero Tuesday weight.",
+    "probes": [
+      "cc_monday"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Theseus.reassembly_trilemma",
+    "analysis": "A positive number of slots ensures that the two final hulls are later than the original. The timber obligation relates stages across a strict increase in date.",
+    "test": "Keep reassembly but take zero slots. All dates coincide, so the service labeling now satisfies all three claims.",
+    "probes": [
+      "cc_no_planks"
+    ]
+  }
+]

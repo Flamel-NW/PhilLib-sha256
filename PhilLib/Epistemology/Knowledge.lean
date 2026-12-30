@@ -9,11 +9,29 @@ It uses neither normality nor introspection. The final classical step is separat
 
 namespace PhilLib.Epistemology
 
-variable {W : Type}
+universe u
+
+variable {W : Type u}
 
 /-- A knowledge operator may come from a Kripke relation or be specified independently. -/
-abbrev Operator (W : Type) := Intension W → Intension W
+abbrev Operator (W : Type u) := Intension W → Intension W
 
+/-- A relational box in case-first order, for use as a set of propositions at
+each case. The role of the relation can be belief, support or knowledge. -/
+def boxAt (R : Relation W) (w : W) (p : Intension W) := Box R p w
+
+/-- All intensions are available as tests, including each row of alternatives.
+Agreement on a restricted vocabulary need not recover the rows. -/
+theorem boxAt_eq_iff (R S : Relation W) (w v : W) :
+    boxAt R w = boxAt S v ↔ R w = S v := by
+  constructor
+  · intro e
+    funext u
+    exact propext ⟨(box_transfer_iff S R v w).mp (fun p => (congrFun e p).mpr) u,
+      (box_transfer_iff R S w v).mp (fun p => (congrFun e p).mp) u⟩
+  · exact fun e => congrArg (fun a p => Entails a p) e
+
+/-- The knowledge operator is factive and distributes from a conjunction to each conjunct. -/
 structure FactiveConjunctive (K : Operator W) : Prop where
   factive : ∀ p, Entails (K p) p
   split : ∀ p q w, K (fun v => p v ∧ q v) w → K p w ∧ K q w
@@ -32,12 +50,13 @@ theorem positive_introspection {R : Relation W} (h : Frame.Transitive R) :
 theorem negative_introspection {R : Relation W} (h : Frame.Euclidean R)
     (p : Intension W) :
     Entails (fun w => ¬ Box R p w) (Box R (fun w => ¬ Box R p w)) :=
-  fun w hn v hv hk => hn fun u hu => hk u (h w v u hv hu)
+  fun w hn v hv hk => hn ((box_transfer_iff R R v w).mpr (fun u => h w v u hv) p hk)
 
 /-- Every truth can be known in a possible world, including truths involving the knowledge operator. -/
 def Knowable (M : Relation W) (K : Operator W) : Prop :=
   ∀ p, Entails p (Diamond M (K p))
 
+/-- Every truth is known at the very world where it holds. -/
 def Omniscient (K : Operator W) : Prop := ∀ p, Entails p (K p)
 
 /-- The conjunction of p and ignorance of p cannot itself be known. -/

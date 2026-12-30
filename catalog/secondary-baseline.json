@@ -1,0 +1,2438 @@
+[
+  {
+    "key": "PhilLib.Decision.certain_iff",
+    "basis": "secondary",
+    "source": "sep-rationality-normative-utility",
+    "locator": "Sections 1 and 2.2.2, probability-weighted utilities and objective lotteries.",
+    "scope": "Ticket counts encode rational probabilities. This verifies independence for given utilities.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Decision.certain_iff",
+      "PhilLib.Decision.equal_size",
+      "PhilLib.Decision.independence"
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.induced_iff",
+    "basis": "secondary",
+    "source": "sep-rationality-normative-utility",
+    "locator": "Sections 1 and 1.1 on acts, states, outcomes and subjective versus objective probabilities.",
+    "scope": "The matrix interpretation motivates the inputs. The ticket identity is a finite derivation with the state distribution held fixed across acts.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Decision.induced_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.Urn.ambiguity",
+    "basis": "secondary",
+    "source": "sep-rivals-utility",
+    "locator": "Sections 4.1 and 4.3.1, Ellsberg bets and Γ-maximin.",
+    "scope": "Two extremal distributions and binary payoffs suffice. No frequency claim about human choices follows.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Decision.Urn.ambiguity",
+      "PhilLib.Decision.Urn.lower_iff",
+      "PhilLib.Decision.Urn.lower_asymm"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.arrow",
+    "basis": "secondary",
+    "source": "sep-social-choice",
+    "locator": "Sections 3.1–3.2, the Arrow framework and impossibility conditions.",
+    "scope": "The agenda has at least three alternatives and admits a background ranking. The impossibility comparison has a voter witness. Individual indifference is outside this variant.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.arrow",
+      "PhilLib.SocialChoice.arrow_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.gibbard",
+    "basis": "secondary",
+    "source": "sep-social-choice",
+    "locator": "Section 3.5, resoluteness, range and individual manipulation.",
+    "scope": "The theorem uses strict ballots, a finite roll and at least three alternatives. Voters may report any order.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.gibbard",
+      "PhilLib.SocialChoice.top_strategy",
+      "PhilLib.SocialChoice.strategy_iff",
+      "PhilLib.SocialChoice.manipulation"
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.dual_failure",
+    "basis": "secondary",
+    "source": "sep-dualism",
+    "locator": "Sections 3.1, 3.2 and 4.6 on substance dualism, property dualism and the proposed inference between them.",
+    "scope": "Every physical property is restricted to material bearers. This restriction drives the bridge from substances to properties.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MindBody.dual_failure",
+      "PhilLib.MindBody.substance_iff",
+      "PhilLib.MindBody.property_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.identity_realized",
+    "basis": "secondary",
+    "source": "sep-physicalism",
+    "locator": "Sections 2.2.1–2.3.1 on token, type and realization physicalism.",
+    "scope": "The sufficient property may vary by occurrence. The range of sufficiency is the given inventory.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MindBody.identity_realized",
+      "PhilLib.MindBody.realized_token",
+      "PhilLib.MindBody.common_identity",
+      "PhilLib.MindBody.coincident",
+      "PhilLib.MindBody.identity_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.dual_realization",
+    "basis": "secondary",
+    "source": "sep-physicalism",
+    "locator": "Section 2.2.1 on the different implications of token physicalism for the two dualisms.",
+    "scope": "Models witness compatibility with the specified local test of realization.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MindBody.dual_realization",
+      "PhilLib.MindBody.token_conflict",
+      "PhilLib.MindBody.type_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.FolkTheory.refers_iff",
+    "basis": "secondary",
+    "source": "sep-materialism-eliminative",
+    "locator": "Sections 2.1–2.3 on theoretical posits, eliminative change and kind dissolution.",
+    "scope": "Reference failure here is relative to one proposed rule. Partial preservation across theory change remains possible.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FolkTheory.refers_iff",
+      "PhilLib.FolkTheory.uniqueness"
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.sufficient_physical",
+    "basis": "secondary",
+    "source": "sep-mental-causation",
+    "locator": "Sections 2.4 and 6.1–6.5 on physical completeness, exclusion and identity responses.",
+    "scope": "The mental premise requires an actual sufficient cause classified as nonphysical. Mere property dualism leaves this open.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Exclusion.sufficient_physical",
+      "PhilLib.Exclusion.distinction_iff",
+      "PhilLib.Exclusion.exclusion_trilemma",
+      "PhilLib.Exclusion.efficacy_compatible"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Adequacy.domain",
+    "basis": "secondary",
+    "source": "sep-constructive-empiricism",
+    "locator": "Sections 1.4–1.7 and 3.4 on aims, empirical adequacy, observability and acceptance.",
+    "scope": "The actual assignment must itself be a model for exact truth. Approximate truth is a separate issue.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.Adequacy.domain",
+      "PhilLib.Science.Adequacy.truth_iff",
+      "PhilLib.Science.Adequacy.truth_adequate",
+      "PhilLib.Science.Adequacy.adequate_data"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Adequacy.belief_implication",
+    "basis": "secondary",
+    "source": "sep-scientific-realism",
+    "locator": "Sections 1.1–1.3 and 4.1 on aims, epistemic commitments and empiricism.",
+    "scope": "The model compares idealized full-truth belief with belief in empirical adequacy, leaving selective realism and pragmatic acceptance open.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.Adequacy.belief_implication",
+      "PhilLib.Science.Adequacy.withholding"
+    ]
+  },
+  {
+    "key": "PhilLib.Falsification.disjunction",
+    "basis": "secondary",
+    "source": "sep-popper",
+    "locator": "Sections 3–4 and 12 on falsifiability, accepted basic statements and the role of auxiliary hypotheses.",
+    "scope": "Falsifiability means failure at a possible world and differs from failure at the designated one.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Falsification.disjunction",
+      "PhilLib.Falsification.isolate",
+      "PhilLib.Falsification.risk_strict",
+      "PhilLib.Falsification.test_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Abduction.wins_best",
+    "basis": "secondary",
+    "source": "sep-abduction",
+    "locator": "Sections 2 and 3.1 on explications of abduction and criticism of the available candidate set.",
+    "scope": "Competing candidates must fit the sample. No judgment is made about how explanatory merit determines truth.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Abduction.wins_best",
+      "PhilLib.Abduction.unique_iff",
+      "PhilLib.Abduction.enlarge"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Graph.direct_iff",
+    "basis": "secondary",
+    "source": "sep-causal-models",
+    "locator": "Sections 2.3 and 3.1–3.2 on directed edges, structural equations and interventions.",
+    "scope": "The causal interpretation is supplied by a structural order with invariant response functions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.Graph.direct_iff",
+      "PhilLib.Science.Graph.record",
+      "PhilLib.Science.Graph.cut"
+    ]
+  },
+  {
+    "key": "PhilLib.Cosmological.psr_iff",
+    "basis": "secondary",
+    "source": "sep-cosmological-argument",
+    "locator": "Sections 4 and 5.1 on grounding, contingency and the need to support an explanatory terminus.",
+    "scope": "The particular argument here assumes well-foundedness. Many cosmological arguments use other premises.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Cosmological.psr_iff",
+      "PhilLib.Cosmological.root_explains",
+      "PhilLib.Cosmological.existence"
+    ]
+  },
+  {
+    "key": "PhilLib.Design.odds",
+    "basis": "secondary",
+    "source": "sep-teleological-arguments",
+    "locator": "Section 2.3 on explanatory design inferences and comparative likelihoods.",
+    "scope": "Finite disjoint pooling is a library calculation using this interpretation of likelihood.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Design.odds",
+      "PhilLib.Design.mix",
+      "PhilLib.Design.mixtures"
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.obstacle",
+    "basis": "secondary",
+    "source": "sep-evil",
+    "locator": "Sections 1.1–1.4 and 2 on attributes, formulations and the distinction between incompatibility and evidence.",
+    "scope": "Goodness takes the form of a prevention requirement conditional on knowledge, ability and absence of sufficient reason.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evil.obstacle",
+      "PhilLib.Evil.attributes_iff",
+      "PhilLib.Evil.compatible",
+      "PhilLib.Evil.gratuitous_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.against_iff",
+    "basis": "secondary",
+    "source": "sep-evil",
+    "locator": "Section 3.4 on Bayesian-style probabilistic versions of the argument.",
+    "scope": "The evidence and rival likelihood are supplied independently of the logical policy model.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evil.against_iff",
+      "PhilLib.Evil.exclusion_strict",
+      "PhilLib.Evil.majority_compatible"
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.separable",
+    "basis": "secondary",
+    "source": "sep-consequentialism-rule",
+    "locator": "Sections 6.2–6.3 and 8 on compliance, acceptance and collapse.",
+    "scope": "Independent amendment and additivity are assumptions of this reconstruction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Consequences.separable",
+      "PhilLib.Consequences.uniform_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Complaints.matched",
+    "basis": "secondary",
+    "source": "sep-contractualism",
+    "locator": "Sections 3.1–3.2 on individual reasons, aggregation and grounds beyond welfare.",
+    "scope": "The minimax rule is one explicit implementation of an individual comparison.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Complaints.matched",
+      "PhilLib.Complaints.minimax"
+    ]
+  },
+  {
+    "key": "PhilLib.DoubleEffect.means_block",
+    "basis": "secondary",
+    "source": "sep-double-effect",
+    "locator": "Section 1 on formulations distinguishing will, causal means and proportionality.",
+    "scope": "The redundancy proof needs an additional bridge between mediation and intention.",
+    "action": "retain",
+    "members": [
+      "PhilLib.DoubleEffect.means_block",
+      "PhilLib.DoubleEffect.mediation_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.least",
+    "basis": "secondary",
+    "source": "sep-intention",
+    "locator": "Sections 2 and 4 on intention in action and intentions as plans.",
+    "scope": "Least closure uses adopted means only, with no closure under every known consequence.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Intention.least",
+      "PhilLib.Intention.closure",
+      "PhilLib.Intention.action_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.aim_strict",
+    "basis": "secondary",
+    "source": "sep-action",
+    "locator": "Section 2.2 on Davidson and descriptions of the light-switch episode.",
+    "scope": "One realized action is represented with three true descriptions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Intention.aim_strict",
+      "PhilLib.Intention.foresight_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Reasons.nondeviance",
+    "basis": "secondary",
+    "source": "sep-reasons-just-vs-expl",
+    "locator": "Sections 2, 3.1 and 4.2 on objective reasons, error and acting for a normative reason.",
+    "scope": "The two biconditionals compare supplied criteria within one episode.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Reasons.nondeviance",
+      "PhilLib.Reasons.factive_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Reasons.plan_iff",
+    "basis": "secondary",
+    "source": "sep-action",
+    "locator": "Sections 2.2 and 2.4 on rationalizing descriptions and deviant causal chains.",
+    "scope": "The characterization uses the library definition of a closed plan. Causal efficacy alone admits a disturbance case.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Reasons.plan_iff",
+      "PhilLib.Reasons.no_deviance",
+      "PhilLib.Reasons.explanation_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Initiation.independent",
+    "basis": "secondary",
+    "source": "sep-incompatibilism-theories",
+    "locator": "Sections 2 and 3.1–3.3 on event causation, agent causation and substances.",
+    "scope": "The contrast motivates two sorts. The exclusion principle is independently imposed.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Initiation.independent",
+      "PhilLib.Initiation.exclusion"
+    ]
+  },
+  {
+    "key": "PhilLib.Histories.settled_iff",
+    "basis": "secondary",
+    "source": "sep-determinism-causal",
+    "locator": "Sections 2.2–2.5 on state, continuation, laws and fixity.",
+    "scope": "Possible history tokens may differ while presenting the same future.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Histories.settled_iff",
+      "PhilLib.Histories.fixes",
+      "PhilLib.Histories.fine_iff",
+      "PhilLib.Histories.deterministic_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Histories.source_strict",
+    "basis": "secondary",
+    "source": "sep-freewill",
+    "locator": "Sections 2.2–2.4 on alternative possibilities and sourcehood in Frankfurt-style cases.",
+    "scope": "The two ownership verdicts are explicit premises.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Histories.source_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.error_iff",
+    "basis": "secondary",
+    "source": "sep-moral-anti-realism",
+    "locator": "Sections 1 and 3.2 on the challenge to moral success.",
+    "scope": "This falsity reading leaves presupposition-failure versions of error theory open.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MoralClaims.error_iff",
+      "PhilLib.MoralClaims.partition",
+      "PhilLib.MoralClaims.error_conflict",
+      "PhilLib.MoralClaims.minimal_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.invariant_iff",
+    "basis": "secondary",
+    "source": "sep-moral-realism",
+    "locator": "Opening discussion of common commitments and section 3 on thought independence.",
+    "scope": "The stronger criterion is one possible additional demand.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MoralClaims.invariant_iff",
+      "PhilLib.MoralClaims.cognitive_report",
+      "PhilLib.MoralClaims.stable",
+      "PhilLib.MoralClaims.robust_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.components",
+    "basis": "secondary",
+    "source": "sep-moral-cognitivism",
+    "locator": "Sections 1.1–1.2 and 2.4–2.6 on semantic, psychological and hybrid positions.",
+    "scope": "The four corners include silent or indeterminate cases as well as hybrids.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MoralClaims.components",
+      "PhilLib.MoralClaims.pure_conflict",
+      "PhilLib.MoralClaims.no_verdict"
+    ]
+  },
+  {
+    "key": "PhilLib.NormEmbedding.states_iff",
+    "basis": "secondary",
+    "source": "sep-moral-cognitivism",
+    "locator": "Sections 2.5 and 4.1 on world-norm pairs and the embedding problem.",
+    "scope": "The equivalence to classical consequence is a library deduction on the full product.",
+    "action": "retain",
+    "members": [
+      "PhilLib.NormEmbedding.states_iff",
+      "PhilLib.NormEmbedding.realize",
+      "PhilLib.NormEmbedding.consequence_iff",
+      "PhilLib.NormEmbedding.detach",
+      "PhilLib.NormEmbedding.unasserted"
+    ]
+  },
+  {
+    "key": "PhilLib.Civic.common_strict",
+    "basis": "secondary",
+    "source": "sep-rawls",
+    "locator": "Section 3.5 on overlapping consensus.",
+    "scope": "Common grounds are stronger than shared support.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Civic.common_strict",
+      "PhilLib.Civic.acceptance_iff",
+      "PhilLib.Civic.pairwise_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Fairness.currency_iff",
+    "basis": "secondary",
+    "source": "sep-equality",
+    "locator": "Section 3, especially 3.4 on welfare and 3.5 on resources.",
+    "scope": "Holding resources fixed need not hold welfare fixed.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Fairness.currency_iff",
+      "PhilLib.Fairness.currencies_independent",
+      "PhilLib.Fairness.conversion_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Recognition.incorporation_iff",
+    "basis": "secondary",
+    "source": "sep-legal-positivism",
+    "locator": "Sections 2–3 on recognition, systemic validity and moral incorporation.",
+    "scope": "A source-only verdict is one useful limiting case.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Recognition.incorporation_iff",
+      "PhilLib.Recognition.exclusion_iff",
+      "PhilLib.Recognition.pedigree_strict",
+      "PhilLib.Recognition.incorporation_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Recognition.authority_strict",
+    "basis": "secondary",
+    "source": "sep-natural-law-theories",
+    "locator": "Sections 1.5.1 and 4 on defeasible obligation and seriously unjust law.",
+    "scope": "The presentation separates unqualified authority from institutional standing.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Recognition.authority_strict",
+      "PhilLib.Recognition.unjust_iff",
+      "PhilLib.Recognition.agreement_iff",
+      "PhilLib.Recognition.overlap"
+    ]
+  },
+  {
+    "key": "PhilLib.Statute.scope_iff",
+    "basis": "secondary",
+    "source": "sep-legal-interpretation",
+    "locator": "Sections 2.3 and 3, text, intentionalism and purposivism.",
+    "scope": "Admissibility is an input, with no commitment to a particular canon.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Statute.scope_iff",
+      "PhilLib.Statute.complete_iff",
+      "PhilLib.Statute.text_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Art.least_iff",
+    "basis": "secondary",
+    "source": "sep-art-definition",
+    "locator": "Sections 4.1–4.3, especially Levinson on prior modes of regard.",
+    "scope": "The historical link reconstructs one version of the intentional condition.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Art.least_iff",
+      "PhilLib.Art.recursion_iff",
+      "PhilLib.Art.first_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Art.agreement_iff",
+    "basis": "secondary",
+    "source": "sep-art-definition",
+    "locator": "Section 4.2, early Dickie, and section 4.3 on historical definitions.",
+    "scope": "The archive is a library example, with one prior work and four later candidates.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Art.agreement_iff",
+      "PhilLib.Art.conferred",
+      "PhilLib.Art.precedent",
+      "PhilLib.Art.independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Taste.formal_context",
+    "basis": "secondary",
+    "source": "sep-aesthetic-concept",
+    "locator": "Section 2.1, formalism and category-sensitive judgment.",
+    "scope": "The dependence claims concern a fixed collection of objects.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Taste.formal_context",
+      "PhilLib.Taste.category_iff",
+      "PhilLib.Taste.contextual_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Taste.disagreement_independent",
+    "basis": "secondary",
+    "source": "sep-aesthetic-judgment",
+    "locator": "Sections 1.1–1.2, subjectivity and normativity.",
+    "scope": "The conflict concerns universal conformity with a stipulated verdict.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Taste.disagreement_independent",
+      "PhilLib.Taste.correctness_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.FregeStep.remove",
+    "basis": "secondary",
+    "source": "sep-frege-theorem",
+    "locator": "Section 4.1 on predecessor, with the earlier definition of number by equinumerosity.",
+    "scope": "The objects removed belong to the domain of the representative concept.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FregeStep.remove",
+      "PhilLib.FregeStep.nonzero_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Positions.invariant_iff",
+    "basis": "secondary",
+    "source": "sep-structuralism-mathematics",
+    "locator": "Sections 1.1–1.2 on implementations and positions in isomorphic systems.",
+    "scope": "The tagged example compares identity and equality of position on simple codes.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Positions.invariant_iff",
+      "PhilLib.Positions.codes_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Witnesses.none_iff",
+    "basis": "secondary",
+    "source": "sep-logic-intuitionistic",
+    "locator": "Section 5.1 on Kripke semantics and failure of extraction from the negation of universal negation.",
+    "scope": "Witnessed existence uses forcing at the current node.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Witnesses.none_iff",
+      "PhilLib.Witnesses.dense",
+      "PhilLib.Witnesses.present_named",
+      "PhilLib.Witnesses.named_irrefutable"
+    ]
+  },
+  {
+    "key": "PhilLib.FormalGame.play_sound",
+    "basis": "secondary",
+    "source": "sep-formalism-mathematics",
+    "locator": "Section 2 on game and term formalism.",
+    "scope": "The library game separates manipulating signs from choosing an interpretation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FormalGame.play_sound",
+      "PhilLib.FormalGame.play_iff",
+      "PhilLib.FormalGame.intended_strict",
+      "PhilLib.FormalGame.rules_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.sample_iff",
+    "basis": "secondary",
+    "source": "sep-platonism-mathematics",
+    "locator": "Sections 1 and 1.3 on mathematical platonism and object realism.",
+    "scope": "The sample holds the mathematical domain fixed while varying status and knowledge.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MathAccess.sample_iff",
+      "PhilLib.MathAccess.realism_strict",
+      "PhilLib.MathAccess.independent"
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.obstruction",
+    "basis": "secondary",
+    "source": "sep-platonism-mathematics",
+    "locator": "Section 3.1 on epistemological access.",
+    "scope": "The criterion is a necessary condition for de re knowledge and is open to dispute.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MathAccess.obstruction",
+      "PhilLib.MathAccess.access_trilemma",
+      "PhilLib.MathAccess.contact_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.local_to_global",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "Section 2, the necessitation rule in normal modal logic.",
+    "scope": "The role of a theorem in the necessitation rule matters. The Lean calculus treats each member of its extra set as an axiom.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.local_to_global",
+      "PhilLib.Modal.sound_global",
+      "PhilLib.Modal.global_nec",
+      "PhilLib.Modal.local_nec_fails"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.BoundedMap.local_iff",
+    "basis": "secondary",
+    "source": "blackburn-2001",
+    "locator": "Proposition 2.14, invariance at corresponding worlds under bounded morphisms. The whole-model corollary adds surjectivity.",
+    "scope": "The atom condition is biconditional. A map preserving only forward edges does not provide the lifted successor required by the box proof.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.BoundedMap.local_iff",
+      "PhilLib.Modal.BoundedMap.global_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.relevant_closed",
+    "basis": "secondary",
+    "source": "sep-closure-epistemic",
+    "locator": "§1.1, formulations of closure.",
+    "scope": "The rule uses p and the material implication p → q at a fixed analysis and evaluation point. There is no inference event or change in the agent's reasons. Both relational tests quantify over the same alternatives for every input.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.relevant_closed",
+      "PhilLib.Epistemology.justified_closed",
+      "PhilLib.Epistemology.closed_congr"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.of_reflexive",
+    "basis": "secondary",
+    "source": "sep-logic-epistemic",
+    "locator": "§2.5, principles T, 4 and 5 and their frame correspondences.",
+    "scope": "All three results are sufficient conditions for a single box operator. Only factivity and splitting a known conjunction are passed to the general Fitch proof. No introspective axiom enters that proof.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.of_reflexive",
+      "PhilLib.Epistemology.positive_introspection",
+      "PhilLib.Epistemology.negative_introspection"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.moore_unknowable",
+    "basis": "secondary",
+    "source": "sep-fitch-paradox",
+    "locator": "§§1–2 on Fitch's Theorem 5 and the usual contrapositive, §3.2 on intuitionistic revision.",
+    "scope": "Unrestricted predicate quantification makes the Moore proposition a permissible input. Excluding an epistemic expression in syntax need not eliminate its extension if one atom is still tested under all valuations. The forward double-negation proof requires no reflexivity of possibility.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Epistemology.moore_unknowable",
+      "PhilLib.Epistemology.fitch_constructive",
+      "PhilLib.Epistemology.fitch"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+    "basis": "secondary",
+    "source": "sep-dynamic-epistemic",
+    "locator": "§2.1, restriction of a model by a public announcement.",
+    "scope": "The carrier remains fixed, including excluded worlds. PreservesSeriality tests successors only at surviving points. On the whole carrier even an initially reflexive relation can lose seriality after one proper restriction.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+      "PhilLib.PublicAnnouncement.stable_kd45_iff_s5",
+      "PhilLib.PublicAnnouncement.kd45_unstable"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.reduction",
+    "basis": "secondary",
+    "source": "sep-dynamic-epistemic",
+    "locator": "§2.1, public announcement semantics and reduction axiom 4 for knowledge.",
+    "scope": "Truth of the announcement is an implication guard. Fact learning and the reduction and composition laws do not use reflexivity. The extra assumptions attach only to the comparison with the ranked selection at the designated world.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PublicAnnouncement.reduction",
+      "PhilLib.PublicAnnouncement.composition",
+      "PhilLib.PublicAnnouncement.learn_fact",
+      "PhilLib.PublicAnnouncement.announcement_revision"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.moore_self_refuting",
+    "basis": "secondary",
+    "source": "sep-dynamic-epistemic",
+    "locator": "§2.3, Moore sentences.",
+    "scope": "The expression p ∧ ¬Kp concerns failure to know p. Ignorance of whether p would additionally require failure to know its negation. Universal success is vacuous on never-true Moore inputs. The connection to knowability assumes both reflexive relations.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PublicAnnouncement.moore_self_refuting",
+      "PhilLib.PublicAnnouncement.moore_success_iff",
+      "PhilLib.PublicAnnouncement.universal_moore_iff_collapse",
+      "PhilLib.PublicAnnouncement.knowability_iff_moore_success"
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+    "basis": "secondary",
+    "source": "sep-closure-epistemic",
+    "locator": "§§2.1 and 2.6, sensitivity and safety.",
+    "scope": "At radius two the horse is accessible but the painted mule is outside the safety test. Using separate propositions is essential to witnessing both failures. The comparison concerns two tests in one ranked scene, without quantifying over alternative methods.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+      "PhilLib.Tracking.Zoo.conclusion_safe_two",
+      "PhilLib.Tracking.Zoo.sensitivity_safety_separation"
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.raises_iff",
+    "basis": "secondary",
+    "source": "sep-confirmation",
+    "locator": "§3.3 on relevance and §3.4, condition P5 on likelihood comparisons.",
+    "scope": "The model fixes a 2 × 2 partition with both hypothesis rows and the evidence column nonempty. Likelihoods are compared by cross multiplication, so a zero likelihood in the rival row need not be inverted. The rival is exactly the complement.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Confirmation.raises_iff",
+      "PhilLib.Confirmation.favors_iff",
+      "PhilLib.Confirmation.bayes_likelihood"
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.prediction_strict",
+    "basis": "secondary",
+    "source": "sep-confirmation",
+    "locator": "§§3.1–3.3, probabilistic firmness versus positive relevance.",
+    "scope": "Predicts means no counterexample in the hypothesis row plus at least one failure of the evidence overall. This is support-relative certainty. The four witnesses for independence use the specified strict posterior cutoff of one half.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Confirmation.prediction_strict",
+      "PhilLib.Confirmation.probability_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.complement_conflict",
+    "basis": "secondary",
+    "source": "sep-confirmation",
+    "locator": "§3.3, tautological evidence and the definition of relevance.",
+    "scope": "The conflict swaps the two hypothesis rows while fixing the evidence. The distinct complementary-evidence principle in the source instead changes the evidence. A zero mass for failure of the evidence suffices without a logical tautology.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Confirmation.complement_conflict",
+      "PhilLib.Confirmation.tautology_neutral"
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.observation_s5",
+    "basis": "secondary",
+    "source": "sep-logic-epistemic",
+    "locator": "§§2.3–2.4, the partition principle and indistinguishability semantics.",
+    "scope": "Known is a uniform condition at every possible point, and the tests include singleton predicates of the target. The reconstruction has a domain restricted to the image of the observation map. There is no total decoding claim on arbitrary records.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identification.observation_s5",
+      "PhilLib.Identification.determination_equivalent_known",
+      "PhilLib.Identification.known_equivalent_tests",
+      "PhilLib.Identification.known_equivalent_reconstruction"
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.strong_equivalent_known",
+    "basis": "secondary",
+    "source": "sep-supervenience",
+    "locator": "§§4.1 and 4.3, individual and global variants.",
+    "scope": "The weak test includes the world in the record but omits the individual identifier. The strong test omits both. Global uses equality of complete assignments with individual labels held fixed, without rearranging individuals across worlds.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identification.strong_equivalent_known",
+      "PhilLib.Identification.weak_equivalent_known",
+      "PhilLib.Identification.global_equivalent_known"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.balance_iff",
+    "basis": "secondary",
+    "source": "sep-confirmation",
+    "locator": "§3.6, condition (i) in the raven discussion.",
+    "scope": "RavenNeutral compares the proportion of ravens in the two hypothesis rows. With both rows positive this is equivalent to independence of raven status from the hypothesis. Strict black-raven support also uses positive mass for observing a white raven.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.Scope.balance_iff",
+      "PhilLib.Ravens.Scope.raven_positive",
+      "PhilLib.Ravens.Scope.shoe_reversal",
+      "PhilLib.Ravens.Scope.raven_only_iff",
+      "PhilLib.Ravens.Scope.joint_neutrality"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.neutrality_strict",
+    "basis": "secondary",
+    "source": "sep-confirmation",
+    "locator": "§3.6, conditions (i) and (ii) and the observation attributed there to Mat Coakley.",
+    "scope": "The shared condition is independence of each of two events from the hypothesis, not independence of those events from one another. The source motivates sufficiency. The deletion tests and the distinction between RavenOnly and exact neutrality use the library's seven counts.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.Scope.neutrality_strict",
+      "PhilLib.Ravens.Scope.neutrality_minimal"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.contraposition",
+    "basis": "secondary",
+    "source": "sep-hempel",
+    "locator": "§§3.1–3.2, the equivalence condition and the contrapositive presentation.",
+    "scope": "Contraposition is valid classically. Invariant asks for preservation under agreement of conditional truth at every member of the fixed observation type, even if this agreement is accidental. This can exceed invariance under logical equivalence.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.contraposition",
+      "PhilLib.Ravens.invariant_implies_contrapositive"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.pointwise_trilemma",
+    "basis": "secondary",
+    "source": "sep-hempel",
+    "locator": "§3.1, the neutrality clause of Nicod's criterion and Hempel's equivalence requirement.",
+    "scope": "Irrelevant h only withholds positive support outside the antecedent of one law. In the model there is no distinct primitive for disconfirmation, so it does not encode neutrality between positive and negative evidence.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Ravens.pointwise_trilemma",
+      "PhilLib.Ravens.pointwise_trilemma_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.white_shoe_conflict",
+    "basis": "secondary",
+    "source": "sep-hempel",
+    "locator": "§3.1, white shoes and the reformulation using a disjunctive consequent.",
+    "scope": "The black shoe is outside the raven antecedent but satisfies the consequent. It supports the raven law under full invariance by a different reformulation from the contrapositive. The white-shoe conflict concerns withholding positive support.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.white_shoe_conflict",
+      "PhilLib.Ravens.black_shoe_support"
+    ]
+  },
+  {
+    "key": "PhilLib.Truth.fixed_iff",
+    "basis": "secondary",
+    "source": "sep-liar-paradox",
+    "locator": "§§2.2–2.3, truth principles and the construction of a Liar.",
+    "scope": "The input is equality of values after swapping support coordinates. The three pairwise witnesses are a glut, a gap and a true-only value. No object-language biconditional or diagonal lemma occurs.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Truth.fixed_iff",
+      "PhilLib.Truth.solutions",
+      "PhilLib.Truth.liar_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Truth.k3_iff",
+    "basis": "secondary",
+    "source": "sep-liar-paradox",
+    "locator": "§§4.1.1–4.1.2, paracomplete and paraconsistent responses.",
+    "scope": "The test for solvability quantifies over one permitted support value. Its equivalent disjunction tests all formulas over two atoms within four enumerated regimes. Neither a global valuation of a truth language nor a solution of other paradoxes follows.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Truth.k3_iff",
+      "PhilLib.Truth.lp_iff",
+      "PhilLib.Truth.classical_conflict",
+      "PhilLib.Truth.solvable_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.kleene_implies_super",
+    "basis": "secondary",
+    "source": "sep-sorites-paradox",
+    "locator": "§3.3.1, supervaluationism and classical tautologies.",
+    "scope": "Supervaluation allows the true disjunct to vary with the index. Compositional positive support requires a single disjunct to hold throughout. The Boolean witness separates the tests without changing the underlying classical evaluations.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Vagueness.kleene_implies_super",
+      "PhilLib.Vagueness.super_em",
+      "PhilLib.Vagueness.disagreement_iff",
+      "PhilLib.Vagueness.disjunction_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.boundary",
+    "basis": "secondary",
+    "source": "sep-sorites-paradox",
+    "locator": "§3.3.1, the distinction between some boundary and a determinate cut-off.",
+    "scope": "The induction can choose any true-to-false step. It need not be the only one. The two-index witness makes each individual sequence monotone but still prevents one common boundary.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Vagueness.boundary",
+      "PhilLib.Vagueness.no_uniform_boundary"
+    ]
+  },
+  {
+    "key": "PhilLib.necessitate",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "§§2 and 6, normal modal logic and possible-world semantics.",
+    "scope": "The box distributes over conjunction on arbitrary relations. Necessitation starts from Valid, which requires truth at every world. The reverse implication from failure of universal negation to a diamond witness invokes classical reasoning.",
+    "action": "retain",
+    "members": [
+      "PhilLib.necessitate",
+      "PhilLib.box_mp",
+      "PhilLib.box_mono",
+      "PhilLib.box_and",
+      "PhilLib.diamond_dual"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.closest_nonempty",
+    "basis": "secondary",
+    "source": "sep-counterfactuals-debates",
+    "locator": "§§A.2–A.3, uniqueness, conditional excluded middle and the limit assumption.",
+    "scope": "The natural-number codomain supplies an attained minimum for satisfiable inputs. To detect a tie, the proof chooses the entire level set at that rank. No centering or symmetry of the two-place ranking is used.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Counterfactual.closest_nonempty",
+      "PhilLib.Counterfactual.cem_all_iff_noTies"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.ThreeWorlds.selected",
+    "basis": "secondary",
+    "source": "sep-counterfactuals",
+    "locator": "§3.2, the effect of strengthening the antecedent in Sobel sequences.",
+    "scope": "The two selected worlds refute conditional excluded middle. Strengthening fails by changing the set of closest worlds, an effect that also occurs in a two-world example with no tied ranks. The three-world calculation is a static witness.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Counterfactual.ThreeWorlds.selected",
+      "PhilLib.Counterfactual.ThreeWorlds.not_cem",
+      "PhilLib.Counterfactual.ThreeWorlds.strengthening_fails"
+    ]
+  },
+  {
+    "key": "PhilLib.Determines.refl",
+    "basis": "secondary",
+    "source": "sep-supervenience",
+    "locator": "§§1 and 3.1, preservation of sameness and the choice of modal scope.",
+    "scope": "Determines is a condition on fibers of two functions over the same input type. A choice of inputs must supply any intended modal or empirical scope. Postcomposition cannot distinguish inputs identified by the base.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Determines.refl",
+      "PhilLib.Determines.trans",
+      "PhilLib.Determines.post"
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.t_iff",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "§8, correspondence table for the modal axioms and frame conditions.",
+    "scope": "The schema called M in this table is T here. B uses truth implying necessary possibility and 5 uses possibility implying necessary possibility. The Euclidean condition compares two successors of the same source in a specified order.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Frame.t_iff",
+      "PhilLib.Frame.d_iff",
+      "PhilLib.Frame.b_iff",
+      "PhilLib.Frame.four_iff",
+      "PhilLib.Frame.five_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.s5_s4",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "§8, modal system relationships and the table of semantic frame conditions.",
+    "scope": "The object compared is an edge relation on Bool. The first counterexample is a nonsymmetric preorder. The second sends every source to one fixed target and fails reflexivity. These model-class inclusions have the reverse order from the corresponding inclusion of frame-valid formulas.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Interactions.s5_s4",
+      "PhilLib.Interactions.s5_kd45"
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.fitch_collapse",
+    "basis": "secondary",
+    "source": "sep-fitch-paradox",
+    "locator": "§2, knowability principle (KP) and non-omniscience.",
+    "scope": "The source motivates the knowability schema. In this reconstruction the possibility and knowledge operators share one reflexive relation. Reflexivity both supplies factivity and permits an actual instance of knowing to serve as a possible one.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Interactions.fitch_collapse"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.noGlut_eval",
+    "basis": "secondary",
+    "source": "sep-logic-paraconsistent",
+    "locator": "§3.6, relational evaluation and truth preservation for first-degree entailment.",
+    "scope": "The induction allows a separate truth and falsity bit at each atom. Negation swaps them. Restricting the valuation class enlarges the consequence relation because the valuation is universally quantified. The vocabulary lacks a primitive conditional.",
+    "action": "retain",
+    "members": [
+      "PhilLib.ManyValued.noGlut_eval",
+      "PhilLib.ManyValued.noGap_eval",
+      "PhilLib.ManyValued.restrict_values"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.explosion_of_noGlut",
+    "basis": "secondary",
+    "source": "sep-logic-paraconsistent",
+    "locator": "§3.6, designation, LP and first-degree entailment.",
+    "scope": "An explosion countervaluation needs a supported contradiction and an undesignated conclusion. The proof at q uses a false-only value. FDE also permits a gap at q while the premise remains designated.",
+    "action": "correct",
+    "members": [
+      "PhilLib.ManyValued.explosion_of_noGlut",
+      "PhilLib.ManyValued.excludedMiddle_of_noGap",
+      "PhilLib.ManyValued.glut_refutes_explosion",
+      "PhilLib.ManyValued.gap_refutes_excludedMiddle"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.eval_propositional",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "§2, necessitation and distribution for K, and §6, semantic validity.",
+    "scope": "Each extra axiom is assumed valid throughout the particular model, for the valuation in the theorem. A single world where that extra axiom happens to hold cannot support necessitation. Regularity is derived using necessitation and distribution.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.eval_propositional",
+      "PhilLib.Modal.sound",
+      "PhilLib.Modal.regularity"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.valid_T_iff",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "§2, failure of M in K, and §8, the reflexivity correspondence.",
+    "scope": "The syntax needs a named atom, which can receive any predicate as a valuation. For nonderivability, one point with no successors and the atom false makes the boxed atom true and the unboxed atom false.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.valid_T_iff",
+      "PhilLib.Modal.not_provable_T"
+    ]
+  },
+  {
+    "key": "PhilLib.Quantified.symmetric_equivalence",
+    "basis": "secondary",
+    "source": "schwarz-modal",
+    "locator": "§10.3, Observation 10.2, the increasing and decreasing domain correspondences.",
+    "scope": "Reversing an accessible edge converts one domain inclusion to the other. Symmetry therefore suffices for equivalence. The four witnesses instead fix one directed edge and vary local domains with one shared permanent individual. No claim is made that an arbitrary nonsymmetric frame admits such independence.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Quantified.symmetric_equivalence",
+      "PhilLib.Quantified.barcan_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.future_em_equivalent_intersection",
+    "basis": "secondary",
+    "source": "sep-logic-temporal",
+    "locator": "§5.2, Peircean F and the schema Fp or F(¬p).",
+    "scope": "The converse tests a predicate saying that a node lies on a particular history. The schema uses two eventualities. Its second disjunct differs from negating the first eventuality, so ordinary excluded middle does not settle this test.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Time.future_em_equivalent_intersection"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.possible_iff",
+    "basis": "secondary",
+    "source": "sep-logic-temporal",
+    "locator": "§§5.2–5.3, Peircean and Ockhamist interpretations of future assertions.",
+    "scope": "The model evaluates eventual occurrence on one labeled history, then quantifies over labels. History-relative excluded middle uses the classical metalogic. The implication from inevitability to possibility uses the existence of a history, independently of the existence of future nodes.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Time.possible_iff",
+      "PhilLib.Time.shared_implies_inevitable",
+      "PhilLib.Time.inevitable_implies_possible",
+      "PhilLib.Time.unsettled_iff",
+      "PhilLib.Time.history_excluded_middle"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.determinacy_equivalent_collapse",
+    "basis": "secondary",
+    "source": "sep-branching-time",
+    "locator": "§2.1, maximal histories and bundles covering the moments of a tree.",
+    "scope": "Cone represents the strict future of one omitted present. The represented maximal chains cover all nodes but may repeat and need not enumerate every maximal chain. Singleton events and the covering property detect incomparable nodes.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Time.determinacy_equivalent_collapse",
+      "PhilLib.Time.determinacy_equivalent_agreement",
+      "PhilLib.Time.all_nodes_of_linear",
+      "PhilLib.Time.linear_equivalent_determinate",
+      "PhilLib.Time.linear_equivalent_shared"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.ability_iff",
+    "basis": "secondary",
+    "source": "sep-moral-dilemmas",
+    "locator": "§4, second inconsistency argument, principle (4) on obligation and ability.",
+    "scope": "The converse chooses the whole ideal successor set as a proposition. SharedSuccessor requires one common successor per world, without requiring all ideal successors to be feasible. Strictness uses two worlds and present-only feasibility.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Deontic.ability_iff",
+      "PhilLib.Deontic.single_relation",
+      "PhilLib.Deontic.actual_only",
+      "PhilLib.Deontic.ability_strict",
+      "PhilLib.Deontic.chisholm_impossible"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.box_agglomerates",
+    "basis": "secondary",
+    "source": "sep-moral-dilemmas",
+    "locator": "§4, second inconsistency argument, principles (4)–(5) and steps (7)–(9).",
+    "scope": "The normal-box characterization tests realizability anywhere in W, including worlds outside the ideal relation. The three witnesses instead range over arbitrary codes on two actions. Dropping Can while keeping conjunction and the dilemma forces an impossible duty.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Deontic.box_agglomerates",
+      "PhilLib.Deontic.box_dilemma_iff",
+      "PhilLib.Deontic.dilemma_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.pareto_total",
+    "basis": "secondary",
+    "source": "sep-prioritarianism",
+    "locator": "§1.1, Strong Pareto and leximin rankings.",
+    "scope": "The Lean test is weak gain for everyone and strict gain for at least one person. Strict implications require failure of the converse on ordered pairs of allocations. Maximin leaves ties unresolved.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Distribution.pareto_total",
+      "PhilLib.Distribution.pareto_leximin",
+      "PhilLib.Distribution.maximin_leximin",
+      "PhilLib.Distribution.pareto_maximin_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.leximin_transfer",
+    "basis": "secondary",
+    "source": "sep-prioritarianism",
+    "locator": "§1.1, Pigou–Dalton and Table 1.",
+    "scope": "The definition admits any equal-sum increase of the minimum, including rank switches. For arbitrary rankings this need not coincide with a transfer principle that holds recipients fixed and forbids crossing.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Distribution.leximin_transfer",
+      "PhilLib.Distribution.total_indifference",
+      "PhilLib.Distribution.transfer_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.no_ideal",
+    "basis": "secondary",
+    "source": "sep-logic-deontic",
+    "locator": "§4.1, four SDL premises, and §4.2, detachment and conditional obligations.",
+    "scope": "The conditional on going is inside the obligation operator. The conditional on staying home has its antecedent outside. With no ideal successors the monadic package is satisfiable. The finite ranking gives one alternative translation, without resolving whether detachment should hold.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Deontic.no_ideal",
+      "PhilLib.Deontic.monadic_inconsistent",
+      "PhilLib.Deontic.Chisholm.dyadic_consistent"
+    ]
+  },
+  {
+    "key": "PhilLib.Population.fixed_average",
+    "basis": "secondary",
+    "source": "sep-repugnant-conclusion",
+    "locator": "§§2.1.1 and 2.1.3, average and critical-level principles.",
+    "scope": "The size proof built into Population permits cancellation of positive factors. Critical comparison uses cross-addition, so welfare below the penalty is not silently truncated to zero. Critical level zero is an algebraic boundary case.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Population.fixed_average",
+      "PhilLib.Population.fixed_critical",
+      "PhilLib.Population.zero_critical"
+    ]
+  },
+  {
+    "key": "PhilLib.Population.larger_critical_total",
+    "basis": "secondary",
+    "source": "sep-repugnant-conclusion",
+    "locator": "§2.1.3, the effect of a life below the critical level.",
+    "scope": "The strict implication at c = 1 needs only a tie after a unit addition. Total and critical value can reverse at c = 1 across arbitrary pairs, for example size and welfare (3,4) against (1,3). The stronger bound applies to the single-addition construction.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Population.larger_critical_total",
+      "PhilLib.Population.mere_addition_reversal",
+      "PhilLib.Population.critical_total_reversal",
+      "PhilLib.Population.critical_average_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+    "basis": "secondary",
+    "source": "sep-social-choice",
+    "locator": "§3.2, independence of irrelevant alternatives as a restriction on preference aggregation.",
+    "scope": "The condition compares ordered pairs separately. The proof of same_votes_flip uses strict complete individual orders to recover the other orientation. The completion rule can inspect which profiles belong to the domain.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+      "PhilLib.SocialChoice.Sen.RightsScope.same_votes_flip",
+      "PhilLib.SocialChoice.Sen.RightsScope.complete_iia",
+      "PhilLib.SocialChoice.Sen.RightsScope.complete_acceptable",
+      "PhilLib.SocialChoice.Sen.RightsScope.coherence_necessary",
+      "PhilLib.SocialChoice.Sen.RightsScope.strict_domains"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.StrictRanking.asym",
+    "basis": "secondary",
+    "source": "sep-social-choice",
+    "locator": "§1.1, pairwise majority, and §3.2, weak Pareto.",
+    "scope": "majority_iff_second assumes a positive vote from the first voter and absence of that vote from the third. Without a total ballot the third voter may abstain. Only majority_asym requires all three strict rankings.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.SocialChoice.StrictRanking.asym",
+      "PhilLib.SocialChoice.strictRanking_byRank",
+      "PhilLib.SocialChoice.majority_of_unanimous",
+      "PhilLib.SocialChoice.majority_iff_second",
+      "PhilLib.SocialChoice.majority_asym"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Condorcet.individual_orders",
+    "basis": "secondary",
+    "source": "sep-social-choice",
+    "locator": "§1.1, Condorcet’s three-voter cycle.",
+    "scope": "The ranking convention assigns smaller numbers to preferred candidates. The cycle defeats each potential winner and precludes a strict transitive extension, without a conclusion about maximal lotteries or alternative voting rules.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Condorcet.individual_orders",
+      "PhilLib.SocialChoice.Condorcet.cycle",
+      "PhilLib.SocialChoice.Condorcet.not_transitive",
+      "PhilLib.SocialChoice.Condorcet.no_winner",
+      "PhilLib.SocialChoice.Condorcet.no_strict_extension"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.proper_strict",
+    "basis": "secondary",
+    "source": "sep-mereology",
+    "locator": "§§2.1 and 3.4, partial order, simple objects and Atomicity (P.7).",
+    "scope": "Atom means that every part equals its whole. WellFounded permits induction on proper predecessors. The result guarantees at least one atomic part. Decomposition into a fusion of atoms would require a further argument.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.proper_strict",
+      "PhilLib.Mereology.atom_iff_fundamental",
+      "PhilLib.Mereology.atomic_of_wellFounded"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.gunk_iff_no_atom",
+    "basis": "secondary",
+    "source": "sep-mereology",
+    "locator": "§3.4, distinction between Atomicity (P.7) and Atomlessness (P.8).",
+    "scope": "The negation of Atomic contains an existential quantifier over objects. Replacing it by the universal Atomless would exclude mixed domains. The proof of the negative equivalences may use classical reasoning even without parthood axioms.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.gunk_iff_no_atom",
+      "PhilLib.Mereology.not_atomic_iff_gunk"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.discrete",
+    "basis": "secondary",
+    "source": "sep-mereology",
+    "locator": "§3.4, incompatibility of (P.7) and (P.8).",
+    "scope": "The conflict is on orders on Nat, an inhabited domain. On the empty type Atomic and Atomless both hold. In the reversed natural order every pair has a common part, so the witness does fail strong supplementation.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Mereology.discrete",
+      "PhilLib.Mereology.atomless_order",
+      "PhilLib.Mereology.atomism_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.asymmetry",
+    "basis": "secondary",
+    "source": "sep-grounding",
+    "locator": "§§1.3, 2.3 and 2.4, full versus partial grounds, strict order and well-foundedness.",
+    "scope": "Strict is irreflexivity plus transitivity. has_foundation requires Lean accessibility induction and transitivity to compress intermediate steps. A fundamental predecessor in the binary relation need not constitute a full set of grounds.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Grounding.asymmetry",
+      "PhilLib.Grounding.has_foundation"
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.regress_strict",
+    "basis": "secondary",
+    "source": "sep-grounding",
+    "locator": "§2.4, alternative senses of well-foundedness, as context for the regress model.",
+    "scope": "regress x y means y < x, so x is a possible ground of y. The example lacks even one minimal element. It does not show that an infinite descending path always precludes a fundamental predecessor elsewhere.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Grounding.regress_strict",
+      "PhilLib.Grounding.regress_no_base",
+      "PhilLib.Grounding.regress_not_wellFounded"
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.leibniz",
+    "basis": "secondary",
+    "source": "sep-identity-indiscernible",
+    "locator": "§2, formulation and choice of a property restriction.",
+    "scope": "Leibniz follows from replacement of identicals for any predicate family. Its converse depends on how many individuals have the same profile. Enlarging the family preserves separation because equality of larger profiles implies agreement on all old tests.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identity.leibniz",
+      "PhilLib.Identity.profile_iff",
+      "PhilLib.Identity.pii_equivalent_determination",
+      "PhilLib.Identity.pii_mono"
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.pii_of_thisnesses",
+    "basis": "secondary",
+    "source": "sep-identity-indiscernible",
+    "locator": "§2, identity-involving restrictions and the distinction between qualitative and impure properties.",
+    "scope": "Choosing the test of identity with x already distinguishes x from every different object. No independent metaphysical thesis about primitive haecceities is required for these tests to be represented as Lean predicates.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identity.pii_of_thisnesses",
+      "PhilLib.Identity.pii_all",
+      "PhilLib.Identity.pii_enriched"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.weak_of_strong",
+    "basis": "secondary",
+    "source": "sep-mereology",
+    "locator": "§§3.1–3.2, Supplementation (P.4), Strong Supplementation (P.5) and overlap-based recovery.",
+    "scope": "A missing parthood relation gives a part disjoint from the candidate container. Its self-overlap uses reflexivity. The weak supplement proof also rules out reverse parthood by antisymmetry.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.weak_of_strong",
+      "PhilLib.Mereology.strong_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.extensionality",
+    "basis": "secondary",
+    "source": "sep-mereology",
+    "locator": "§§3.2, 4.2 and 4.3, overlap extensionality and definitions of sum.",
+    "scope": "The fused object must have exactly the overlaps contributed by the selected objects. Even with strong supplementation two distinct atoms in a discrete order have no fusion in that order. Binary or unrestricted fusion existence needs extra assumptions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.extensionality",
+      "PhilLib.Mereology.fusion_unique",
+      "PhilLib.Mereology.order_alone_insufficient"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.weak_of_strong",
+    "basis": "secondary",
+    "source": "sep-supervenience",
+    "locator": "§4.1, weak and strong individual supervenience.",
+    "scope": "Strong compares arbitrary individuals across possible worlds. The converse bridge therefore requires physical equality to fix the world even for different individuals. The Boolean counterexample preserves duplicates within each world but reverses the mental value across worlds.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Supervenience.weak_of_strong",
+      "PhilLib.Supervenience.strong_of_weak",
+      "PhilLib.Supervenience.weak_not_strong"
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.extensional_model",
+    "basis": "secondary",
+    "source": "sep-frege-theorem",
+    "locator": "§§3.1–3.2, equinumerosity and Hume’s Principle as an identity criterion.",
+    "scope": "The identity map into concepts witnesses extensional abstraction using predicate extensionality. Distinct singleton concepts have equal size, a separation that requires two distinct inhabitants. The concept-valued witness does not realize same-domain Basic Law V.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Abstraction.extensional_model",
+      "PhilLib.Abstraction.coextension_refines",
+      "PhilLib.Abstraction.strict_criteria"
+    ]
+  },
+  {
+    "key": "PhilLib.Relevance.normal_iff",
+    "basis": "secondary",
+    "source": "berto-jago-2019",
+    "locator": "Chapter 6, pp. 127–128, normality and the semantic clauses.",
+    "scope": "Read validity at the chosen normal point. No condition forces it to be its own twin.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Relevance.normal_iff",
+      "PhilLib.Relevance.identity",
+      "PhilLib.Relevance.detach",
+      "PhilLib.Relevance.double_neg",
+      "PhilLib.Relevance.contraposition"
+    ]
+  },
+  {
+    "key": "PhilLib.Relevance.twin_pattern",
+    "basis": "secondary",
+    "source": "sep-logic-relevance",
+    "locator": "Introduction on variable sharing and sections 1–2 on the ternary relation and negation.",
+    "scope": "The specific separating frame and induction are internal proofs of the semantic criterion.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Relevance.twin_pattern",
+      "PhilLib.Relevance.variable_sharing",
+      "PhilLib.Relevance.sharing_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.local_detach",
+    "basis": "secondary",
+    "source": "sep-logic-paraconsistent",
+    "locator": "Sections 1, 3.6 and 3.7 on explosion, LP and relevant conditionals.",
+    "scope": "The local consistency assumption concerns the evaluated antecedent, including when compound.",
+    "action": "retain",
+    "members": [
+      "PhilLib.ManyValued.local_detach",
+      "PhilLib.ManyValued.detaches_iff",
+      "PhilLib.ManyValued.syllogism_iff",
+      "PhilLib.ManyValued.paraconsistent_iff",
+      "PhilLib.ManyValued.detachment_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Relevance.signed_truth",
+    "basis": "secondary",
+    "source": "berto-jago-2019",
+    "locator": "Chapter 6, pp. 128–129, comparison of star and four-valued readings.",
+    "scope": "The internal proof uses a two-site representation for the converse.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Relevance.signed_truth",
+      "PhilLib.Relevance.realizes",
+      "PhilLib.Relevance.first_degree"
+    ]
+  },
+  {
+    "key": "PhilLib.CK.prop_eval",
+    "basis": "secondary",
+    "source": "herzig-1996",
+    "locator": "Sections 3.1 and 3.2.1, RCEA, RCK and the relation indexed by the antecedent extension.",
+    "scope": "The two directions of RCEA are obtained by swapping the supplied derivations.",
+    "action": "retain",
+    "members": [
+      "PhilLib.CK.prop_eval",
+      "PhilLib.CK.chain_iff",
+      "PhilLib.CK.sound",
+      "PhilLib.CK.necessitate",
+      "PhilLib.CK.consequent",
+      "PhilLib.CK.distribution"
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.converse_iff",
+    "basis": "secondary",
+    "source": "sep-logic-temporal",
+    "locator": "Sections 3.1, 3.2 and 3.5, tense operators and the Kt axioms.",
+    "scope": "Test interaction on singleton truth regions. A one-point empty relation blocks future seriality.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Tense.converse_iff",
+      "PhilLib.Tense.sometime_iff",
+      "PhilLib.Tense.skeleton",
+      "PhilLib.Tense.sound",
+      "PhilLib.Tense.end_counterexample"
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.collapse_iff",
+    "basis": "secondary",
+    "source": "sep-logic-temporal",
+    "locator": "Sections 2.1 and 3.6 on frame conditions and tense schemata.",
+    "scope": "The two implications are separately quantified over all propositions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Tense.collapse_iff",
+      "PhilLib.Tense.expansion_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.lin_iff",
+    "basis": "secondary",
+    "source": "sep-logic-temporal",
+    "locator": "Section 3.6, LIN-F and LIN-P.",
+    "scope": "Do not infer global order from local comparability.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Tense.lin_iff",
+      "PhilLib.Tense.cone_past",
+      "PhilLib.Tense.linearities"
+    ]
+  },
+  {
+    "key": "PhilLib.LTL.prior_eventually",
+    "basis": "secondary",
+    "source": "sep-logic-temporal",
+    "locator": "Sections 3.2 and 4.3, Prior tense semantics and LTL over natural time.",
+    "scope": "Keep the strict and inclusive conventions visible in the comparison.",
+    "action": "retain",
+    "members": [
+      "PhilLib.LTL.prior_eventually",
+      "PhilLib.LTL.strict_future"
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.decomposition",
+    "basis": "secondary",
+    "source": "sep-epistemology-bayesian",
+    "locator": "Section 1.2 on finite probabilism.",
+    "scope": "The proof uses a distinct and exhaustive list for the representation direction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Credence.decomposition",
+      "PhilLib.Credence.atomic_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.update_iff",
+    "basis": "secondary",
+    "source": "sep-epistemology-bayesian",
+    "locator": "Section 1.2 on zeroing, rescaling and resetting.",
+    "scope": "Coherence concerns each time separately. The update equation relates the two times.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Credence.update_iff",
+      "PhilLib.Credence.condition_update",
+      "PhilLib.Credence.unique",
+      "PhilLib.Credence.coherent_update",
+      "PhilLib.Credence.update_certain",
+      "PhilLib.Credence.preserve_zero"
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.certain_meet",
+    "basis": "secondary",
+    "source": "sep-epistemology-bayesian",
+    "locator": "Section 1.2 on rescaling surviving possibilities.",
+    "scope": "The exact converse is proved for the common-scale event model.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Credence.certain_meet",
+      "PhilLib.Credence.update_ratios",
+      "PhilLib.Credence.ratios_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.same_price",
+    "basis": "secondary",
+    "source": "sep-dutch-book",
+    "locator": "Sections 1.1–1.2 on the Dutch book theorem.",
+    "scope": "Nonnegativity is automatic for these prices. A single ticket pays the common scale.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Credence.same_price",
+      "PhilLib.Credence.noBook_coherent"
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.dutch_iff",
+    "basis": "secondary",
+    "source": "sep-dutch-book",
+    "locator": "Section 1.3 on the converse Dutch book theorem.",
+    "scope": "The converse here uses the finite atomic representation and integer stakes.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Credence.dutch_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.necessity_iff",
+    "basis": "secondary",
+    "source": "sep-testimony-episprob",
+    "locator": "Sections 2 and 2.1, TV-N and TV-S.",
+    "scope": "The static reasons test alone leaves earlier hearer justification unspecified.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Testimony.necessity_iff",
+      "PhilLib.Testimony.reasons_iff",
+      "PhilLib.Testimony.transmission_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.exchange_iff",
+    "basis": "secondary",
+    "source": "sep-testimony-episprob",
+    "locator": "Section 2.2 on the creationist teacher, persistent believer and compulsive trust.",
+    "scope": "The static justification gap can exist even with no knowledge at either endpoint.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Testimony.exchange_iff",
+      "PhilLib.Testimony.teacher",
+      "PhilLib.Testimony.reasons_without_knowledge",
+      "PhilLib.Testimony.trusting"
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.generated_iff",
+    "basis": "secondary",
+    "source": "sep-testimony-episprob",
+    "locator": "Sections 2 and 3.1.2 on generation and the inheritance view.",
+    "scope": "Earlier justification is explicitly tracked. The static and dynamic gaps coincide under freshness.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Testimony.generated_iff",
+      "PhilLib.Testimony.inherits_prior",
+      "PhilLib.Testimony.bases_iff",
+      "PhilLib.Testimony.inheritance_strict",
+      "PhilLib.Testimony.inheritance_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.hybrid_independent",
+    "basis": "secondary",
+    "source": "sep-testimony-episprob",
+    "locator": "Sections 1.1.2, 1.2 and 1.3 on local reduction, presumptive entitlement and hybrid views.",
+    "scope": "Recognize that strength of grounds and actual reliability can diverge.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Testimony.hybrid_independent",
+      "PhilLib.Testimony.reduction_strict",
+      "PhilLib.Testimony.hybrid_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.TruthConditions.fit_iff",
+    "basis": "secondary",
+    "source": "sep-davidson",
+    "locator": "Sections 3.3–3.4 on evidence in radical interpretation and indeterminacy.",
+    "scope": "Reported answers are idealized constraints on interpretation, without a general equation of assent with truth.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.TruthConditions.fit_iff",
+      "PhilLib.Language.TruthConditions.interpretable_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.InferentialRole.role_iff",
+    "basis": "secondary",
+    "source": "sep-meaning",
+    "locator": "Section 2.2.3 on inferentialist semantics and the direction of explanation.",
+    "scope": "The choice of a reflexive transitive practice is an explicit reconstruction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.InferentialRole.role_iff",
+      "PhilLib.Language.InferentialRole.sound_transfer",
+      "PhilLib.Language.InferentialRole.complete_transfer",
+      "PhilLib.Language.InferentialRole.semantic_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.FixedPointTruth.grounded_iff",
+    "basis": "secondary",
+    "source": "sep-liar-paradox",
+    "locator": "Section 4.1.1, Kripke’s theory and the partial interpretation of truth.",
+    "scope": "The existing liar equation is recovered by evaluating a named text at the constructed fixed point.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.FixedPointTruth.grounded_iff",
+      "PhilLib.Language.FixedPointTruth.liar_gap"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.alternates",
+    "basis": "secondary",
+    "source": "sep-truth-revision",
+    "locator": "Sections 3.1–3.2 on revision rules and the initial stages in Example 3.3.",
+    "scope": "The truth teller is an additional contrast obtained directly from the same update rule.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.RevisionTruth.alternates",
+      "PhilLib.Language.RevisionTruth.unstable",
+      "PhilLib.Language.RevisionTruth.retains",
+      "PhilLib.Language.RevisionTruth.teller"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.report_stage",
+    "basis": "secondary",
+    "source": "sep-truth-revision",
+    "locator": "Section 3.2, Example 3.4, the initial name and successive truth reports.",
+    "scope": "The example uses a true ground atom and countably many reports.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.RevisionTruth.report_stage",
+      "PhilLib.Language.RevisionTruth.report_revision",
+      "PhilLib.Language.RevisionTruth.pointwise_only"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.command_iff",
+    "basis": "secondary",
+    "source": "sep-speech-acts",
+    "locator": "Sections 2.1 and 3.1–3.3 on content, satisfaction and components of force.",
+    "scope": "The extra condition on commands is stated in the model. The converse witness lacks authority.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.SpeechActs.command_iff",
+      "PhilLib.Language.SpeechActs.command_strict",
+      "PhilLib.Language.SpeechActs.content_insufficient",
+      "PhilLib.Language.SpeechActs.directive_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.promise_iff",
+    "basis": "secondary",
+    "source": "sep-speech-acts",
+    "locator": "Section 3.3, content, preparatory and sincerity conditions.",
+    "scope": "The comparison of sincerity alone is distinct from a test of all felicity conditions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.SpeechActs.promise_iff",
+      "PhilLib.Language.SpeechActs.promise_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.belief_felicity",
+    "basis": "secondary",
+    "source": "sep-assertion",
+    "locator": "Sections 5.1.2 and 5.1.4 on knowledge, truth and belief norms.",
+    "scope": "The exact coverage test depends on the library’s relevant-alternatives model.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.SpeechActs.belief_felicity",
+      "PhilLib.Language.SpeechActs.knowledge_implies",
+      "PhilLib.Language.SpeechActs.norms_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Implicature.fewer_alternatives",
+    "basis": "secondary",
+    "source": "sep-implicature",
+    "locator": "Sections 6 and 8 on quantity, overgeneration and ignorance inferences.",
+    "scope": "Do not infer belief in a negation merely from absence of a positive belief.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Implicature.fewer_alternatives",
+      "PhilLib.Language.Implicature.singleton_iff",
+      "PhilLib.Language.Implicature.strong_weak",
+      "PhilLib.Language.Implicature.opinionated_iff",
+      "PhilLib.Language.Implicature.quantity_iff",
+      "PhilLib.Language.Implicature.factive_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Implicature.competitors",
+    "basis": "secondary",
+    "source": "sep-implicature",
+    "locator": "Section 8 on overgeneration and the symmetry problem.",
+    "scope": "The two stronger alternatives exhaust the literal content.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Implicature.competitors",
+      "PhilLib.Language.Implicature.uncertainty",
+      "PhilLib.Language.Implicature.strong_strict",
+      "PhilLib.Language.Implicature.symmetry_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Inventory.all_iff",
+    "basis": "secondary",
+    "source": "sep-possibilism-actualism",
+    "locator": "Sections 2.1–2.2 and 4.1.1 on modes of being and the quantified clauses of Kripke interpretations.",
+    "scope": "Quantifier policies are semantic readings. A complete theory of actualist ontology would require further premises.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Inventory.all_iff",
+      "PhilLib.Inventory.witness_iff",
+      "PhilLib.Inventory.broad_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.TemporalOntology.growth",
+    "basis": "secondary",
+    "source": "sep-time",
+    "locator": "Section 6 on temporal location, unrestricted existence and the growing block.",
+    "scope": "The order-theoretic characterization is derived for this explicit reading of dependence on temporal location.",
+    "action": "retain",
+    "members": [
+      "PhilLib.TemporalOntology.growth",
+      "PhilLib.TemporalOntology.least",
+      "PhilLib.TemporalOntology.constant_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Worlds.worldbound",
+    "basis": "secondary",
+    "source": "sep-possible-worlds",
+    "locator": "Section 2.1.1, conditions AW1 and AE1 and the discussion of overlap.",
+    "scope": "The primitive tie is used directly. The model does not construct maximal concrete sums.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Worlds.worldbound",
+      "PhilLib.Worlds.maximal_iff",
+      "PhilLib.Worlds.concrete_iff",
+      "PhilLib.Worlds.tie_equivalence"
+    ]
+  },
+  {
+    "key": "PhilLib.Worlds.actual_iff",
+    "basis": "secondary",
+    "source": "sep-possible-worlds",
+    "locator": "Section 2.1.2 on context-relative actuality and the status of other worlds.",
+    "scope": "Worldbound membership and an inhabited second world do the work in the existence argument.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Worlds.actual_iff",
+      "PhilLib.Worlds.other_world"
+    ]
+  },
+  {
+    "key": "PhilLib.Nominalism.maximal_iff",
+    "basis": "secondary",
+    "source": "sep-nominalism-metaphysics",
+    "locator": "Section 4.2 on predicate nominalism and primitive resemblance facts.",
+    "scope": "The metalanguage uses classes to compare extensions without taking them to be universals.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Nominalism.maximal_iff",
+      "PhilLib.Nominalism.predicate_iff",
+      "PhilLib.Nominalism.cluster_iff",
+      "PhilLib.Nominalism.agreement_iff",
+      "PhilLib.Nominalism.pii_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Substance.all_iff",
+    "basis": "secondary",
+    "source": "sep-substance",
+    "locator": "Section 3.3, Wiggins's two requirements for reidentification and the phase distinction.",
+    "scope": "Tests involve dated records. Nothing here derives a unique ultimate sortal.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Substance.all_iff",
+      "PhilLib.Substance.classification_iff",
+      "PhilLib.Substance.some_iff",
+      "PhilLib.Substance.phase_excludes"
+    ]
+  },
+  {
+    "key": "PhilLib.Laws.law_some",
+    "basis": "secondary",
+    "source": "sep-laws-of-nature",
+    "locator": "Section 2, the deterministic best-system account and membership in all optimal systems.",
+    "scope": "Consequence is semantic on a fixed individual carrier. The choice of vocabulary and ranking is external to the theorem.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Laws.law_some",
+      "PhilLib.Laws.some_regular",
+      "PhilLib.Laws.law_regular",
+      "PhilLib.Laws.law_chain",
+      "PhilLib.Laws.ties_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Laws.inference_needed",
+    "basis": "secondary",
+    "source": "sep-laws-of-nature",
+    "locator": "Section 3 on necessitation and the inference problem.",
+    "scope": "The model tests the inferential role of a relation. It does not construct universals or explain necessitation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Laws.inference_needed"
+    ]
+  },
+  {
+    "key": "PhilLib.Laws.supervenes",
+    "basis": "secondary",
+    "source": "sep-laws-of-nature",
+    "locator": "Sections 3 and 4 on governing universals and Humean supervenience.",
+    "scope": "The nonvacuous conflict uses an instantiated generalization. It does not reconstruct the particle interaction example.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Laws.supervenes",
+      "PhilLib.Laws.incompatible",
+      "PhilLib.Laws.governance_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.all_iff",
+    "basis": "secondary",
+    "source": "sep-logic-classical",
+    "locator": "Sections 2 and 4 on expressions, interpretations and assignments.",
+    "scope": "Keep a possibly empty range distinct from the set of possible term values.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FO.all_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.consistent_atom",
+    "basis": "secondary",
+    "source": "sep-logic-free",
+    "locator": "Sections 2.1, 2.3 and 2.5, especially Definition 19.",
+    "scope": "Compare support at compounds and quantifiers as well as at atoms. The adaptation uses object assignments.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FO.Free.consistent_atom",
+      "PhilLib.FO.Free.consistent",
+      "PhilLib.FO.Free.positive_iff",
+      "PhilLib.FO.Free.total_agreement"
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.negative_identity",
+    "basis": "secondary",
+    "source": "sep-logic-free",
+    "locator": "Sections 2.1, 2.3 and 2.5 on the interpretation of empty terms.",
+    "scope": "The same term may have different identity verdicts even with a fixed outer interpretation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FO.Free.negative_identity",
+      "PhilLib.FO.Free.neutral_identity",
+      "PhilLib.FO.Free.empty_name"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.persistence",
+    "basis": "secondary",
+    "source": "sep-logic-intuitionistic",
+    "locator": "Section 5.1 on forcing and monotonicity.",
+    "scope": "Information stages form a preorder with possible equivalent stages.",
+    "action": "retain",
+    "members": [
+      "PhilLib.IPC.persistence",
+      "PhilLib.IPC.dense_iff",
+      "PhilLib.IPC.double_em"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.prelinearity_iff",
+    "basis": "secondary",
+    "source": "sep-logic-intuitionistic",
+    "locator": "Section 6.1 on Gödel–Dummett and Jankov schemata.",
+    "scope": "The register cites the schemata. The preorder correspondences are shown by the local proofs.",
+    "action": "retain",
+    "members": [
+      "PhilLib.IPC.prelinearity_iff",
+      "PhilLib.IPC.weak_iff",
+      "PhilLib.IPC.em_linear",
+      "PhilLib.IPC.linear_weak"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.interior_atom",
+    "basis": "secondary",
+    "source": "schurz-2021",
+    "locator": "Section 3.2, translation (12).",
+    "scope": "Negation is implication to falsity. The source supports the translation clauses.",
+    "action": "retain",
+    "members": [
+      "PhilLib.IPC.interior_atom",
+      "PhilLib.IPC.goedel_truth",
+      "PhilLib.IPC.stable"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.possible_iff",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "Sections 7–8, chart of modal axioms and frame conditions.",
+    "scope": "The diamond abbreviation uses classical duality. T is also called M.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.possible_iff",
+      "PhilLib.Modal.instance_sound",
+      "PhilLib.Modal.atom_correspondence"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.k_kd",
+    "basis": "secondary",
+    "source": "sep-logic-modal",
+    "locator": "Sections 7–8 on extensions of K and the inclusion map.",
+    "scope": "The formula type has at least one letter. S5 is presented using T, 4 and 5.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.k_kd",
+      "PhilLib.Modal.kd_kt",
+      "PhilLib.Modal.kt_s4",
+      "PhilLib.Modal.systems_independent",
+      "PhilLib.Modal.s4_s5",
+      "PhilLib.Modal.kd45_s5"
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Barn.direct",
+    "basis": "secondary",
+    "source": "sep-knowledge-analysis",
+    "locator": "§4, No False Lemmas, Barn County example.",
+    "scope": "Separate the vacuous fourth condition from the live environmental alternative.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FalseLemmas.Barn.direct",
+      "PhilLib.FalseLemmas.Barn.relevant_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.lower_cutoff",
+    "basis": "secondary",
+    "source": "sep-reliabilism",
+    "locator": "§1.1, frequency and propensity readings of the truth ratio.",
+    "scope": "Verify positive denominators and distinguish the endpoint from an endorsed cutoff.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Reliability.lower_cutoff",
+      "PhilLib.Reliability.perfect_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.divergence_iff",
+    "basis": "secondary",
+    "source": "sep-justep-intext",
+    "locator": "§1, Terms of the Debates, mentalist and accessibilist interpretations.",
+    "scope": "Check each dependency on the selected base and the explicit hidden difference for strictness.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Reliability.divergence_iff",
+      "PhilLib.Reliability.access_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.demon_conflict",
+    "basis": "secondary",
+    "source": "sep-reliabilism",
+    "locator": "§§2.2–2.3, the new evil demon and generality problems.",
+    "scope": "Inspect the two environments and the same current token under narrow and pooled reference classes.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Reliability.demon_conflict",
+      "PhilLib.Reliability.generality"
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.termination_iff",
+    "basis": "secondary",
+    "source": "sep-justep-foundational",
+    "locator": "Introduction and §1, Regress Arguments for Foundationalism, first clause of PIJ.",
+    "scope": "Distinguish an available route to a basic claim from termination of every possible challenge.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Regress.termination_iff",
+      "PhilLib.Regress.foundations_of_termination",
+      "PhilLib.Regress.base_terminates",
+      "PhilLib.Regress.termination_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.circle_repeats",
+    "basis": "secondary",
+    "source": "sep-skepticism",
+    "locator": "§6, Pyrrhonian Skepticism, three modes of Agrippa and premises 2, 4–6.",
+    "scope": "Check which exclusion each witness relaxes and why the domain must be inhabited.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Regress.circle_repeats",
+      "PhilLib.Regress.ascending_fresh",
+      "PhilLib.Regress.agrippa"
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.triple_coherent",
+    "basis": "secondary",
+    "source": "sep-justep-coherence",
+    "locator": "§3, Traditional Accounts of Coherence, Ewing and the conjunction example.",
+    "scope": "Verify the two-conjunct proof and the failure of support after replacing the conjunction with a tautology.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Coherence.triple_coherent",
+      "PhilLib.Coherence.collective_only",
+      "PhilLib.Coherence.single_strict",
+      "PhilLib.Coherence.coherence_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.rival_systems",
+    "basis": "secondary",
+    "source": "sep-justep-coherence",
+    "locator": "§1, Coherentism Versus Foundationalism, alternative systems objection.",
+    "scope": "Check the opposing coordinate requirements in the same four-world space.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Coherence.rival_systems"
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.admissible",
+    "basis": "secondary",
+    "source": "sep-skepticism",
+    "locator": "§5, Contextualism, everyday and heightened scrutiny contexts.",
+    "scope": "Hold the subject and actual world fixed and inspect the one additional alternative.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Skepticism.Paddock.admissible",
+      "PhilLib.Skepticism.Paddock.shift",
+      "PhilLib.Skepticism.Paddock.scrutiny_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.skeptical_argument",
+    "basis": "secondary",
+    "source": "sep-closure-epistemic",
+    "locator": "§2.2, Dretske, zebra and disguised mule.",
+    "scope": "Confirm all three witnesses are factive at the zebra and retain the valid implication.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Skepticism.Paddock.skeptical_argument",
+      "PhilLib.Skepticism.Paddock.closure_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.fit_evidentialist",
+    "basis": "secondary",
+    "source": "sep-evidence",
+    "locator": "§1, Evidence as That Which Justifies Belief, evidentialism and total evidence.",
+    "scope": "Verify the common fit rule only needs evidence sets in the image of the profile.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evidence.fit_evidentialist",
+      "PhilLib.Evidence.fit_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.identity_iff",
+    "basis": "secondary",
+    "source": "sep-evidence",
+    "locator": "Introduction, Williamson on the totality of known propositions.",
+    "scope": "Read the inclusions extensionally on the given proposition domain.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evidence.identity_iff",
+      "PhilLib.Evidence.only_factive"
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.rigid_self",
+    "basis": "secondary",
+    "source": "sep-dependence-ontological",
+    "locator": "Sections 2.1 and 3, definitions EDR and EDA.",
+    "scope": "All worlds share the outer domain. EDA adds failure of the converse, which requires a world with the requisite alone of the two.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Dependence.rigid_self",
+      "PhilLib.Dependence.rigid_trans",
+      "PhilLib.Dependence.covary_iff",
+      "PhilLib.Dependence.asymmetric_iff",
+      "PhilLib.Dependence.asymmetric_trans",
+      "PhilLib.Dependence.asymmetric_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.singleton_iff",
+    "basis": "secondary",
+    "source": "sep-dependence-ontological",
+    "locator": "Section 2.1, definitions EDR and EDG and the example of replaceable proper parts.",
+    "scope": "EDG quantifies over an existing witness inside the necessity operator. Membership in the role may vary independently.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Dependence.singleton_iff",
+      "PhilLib.Dependence.generic_of_rigid",
+      "PhilLib.Dependence.uniform_implies_generic",
+      "PhilLib.Dependence.role_loss"
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.categorical_implies",
+    "basis": "secondary",
+    "source": "sep-essential-accidental",
+    "locator": "Section 1.1, Core and Existence-Conditioned Characterizations.",
+    "scope": "A contingent subject with a property true exactly where it exists witnesses strictness without an impossible bearer.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Essence.categorical_implies",
+      "PhilLib.Essence.categorical_iff",
+      "PhilLib.Essence.categorical_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Constitution.identity_at_issue",
+    "basis": "secondary",
+    "source": "sep-material-constitution",
+    "locator": "Section 1, The Puzzle of the Statue and the Clay, and section 3, discussion of Lumpl and Goliath.",
+    "scope": "The argument uses substitution for equality and ordinary transworld identity. The modal difference compares existential and universal survival claims.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Constitution.identity_at_issue",
+      "PhilLib.Constitution.identical_modal",
+      "PhilLib.Constitution.modal_actual",
+      "PhilLib.Constitution.temporal_distinct",
+      "PhilLib.Constitution.survival_diverges",
+      "PhilLib.Constitution.survival_distinct"
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.instantiates_iff",
+    "basis": "secondary",
+    "source": "sep-tropes",
+    "locator": "Section 3.1, Tropes and Universals, discussion of partitions by exact resemblance.",
+    "scope": "The quotient is a mathematical representation. The model assigns no additional ontological status to the classes.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Qualities.instantiates_iff",
+      "PhilLib.Qualities.common_iff",
+      "PhilLib.Qualities.pii_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.shared_implies",
+    "basis": "secondary",
+    "source": "sep-properties",
+    "locator": "Section 1.6, Universals versus Tropes, two redness instances.",
+    "scope": "Particularity is a condition on how many bearers a given quality actually has. The unique-quality restriction is a separate assumption.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Qualities.shared_implies",
+      "PhilLib.Qualities.shared_iff",
+      "PhilLib.Qualities.sharing_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.particular_implies",
+    "basis": "secondary",
+    "source": "sep-tropes",
+    "locator": "Section 3.2, Tropes and Concrete Particulars, comparison of bundles of universals with bundles of tropes.",
+    "scope": "The same relation records membership for both interpretations. Nonemptiness is required only in the inference from exclusive ownership.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Qualities.particular_implies",
+      "PhilLib.Qualities.pii_implies",
+      "PhilLib.Qualities.bundle_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Persistence.all_parts_unsliced",
+    "basis": "secondary",
+    "source": "sep-temporal-parts",
+    "locator": "Section 2, temporal parts, wholly present objects and mixed views.",
+    "scope": "Persistence means existence at two distinct times. The comparison is relative to this background and does not equate all versions of endurance with unslicedness.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Persistence.all_parts_unsliced",
+      "PhilLib.Persistence.persistence_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.speaker_constant",
+    "basis": "secondary",
+    "source": "sep-indexicals",
+    "locator": "Sections 3.4 and 3.5 on character, direct reference and rigidity.",
+    "scope": "Distinguish the agent selected at use from the world where the resulting content is evaluated.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Character.speaker_constant",
+      "PhilLib.Language.Character.direct_rigid"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.actuality_agreement",
+    "basis": "secondary",
+    "source": "sep-indexicals",
+    "locator": "Sections 3.7 and 3.8 on context truth and contingent validities, especially the actuality biconditional.",
+    "scope": "Keep the context fixed when the actuality operator resets the evaluation circumstance.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Character.actuality_agreement",
+      "PhilLib.Language.Character.everywhere_atUse",
+      "PhilLib.Language.Character.contingent_atUse"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.propagation",
+    "basis": "secondary",
+    "source": "sep-reference",
+    "locator": "Section 2.2, Millian Heirs, on dubbing, borrowing and deliberate reuse.",
+    "scope": "The edge direction runs from lender to borrower. Mere exposure to a sound need not supply such an edge.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Transmission.propagation"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.descriptive_agreement",
+    "basis": "secondary",
+    "source": "sep-reference",
+    "locator": "Sections 2.1 and 2.2, Descriptivist Theories and Millian Heirs, on identifying information and borrowing.",
+    "scope": "The erroneous second speaker is a constructed example. The conflict requires separate realizability of both tests.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Transmission.descriptive_agreement",
+      "PhilLib.Language.Transmission.descriptive_conflict",
+      "PhilLib.Language.Transmission.mistaken_borrower"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.weak_iff",
+    "basis": "secondary",
+    "source": "sep-presupposition",
+    "locator": "Sections 2 and 4.2, definitions 3, 4, 9 and 10 on Weak, Strong and Middle Kleene connectives.",
+    "scope": "Use the false and gap pair in each order, two true inputs and two gaps.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Projection.weak_iff",
+      "PhilLib.Language.Projection.middle_iff",
+      "PhilLib.Language.Projection.order_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.eval_subst",
+    "basis": "secondary",
+    "source": "sep-compositionality",
+    "locator": "Section 1.3.1, Substitutional Compositionality, especially the distinction between single and multiple replacements.",
+    "scope": "Negation exposes the negative coordinate. A gap and a false atom agree in positive support alone.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Projection.eval_subst",
+      "PhilLib.Language.Projection.substitution_iff",
+      "PhilLib.Language.Projection.positive_insufficient"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.projection_iff",
+    "basis": "secondary",
+    "source": "sep-presupposition",
+    "locator": "Section 4.2, definitions 8–10 and discussion of local satisfaction and Peters connectives.",
+    "scope": "Negation leaves the licensing context unchanged. The right conjunct receives only worlds supporting the left.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Projection.projection_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Armchair.reductio",
+    "basis": "secondary",
+    "source": "sep-self-knowledge-externalism",
+    "locator": "Section 2, the three steps of the reductio, and section 2.1 on the status of the first premise.",
+    "scope": "Separate availability of the conditional from dependence on the environment.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Armchair.reductio"
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.limit_iff",
+    "basis": "secondary",
+    "source": "sep-counterfactuals-debates",
+    "locator": "Section A.3 on the limit assumption.",
+    "scope": "The converse uses falsity to test for an unattained minimum.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Closeness.limit_iff",
+      "PhilLib.Closeness.ranked"
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.no_ties",
+    "basis": "secondary",
+    "source": "sep-counterfactuals-debates",
+    "locator": "Sections A.2 and A.3, uniqueness and attainment.",
+    "scope": "The alternating sequence is a library counterexample separating two assumptions often imposed together.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Closeness.no_ties",
+      "PhilLib.Closeness.alternating"
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.absolute_iff",
+    "basis": "secondary",
+    "source": "sep-mental-causation",
+    "locator": "Sections 6.2–6.3 on the exclusion problem and competing responses to overdetermination.",
+    "scope": "The formal parameter separates permission from sufficiency.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Exclusion.absolute_iff",
+      "PhilLib.Exclusion.mixed_required"
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.reliable_iff",
+    "basis": "secondary",
+    "source": "sep-platonism-mathematics",
+    "locator": "Section 3.1, the three premises in the reconstruction of Field’s objection.",
+    "scope": "The trilemma witnesses use nonempty reliable records.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MathAccess.reliable_iff",
+      "PhilLib.MathAccess.undercut",
+      "PhilLib.MathAccess.explanatory_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.ignorance_implies_unknowable",
+    "basis": "secondary",
+    "source": "sep-fitch-paradox",
+    "locator": "Opening reconstruction of Theorem 5, before its contrapositive formulation.",
+    "scope": "The source reconstructs the existential inference. The uniform necessity test is a further Lean result.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.ignorance_implies_unknowable",
+      "PhilLib.Epistemology.ignorance_iff_reflexive"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.ever_sound",
+    "basis": "secondary",
+    "source": "ditmarsch-hoek-iliev",
+    "locator": "Section 1, PDF p. 4, quotation of Fitch (1963), p. 139.",
+    "scope": "The wording was checked in a quotation. The original proof and full publication context have not been independently checked.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.ever_sound",
+      "PhilLib.Epistemology.fitch_histories",
+      "PhilLib.Epistemology.dated_strict"
+    ]
+  }
+]

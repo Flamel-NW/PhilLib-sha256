@@ -15,9 +15,11 @@ open Comparison
 
 variable {W : Type}
 
+/-- Every ideal requirement is met in some feasible alternative. -/
 def OughtImpliesCan (feasible ideal : Relation W) :=
   ∀ p, Entails (Box ideal p) (Diamond feasible p)
 
+/-- Every world admits at least one alternative both feasible and ideal. -/
 def SharedSuccessor (feasible ideal : Relation W) :=
   ∀ w, ∃ v, feasible w v ∧ ideal w v
 
@@ -64,11 +66,14 @@ theorem chisholm_impossible {feasible ideal : Relation W}
   obtain ⟨v, _, hi⟩ := (ability_iff _ _).mp h w
   exact fun hm => no_ideal hm ⟨v, hi⟩
 
+/-- A predicate selecting obligatory properties of actions. -/
 abbrev Code (A : Type) := (A → Prop) → Prop
 variable {A : Type}
 
+/-- Each duty can be fulfilled by at least one action. -/
 def Can (O : Code A) := ∀ p, O p → ∃ a, p a
 
+/-- Conjoining two duties yields another duty. -/
 def Agglomerates (O : Code A) :=
   ∀ p q, O p → O q → O (fun a => p a ∧ q a)
 

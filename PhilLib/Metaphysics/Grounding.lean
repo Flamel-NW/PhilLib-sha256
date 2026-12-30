@@ -11,8 +11,10 @@ namespace PhilLib.Grounding
 
 variable {F : Type} (G : Relation F)
 
+/-- A fact is fundamental relative to the grounding relation if nothing grounds it. -/
 def Fundamental (x : F) := ∀ y, ¬ G y x
 
+/-- Strict grounding is irreflexive and transitive. -/
 structure Strict : Prop where
   irrefl : ∀ x, ¬ G x x
   trans : Frame.Transitive G

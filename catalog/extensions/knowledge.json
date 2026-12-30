@@ -1,0 +1,26 @@
+[
+  {
+    "id": "premise-tests",
+    "bridge": "Align the truth and belief components of a production history with a supported episode. For each premise used, require every final causal step to be inferential and its successful reconstruction to imply the premise's truth. In a separate hiring family the single premise determines accuracy of a warranted report.",
+    "result": "At any JTB, two reports with identical causes and warrant can disagree on appropriateness. With normal support and the final-step condition, an appropriate route entails JTB with no false premises, even for a common source. In the hiring family, causal appropriateness and relevance realize all four combinations with a premise actually used.",
+    "limit": "Endpoint agreement supplies no production route. Tracking every used premise in every last step is a sufficient extra assumption. The hiring variants stipulate a report and vary the actual winner and relevance policy."
+  },
+  {
+    "id": "process-cutoffs",
+    "bridge": "Choose one admissible feature classifier per case for all its tokens. Require the total verdict on contents to be fixed by evidence, and separately test what happens when evidence must also fix the classifier.",
+    "result": "A choice exists exactly when each evidence class has a common verdict vector realizable in every member case. Fixed choices extend at every cutoff exactly when rates agree on duplicate evidence for each content. Two cases permit opposite pooling policies at three quarters but no evidence-fixed classifier. Rechoosing policies works at every cutoff while no single family works throughout.",
+    "limit": "The model tests finite frequencies and leaves classifier admissibility as a parameter. The separation uses Boolean labels and features with one token per case. Rechoosing a classifier after fixing a threshold changes the quantifier order."
+  },
+  {
+    "id": "epistemic-frames",
+    "bridge": "Hold belief fixed and seek a separate epistemic relation satisfying knowledge implies belief and beliefs are known to be held. Both schemas range over all propositions.",
+    "result": "An S4 expansion exists exactly when belief satisfies positive introspection. For serial belief an S5 expansion exists exactly for KD45, and then relates precisely the worlds with identical belief alternatives. On two worlds S5 expandability strictly strengthens S4 expandability.",
+    "limit": "Seriality is explicit for the KD45 characterization. Replacing knowledge of belief with belief in knowledge changes the interaction principles, and restricting the language can invalidate the frame correspondences."
+  },
+  {
+    "id": "mental-bridges",
+    "bridge": "Keep S5 knowledge, serial belief and knowledge implying belief. Require positive introspection for belief and vary the cardinality of the common world domain.",
+    "result": "On two worlds either awareness of beliefs or factivity must hold. Both one-sided separations and joint satisfaction survive. Independence is equivalent to the existence of three distinct worlds. A deterministic, idempotent belief map witnesses the missing joint failure even with negative introspection.",
+    "limit": "Knowledge and belief relations vary together across the witness models. This cardinality criterion concerns awareness and factivity over full propositional domains and does not classify expansions of a particular fixed belief relation."
+  }
+]

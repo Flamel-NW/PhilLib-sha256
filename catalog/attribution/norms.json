@@ -1,0 +1,1500 @@
+[
+  {
+    "key": "PhilLib.Agency.frankfurt",
+    "source": "frankfurt-1969",
+    "locator": "Pp. 835–836, Black and Jones 4, standby intervention.",
+    "assessment": "Black need never intervene on the actual path. A Boolean veto on the proposed decision captures the absence of a contrary outcome while leaving timing and responsibility open. Varying the veto to realize all four combinations is a further test.",
+    "results": [
+      {
+        "name": "PhilLib.Agency.frankfurt",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Agency.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Agency.pap_conflict",
+    "source": "frankfurt-1969",
+    "locator": "p. 829, statement of the principle of alternate possibilities, and pp. 835–836, test case.",
+    "assessment": "The passage poses a challenge to PAP through an individual case. Universal attribution to every unblocked case adds a sufficient condition. Making nonintervention only necessary permits the selective attribution in the second proof.",
+    "results": [
+      {
+        "name": "PhilLib.Agency.pap_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Agency.joint_rule",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Character.motive_strict",
+    "source": "aristotle-en",
+    "locator": "Nicomachean Ethics II.4, 1105a, conditions on the agent (Ross translation).",
+    "assessment": "Aristotle distinguishes doing the right thing from acting knowingly, from choice and from a firm character. The strict comparison idealizes stable disposition by quantifying over circumstances. Independent verdicts for one episode and a complete behavioral profile use freely varied circumstances.",
+    "results": [
+      {
+        "name": "PhilLib.Character.motive_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Character.episode_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Civic.common_strict",
+    "source": "rawls-1985",
+    "locator": "pp. 225–226, description of overlapping consensus.",
+    "assessment": "Rawls allows different comprehensive beliefs to support a shared political conception. Holding the conception fixed, PhilLib tests existence of a single reason, a choice of reasons and reasons shared in pairs. The choice function and finite separating profiles belong to this quantifier analysis.",
+    "results": [
+      {
+        "name": "PhilLib.Civic.common_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Civic.acceptance_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Civic.pairwise_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Civic.scheme_iff",
+    "source": "rawls-1985",
+    "locator": "Pages 227–228, first principle and priority.",
+    "assessment": "Compatibility of systems of rights motivates the question. Exact equality of sets and inclusion of a designated minimum are stipulated here. A citizen supplies the representative set and a designated liberty separates the minimum from bare equality.",
+    "results": [
+      {
+        "name": "PhilLib.Civic.scheme_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Civic.equal_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Complaints.equal_peak",
+    "source": "scanlon-1998",
+    "locator": "Chapter 5, §9, pp. 229–234, Complaint Model and equal-stakes rescue, indexed text.",
+    "assessment": "Equal losses make both rescue decisions acceptable to the simple complaint test. Choosing the larger group reconstructs Scanlon’s response for equal stakes. The exact tie criterion and the strict inclusion for a particular crossing compare these two formal rules.",
+    "results": [
+      {
+        "name": "PhilLib.Complaints.equal_peak",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Complaints.count_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Complaints.numbers_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Complaints.rescue_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Complaints.matched",
+    "source": "scanlon-1998",
+    "locator": "Chapter 5, §9, pp. 229–230 and 234, Complaint Model and qualifications, indexed text.",
+    "assessment": "The matching condition recasts the individual complaint comparison on a common natural scale. Passing to minimax requires an attained peak for each proposal. Scanlon also allows reasons concerning fairness and entitlement outside this numerical test.",
+    "results": [
+      {
+        "name": "PhilLib.Complaints.matched",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Complaints.minimax",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ConditionalChoice.mass",
+    "source": "nozick-1969",
+    "locator": "P. 124, roulette example and conditional weights in the proposed response to dominance.",
+    "assessment": "Nozick considers weighting states by their probabilities conditional on the act. Replicating observations multiplies both totals and counts. PhilLib uses this to balance rows without changing the conditional comparison and gives a table where raw counts reverse it.",
+    "results": [
+      {
+        "name": "PhilLib.ConditionalChoice.mass",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ConditionalChoice.scaled",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ConditionalChoice.normalization",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ConditionalChoice.raw_reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ConditionalChoice.natural",
+    "source": "lewis-1981",
+    "locator": "§5, Utility and Dependency Hypotheses, discussion of unconditional credences.",
+    "assessment": "Lewis weights dependency hypotheses without conditioning their probabilities on the act. A sealed contents policy gives the two-box advantage in this intervention model. Agreement on natural actions, invariance of the ranking after balancing and the exact cutoff for reversal depend on the library’s data structure.",
+    "results": [
+      {
+        "name": "PhilLib.ConditionalChoice.natural",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ConditionalChoice.dominance",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ConditionalChoice.sealed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ConditionalChoice.reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.constant_cost",
+    "source": "hooker-fletcher-2008",
+    "locator": "Indexed text, p. 345, internalization costs and the rate of acceptance.",
+    "assessment": "The source motivates counting the cost of teaching a code. Constant charges cancel in each comparison. When charges add by coordinate, free replacement within admissible codes permits separate maximization even for unequal costs.",
+    "results": [
+      {
+        "name": "PhilLib.Consequences.constant_cost",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Consequences.net_separable",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.separable",
+    "source": "hooker-fletcher-2008",
+    "locator": "Indexed text, p. 345, internalization costs and the rate of acceptance.",
+    "assessment": "The model suppresses teaching costs and fixes compliance. Independent replacement of both actions allows a global optimum to be tested locally. Requiring the same action in both positions prevents replacement and yields a conflict for the specified utilities.",
+    "results": [
+      {
+        "name": "PhilLib.Consequences.separable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Consequences.uniform_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.total_iff",
+    "source": "bentham-1789",
+    "locator": "Chapter IV, paragraph V, steps 5–6 on the balance of benefits and harms across persons.",
+    "assessment": "The welfare sum reflects Bentham’s aggregation procedure. Comparing an unbeaten outcome with an act maximum simply changes the mode of presentation. The further cancellation for averages requires equal population sizes throughout the menu.",
+    "results": [
+      {
+        "name": "PhilLib.Consequences.total_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Consequences.fixed",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.Urn.ambiguity",
+    "source": "ellsberg-1961",
+    "locator": "Pp. 653–655, urn with 30 red balls, acts I–IV and the Sure-thing Principle.",
+    "assessment": "The two strict choices reproduce the pattern in the three-color urn by minimizing over uncertain compositions in a scaled model. Ellsberg’s observation alone does not select this explanation. The endpoint test for guarantees and asymmetry of the resulting preference are separate properties of the model.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.Urn.ambiguity",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Decision.Urn.lower_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.Urn.lower_asymm",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.certain_iff",
+    "source": "anscombe-1963",
+    "locator": "§3, p. 201, properties (i)–(iii) of the roulette utility scale.",
+    "assessment": "Ordering certain prizes and canceling a common mixture specialize the roulette representation to finite ticket lists. The initial lists need equal size to keep the mixing proportion fixed. Removing the common denominator is an arithmetic step internal to the encoding.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.certain_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Decision.equal_size",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.independence",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.induced_iff",
+    "source": "anscombe-1963",
+    "locator": "§§3–4, pp. 201–203, horse lotteries and the subjective probability representation.",
+    "assessment": "The expectation formula is evaluated here by mapping tickets for states to prizes and adding over the same tickets. An input list supplies all weights, so the result covers evaluation after a probability assignment. The derivation of subjective probabilities from preferences remains outside its scope.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.induced_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.ability_iff",
+    "source": "berkel-lyon-oic",
+    "locator": "§2, PDF p. 4, principles 1–3 and the distinctions between OiLP, OiAP and OiA.",
+    "assessment": "The source separates logical possibility, actual possibility and control. With all predicates allowed, the ideal set itself tests for a common successor. Identifying relations, limiting feasibility to identity, separating the two resulting conditions and excluding a monadic dilemma all depend on these relational encodings.",
+    "results": [
+      {
+        "name": "PhilLib.Deontic.ability_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.single_relation",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.actual_only",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.ability_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.chisholm_impossible",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.box_agglomerates",
+    "source": "williams-1981",
+    "locator": "Ought and Moral Obligation, p. 119, note 4, agglomeration and exclusivity (indexed reprint).",
+    "assessment": "Williams explains why ability and agglomeration together matter for excluding conflicting requirements. The trilemma supplies separate witnesses for all pairs, including a code requiring impossible actions. Closure of boxes under conjunction and the exact dead-end characterization are semantic calculations.",
+    "results": [
+      {
+        "name": "PhilLib.Deontic.box_agglomerates",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.box_dilemma_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.dilemma_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.control_iff",
+    "source": "berkel-lyon-oic",
+    "locator": "§2, PDF p. 4, OiA and OiAP, and §5, PDF p. 16, entailments in the minimal calculus for OiA.",
+    "assessment": "The implication from ability to actual possibility recovers a direction of the source in a one-step choice model. Testing control on the ideal set and exhibiting a choice that leaves every outcome open depend on the local semantics. No temporal or full STIT correspondence follows.",
+    "results": [
+      {
+        "name": "PhilLib.Deontic.control_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.control_possible",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Deontic.control_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.dyadic_tell",
+    "source": "ddl-hol",
+    "locator": "§2 and application on PDF p. 13, Chisholm encoding in Figure 2, PDF p. 17.",
+    "assessment": "The dyadic encoding in the source motivates keeping violation cases separate from ideal cases. Ranked optima supply a different semantics here. Failure of detachment, separation from the monadic package and the two realizability witnesses for the conflict are features of this reconstruction.",
+    "results": [
+      {
+        "name": "PhilLib.Deontic.dyadic_tell",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.scope_separation",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.reparation_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.no_ideal",
+    "source": "ddl-hol",
+    "locator": "Application on PDF p. 13 and Figure 2 on PDF p. 17, Chisholm scenario and dyadic solution.",
+    "assessment": "The consistency contrast is reconstructed using a serial accessibility relation on one side and minima of natural ranks on the other. The proof locates the missing successor before imposing seriality. The positive witness interprets conditional duties over four worlds, without transferring the paper’s whole dyadic logic.",
+    "results": [
+      {
+        "name": "PhilLib.Deontic.no_ideal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.monadic_inconsistent",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Deontic.Chisholm.dyadic_consistent",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.aligned_or_swap",
+    "source": "atkinson-1970",
+    "locator": "p. 247 and Figure 1, principle of transfers and fixed-mean comparisons.",
+    "assessment": "Atkinson formulates the transfer principle for distributions. For two named positions the comparison can depend on who ends up ahead. A swap aligns the ranks and anonymity permits it, while the separating preference retains names. Even an uncrossed move to equality contradicts sum indifference.",
+    "results": [
+      {
+        "name": "PhilLib.Distribution.aligned_or_swap",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.anonymous_transfer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.crossing_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.transfer_conflict_without_crossing",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.diminishing_iff_transfers",
+    "source": "parfit-priority-2000",
+    "locator": "p. 101, Priority View as motivation for giving extra weight to gains at lower welfare.",
+    "assessment": "Parfit motivates giving greater weight to benefits for worse-off people. The integer theorem assumes additive scores, strict growth and bounded unit transfers. Its equivalence and the explicit score schedule with opposite rankings are calculations for this version, with no nontrivial transfer test below two.",
+    "results": [
+      {
+        "name": "PhilLib.Distribution.diminishing_iff_transfers",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.priority_transfers",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.priority_total_reversal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.priority_leximin_reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.leximin_transfer",
+    "source": "atkinson-1970",
+    "locator": "p. 247 and Figure 1, principle of transfers and fixed-mean comparisons.",
+    "assessment": "At fixed total the minimum improves in the specified transfers. This favors leximin and leaves total welfare unchanged. The strict two-person conflict additionally needs witnesses for both rules and permits rank crossings beyond the usual fixed-rank comparison.",
+    "results": [
+      {
+        "name": "PhilLib.Distribution.leximin_transfer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.total_indifference",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.transfer_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.pareto_total",
+    "source": "hammond-1998",
+    "locator": "Chapter 22, PDF p. 13, criterion (P*) and the leximin extension of maximin.",
+    "assessment": "Hammond’s leximin extends maximin to respect Pareto improvement. PhilLib tests the two inclusions on pairs of natural welfare levels and supplies strictness witnesses. The comparison with total welfare and all four combinations for Pareto and maximin are additional results.",
+    "results": [
+      {
+        "name": "PhilLib.Distribution.pareto_total",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.pareto_leximin",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Distribution.maximin_leximin",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Distribution.pareto_maximin_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.DoubleEffect.common",
+    "source": "quinn-1989",
+    "locator": "pp. 343–344, direct and indirect harmful agency, especially note 16.",
+    "assessment": "Quinn requires the victim’s involvement to figure in the agent’s purpose. The model indexes both intended use and injury by episode. Projection to victims loses that information unless involvements are unique. The duplicate episode, independence from nonmediation and permission witness test this indexing and a separate four-clause rule.",
+    "results": [
+      {
+        "name": "PhilLib.DoubleEffect.common",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.DoubleEffect.unique_involvement",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.DoubleEffect.episodes_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.DoubleEffect.common_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.DoubleEffect.agency_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.DoubleEffect.permitted_direct",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.DoubleEffect.means_block",
+    "source": "quinn-1989",
+    "locator": "pp. 343–344, direct and indirect harmful agency.",
+    "assessment": "The two implications use closure of a plan under adopted means and an extra assumption connecting mediation to adoption. Quinn’s direct agency concerns the purpose served by a person’s involvement. The causal test named Direct in this model checks a distinct feature.",
+    "results": [
+      {
+        "name": "PhilLib.DoubleEffect.means_block",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.DoubleEffect.mediation_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.DoubleEffect.proportion_strict",
+    "source": "aquinas-defense",
+    "locator": "II–II, question 64, article 7, response on two effects of self-defense and due proportion.",
+    "assessment": "The self-defense argument places a limit on the force used. The proof adds a separate proportionality input to a four-part test and exhibits a case satisfying its other clauses alone. The entire conjunction is a modeling choice.",
+    "results": [
+      {
+        "name": "PhilLib.DoubleEffect.proportion_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Fairness.currency_iff",
+    "source": "sen-1979",
+    "locator": "Equality of What?, §4, Basic Capability Equality, differences in converting primary goods.",
+    "assessment": "Sen questions the adequacy of primary goods in view of differing conversion capacities. The library replaces opportunities with two scalar functions. Equality of both tests then requires a common injective function, and doubling one scale or using two constant functions supplies counterexamples.",
+    "results": [
+      {
+        "name": "PhilLib.Fairness.currency_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Fairness.currencies_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Fairness.conversion_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Fairness.eligible_iff",
+    "source": "rawls-1985",
+    "locator": "Pages 227–228, two principles and priority.",
+    "assessment": "The blocked comparison recasts priority of basic liberties in terms of a Boolean gate, with a witness that preference can also arise between eligible schemes. Expanding the comparison at an eligible scheme and deriving a constrained optimum use an added menu and two-position floor. The optimum requires some fully eligible choice.",
+    "results": [
+      {
+        "name": "PhilLib.Fairness.eligible_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Fairness.blocked_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Fairness.feasible_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Histories.settled_iff",
+    "source": "inwagen-1975",
+    "locator": "Part I, clauses (a) and (b) of the definition of determinism, PDF p. 3.",
+    "assessment": "Van Inwagen uses a complete state together with laws to determine states at other times. The forward argument projects determination through an action function. The converse needs a discriminating readout, as shown by a constant action on different futures.",
+    "results": [
+      {
+        "name": "PhilLib.Histories.settled_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Histories.fixes",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Histories.fine_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Histories.deterministic_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Histories.source_strict",
+    "source": "frankfurt-1969-2",
+    "locator": "Abridged reprint, pp. 1–2, Black’s conditional intervention and Jones’s actual decision, indexed text.",
+    "assessment": "The standby case adapts Black’s nonintervention despite the absence of another outcome. The comparison requires an ownership judgment for both the standby and the open case. The strict inclusion is conditional on these two judgments.",
+    "results": [
+      {
+        "name": "PhilLib.Histories.source_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Initiation.independent",
+    "source": "chisholm-1964",
+    "locator": "Human Freedom and the Self, discussion introducing immanent and transeunt causation, indexed reprint.",
+    "assessment": "Chisholm distinguishes production of an event by an agent from causation by another event. Here the two predicates concern immediate causes of one target, and four models vary the sorts of producer. The trilemma adds exclusivity across sorts, a stronger restriction than one sufficient cause.",
+    "results": [
+      {
+        "name": "PhilLib.Initiation.independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Initiation.exclusion",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.aim_strict",
+    "source": "davidson-1963",
+    "locator": "Actions, Reasons, and Causes, §I, reprint pp. 4–5, switch and prowler (PDF pp. 7–8).",
+    "assessment": "Davidson’s switch case distinguishes descriptions under which an action is rationalized. Treating the switch as an adopted means enlarges the goal set in this plan. The second strict inclusion needs foreknowledge of the alert, reversing an explicit feature of the original case.",
+    "results": [
+      {
+        "name": "PhilLib.Intention.aim_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.foresight_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.keeps",
+    "source": "bratman-1990",
+    "locator": "Chapter 2, pp. 18–19, Monterey example and hierarchical planning, indexed text.",
+    "assessment": "The Monterey example illustrates how an intention can constrain later planning while leaving means open. PhilLib requires every completion to retain the fixed commitments. Omission by some completion and agreement across all completions give two different criteria for collapse of the resulting sets.",
+    "results": [
+      {
+        "name": "PhilLib.Intention.keeps",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.commitment_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.settled_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.least",
+    "source": "bratman-1990",
+    "locator": "Chapter 2, pp. 18–19, Monterey example and hierarchical planning, indexed text.",
+    "assessment": "Bratman’s hierarchical planning provides the background for distinguishing ends and means. Inductive closure, its leastness and the test for any intended description concern a fixed relation of adopted means. A prior intention does not by itself determine a completed plan or guarantee execution.",
+    "results": [
+      {
+        "name": "PhilLib.Intention.least",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.closure",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.action_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.same_plan",
+    "source": "davidson-1963",
+    "locator": "Actions, Reasons, and Causes, §I, reprint pp. 4–5, switch and prowler (PDF pp. 7–8).",
+    "assessment": "The original unsuspected alert case motivates excluding the warning while retaining the flip and the light. The formal characterization extends this pattern to the anticipated-alert variant. Invariance of the plan and the two foresight comparisons depend on varying awareness alone.",
+    "results": [
+      {
+        "name": "PhilLib.Intention.same_plan",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.plan_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Intention.foresight_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.alert_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.components",
+    "source": "ayer-language-truth-and",
+    "locator": "Chapter VI, PDF pp. 66–68, especially the theft example and expression of disapproval on PDF p. 68.",
+    "assessment": "Ayer’s contrast between expressing disapproval and making an assertion motivates the pure case and the distinction between absence of a verdict and falsehood. Universal exclusions and separate realizations make the conflict stronger than the textual example. The four combinations allow hybrid positions.",
+    "results": [
+      {
+        "name": "PhilLib.MoralClaims.components",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.pure_conflict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MoralClaims.no_verdict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.error_iff",
+    "source": "mackie-1977",
+    "locator": "Chapter 1, discussion of the claim to objectivity and the error theory, PDF p. 11.",
+    "assessment": "The error reading reconstructs the mistaken objective purport of ordinary positive claims by requiring belief expression and bivalent failure throughout. Once this domain is fixed, the partition, realizability of both sides of the conflict and the strict inclusion follow inside the model.",
+    "results": [
+      {
+        "name": "PhilLib.MoralClaims.error_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MoralClaims.partition",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.error_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.minimal_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.gap_strict",
+    "source": "mackie-1977",
+    "locator": "Chapter 1, discussion of the claim to objectivity and error theory, PDF p. 11.",
+    "assessment": "Mackie motivates distinguishing propositional error from mere failure to be true. The two strict tests successively require actual falsity and a global condition on verdicts. The gap and partial treatments are rival semantics supplied by the library.",
+    "results": [
+      {
+        "name": "PhilLib.MoralClaims.gap_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.global_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.invariant_iff",
+    "source": "railton-1986",
+    "locator": "Discussion of objective interests, Lonnie and the informed standpoint, linked PDF pp. 13–14.",
+    "assessment": "Lonnie’s better-informed counterpart can want something different for him. PhilLib instead tests the factorization of verdicts through a single stance-independent function. Boolean reports and a constant assignment separate robust from minimal success without reconstructing the explanatory role of informed interests.",
+    "results": [
+      {
+        "name": "PhilLib.MoralClaims.invariant_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.cognitive_report",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.stable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.robust_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.evidential_one",
+    "source": "nozick-1969",
+    "locator": "p. 115, first argument for taking the opaque box. The cutoff is a reconstruction.",
+    "assessment": "The first argument motivates one-boxing under favorable predictive evidence. PhilLib expresses that comparison as a payoff inequality. Reversing the inequality and isolating the tie use the common denominator for conditional frequencies.",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.evidential_one",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Newcomb.evidential_two",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.evidential_tie",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.statewise_gain",
+    "source": "nozick-1969",
+    "locator": "pp. 114–116, setup and second argument for taking both boxes.",
+    "assessment": "Nozick holds the box contents fixed and compares the gains for each choice. PhilLib generalizes the gain to an arbitrary positive bonus and lifts the dominance reasoning to its causal choice rule. Summing the gain and evaluating the opaque box by counts are bookkeeping lemmas.",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.statewise_gain",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Newcomb.row_gain",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.causal_two",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Newcomb.one_value",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.NormEmbedding.states_iff",
+    "source": "geach-1965",
+    "locator": "Pp. 463–464, the conditional about the younger brother, the cat and the repeated use of “bad” (PDF pp. 16–17).",
+    "assessment": "Geach requires the same content in an asserted premise and a conditional antecedent for detachment to work. Detachment and the unasserted antecedent test transfer this demand to acceptance in states. Singleton states, splitting a valuation and recovering classical consequence rely on the full product of arbitrary assignments.",
+    "results": [
+      {
+        "name": "PhilLib.NormEmbedding.states_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.realize",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.consequence_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.detach",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.unasserted",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Population.average_uniform",
+    "source": "parfit-1984",
+    "locator": "Chapter 17, §131, p. 388, the Repugnant Conclusion.",
+    "assessment": "Parfit’s large low-welfare alternative becomes an explicit population of size Hn + 1 at level one, for any positive n and high level H above one. The proof derives opposite total and average rankings. Cancellation for the mean is an auxiliary calculation.",
+    "results": [
+      {
+        "name": "PhilLib.Population.average_uniform",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.uniform_reversal",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Population.fixed_average",
+    "source": "duclos-2015",
+    "locator": "§2.2, equation (3) and discussion of the identity transformation and zero transformed level, PDF pp. 18–19.",
+    "assessment": "The text explicitly recovers the total rule when the transformed critical level is zero. The linear scale in Lean gives that very zero-penalty case. The fixed-size comparisons separately cancel either a common positive divisor or the common penalty.",
+    "results": [
+      {
+        "name": "PhilLib.Population.fixed_average",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.fixed_critical",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.zero_critical",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Population.larger_critical_total",
+    "source": "parfit-1984",
+    "locator": "Part IV, chapter 17, §§130–131 on the two principles, and chapter 19, §142, pp. 419–420, Mere Addition. For the additional critical-level background see Duclos and Housseini, §2.2, equation (3).",
+    "supplement": "duclos-2015",
+    "assessment": "Parfit’s mere addition lowering the average while raising the total is instantiated by a discrete pair. The other three comparisons involve the separate linear critical-level model. They distinguish a one-life change with a welfare amount below the critical level from an arbitrary change in size and total.",
+    "results": [
+      {
+        "name": "PhilLib.Population.larger_critical_total",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.mere_addition_reversal",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Population.critical_total_reversal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.critical_average_reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Population.total_addition",
+    "source": "parfit-1984",
+    "locator": "Part IV, chapter 17, §130, p. 386, Impersonal Average and Total Principles, and chapter 19, §142, pp. 419–420. For the additional critical-level background see Duclos and Housseini, §2.2, equation (3).",
+    "supplement": "duclos-2015",
+    "assessment": "Gains in total and mean welfare specialize the two principles to a single increase in population. The converse-direction decline test and both critical-level cutoffs use the library’s arithmetic update. Tracking the old sum leaves distributions among existing people unspecified.",
+    "results": [
+      {
+        "name": "PhilLib.Population.total_addition",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Population.average_addition",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Population.average_decline",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.critical_addition",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.critical_decline",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Reasons.nondeviance",
+    "source": "davidson-1963",
+    "locator": "Freedom to Act, reprint p. 79, climber and rope (PDF p. 43).",
+    "assessment": "Davidson’s climber shows how a reason can cause a movement through nervousness. PhilLib builds guidance into one motive test, then characterizes agreement with bare causation by universal guidance of relevant causes. Agreement with the factive test uses an independent requirement on truth.",
+    "results": [
+      {
+        "name": "PhilLib.Reasons.nondeviance",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reasons.factive_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Reasons.plan_iff",
+    "source": "davidson-1963",
+    "locator": "Actions, Reasons, and Causes, §I, reprint pp. 4–5, and Freedom to Act, reprint p. 79 (PDF p. 43).",
+    "assessment": "The climber motivates the strict gap between rationalizing and merely causing a movement. The positive witness and the explicit guidance test supplement that example. Agreement with a plan requires its own conditions on goals, means and exclusion of extraneous explanations.",
+    "results": [
+      {
+        "name": "PhilLib.Reasons.plan_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reasons.no_deviance",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reasons.explanation_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Recognition.authority_strict",
+    "source": "aquinas-law",
+    "locator": "Summa Theologiae I–II, q. 96, a. 4, response on the two forms of injustice.",
+    "assessment": "Aquinas distinguishes defects of human justice from violations of divine law. The model separates pedigree, moral qualification and authority through stipulated filters. Their strictness, pointwise failure test, coincidence criterion and compatible extensions compare these filters while leaving their normative grounds open.",
+    "results": [
+      {
+        "name": "PhilLib.Recognition.authority_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.unjust_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.agreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.overlap",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Recognition.collateral_iff",
+    "source": "aquinas-law",
+    "locator": "I–II, q. 96, a. 4, response and reply to objection 3 concerning injustice, avoiding disturbance and prohibited acts.",
+    "assessment": "Aquinas allows reasons to comply to avert disturbance but excludes acts prohibited by divine law. The grave-defect case encodes that distinction by letting a bar defeat a collateral reason. Exact agreement with authority, the stronger requirement and the four independent cases use added priority and variation assumptions.",
+    "results": [
+      {
+        "name": "PhilLib.Recognition.collateral_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Recognition.practical_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.collateral_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.practical_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Recognition.incorporation_iff",
+    "source": "hart-1958",
+    "locator": "Part I, constitutional moral restrictions and explicit legal provisions, PDF p. 8.",
+    "assessment": "Hart allows moral qualifications to enter through legal provisions. Here every qualification acts conjunctively on antecedent pedigree. Equality and exclusion follow by unpacking that choice, strictness needs a retained and a rejected rule, and incompatible exact extensions require an actual rejection.",
+    "results": [
+      {
+        "name": "PhilLib.Recognition.incorporation_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.exclusion_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.pedigree_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Recognition.incorporation_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Translation.models_image",
+    "source": "goguen-burstall-1992",
+    "locator": "Definition 1, pp. 101–102, Definitions 5–6 and §2.3, pp. 104–106, equation before Lemma 7 and Presentation Lemma 8.",
+    "assessment": "The equation before Lemma 7 directly identifies satisfaction of an image theory with reduct satisfaction. Image interpretation follows by one direction. The consequence criterion and composition adapt the presentation and theory-morphism arguments to satisfaction squares with no signature category or model arrows.",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Translation.models_image",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.image_interprets",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.interprets_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.compose_interprets",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Condorcet.individual_orders",
+    "source": "arrow-1950",
+    "locator": "Pp. 328–329, opening voting paradox, especially the three rankings and majority comparisons on p. 329.",
+    "assessment": "Arrow lists the three strict ballots, the three majority comparisons and the resulting transitivity failure. Lean verifies the numerical encodings separately. Testing every candidate for victory and excluding every strict extension of the cycle are further consequences.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Condorcet.individual_orders",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Condorcet.cycle",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Condorcet.not_transitive",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Condorcet.no_winner",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Condorcet.no_strict_extension",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.least_relation",
+    "source": "sen-1970",
+    "locator": "§II, pp. 153–154, conditions P and L*, and §III, p. 155, allocation of the protected pairs.",
+    "assessment": "With Sen’s two protected pairs fixed, the demanded victories are precisely those supplied by unanimity or the relevant individual. Collecting them defines the least admissible edge set. Asymmetry of this minimum imposes no restriction on additions by arbitrary larger relations.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.least_relation",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.required_asymmetric",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.ranking_viable",
+    "source": "sen-1970",
+    "locator": "§II, pp. 152–153, Definitions 1–3 and the choice requirement.",
+    "assessment": "Sen’s menu condition motivates asking for an undominated option under a strict relation. The library uses the absence of reverse strict edges to interpret weak preference. Both strict inclusions and the witnesses distinguishing ranking, viability and asymmetry depend on this output convention.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.ranking_viable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.viable_asymmetric",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+    "source": "arrow-1950",
+    "locator": "Condition 3 and its pairwise interpretation, pp. 337–338 (PDF pp. 10–11).",
+    "assessment": "Arrow fixes the individual comparisons on a pair. The library groups strict profiles by one directional report and derives the reverse reports from strictness. A uniform completion and a necessary coherence constraint yield an exact domain test in the added two-rights model.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.same_votes_flip",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.complete_iia",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.complete_acceptable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.coherence_necessary",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.strict_domains",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.required_viable",
+    "source": "sen-1970",
+    "locator": "§IV, p. 156, discussion of weakening transitivity and omitting independence.",
+    "assessment": "Sen questions stronger ordering requirements and explicitly dispenses with independence in his impossibility result. PhilLib reinstates pairwise independence for a different existence question. Returning demanded edges on safe domains and varying completeness gives the two domain equivalences and their strict separations.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.required_viable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.viable_domains",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.unrestricted_rules",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.strict_viable_domains",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.viable_asymmetric_domains",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.trilemma_iff",
+    "source": "sen-1970",
+    "locator": "§II, p. 154, Theorem II, and §IV, p. 156, explicit omission of independence from that result.",
+    "assessment": "The original impossibility can arise at one profile. Here safety removes that obstacle, unanimity stays fixed and independence links several profiles. Failure of coherence characterizes the new trilemma, whose deletion tests treat the two personal rights as a single commitment.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.trilemma_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.safe_trilemma",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.safe_minimal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.viable_safe",
+    "source": "sen-1970",
+    "locator": "§III, p. 155, Prude and Lewd rankings and the three forced social choices, indexed text.",
+    "assessment": "Sen’s book rankings give the exact opposing chain encoded by the final witness, with the two people listed in reverse order. The initial necessity argument generalizes the cycle obstruction to either chain. Completing the unrestricted pair on every safe profile supplies the converse and equivalence of the two existence tests.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.viable_safe",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.table_ranking",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.local_completion",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.strict_feasibility",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.viable_feasibility",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.book_unsafe",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.same_constraints",
+    "source": "sen-1970",
+    "locator": "§III, p. 155, book example, especially the decisions between x and z, y and z, and x and y.",
+    "assessment": "The three forced victories in Sen’s two-person example are compared with an independent three-person majority construction. The trilemma adds witnesses after deleting each demand. The binary conflict instead combines the rights and tests joint exclusion and separate realizability against unanimity.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.same_constraints",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.liberal_paradox",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.rights_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.StrictRanking.asym",
+    "source": "arrow-1950",
+    "locator": "Opening example of the voting paradox, pp. 328–329.",
+    "assessment": "Arrow’s profile motivates the calculations. The library verifies asymmetry of strict rankings and construction from injective numerical ranks. Its majority operator then yields unanimity, a conditional pivotal vote and asymmetry for any three strict ballots, without a fixed dictator.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.StrictRanking.asym",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.strictRanking_byRank",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.majority_of_unanimous",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.majority_iff_second",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.majority_asym",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Weak.restrict_rule",
+    "source": "arrow-1950",
+    "locator": "Condition 3, pp. 337–338, three possible reports on a pair, and the Possibility Theorem on p. 342.",
+    "assessment": "The dictatorship result uses strict unanimity and pair independence on weak ballots. Restricting to strict profiles and inserting a third alternative supply the local proof of extension to weak reports. The voter binds social comparisons on strict preferences, leaving indifferences open.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Weak.restrict_rule",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Weak.insert",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Weak.dictatorship",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.arrow",
+    "source": "arrow-1950",
+    "locator": "Condition 3 on pp. 337–338 and the Possibility Theorem on p. 342.",
+    "assessment": "The Possibility Theorem allows the imposed alternative and uses Arrow’s original restrictions. Lean uses strict unanimity and unrestricted strict reports, making exact projection an equivalent condition. The conflict adds a voter to witness an admissible rule and verifies separate realizability of nondictatorship.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.arrow",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.arrow_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.gibbard",
+    "source": "gibbard-1973",
+    "locator": "Pp. 594–595, preference orderings (1a)–(1b), definition of a dictator and voting-scheme corollary.",
+    "assessment": "The voting corollary becomes a top-choice equivalence and a profitable-deviation result under strict reports and an onto rule. Gibbard permits indifference and defines dictatorship by enforceability. The direct incentive check for top choice and the exact monotonicity equivalence are additional deductions.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.gibbard",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.top_strategy",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.strategy_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.manipulation",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.peaks_protect",
+    "source": "black-1948",
+    "locator": "Pp. 29–30, transitivity of majority decisions under single-peaked preferences, especially p. 30.",
+    "assessment": "Black’s transitivity result is reconstructed for three strict voters using absence of valleys on an ordered axis. The intermediate protection condition, last-place obstruction and transitivity proof for protected triples give a separate sufficient route. On unrestricted infinite agendas this yields no existence claim for a peak.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.peaks_protect",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.last_obstruction",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.protected_order",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.peaks_order",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.range_iff",
+    "source": "gibbard-1973",
+    "locator": "Pp. 594–595, definition of voting schemes over alternatives Z with outcome set X and the corollary.",
+    "assessment": "Gibbard distinguishes the attainable outcomes from the larger set ranked in a ballot. PhilLib restricts to strict orders and computes the top choice on the fixed range using a background ballot to extend reports. The reverse implication is included in the equivalence.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.range_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.strict_iia_iff",
+    "source": "arrow-1950",
+    "locator": "Condition 3, pp. 337–338, discussion of the pairwise choice and indifference (PDF p. 11).",
+    "assessment": "Arrow describes two strict directions and indifference. One bit recovers the opposite bit only on distinct alternatives in a strict order. The library proves agreement of the rule tests there and uses a local weak-ballot example to separate the report tests.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.strict_iia_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.weak_iia",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Statute.scope_iff",
+    "source": "appeals-1889",
+    "locator": "Riggs v Palmer, 115 N.Y. 506 (1889), Earl’s opening discussion of legislative intent and Gray’s dissent.",
+    "assessment": "Earl invokes statutory purpose against the result of literal application, while Gray resists judicial modification. Here purpose can only narrow a nonempty pool. Reversing inclusion under universal testing, recovering the pool by arbitrary issues and the strict example are consequences of this additional restriction.",
+    "results": [
+      {
+        "name": "PhilLib.Statute.scope_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Statute.complete_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Statute.text_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Title.initial",
+    "source": "nozick-1974",
+    "locator": "Chapter 7, §I, p. 151, acquisition, transfer and closure clauses 1–3.",
+    "assessment": "The initial case, licensed step and exhaustion of title by a chain specialize the three entitlement clauses to one holding and an ordered list of transfers. Tracking the last holder and checking the grantor make the recursion explicit. This fragment omits correction of injustice.",
+    "results": [
+      {
+        "name": "PhilLib.Title.initial",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Title.step",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Title.path_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Title.secure_implies_possible",
+    "source": "nozick-1974",
+    "locator": "Chapter 7, section I, pp. 150–153, acquisition, transfer and rectification",
+    "assessment": "The first three proofs compare universal and existential title across a supplied set of histories. Existence of a history and title uniqueness perform different roles. The resale result applies Nozick’s historical requirement to a log whose only updates are sales, leaving rectification outside the update rule.",
+    "results": [
+      {
+        "name": "PhilLib.Title.secure_implies_possible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Title.agreement_iff_unique",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Title.secure_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Title.resale_no_cure",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.UniversalLaw.viable_iff",
+    "source": "kant-1785",
+    "locator": "Groundwork II, second universalization example, Bennett adaptation pp. 24–25 (PDF pp. 12–13).",
+    "assessment": "Kant’s false promise loses its efficacy under universal adoption. In the two-person example everyone needs funds, leaving no trusted nonadopter. The exact threshold assumes at least one borrower and sufficiency of a single nonadopter. The general equivalence restricts the test to maxims that work in isolation.",
+    "results": [
+      {
+        "name": "PhilLib.UniversalLaw.viable_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.UniversalLaw.trust_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.UniversalLaw.deception",
+        "origin": "adapted"
+      }
+    ]
+  }
+]

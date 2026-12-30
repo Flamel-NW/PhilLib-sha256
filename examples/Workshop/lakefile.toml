@@ -1,0 +1,13 @@
+name = "Workshop"
+defaultTargets = ["Workshop"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "PhilLib"
+path = "../.."
+
+[[lean_lib]]
+name = "Workshop"

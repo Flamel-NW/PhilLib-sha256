@@ -19,7 +19,9 @@ variable {W : Type}
 /-- A change operation for a fixed initial state, taking the input proposition as argument. -/
 abbrev Change (W : Type) := Intension W → Intension W
 
+/-- Expansion restricts the live worlds to those satisfying the input. -/
 def expand (B p : Intension W) : Intension W := fun v => B v ∧ p v
+/-- The event in which a proposition fails. -/
 def complement (p : Intension W) : Intension W := fun v => ¬ p v
 
 /-- Harper contraction retains exactly the commitments shared with revision by the negation. -/
@@ -29,9 +31,13 @@ def harper (B : Intension W) (R : Change W) : Change W :=
 /-- Levi revision contracts by the negation before expanding by the input. -/
 def levi (C : Change W) : Change W := fun p => expand (C (complement p)) p
 
+/-- Every world selected by revision satisfies its input. -/
 def Success (R : Change W) := ∀ p, Entails (R p) p
+/-- Every previously live world satisfying the input survives revision. -/
 def RevisionInclusion (B : Intension W) (R : Change W) := ∀ p, Entails (expand B p) (R p)
+/-- Contraction retains every previously live world. -/
 def ContractionInclusion (B : Intension W) (C : Change W) := ∀ p, Entails B (C p)
+/-- Reintroducing the contracted proposition leaves only worlds from the original state. -/
 def Recovery (B : Intension W) (C : Change W) := ∀ p, Entails (expand (C p) p) B
 
 /-- Acceptance after Harper contraction is the intersection of the two sets of commitments. -/
@@ -173,10 +179,13 @@ theorem contraction_success (p : Intension W) (hn : ¬ Valid p) :
   obtain ⟨v, hv⟩ := (consistent_iff r w _).mpr hex
   exact fun h => hv.1 (h v (.inr hv))
 
+/-- Inclusion between input events is preserved between revised sets of live worlds. -/
 def MonotoneInputs (R : Change W) := ∀ p q, Entails p q → Entails (R p) (R q)
+/-- Each revised state entails each proposition or its negation, possibly both if empty. -/
 def Decisive (R : Change W) :=
   ∀ p q, Entails (R p) q ∨ Entails (R p) (complement q)
 
+/-- The union of two input events. -/
 def either (p q : Intension W) : Intension W := fun v => p v ∨ q v
 
 /-- Revision by a disjunction selects the first disjunct's result, the second's,

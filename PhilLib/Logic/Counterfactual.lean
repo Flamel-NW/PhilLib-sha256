@@ -1,4 +1,5 @@
 import PhilLib.Logic.Basic
+import PhilLib.Logic.Determination
 
 /-!
 # Closest-world semantics
@@ -9,10 +10,12 @@ assumption and exclude the cases Lewis allows in which no closest antecedent wor
 
 namespace PhilLib.Counterfactual
 
-variable {W : Type}
+universe u
+
+variable {W : Type u}
 
 /-- The worlds selected for a given evaluation world and antecedent. -/
-abbrev Selection (W : Type) := W → Intension W → Intension W
+abbrev Selection (W : Type u) := W → Intension W → Intension W
 
 /-- The consequent holds at every selected world. Empty selection gives vacuous truth. -/
 def Would (s : Selection W) (p q : Intension W) : Intension W :=
@@ -95,8 +98,10 @@ theorem cem_all_iff_noTies (rank : W → W → Nat) (w : W) :
 
 namespace ThreeWorlds
 
+/-- Every distinct alternative lies at distance one. -/
 def distance (w v : Option Bool) : Nat := if v = w then 0 else 1
 
+/-- Both alternatives to the distinguished unchanged world satisfy the antecedent. -/
 def changed : Intension (Option Bool) := fun v => v ≠ none
 
 /-- Both alternative worlds are closest antecedent worlds. -/
@@ -128,4 +133,84 @@ theorem strengthening_fails :
     cases e
 
 end ThreeWorlds
+
+section Vocabulary
+
+universe v
+variable {I : Type v}
+
+/-- Test only the indicated consequents. Their negations in the second disjunct
+are semantic complements. No closure of the index language is presupposed. -/
+def CEMFor (test : I → Intension W) (s : Selection W) (w : W) (p : Intension W) : Prop :=
+  ∀ i, Would s p (test i) w ∨ Would s p (fun v => ¬ test i v) w
+
+/-- Restricted conditional excluded middle requires only agreement on each
+available test among the selected alternatives. Empty selection is allowed. -/
+theorem cemFor_iff (test : I → Intension W) (s : Selection W) (w : W) (p : Intension W) :
+    CEMFor test s w p ↔ ∀ x y, s w p x → s w p y → ∀ i, test i x ↔ test i y := by
+  constructor
+  · intro middle x y hx hy i
+    rcases middle i with yes | no
+    · exact iff_of_true (yes x hx) (yes y hy)
+    · exact iff_of_false (no x hx) (no y hy)
+  · intro agree i
+    by_cases h : ∃ x, s w p x ∧ test i x
+    · obtain ⟨x,hx,a⟩ := h
+      exact .inl (fun y hy => (agree x y hx hy i).mp a)
+    · exact .inr (fun x hx a => h ⟨x,hx,a⟩)
+
+/-- Full conditional excluded middle passes any test family on the same selector. -/
+theorem cemFor_of_cem (test : I → Intension W) {s : Selection W} {w : W} {p : Intension W}
+    (h : CEM s w p) : CEMFor test s w p := fun i => h (test i)
+
+/-- Selecting a specified pair makes the restricted schema a direct test of
+their observational agreement. The two alternatives may coincide. -/
+theorem cemFor_pair_iff (test : I → Intension W) (w : W) (p : Intension W) (x y : W) :
+    CEMFor test (fun _ _ z => z = x ∨ z = y) w p ↔ ∀ i, test i x ↔ test i y := by
+  rw [cemFor_iff]
+  refine ⟨fun h => h x y (.inl rfl) (.inr rfl), ?_⟩
+  intro same a b ha hb i
+  rcases ha with rfl | rfl <;> rcases hb with rfl | rfl
+  · exact Iff.rfl
+  · exact same i
+  · exact (same i).symm
+  · exact Iff.rfl
+
+/-- Recovering full conditional excluded middle uniformly over arbitrary selectors
+requires and suffices for test profiles to determine worlds. The forward proof
+may select any pair together. A restricted selector class can invalidate that step. -/
+theorem cemFor_recovery_iff (test : I → Intension W) :
+    (∀ s w p, CEMFor test s w p → CEM s w p) ↔
+      Determines (fun x i => test i x) id := by
+  rw [Predication.profile_determines_iff]
+  constructor
+  · intro recover x y same
+    let pair : Selection W := fun _ _ z => z = x ∨ z = y
+    have middle : CEMFor test pair x (fun _ => True) :=
+      (cemFor_pair_iff test x _ x y).mpr same
+    exact (cem_iff_atMostOne _ _ _).mp (recover pair x _ middle) x y (.inl rfl) (.inr rfl)
+  · intro separate s w p h
+    exact (cem_iff_atMostOne _ _ _).mpr
+      (fun x y a b => separate x y ((cemFor_iff _ _ _ _).mp h x y a b))
+
+/-- If every selected world satisfies the antecedent, separation is needed
+only among worlds satisfying that antecedent. No existence or centering
+condition is imposed. The hypothesis on the selector applies at every input. -/
+theorem cemFor_success_iff (test : I → Intension W) (w : W) (p : Intension W) :
+    (∀ s : Selection W, (∀ u q z, s u q z → q z) → CEMFor test s w p → CEM s w p) ↔
+      ∀ x y, p x → p y → (∀ i, test i x ↔ test i y) → x = y := by
+  constructor
+  · intro recover x y hx hy agree
+    let s : Selection W := fun _ q z => q z ∧ (z = x ∨ z = y)
+    have tied := (cemFor_pair_iff test w p x y).mpr agree
+    have h : CEMFor test s w p :=
+      (cemFor_iff _ _ _ _).mpr fun a b ha hb => (cemFor_iff _ _ _ _).mp tied a b ha.2 hb.2
+    exact (cem_iff_atMostOne s w p).mp (recover s (fun _ _ _ a => a.1) h)
+      x y ⟨hx,.inl rfl⟩ ⟨hy,.inr rfl⟩
+  · intro separate s success h
+    exact (cem_iff_atMostOne _ _ _).mpr fun x y hx hy =>
+      separate x y (success _ _ _ hx) (success _ _ _ hy) ((cemFor_iff _ _ _ _).mp h x y hx hy)
+
+end Vocabulary
+
 end PhilLib.Counterfactual

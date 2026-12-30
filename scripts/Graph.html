@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhilLib · Relation graph</title>
+<style>
+:root{color-scheme:light;--paper:#faf9f5;--ink:#182e30;--muted:#465f5e;--line:#cbd5d1;--green:#006853;--tint:#e6f1eb;--rust:#983e22;--indigo:#413e80}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:auto;max-width:1440px;padding:0 clamp(16px,4vw,58px) 48px;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+header,nav,.filters,.meta,.pager,.row,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.row{justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font:700 26px Georgia,serif;letter-spacing:-1px}
+nav{gap:20px;font-size:14px}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:3px solid #0c866f;outline-offset:3px}
+h1,h2{font:normal clamp(34px,4vw,52px)/1.12 Georgia,serif;letter-spacing:-1.1px;margin:30px 0 8px}
+h2{font-size:clamp(22px,2.2vw,30px);letter-spacing:-.35px;line-height:1.25;margin:16px 0 10px;overflow-wrap:anywhere}
+h3{margin:26px 0 8px;font-size:16px}
+p{margin:8px 0}
+.intro,.note,.meta,.pager{font-size:14px;color:var(--muted)}
+.filters{align-items:end;margin:22px 0 28px}
+label{flex:1 1 158px;font-size:13px;font-weight:600}
+label:first-child{flex:2 1 280px}
+input,select,button{padding:10px 12px;min-height:42px;border:1px solid #a1b2ad;border-radius:6px;background:#fff;color:var(--ink);font:400 14px system-ui,sans-serif}
+input,select{display:block;width:100%;margin-top:6px}
+button,summary{cursor:pointer}
+button:hover:enabled,li a:hover{background:var(--tint)}
+button:disabled{color:#6f807d;cursor:default}
+.workspace{display:grid;grid-template-columns:minmax(200px,27%) minmax(0,1fr);gap:clamp(20px,3vw,44px);border-top:2px solid var(--ink)}
+aside{align-self:start;position:sticky;top:0}
+#count{padding:18px 0 12px;font-size:14px}
+ul{list-style:none;margin:0;padding:0}
+#matches{position:relative;max-height:calc(100vh - 95px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:4px}
+li a{display:block;padding:12px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+li a[aria-current=true]{background:var(--tint);box-shadow:inset 4px 0 var(--green)}
+li code{display:block;margin-top:6px;font-size:13px}
+li small{display:block;color:var(--muted);margin-top:3px}
+code,pre{font:14px/1.55 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+[data-family=critical]{--edge:var(--rust);--wash:#f7e6db}
+[data-family=separation]{--edge:var(--indigo);--wash:#ebeaf8}
+.badge{border-radius:4px;padding:3px 8px;font-size:12px;font-weight:650;color:var(--edge,var(--green));background:var(--wash,#d8eae0)}
+article{padding:16px 0;min-width:0}
+#permalink{font:13px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.pager{gap:7px}
+.pager button{min-height:34px;padding:4px 12px;font-size:17px}
+.model{margin:24px 0 0;background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.model-top{padding:11px 18px;border-bottom:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}
+.model-top code{margin-left:10px}
+.figure{padding:24px 20px 18px;background:radial-gradient(#93a8a530 1px,transparent 1px) 0 0/14px 14px}
+#diagram{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 110px minmax(0,1fr);color:var(--edge,var(--green))}
+.vertex{border:1px solid;border-radius:8px;background:#fff;box-shadow:0 3px 0 var(--wash,var(--tint));padding:14px;text-align:center;position:relative}
+.vertex strong{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--wash,var(--tint));font-size:14px}
+.vertex code{display:block;margin-top:8px;color:var(--ink);white-space:pre-wrap}
+.edge,.join{text-align:center;font-weight:600;font-size:13px}
+.symbol{display:flex;align-items:center;gap:4px;font:normal 34px/1.1 Georgia,serif}
+.symbol::before,.symbol::after{content:"";flex:1;border-top:1px solid}
+.edge strong,.join strong{background:white;padding:2px}
+#diagram.triple{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px;align-items:stretch}
+#diagram.indexed{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.indexed .vertex strong{width:auto;padding:0 12px;border-radius:12px}
+.indexed .join{margin-top:0}
+.indexed .join::before,.indexed .join::after{display:none}
+.indexed .join strong{margin-top:0}
+.indexed .vertex:nth-last-child(2):nth-child(3){grid-column:1/-1}
+#evidence.indexed{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:600px){#diagram.indexed,#evidence.indexed{grid-template-columns:1fr}}
+.triple .vertex::after{content:"";position:absolute;left:50%;top:100%;height:18px;border-left:1px solid}
+.join{grid-column:1/-1;position:relative;margin-top:18px}
+.join::before{content:"";display:block;margin:0 calc((100% - 32px)/6);border-top:1px solid}
+.join::after{content:"";height:15px;border-left:1px solid;position:absolute;left:50%;top:0}
+.join strong{display:inline-block;margin-top:15px;padding:5px 14px;border:1px solid;border-radius:16px}
+#meaning{text-align:center;font-weight:500;font-size:14px;max-width:66ch;margin:20px auto 0;background:white}
+#evidence{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.cell{padding:10px 2px;text-align:center;font-size:13px}
+.cell+.cell{border-left:1px solid var(--line)}
+.cell strong{display:block;font-size:12px;color:var(--muted)}
+.cell[data-state=yes] strong{color:var(--green)}
+.cell[data-state=no] strong{color:var(--rust)}
+#boundary{font-size:13px;margin-top:10px}
+#scope{font-size:15px}
+#scope,#module{overflow-wrap:anywhere}
+pre{white-space:pre-wrap;padding:16px;border-radius:6px;background:#193537;color:#f2f9f6}
+.connections{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:14px 0 24px}
+.hub{color:var(--muted);text-align:center;font-weight:650;font-size:13px}
+.hub span{font-size:18px}
+#uses,#usedBy{display:flex;flex-direction:column;gap:6px;font-size:14px}
+#network a{font:13px/1.55 ui-monospace,Consolas,monospace;background:var(--tint);padding:7px 10px;border:1px solid var(--line);border-radius:5px;overflow-wrap:anywhere;text-decoration:none}
+#network a:hover{border-color:var(--green);text-decoration:underline}
+summary{padding:14px 0;color:var(--green);font-weight:600}
+details pre{margin:0;background:#ebefec;color:var(--ink)}
+#empty{padding-block:24px}
+@media(max-width:820px){
+.workspace{grid-template-columns:minmax(0,1fr);gap:0}
+aside{position:static}#matches{max-height:208px;border-bottom:1px solid var(--line)}
+nav{gap:14px}
+}
+@media(max-width:600px){
+#diagram,#diagram.triple{grid-template-columns:minmax(0,1fr);gap:0}
+.edge{padding:7px 0}.symbol{margin:auto;width:32px;transform:rotate(90deg);font-size:27px}
+.symbol::before,.symbol::after{display:none}
+.connections{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.hub span{display:inline-block;transform:rotate(90deg)}
+#diagram.triple{padding-left:18px;gap:12px}
+.triple .vertex::after{left:-18px;top:50%;width:17px;height:0;border-left:0;border-top:1px solid}
+.triple .vertex::before{content:"";position:absolute;top:-13px;bottom:-13px;left:-18px;border-left:1px solid}
+.triple .vertex:first-child::before{top:50%}
+.join{margin:0;text-align:left}.join strong{margin:0}
+.join::before{position:absolute;top:0;left:-17px;width:17px;height:50%;border:0;border-bottom:1px solid;border-left:1px solid;margin:0}
+.join::after{display:none}
+#evidence{grid-template-columns:repeat(2,1fr)}.cell:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media print{header,aside,.filters,.pager,details:not([open]){display:none}.workspace{display:block}.model{break-inside:avoid}pre{color:black}}
+</style>
+</head>
+<body>
+<header><strong class="brand">PhilLib</strong>
+<nav aria-label="Library"><a href="../README.md">Overview</a><a href="GraphGuide.md">Graph guide</a><a href="Matrix.html">Matrices</a><a href="Explorer.html">Explorer</a><a href="Theorems.md">Theorems</a></nav></header>
+<main>
+<h1>Relation graph</h1>
+<p class="intro">Follow a comparison from its model to the evidence. Each diagram belongs to one theorem. Its labels and hypotheses are local to that theorem.</p>
+<div class="filters">
+<label>Search<input id="query" type="search" placeholder="Try KD45, trilemma, or a model type" autocomplete="off"></label>
+<label>Area<select id="area"><option value="">All areas</option></select></label>
+<label>Relation<select id="kind"><option value="">All relations</option></select></label>
+<label>Attribution<select id="role"><option value="">All results</option></select></label>
+<label>Assumptions<select id="restriction"><option value="">All comparisons</option><option value="implicit">Implicit assumptions</option><option value="definition">Definition</option><option value="field">Structure field</option><option value="model">Model choice</option><option value="tested">Explicit restrictions</option><option value="premise">Proof argument</option><option value="subtype">Restricted subtype</option><option value="both">Both restrictions</option></select></label>
+<button id="clear" type="button">Clear filters</button>
+</div>
+<div class="workspace">
+<aside aria-label="Select a theorem"><div id="count" role="status"></div><ul id="matches"></ul></aside>
+<p id="empty" hidden>No matching comparisons. Try a broader term or clear the filters.</p>
+<article id="panel" aria-labelledby="heading" hidden>
+<div class="row"><div class="meta"><span class="badge" id="badge"></span><span id="module"></span></div>
+<div class="pager"><button type="button" id="prev" aria-label="Previous result">←</button><span id="position"></span><button type="button" id="next" aria-label="Next result">→</button></div></div>
+<h2 id="heading" tabindex="-1"></h2>
+<a id="permalink"></a>
+<div class="model">
+<div class="model-top"><strong>Compared over</strong> <code id="carrier"></code></div>
+<div class="figure"><div id="diagram"></div><p id="meaning"></p></div>
+<div id="evidence"></div>
+</div>
+<p class="note" id="boundary"></p>
+<section id="network">
+<h3>Proof connections</h3>
+<p class="note">Each arrow points from a cited comparison to a proof that uses it directly. These links express proof dependencies only.</p>
+<div class="connections">
+<div id="uses"></div>
+<div class="hub"><span id="inArrow" aria-hidden="true">→</span> This proof <span id="outArrow" aria-hidden="true">→</span></div>
+<div id="usedBy"></div>
+</div>
+</section>
+<h3>Model scope</h3>
+<p id="scope"></p>
+<a id="guide">Read the model notes</a>
+<details id="interpretation">
+<summary>Check the interpretation and evidence</summary>
+<strong id="readingLabel"></strong>
+<p id="readingLimit"></p>
+<p id="attribution"></p>
+<p class="note" id="locator"></p>
+<p id="finding"></p>
+<div id="alternative"><strong>Competing reading</strong><p id="rival"></p></div>
+<div class="row meta" id="readingLinks"></div>
+</details>
+<h3>Statement and hypotheses</h3>
+<pre id="sig"></pre>
+<details>
+<summary>Check assumptions</summary>
+<p id="binderSummary"></p>
+<div id="premises"></div>
+<p>Binder positions include implicit arguments. Occurrence in the proof does not establish necessity. Check the carrier, definitions and model fields too.</p>
+<section id="limit" hidden>
+<strong id="focus"></strong>
+<p id="reason"></p><p id="variation"></p>
+<div class="row meta" id="probeLinks"></div>
+</section>
+<a id="semanticReview">Inspect the module boundary</a>
+</details>
+<details id="explicit"><summary>Show implicit arguments</summary><pre id="explicitSig"></pre></details>
+<div class="row meta"><span id="deps"></span><a id="source">Open Lean source ↗</a></div>
+<details id="detail"><summary>Read the proof offline</summary><pre id="proof"></pre></details>
+</article>
+</div>
+<noscript>Use the <a href="Comparisons.md">comparison index</a> without JavaScript.</noscript>
+</main>
+<script id="data" type="application/json">__PHILLIB_GRAPH__</script>
+<script>
+'use strict';
+const {rows,glossary,readings,membership,origins,limits,implicit,caseLinks}=JSON.parse(document.getElementById('data').textContent);
+const byId=id=>document.getElementById(id);
+const meanings=new Map(glossary);
+const lookup=new Map(rows.map(r=>[r.name,r]));
+const usedBy=new Map(rows.map(r=>[r.name,[]]));
+for(const r of rows)for(const name of r.uses)if(lookup.has(name))usedBy.get(name).push(r.name);
+const family=k=>['Conflict','MinimalConflict','Trilemma','Reversal'].includes(k)?'critical':
+  ['Independent','Incomparable','Separates'].includes(k)?'separation':'agreement';
+const title=s=>s.replace(/([a-z])([A-Z])/g,'$1 $2');
+const href=n=>'#'+encodeURIComponent(n);
+const query=byId('query'),area=byId('area'),kind=byId('kind'),matches=byId('matches');
+const roleFilter=byId('role'),restriction=byId('restriction');
+for(const [value,label] of [['attested','Attested'],['adapted','Adapted'],['local','Local'],
+  ['unresolved','Unresolved']])roleFilter.add(new Option(label,value));
+for(const key of [...new Set(rows.map(r=>r.area))].sort())area.add(new Option(title(key),key));
+for(const [key] of glossary)if(rows.some(r=>r.kind===key))kind.add(new Option(key,key));
+function add(parent,tag,text,cls){
+  const el=document.createElement(tag);
+  if(text)el.textContent=text;
+  if(cls)el.className=cls;
+  parent.appendChild(el);
+  return el;
+}
+// In order: both positions, P alone, Q alone, neither. A question mark
+// leaves the region unclassified by the comparison predicate alone.
+const pairs={
+  Implies:['⟹','implies','?−??'], Strict:['⟹','strictly implies','+−+?'],
+  Equivalent:['⟺','equivalent','?−−?'], Conflict:['×','incompatible','−++?'],
+  Independent:['◇','independent','++++'], Incomparable:['⇎','incomparable','?++?'],
+  Compatible:['∩','compatible','+???'], Separates:['⇏','countermodel','?+??'],
+  Reversal:['⇄','reversed order','']
+};
+const families={
+  MinimalConflict:['No model satisfies the whole family under B',
+    ['Background B','All of F','Each single deletion']],
+  MinimalSufficient:['The whole family entails G under B',
+    ['All of F','All of F without G','Each deletion without G']]
+};
+function diagram(row){
+  const tri=row.kind==='Trilemma';
+  const indexed=families[row.kind];
+  const chart=byId('diagram'),evidence=byId('evidence');
+  chart.replaceChildren();
+  evidence.replaceChildren();
+  chart.className=indexed?'indexed':tri?'triple':'';
+  evidence.className=indexed?'indexed':'';
+  const spec=pairs[row.kind];
+  row.terms.forEach((term,index)=>{
+    if(index===1&&!tri&&!indexed){
+      const edge=add(chart,'div','','edge');
+      add(edge,'span',spec[0],'symbol').setAttribute('aria-hidden','true');
+      add(edge,'strong',spec[1]);
+    }
+    const node=add(chart,'div','','vertex');
+    add(node,'strong',indexed?['Index I','Background B','Family F','Goal G'][index]:'PQR'[index]);
+    add(node,'code',term);
+  });
+  if(tri)add(add(chart,'div','','join'),'strong','No joint model for all three');
+  if(indexed)add(add(chart,'div','','join'),'strong',indexed[0]);
+  byId('meaning').textContent=meanings.get(row.kind);
+  if(row.kind==='Reversal'){
+    evidence.hidden=true;
+    byId('boundary').textContent='One pair x, y witnesses P(x, y) and Q(y, x). The relations rank that pair in opposite directions.';
+    return;
+  }
+  evidence.hidden=false;
+  const regions=indexed?indexed[1]:tri?['P and Q','P and R','Q and R','All three']:['Both','Only P','Only Q','Neither'];
+  const states=indexed?'+−+':tri?'+++−':spec[2];
+  const key={'+':['yes','Realizable'],'−':['no','Impossible'],'?':['open','Open here']};
+  regions.forEach((label,i)=>{
+    const cell=add(evidence,'div',label,'cell');
+    const [state,desc]=key[states[i]];
+    cell.dataset.state=state;
+    add(cell,'strong',desc);
+  });
+  byId('boundary').textContent=indexed?
+    'All tests keep B fixed. For each i in I, remove only F(i). Different deletions can have different witnesses. Minimality is by inclusion.':
+    'The cells describe possible models under the stated hypotheses. “Open here” means the relation alone gives no verdict.';
+}
+function connections(id,label,names){
+  const box=byId(id);
+  box.replaceChildren();
+  if(!names.length)return;
+  add(box,'strong',label);
+  for(const name of names)add(box,'a',name.replace(/^PhilLib\./,'')).href=href(name);
+}
+function showReading(name){
+  const note=readings[membership[name]];
+  const origin=origins[name];
+  const role={attested:'Attested in the cited work',adapted:'Adapted from the cited argument',
+    local:'Local deduction in PhilLib',unresolved:'Unresolved historical attribution'};
+  byId('attribution').hidden=!origin;
+  byId('attribution').textContent=origin?role[origin.role]:'';
+  byId('readingLabel').textContent=note.label;
+  byId('readingLimit').textContent=note.limit;
+  byId('locator').textContent=(origin.context?'Background only':title(note.basis))+' · '+note.locator;
+  byId('finding').textContent=note.finding;
+  byId('alternative').hidden=!note.rival;
+  byId('rival').textContent=note.rival||'';
+  const links=byId('readingLinks');
+  links.replaceChildren();
+  add(links,'a','Scope record').href=note.audit;
+  if(origin){
+    add(links,'a','Attribution by theorem').href=origin.note;
+    if(origin.context)add(links,'a','Background only').href='Bibliography.md#'+origin.context;
+    for(const n of origin.related)add(links,'a','Follow-up · '+n.slice(8)).href=href(n);
+  }
+  if(note.source&&!origin?.context)add(links,'a','Bibliography').href='Bibliography.md#'+note.source;
+  for(const c of caseLinks[name]??[])add(links,'a',c.title).href=c.note;
+  if(note.history)add(links,'a','Reassessment').href=note.history;
+  if(note.related)add(links,'a','Related comparison · '+note.related.slice(8)).href=href(note.related);
+}
+function show(row){
+  showReading(row.name);
+  byId('semanticReview').href=readings[membership[row.name]].semanticReview;
+  byId('binderSummary').textContent=(row.subtypeCarrier?'Restricted subtype. ':'')+
+    (row.premises.length?'Proof arguments in this statement':'No separate proof arguments.');
+  const hidden=implicit[row.name],review=limits[row.name]??hidden,links=byId('probeLinks');
+  byId('focus').textContent=hidden?
+    ({definition:'Definition',field:'Structure field',model:'Model choice'})[hidden.kind]:
+    'What changes if the restriction is relaxed?';
+  links.replaceChildren();
+  byId('limit').hidden=!review;
+  byId('reason').textContent=review?.analysis||'';
+  byId('variation').textContent=hidden?'Dependency path · '+hidden.path.map(n=>n.slice(8)).join(' → '):review.test;
+  if(review){
+    add(links,'a','Full review').href=review.note;
+    if(hidden)add(links,'a','Inspect · '+hidden.term.slice(8)).href=hidden.termUrl;
+    for(const p of review.refinements)add(links,'a','Library · '+p.name.slice(8)).href=p.url;
+    for(const p of review.probes)add(links,'a','Lean · '+(p.description??p.id.replaceAll('_',' '))).href=p.url;
+  }
+  const premises=byId('premises');
+  premises.replaceChildren();
+  for(const p of row.premises){
+    add(premises,'pre','#'+p.position+' · '+p.proposition+
+      (p.occurs?'':' (no occurrence detected)'));
+  }
+  byId('panel').dataset.family=family(row.kind);
+  for(const field of ['module','scope','sig','carrier','proof'])byId(field).textContent=row[field];
+  byId('badge').textContent=row.kind;
+  byId('heading').textContent=row.doc;
+  byId('permalink').textContent=row.name;
+  byId('permalink').href=href(row.name);
+  byId('guide').href=row.guide;
+  byId('source').href=row.url;
+  byId('deps').textContent='Axiom dependencies · '+row.deps;
+  byId('explicit').hidden=!row.explicitSig||row.explicitSig===row.sig;
+  byId('explicit').open=false;
+  byId('explicitSig').textContent=row.explicitSig||'';
+  byId('detail').open=false;
+  diagram(row);
+  const before=row.uses.filter(n=>lookup.has(n)),after=usedBy.get(row.name);
+  byId('network').hidden=!(before.length+after.length);
+  byId('inArrow').hidden=!before.length;
+  byId('outArrow').hidden=!after.length;
+  connections('uses','Uses',before);
+  connections('usedBy','Used by',after);
+}
+const index=rows.map(r=>[r.name,r.area,title(r.area),r.module,r.kind,r.doc,r.carrier,...r.terms,r.sig,
+  origins[r.name]?.source,origins[r.name]?.context,implicit[r.name]?.term,implicit[r.name]?.analysis,
+  ...(caseLinks[r.name]??[]).map(c=>c.title)].join(' ').toLowerCase());
+function reset(){query.value=area.value=kind.value=roleFilter.value=restriction.value=''}
+let filtered=[],selected='';
+function render(name,followLink=false){
+  const words=query.value.trim().toLowerCase().split(/\s+/);
+  filtered=rows.filter((r,i)=>(!kind.value||r.kind===kind.value)&&(!area.value||r.area===area.value)
+    &&(!roleFilter.value||origins[r.name].role===roleFilter.value)
+    &&(!restriction.value || (restriction.value==='implicit'?implicit[r.name]:
+      ['definition','field','model'].includes(restriction.value)?implicit[r.name]?.kind===restriction.value:
+      restriction.value==='tested'?limits[r.name]:
+      restriction.value==='subtype'?r.subtypeCarrier:restriction.value==='premise'?r.premises.length:
+      r.subtypeCarrier&&r.premises.length))
+    &&words.every(w=>index[i].includes(w)));
+  if(followLink&&lookup.has(name)&&!filtered.includes(lookup.get(name))){
+    reset();
+    filtered=rows;
+  }
+  const current=filtered.includes(lookup.get(name))?lookup.get(name):filtered[0];
+  selected=current?.name||'';
+  matches.replaceChildren();
+  byId('count').textContent=filtered.length+' of '+rows.length+' comparisons';
+  byId('empty').hidden=!!current;
+  byId('panel').hidden=!current;
+  if(!current)return;
+  const pos=filtered.indexOf(current);
+  byId('position').textContent=(pos+1)+' / '+filtered.length;
+  byId('prev').disabled=pos===0;
+  byId('next').disabled=pos===filtered.length-1;
+  let active;
+  for(const row of filtered){
+    const link=add(add(matches,'li'),'a');
+    link.href=href(row.name);
+    link.dataset.family=family(row.kind);
+    add(link,'span',row.kind,'badge');
+    add(link,'code',row.name.replace(/^PhilLib\./,''));
+    add(link,'small',title(row.area));
+    if(row===current){
+      link.setAttribute('aria-current','true');
+      active=link;
+    }
+  }
+  if(active.offsetTop<matches.scrollTop||active.offsetTop+active.offsetHeight>matches.scrollTop+matches.clientHeight)
+    matches.scrollTop=Math.max(0,active.offsetTop-matches.clientHeight/3);
+  show(current);
+  if(followLink)byId('heading').focus();
+}
+function fromHash(){
+  try{return decodeURIComponent(location.hash.slice(1))}catch{return ''}
+}
+function filter(){
+  render(selected);
+  history.replaceState(null,'',selected?href(selected):'#');
+}
+function step(delta){
+  const next=filtered[filtered.indexOf(lookup.get(selected))+delta];
+  if(next)location.hash=href(next.name);
+}
+query.addEventListener('input',filter);
+for(const select of [area,kind,roleFilter,restriction])select.addEventListener('change',filter);
+byId('clear').addEventListener('click',()=>{reset();filter();query.focus()});
+byId('prev').addEventListener('click',()=>step(-1));
+byId('next').addEventListener('click',()=>step(1));
+window.addEventListener('hashchange',()=>render(fromHash(),true));
+render(fromHash()||'PhilLib.Interactions.s5_s4');
+</script>
+</body>
+</html>

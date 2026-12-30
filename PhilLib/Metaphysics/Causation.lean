@@ -133,9 +133,13 @@ theorem overdetermination_verdict {s : Situation} (h : Overdetermined s) :
 
 namespace Examples
 
+/-- Either active input is enough to produce the outcome. -/
 def redundant : Situation := ⟨true, true, Bool.or⟩
+/-- Both active inputs are needed to produce the outcome. -/
 def joint : Situation := ⟨true, true, Bool.and⟩
+/-- Only the candidate input controls the outcome. -/
 def direct : Situation := ⟨true, true, fun x _ => x⟩
+/-- Only the background input controls the outcome. -/
 def irrelevant : Situation := ⟨true, true, fun _ z => z⟩
 
 /-- Two independently sufficient inputs realize symmetric overdetermination. -/

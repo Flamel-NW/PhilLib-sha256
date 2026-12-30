@@ -1,0 +1,1140 @@
+[
+  {
+    "key": "PhilLib.Character.coverage",
+    "context": {
+      "source": "aristotle-en",
+      "locator": "Book II, chapter 4, the three conditions on the agent."
+    },
+    "passage": "Aristotle distinguishes performing the right sort of act from acting knowingly, choosing it for its own sake and acting from a settled condition.",
+    "results": [
+      {
+        "name": "PhilLib.Character.coverage",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Civic.decisive_independent",
+    "source": "sen-1970",
+    "passage": "Sen assigns each reader authority over a different pair of options. Unanimity on the remaining pair closes a cycle in their three-option example.",
+    "results": [
+      {
+        "name": "PhilLib.Civic.decisive_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Civic.both_rights_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Complaints.reversal",
+    "context": {
+      "source": "scanlon-1998",
+      "locator": "Chapter 5, §9, p. 229, Complaint Model and the two departures from it, indexed text."
+    },
+    "passage": "Scanlon describes comparing an individual complaint with the strongest objection to an alternative. He explicitly allows objections beyond a person's welfare loss.",
+    "results": [
+      {
+        "name": "PhilLib.Complaints.reversal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Complaints.unanimity",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Complaints.tie",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Complaints.utility_iff",
+    "context": {
+      "source": "scanlon-1998",
+      "locator": "Chapter 5, §9, p. 229, discussion following the statement of the Complaint Model, indexed text."
+    },
+    "passage": "Scanlon allows rejection on grounds of unfair treatment even without a loss of well-being.",
+    "results": [
+      {
+        "name": "PhilLib.Complaints.utility_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Complaints.distributed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Complaints.utility_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.cost_frontier",
+    "context": {
+      "source": "hooker-fletcher-2008",
+      "locator": "P. 345, costs of internalization and their recurrence, indexed article."
+    },
+    "passage": "Hooker and Fletcher count the effort of bringing successive generations to accept a rule among the costs of the rule.",
+    "results": [
+      {
+        "name": "PhilLib.Consequences.cost_frontier",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Consequences.teaching_tie",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Consequences.teaching_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.invariant",
+    "context": {
+      "source": "portmore-2007",
+      "locator": "Author manuscript, PDF p. 7, conditions (1) and (2), indexed text."
+    },
+    "passage": "Portmore's determination condition evaluates the available acts by a ranking of their outcomes. His preferability condition requires reasons for that ranking.",
+    "results": [
+      {
+        "name": "PhilLib.Consequences.invariant",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Consequences.representation",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.welfare_conflict",
+    "source": "parfit-1984",
+    "passage": "Parfit uses a larger population with lower welfare per person but higher total welfare to contrast the impersonal average and total principles.",
+    "results": [
+      {
+        "name": "PhilLib.Consequences.welfare_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.control_recovery",
+    "context": {
+      "source": "berkel-lyon-oic",
+      "locator": "Section 2, p. 4, principles 2 and 3 and the criticism of actual possibility."
+    },
+    "passage": "The authors distinguish the possibility of a required outcome from an agent having a way of ensuring it.",
+    "results": [
+      {
+        "name": "PhilLib.Deontic.control_recovery",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.control_chisholm",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.detach_iff",
+    "results": [
+      {
+        "name": "PhilLib.Deontic.detach_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Deontic.unrestricted_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.fixed_sum",
+    "context": {
+      "source": "hammond-1998",
+      "locator": "Interpersonally Comparable Utility, draft PDF p. 13, lexicographic extension of maximin."
+    },
+    "passage": "Hammond compares the worst-off positions first and uses further positions to break ties under leximin.",
+    "results": [
+      {
+        "name": "PhilLib.Distribution.fixed_sum",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Distribution.leximin_total_reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.DoubleEffect.routes_side",
+    "context": {
+      "source": "quinn-1989",
+      "locator": "Pp. 343–344, intended involvement and its contribution to harm."
+    },
+    "passage": "Quinn distinguishes using a victim's involvement for a purpose from requiring the injury itself to serve that purpose.",
+    "results": [
+      {
+        "name": "PhilLib.DoubleEffect.routes_side",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.DoubleEffect.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Fairness.total_reversal",
+    "context": {
+      "source": "rawls-1985",
+      "locator": "Pp. 227–228, formulation of the two principles."
+    },
+    "passage": "Rawls requires basic liberties and fair opportunity and directs the assessment of inequalities to the least advantaged.",
+    "results": [
+      {
+        "name": "PhilLib.Fairness.total_reversal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Fairness.equality_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Histories.controller",
+    "context": {
+      "source": "frankfurt-1969-2",
+      "locator": "Abridged reprint, pp. 1–2, principle of alternate possibilities and the Black and Jones case, indexed text."
+    },
+    "passage": "Frankfurt describes a controller prepared to intervene who can secure the action without intervening on the actual path.",
+    "results": [
+      {
+        "name": "PhilLib.Histories.controller",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Histories.responsibility",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Initiation.event_iff",
+    "context": {
+      "source": "chisholm-1964",
+      "locator": "Human Freedom and the Self, staff and stone example and discussion of immanent and transeunt causes, indexed reprint."
+    },
+    "passage": "Chisholm distinguishes an agent's causal contribution from the succession of events through which an effect occurs.",
+    "results": [
+      {
+        "name": "PhilLib.Initiation.event_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Initiation.origin_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Initiation.direct_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.train_iff",
+    "context": {
+      "source": "bratman-1990",
+      "locator": "What Is Intention?, pp. 18–19, partial plans and the Monterey journey, indexed text."
+    },
+    "passage": "Bratman explains how settling on a destination can leave decisions about means to later deliberation.",
+    "results": [
+      {
+        "name": "PhilLib.Intention.train_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.ticket_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Intention.train_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.coverage_iff",
+    "context": {
+      "source": "kaplan-1989",
+      "locator": "Pp. 549–550, stable character and the two notions of validity, results (i)–(iii)."
+    },
+    "passage": "Kaplan observes that a circumstance need not be supplied by a context. He distinguishes validity over contexts from truth throughout the circumstances.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Character.coverage_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Character.constant_equivalence",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.descriptive_scope",
+    "results": [
+      {
+        "name": "PhilLib.Language.Character.descriptive_scope",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.rigid_descriptive_copy",
+    "source": "kaplan-1989",
+    "passage": "Kaplan affirms that directly referential terms are rigid in the sense of fixed designation even across worlds without the object. He rejects the converse and discusses rigid descriptive terms.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Character.rigid_descriptive_copy",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Character.direct_strict",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Language.Character.rigidity_constant_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.extensional_iff",
+    "source": "frege-1892",
+    "passage": "Frege distinguishes the modes of presentation of the same astronomical object and describes possible disagreement in judgments made under those presentations.",
+    "results": [
+      {
+        "name": "PhilLib.Language.extensional_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.guise_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.rigid_fixes",
+    "source": "putnam-1973",
+    "passage": "Putnam compares natural-kind terms with indexicals and distinguishes keeping meaning fixed across extensions from inferring a meaning difference.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Externalism.rigid_fixes",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Externalism.direct_variation",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Externalism.descriptive_twins",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.twins_strict",
+    "context": {
+      "source": "putnam-1973",
+      "locator": "P. 700, the two assumptions and the traditional distinction between extension and intension, indexed text."
+    },
+    "passage": "Putnam allows different intensions with a common extension when spelling out the traditional view. The determination assumption under examination goes from meaning to extension.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Externalism.twins_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Externalism.tests_equivalent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.variation_iff",
+    "context": {
+      "source": "putnam-1973",
+      "locator": "P. 700, assumptions (1) and (2), and the discussion of Twin Earth and the division of linguistic labor, indexed text."
+    },
+    "passage": "Putnam questions whether individual psychology suffices for lexical meaning and considers speakers' dependence on their communities.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Externalism.variation_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Externalism.across_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.FixedPointTruth.Refines.refl",
+    "source": "kripke-1975",
+    "passage": "Kripke orders interpretations by growth of their positive and negative extensions and explains persistence of established truth and falsity.",
+    "results": [
+      {
+        "name": "PhilLib.Language.FixedPointTruth.Refines.refl",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.Refines.trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.equal_value",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.monotone_eval",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.joint_stage",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.either_stage",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.eval_union",
+        "origin": "local"
+      }
+    ],
+    "related": [
+      "PhilLib.Language.FixedPointTruth.consistent_strict",
+      "PhilLib.Language.FixedPointTruth.grounding_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Implicature.norm_separation",
+    "context": {
+      "source": "marsili-2018",
+      "locator": "Section 1, PDF p. 1, knowledge and belief rules for assertion."
+    },
+    "passage": "Marsili contrasts the epistemic requirements on asserting a proposition and notes the strength of the knowledge rule.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Implicature.norm_separation",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.InferentialRole.representation",
+    "source": "awodey-bauer-2024",
+    "passage": "Awodey and Bauer describe the order embedding into downsets ordered by inclusion and the limitations of this construction as propositional semantics.",
+    "results": [
+      {
+        "name": "PhilLib.Language.InferentialRole.representation",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.InferentialRole.represented_role",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.InferentialRole.sound_strict",
+    "results": [
+      {
+        "name": "PhilLib.Language.InferentialRole.sound_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.InferentialRole.complete_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.InferentialRole.local_independence",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.MaterialInference.recovers",
+    "context": {
+      "source": "brandom-2000",
+      "locator": "Pp. 86–87, discussion of the failure of monotonicity for material inference."
+    },
+    "passage": "Brandom gives examples where adding information defeats a material inference.",
+    "results": [
+      {
+        "name": "PhilLib.Language.MaterialInference.recovers",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.MaterialInference.lower",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.MaterialInference.singles",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.MaterialInference.jointly_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.intoFO_truth",
+    "source": "goguen-burstall-1992",
+    "passage": "The satisfaction condition compares a sentence translated along a signature map with evaluation in the reduct of a target model.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Monadic.intoFO_truth",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Monadic.relational_conservative",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Monadic.relational_description",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.orders",
+    "context": {
+      "source": "feferman-if",
+      "locator": "Author manuscript, p. 2, dependence of existential choices in a prenex formula."
+    },
+    "passage": "Feferman describes how an existential response may depend on earlier universal moves in ordinary first-order semantics.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Monadic.orders",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Monadic.quantifier_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.rename_eval",
+    "source": "goguen-burstall-1992",
+    "passage": "Goguen and Burstall formulate invariance of satisfaction under changing the signature and taking the corresponding model reduct.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Monadic.rename_eval",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Monadic.fresh_conservative",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.PartialDesignation.total_iff",
+    "context": {
+      "source": "kripke-1980",
+      "locator": "Lecture I, pp. 48–49, discussion of the same designatum across worlds and contingent existence."
+    },
+    "passage": "Kripke distinguishes constancy of designation from necessary existence of the bearer.",
+    "results": [
+      {
+        "name": "PhilLib.Language.PartialDesignation.total_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.PartialDesignation.local_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.both_orders",
+    "source": "krahmer-1998",
+    "passage": "Krahmer compares the asymmetric table to both symmetric ones. The middle table consults the second argument only after a true first value.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Projection.both_orders",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Projection.either_order",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Projection.both_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Projection.forward_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Projection.agreement_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.description_after",
+    "source": "schlenker-2010",
+    "passage": "In the incremental analysis a presupposition must follow from its local context. On the right of a conjunction that context incorporates the first conjunct.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Projection.description_after",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Projection.description_before",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.strong_encode",
+    "source": "krahmer-1998",
+    "passage": "Krahmer gives separate support conditions for strong conjunction. Both conjuncts must support truth and either can support falsity.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Projection.strong_encode",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.update_conj",
+    "context": {
+      "source": "schlenker-2010",
+      "locator": "§3.3, p. 386, (9b), and §4.1, pp. 388–389."
+    },
+    "passage": "Schlenker calculates the context of the second conjunct after the first and also discusses how later information can affect judgments of acceptability.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Projection.update_conj",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Projection.update_swap",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Projection.license_asymmetry",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.ProjectionOrders.adaptive",
+    "context": {
+      "source": "schlenker-2010",
+      "locator": "§4.1, pp. 388–389, symmetric readings and the caveat about mutual satisfaction."
+    },
+    "passage": "Schlenker considers using information on both sides of an expression to compute its local context and discusses a difficulty with mutual support.",
+    "results": [
+      {
+        "name": "PhilLib.Language.ProjectionOrders.adaptive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.ProjectionOrders.uniform_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.ProjectionOrders.singleton",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.ProjectionOrders.uniform_strict",
+    "results": [
+      {
+        "name": "PhilLib.Language.ProjectionOrders.uniform_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.ProjectionOrders.negated_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.grounded_uniform",
+    "results": [
+      {
+        "name": "PhilLib.Language.RevisionTruth.grounded_uniform",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.uniform_agreed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.agreed_runwise",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.jump_crisp",
+    "context": {
+      "source": "kripke-1975",
+      "locator": "Pp. 703–704, extension order and monotonicity of the partial valuation operator."
+    },
+    "passage": "Kripke uses preservation of earlier determinate values to iterate a partial interpretation from below.",
+    "results": [
+      {
+        "name": "PhilLib.Language.RevisionTruth.jump_crisp",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.constant_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.stage_bound",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.report_delay",
+    "source": "belnap-1982",
+    "passage": "Belnap explains why a truth-teller can keep a constant verdict within a construction while the initial choice controls which verdict it keeps.",
+    "results": [
+      {
+        "name": "PhilLib.Language.RevisionTruth.report_delay",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.excluded_case",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.grounded_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.agreed_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.transparency_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SecondaryImplicature.separately",
+    "context": {
+      "source": "sauerland-2004",
+      "locator": "P. 383, clauses (42) and (43)."
+    },
+    "passage": "Sauerland tests each proposed stronger implicature for consistency with the assertion and the complete set of primary implicatures.",
+    "results": [
+      {
+        "name": "PhilLib.Language.SecondaryImplicature.separately",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.SecondaryImplicature.jointly_impossible",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.knowledge_strict",
+    "source": "gettier-1963",
+    "passage": "Gettier's Smith accepts the Ford disjunction on misleading evidence. Brown's actual location makes it true without Smith knowing it.",
+    "results": [
+      {
+        "name": "PhilLib.Language.SpeechActs.knowledge_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.SpeechActs.norms_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Tarski.conservative",
+    "context": {
+      "source": "tarski-1944",
+      "locator": "§9, pp. 349–350, the distinction between object language and metalanguage."
+    },
+    "passage": "Tarski describes a level at which truth for the lower language is defined, with the latter's sentences available or translatable there.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Tarski.conservative",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Tarski.revision_one",
+    "context": {
+      "source": "tarski-1944",
+      "locator": "§9, p. 350, iterating the distinction between object language and metalanguage."
+    },
+    "passage": "A language whose resources define truth for a lower level can itself become the object language at the next level.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Tarski.revision_one",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Tarski.partial_copy",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Tarski.unique_fixed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Tarski.least_typed",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.local_iff",
+    "context": {
+      "source": "kripke-1980",
+      "locator": "Lecture II, pp. 93 and 96–97, the causal connection caveat and the baptism passage."
+    },
+    "passage": "Kripke requires an intention to preserve the earlier use's reference in transmission and warns that a causal connection by itself need not suffice.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Transmission.local_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Transmission.rootless_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Transmission.realization_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Transmission.assignment_unique",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.tracking_independent",
+    "results": [
+      {
+        "name": "PhilLib.Language.Transmission.tracking_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.TruthConditions.unique_iff",
+    "context": {
+      "source": "davidson-1967",
+      "locator": "Truth and Meaning, linked PDF pp. 9–10, empirical testing of selected truth conditions."
+    },
+    "passage": "Davidson treats a theory of meaning as empirically testable through consequences concerning particular sentences.",
+    "results": [
+      {
+        "name": "PhilLib.Language.TruthConditions.unique_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.TruthConditions.sample_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Uptake.independence",
+    "context": {
+      "source": "austin-uptake",
+      "locator": "Lecture IX, pp. 115–116, the first effect of an illocutionary act."
+    },
+    "passage": "Austin links uptake to the hearer's understanding of meaning and force.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Uptake.independence",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Uptake.uptake_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.bivalence_iff",
+    "context": {
+      "source": "mackie-1977",
+      "locator": "Chapter 1, p. 35, discussion of the claim to objectivity."
+    },
+    "passage": "Mackie takes ordinary moral judgments to involve a claim to objective prescriptivity and says that such claims are false.",
+    "results": [
+      {
+        "name": "PhilLib.MoralClaims.bivalence_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.actual_error_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MoralClaims.missing_verdict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.NormEmbedding.factual_iff",
+    "results": [
+      {
+        "name": "PhilLib.NormEmbedding.factual_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.rectangular",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.correlation",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.NormEmbedding.shift_iff",
+    "context": {
+      "source": "geach-1965",
+      "locator": "pp. 463–464, modus ponens and the example of tormenting a cat."
+    },
+    "passage": "Geach requires a stable meaning for the evaluative predicate across the argument even though uttering the conditional involves no corresponding act of condemnation.",
+    "results": [
+      {
+        "name": "PhilLib.NormEmbedding.shift_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.force_failure",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.NormEmbedding.force_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Population.two_average",
+    "context": {
+      "source": "duclos-2015",
+      "locator": "§2.2, pp. 14–15, equation (3) and its identity transformation."
+    },
+    "passage": "Duclos and Housseini evaluate a population by summing transformed welfare net of a common transformed critical level. The identity transformation gives ordinary critical-level aggregation.",
+    "results": [
+      {
+        "name": "PhilLib.Population.two_average",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Population.critical_leximin_reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Reasons.overlap_strict",
+    "source": "davidson-1963",
+    "passage": "Davidson describes a climber whose attitudes lead him to loosen his grip through nervousness, without an intentional decision to do so.",
+    "results": [
+      {
+        "name": "PhilLib.Reasons.overlap_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reasons.independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reasons.causal_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SemanticSupport.gap_iff",
+    "context": {
+      "source": "fraassen-1966",
+      "locator": "p. 487, definition 10 and the two classical valuations of the sentence containing the empty name."
+    },
+    "passage": "Van Fraassen assigns truth or falsity on unanimity among classical valuations. Disagreement in the table leaves an atomic sentence without either value.",
+    "results": [
+      {
+        "name": "PhilLib.SemanticSupport.gap_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SemanticSupport.presupposition_gap",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SemanticSupport.consistent_fixed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SemanticSupport.description_fixed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SemanticSupport.borderline_fixed",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SemanticSupport.negated_support",
+    "source": "fraassen-1966",
+    "passage": "In the table neither the atom concerning b nor its negation has a supervalue, yet their disjunction is true on both valuations.",
+    "results": [
+      {
+        "name": "PhilLib.SemanticSupport.negated_support",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SemanticSupport.loses_disjunction",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SemanticSupport.truth_functional_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.dissent_safe",
+    "context": {
+      "source": "sen-1970",
+      "locator": "§§II–III, pp. 154–155, Theorem II and the book example."
+    },
+    "passage": "Sen shows how personal decisiveness on two pairs and unanimous preference on a third can create a cycle on the unrestricted domain.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.dissent_safe",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.safety_not_coherent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.strict_iia_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Sen.RightsScope.independent_conditions",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Taste.standard_iff",
+    "context": {
+      "source": "hume-1757",
+      "locator": "Of the Standard of Taste, paragraph 23 (Mil. 241)."
+    },
+    "passage": "Hume locates the standard in the collective verdict of critics qualified by their sensitivity, judgment, practice, comparisons and freedom from prejudice.",
+    "results": [
+      {
+        "name": "PhilLib.Taste.standard_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Taste.consensus_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Title.consent_strict",
+    "source": "nozick-1974",
+    "passage": "Nozick requires a legitimate acquisition or a just transfer from someone entitled. The possibility of a voluntary gift does not justify an actual theft.",
+    "results": [
+      {
+        "name": "PhilLib.Title.consent_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Title.no_cure",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Title.endpoint_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.UniversalLaw.welfare_conflict",
+    "context": {
+      "source": "kant-1785",
+      "locator": "Groundwork II, second example after the universal law formula, Ak. 4:422, Bennett chapter PDF p. 13."
+    },
+    "passage": "Kant considers a false promise to obtain a loan. Universal adoption in the circumstances of need would destroy credibility and frustrate the purpose of the promise.",
+    "results": [
+      {
+        "name": "PhilLib.UniversalLaw.welfare_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.sorites",
+    "source": "fine-1975",
+    "passage": "Fine presents the inference from baldness with no hairs and preservation when one hair is added to baldness with a million hairs. He distinguishes its classical validity from the status of its premises.",
+    "results": [
+      {
+        "name": "PhilLib.Vagueness.sorites",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Vagueness.sorites_minimal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.uniform_strict",
+    "source": "fine-1975",
+    "passage": "Fine explains how the existence of a transition can be true even though the hair count witnessing it varies between complete specifications.",
+    "results": [
+      {
+        "name": "PhilLib.Vagueness.uniform_strict",
+        "origin": "adapted"
+      }
+    ]
+  }
+]

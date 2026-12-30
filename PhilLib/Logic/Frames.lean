@@ -8,23 +8,36 @@ Schemas range over all predicates on worlds. Frame properties for S4 and S5 are 
 
 namespace PhilLib.Frame
 
-variable {W : Type} (R : Relation W)
+universe u
 
+variable {W : Type u} (R : Relation W)
+
+/-- Each world accesses itself. -/
 def Reflexive := ∀ w, R w w
+/-- Every world has at least one successor. -/
 def Serial := ∀ w, ∃ v, R w v
+/-- Each accessibility edge can be traversed in reverse. -/
 def Symmetric := ∀ w v, R w v → R v w
+/-- Every two-step path has a direct accessibility edge. -/
 def Transitive := ∀ w v u, R w v → R v u → R w u
+/-- Any two successors of a world are related in the stated order. -/
 def Euclidean := ∀ w v u, R w v → R w u → R v u
 
+/-- Axiom T requires every necessity to hold at the evaluation world. -/
 def T := ∀ p, Entails (Box R p) p
+/-- Axiom D requires every necessity to be possible. -/
 def D := ∀ p, Entails (Box R p) (Diamond R p)
+/-- Axiom B requires each truth to remain possible at every accessible world. -/
 def B := ∀ p, Entails p (Box R (Diamond R p))
+/-- Axiom 4 requires every necessity to be necessary at each accessible world. -/
 def Four := ∀ p, Entails (Box R p) (Box R (Box R p))
+/-- Axiom 5 requires every possibility to be necessarily possible. -/
 def Five := ∀ p, Entails (Diamond R p) (Box R (Diamond R p))
 
 /-- T is valid exactly on reflexive frames. -/
 theorem t_iff : T R ↔ Reflexive R :=
-  ⟨fun h w => h (R w) w (fun _ hv => hv), fun h _ w hp => hp w (h w)⟩
+  ⟨fun h w => (box_elim_iff_edge R w w).mp (fun p => h p w),
+   fun h p w => (box_elim_iff_edge R w w).mpr (h w) p⟩
 
 /-- D is valid exactly when each world has a successor. -/
 theorem d_iff : D R ↔ Serial R := by
@@ -37,26 +50,17 @@ theorem d_iff : D R ↔ Serial R := by
     exact ⟨v, hv, hp v hv⟩
 
 /-- B characterizes symmetric accessibility. -/
-theorem b_iff : B R ↔ Symmetric R := by
-  constructor
-  · intro h w v hwv
-    obtain ⟨u, hvu, rfl⟩ := h (fun u => u = w) w rfl v hwv
-    exact hvu
-  · exact fun h _ w hp v hv => ⟨w, h w v hv, hp⟩
+theorem b_iff : B R ↔ Symmetric R :=
+  box_diamond_return_iff R R
 
 /-- Axiom 4 characterizes transitivity. -/
 theorem four_iff : Four R ↔ Transitive R :=
-  ⟨fun h w v u hv hu => h (R w) w (fun _ hx => hx) v hv u hu,
-   fun h _ w hp v hv u hu => hp u (h w v u hv hu)⟩
+  box_chain_iff R R R
 
 /-- Axiom 5 characterizes right Euclideanness. -/
-theorem five_iff : Five R ↔ Euclidean R := by
-  constructor
-  · intro h w v u hv hu
-    obtain ⟨z, hvz, rfl⟩ := h (fun z => z = u) w ⟨u, hu, rfl⟩ v hv
-    exact hvz
-  · rintro h _ w ⟨u, hu, hp⟩ v hv
-    exact ⟨u, h w v u hv hu, hp⟩
+theorem five_iff : Five R ↔ Euclidean R :=
+  ⟨fun h w v u e => (diamond_transfer_iff R R w v).mp (fun p a => h p w a v e) u,
+   fun h p w a v e => (diamond_transfer_iff R R w v).mpr (fun u => h w v u e) p a⟩
 
 /-- S4 frames carry a preorder. -/
 structure S4 : Prop where
@@ -95,5 +99,39 @@ theorem s4_not_s5 :
   intro h
   have bad : false = true := h.symm false true (fun _ => rfl) rfl
   cases bad
+
+/-- Directed reachability in zero or more steps. Used to test the need for
+one-step symmetry and Euclideanness in different comparison backgrounds. -/
+inductive Reach {W : Type u} (R : Relation W) (x : W) : W → Prop where
+  | start : Reach R x x
+  | step {y z} : Reach R x y → R y z → Reach R x z
+
+namespace Reach
+
+variable {R : Relation W} {x y z : W} {p : Intension W}
+
+/-- A predicate preserved across each edge is preserved along every finite path. -/
+theorem propagate (path : Reach R x y) (stable : Entails p (Box R p)) : p x → p y := by
+  induction path with
+  | start => exact id
+  | step _ edge ih => exact fun h => stable _ (ih h) _ edge
+
+/-- A backwards preservation rule transports truth against the path.
+This does not require the existence of any reverse edge. -/
+theorem reflect (path : Reach R x y) (back : ∀ a b, R a b → p b → p a) : p y → p x :=
+  path.propagate (p := fun t => p t → p x) (fun _ k _ edge h => k (back _ _ edge h)) id
+
+/-- Concatenation uses the forward closure of reachability from a fixed point. -/
+theorem trans (first : Reach R x y) (second : Reach R y z) : Reach R x z :=
+  second.propagate (p := Reach R x) (fun _ route _ e => route.step e) first
+
+/-- All forward-closed predicates together detect finite reachability, including
+the zero-step path. The converse uses the set reachable from the starting point. -/
+theorem iff_invariants (R : Relation W) (x y : W) :
+    Reach R x y ↔ ∀ p, Entails p (Box R p) → p x → p y :=
+  ⟨fun route _ stable => route.propagate stable,
+   fun h => h (Reach R x) (fun _ route _ e => route.step e) .start⟩
+
+end Reach
 
 end PhilLib.Frame

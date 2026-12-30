@@ -30,7 +30,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:var(--accent);font:22px/1.1 monospace}
 details[open]>summary::after{content:"−"}
 .kind{align-self:start;justify-self:start;font-size:13px;padding:3px 10px;border-radius:4px;background:#dcece4;color:#115d4d;font-weight:600}
-[data-kind="Conflict"],[data-kind="Trilemma"],[data-kind="Reversal"]{color:#8c3822;background:#f8e5d8}
+[data-kind="Conflict"],[data-kind="MinimalConflict"],[data-kind="Trilemma"],[data-kind="Reversal"]{color:#8c3822;background:#f8e5d8}
 [data-kind="Independent"],[data-kind="Incomparable"],[data-kind="Separates"]{color:#424c8b;background:#e4e7f6}
 .desc{font:19px/1.38 Georgia,serif;overflow-wrap:anywhere}
 .path,code{font:13px/1.55 Consolas,monospace;overflow-wrap:anywhere}
@@ -46,7 +46,7 @@ section p{font-size:14px;color:var(--faint);margin:0}
 </style>
 </head>
 <body>
-<header><strong>PhilLib</strong><nav><a href="../README.md">Overview</a><a href="Models.md">Model notes</a><a href="Theorems.md">All theorems</a></nav></header>
+<header><strong>PhilLib</strong><nav><a href="../README.md">Overview</a><a href="Graph.html">Graph</a><a href="API.md">API</a><a href="Audit.md">Review register</a><a href="Theorems.md">All theorems</a></nav></header>
 <main>
 <h1>Theory comparisons</h1>
 <p class="lede">Explore the implications, conflicts, and countermodels proved in Lean. Expand any result to inspect the hypotheses, axiom dependencies, and proof offline.</p>
@@ -82,7 +82,7 @@ function render(){
   list.replaceChildren();
   const filtered=rows.filter(row=>{
     if(kind.value&&row.kind!==kind.value||area.value&&row.area!==area.value)return false;
-    const text=[row.area,row.kind,row.doc,row.name,row.sig].join(' ').toLowerCase();
+    const text=[row.area,row.kind,row.doc,row.name,row.sig,row.carrier,...row.terms].join(' ').toLowerCase();
     return words.every(w=>text.includes(w));
   });
   byId('total').textContent=filtered.length+' of '+rows.length+' comparisons';
@@ -94,14 +94,19 @@ function render(){
     const desc=add(summary,'span',r.doc,'desc');
     add(desc,'span',r.area+' / '+r.name.replace(/^PhilLib\./,''),'path');
     const section=add(details,'section');
-    add(section,'p',meanings.get(r.kind));
+    add(section,'p',meanings.get(r.kind)+' Compared over '+r.carrier+'.');
     add(section,'pre',r.sig);
     const meta=add(section,'div','','metadata');
     add(meta,'code','Axiom dependencies · '+r.deps);
     add(meta,'a','View Lean source ↗').href=r.url;
+    add(meta,'a','Relation graph →').href='Graph.html#'+r.name;
     const proof=add(section,'details','','proof');
     add(proof,'summary','Lean proof');
     add(proof,'pre',r.proof);
+    const explicit=add(section,'details','','proof');
+    add(explicit,'summary','Show implicit arguments');
+    add(explicit,'pre',r.explicitSig);
+    add(section,'p',r.scope);
   }
 }
 search.addEventListener('input',render);

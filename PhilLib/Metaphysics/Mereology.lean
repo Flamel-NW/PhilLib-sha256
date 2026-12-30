@@ -11,16 +11,20 @@ namespace PhilLib.Mereology
 
 variable {A : Type} (P : Relation A)
 
+/-- Parthood is a reflexive, transitive and antisymmetric relation. -/
 structure Parthood : Prop where
   refl : Frame.Reflexive P
   trans : Frame.Transitive P
   antisymm : ∀ x y, P x y → P y x → x = y
 
+/-- The two objects share a part. -/
 def Overlap (x y : A) := ∃ z, P z x ∧ P z y
 
+/-- Failure of parthood has a witness disjoint from the second object. -/
 def StrongSupplementation :=
   ∀ x y, ¬ P x y → ∃ z, P z x ∧ ¬ Overlap P z y
 
+/-- A proper part leaves another part of the whole disjoint from it. -/
 def WeakSupplementation :=
   ∀ x y, P x y → x ≠ y → ∃ z, P z y ∧ ¬ Overlap P z x
 

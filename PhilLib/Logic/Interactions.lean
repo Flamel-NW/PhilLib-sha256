@@ -39,11 +39,11 @@ conditional excluded middle for every antecedent at the point false. -/
 theorem strict_decisive_conflict :
     Conflict (fun r : Bool → Bool → Nat => Equivalent Universal (Ranked r))
       (fun r => ∀ p, CEM (closest r) false p) := by
-  obtain ⟨_, ⟨r, h⟩, neg⟩ := monotonicity_decisiveness_conflict
-  refine ⟨⟨fun _ _ => 0, (universal_iff_flat _).mpr fun _ _ _ => rfl⟩,
-    ⟨r, (revision_cem _ r).mp h⟩, ?_⟩
-  rintro ⟨t, ht, hd⟩
-  exact neg ⟨t, (revision_conditional t).mpr ht false, (revision_cem _ t).mpr hd⟩
+  obtain ⟨r,h⟩ := monotonicity_decisiveness_conflict.right
+  exact monotonicity_decisiveness_conflict.transfer id
+    (fun t ht hd => ⟨(revision_conditional t).mpr ht false, (revision_cem _ t).mpr hd⟩)
+    ⟨fun _ _ => 0, (universal_iff_flat _).mpr fun _ _ _ => rfl⟩
+    ⟨r, (revision_cem _ r).mp h⟩
 
 /-- If only actuality is feasible, ought-implies-can has exactly the force of factivity. -/
 theorem ability_factivity :
@@ -57,9 +57,9 @@ theorem s5_s4 : Strict (S5 (W := Bool)) S4 :=
 
 /-- Consistent introspective belief does not require all of the S5 knowledge conditions. -/
 theorem s5_kd45 : Strict (S5 (W := Bool)) KD45 := by
-  obtain ⟨r, h⟩ := s5_s4.witness
-  exact ⟨fun t ht => ((s5_iff_factive_kd45 t).mp ht).1,
-    ⟨biased, biased_kd45.1, fun hb => biased_kd45.2 ((s5_iff biased).mp hb).1⟩, ⟨r, h⟩⟩
+  obtain ⟨r,h⟩ := s5_s4.witness
+  exact (Equivalent.strict_conj_iff (Q := T) s5_iff_factive_kd45).mpr
+    ⟨⟨biased,biased_kd45⟩,r,(s5_iff_factive_kd45 r).mp h⟩
 
 /-- On a reflexive frame, unrestricted knowability coincides with modal collapse when
 both knowledge and possibility are interpreted by that frame. -/

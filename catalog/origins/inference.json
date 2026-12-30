@@ -1,0 +1,1203 @@
+[
+  {
+    "key": "PhilLib.CK.id_iff",
+    "source": "olivetti-2004",
+    "passage": "ID selects only antecedent worlds. MP requires the current world among the selections whenever the antecedent holds there.",
+    "results": [
+      {
+        "name": "PhilLib.CK.id_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.CK.mp_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.CK.ranked_mp",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CK.selection_independence",
+    "context": {
+      "source": "olivetti-2004",
+      "locator": "Section 2, p. 5, four combinations of selection constraints."
+    },
+    "passage": "The authors distinguish CK, each single extension and the joint extension by restrictions on selections.",
+    "results": [
+      {
+        "name": "PhilLib.CK.selection_independence",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CK.extensions_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CK.no_strengthening",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.no_minimum",
+    "source": "lewis-comparative-1973",
+    "passage": "A feasible antecedent can lack closest worlds. Universal quantification over minima then becomes vacuous while a sufficiently close region must eventually exclude all bad cases.",
+    "results": [
+      {
+        "name": "PhilLib.Closeness.no_minimum",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Closeness.stricter",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Closeness.eventual",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.conflictUnder_iff",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.conflictUnder_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Conflict.restrict_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Trilemma.conflictUnder",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.trilemma_iff_conflictUnder",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.conflictUnder_iff_minimalConflict",
+    "context": {
+      "source": "bendik-meel-2021",
+      "locator": "Section 2, Definition 1 and paragraph after Definition 3, PDF p. 4."
+    },
+    "passage": "An unsatisfiable subset is minimal under inclusion if deleting any one member restores satisfiability.",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.conflictUnder_iff_minimalConflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.restricted_trilemma_iff_minimalConflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.trilemma_iff_minimalConflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Equivalent.eq",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.Equivalent.eq",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Equivalent.symm",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Equivalent.trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Implies.trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Strict.trans",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Equivalent.pullback",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.Equivalent.pullback",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Implies.pullback",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Separates.pullback",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Strict.pullback",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Implies.under",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.Implies.under",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.impliesUnder_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.equivalentUnder_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.ImpliesUnder.strengthen",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.EquivalentUnder.strengthen",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.ImpliesUnder.compose",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.MinimalSufficient.sufficient_iff",
+    "source": "gamba-2021",
+    "passage": "For the constraint problem the authors relate irredundant explanations of a literal to minimal unsatisfiable subsets obtained by adding its negation, citing Bogaerts and colleagues.",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.MinimalSufficient.sufficient_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.minimalSufficient_iff_minimalConflict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Comparison.trilemma_iff_minimalSufficient",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.not_implies_iff",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.not_implies_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.equivalent_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.not_impliesUnder_iff",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.not_impliesUnder_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.ImpliesUnder.compatible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.strictUnder_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.ImpliesUnder.equivalent_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.ImpliesUnder.strict_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.IndependentUnder.forget",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Strict.compatible",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.Strict.compatible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Conflict.strengthen",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Conflict.incomparable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.Trilemma.combine",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.single_iff",
+    "context": {
+      "source": "lewis-comparative-1973",
+      "locator": "Pp. 421–422, Analyses 1 and 2 and the exception for an impossible antecedent."
+    },
+    "passage": "With a unique closest world the consequent or its negation holds there. Ties can defeat both conditionals.",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.single_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.single_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.ThreeWorlds.centered",
+    "context": {
+      "source": "lewis-comparative-1973",
+      "locator": "Pp. 419–422 on fixed and variable strictness, p. 425 on centering."
+    },
+    "passage": "Lewis contrasts a fixed strict conditional with a varying range of relevant alternatives and makes each world closest to itself.",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.ThreeWorlds.centered",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.ThreeWorlds.strict_to_ranked",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.ThreeWorlds.ranked_to_material",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.ThreeWorlds.strict_to_material",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Defeasible.partial_smooth",
+    "source": "lehmann-magidor-1992",
+    "passage": "Makinson’s three-state example has a single strict preference. Removing the preferred state makes its defeated rival minimal and defeats rational monotonicity.",
+    "results": [
+      {
+        "name": "PhilLib.Defeasible.partial_smooth",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Defeasible.partial_not_rational",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Defeasible.monotone_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Defeasible.rational_strict",
+        "origin": "local"
+      }
+    ],
+    "related": [
+      "PhilLib.Defeasible.disjunctive_strict",
+      "PhilLib.Defeasible.cumulative_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Determines.iff_factor",
+    "results": [
+      {
+        "name": "PhilLib.Determines.iff_factor",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.refute",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.ui_iff",
+    "source": "pavlovic-2021",
+    "passage": "Existence of the instantiating term is an additional condition on the quantifier rules of positive free logic.",
+    "results": [
+      {
+        "name": "PhilLib.FO.Free.ui_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FO.Free.eg_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FO.Free.ui_eg",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FO.substitutivity",
+    "results": [
+      {
+        "name": "PhilLib.FO.substitutivity",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FO.value_replace",
+    "source": "from-2017",
+    "passage": "From proves agreement of syntactic substitution with evaluation in an environment updated at the substituted variable.",
+    "results": [
+      {
+        "name": "PhilLib.FO.value_replace",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FO.value_weaken",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FO.substitution",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FO.instance_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.collapse_iff",
+    "source": "benzmuller-2015",
+    "passage": "A two-point reflexive order with exactly one proper forward edge separates S4 from S5. The equivalence in B4 connects reflexivity plus Euclideanness with the equivalence-relation test.",
+    "results": [
+      {
+        "name": "PhilLib.Frame.collapse_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Frame.s4_not_s5",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.ability_factivity",
+    "results": [
+      {
+        "name": "PhilLib.Interactions.ability_factivity",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.revision_conditional",
+    "results": [
+      {
+        "name": "PhilLib.Interactions.revision_conditional",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Interactions.revision_cem",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Interactions.strict_decisive_conflict",
+        "origin": "local"
+      }
+    ],
+    "related": [
+      "PhilLib.Interactions.ties_flat",
+      "PhilLib.Interactions.ties_decisive",
+      "PhilLib.Interactions.ties_conflict",
+      "PhilLib.Interactions.untied_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.classical_strict",
+    "context": {
+      "source": "lavicka-2022",
+      "locator": "Section on normal modal logics, PDF p. 17, KC and principal up-directedness."
+    },
+    "passage": "The paper relates KC to orders in which any two extensions of a point have a common extension.",
+    "results": [
+      {
+        "name": "PhilLib.IPC.classical_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.linear_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.branching_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.em_dne",
+    "results": [
+      {
+        "name": "PhilLib.IPC.em_dne",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.em_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.goedel_conservative",
+    "source": "almeida-2024",
+    "passage": "The translation boxes atoms and implications and treats conjunction and disjunction homomorphically.",
+    "results": [
+      {
+        "name": "PhilLib.IPC.goedel_conservative",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.IPC.material_fails",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.weak_convergence",
+    "source": "lavicka-2022",
+    "passage": "The paper states the correspondence of convergence with principal up-directedness and the associated semantics for KC on partial orders.",
+    "results": [
+      {
+        "name": "PhilLib.IPC.weak_convergence",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.IPC.linear_ordered",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.em_s5",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.LTL.finite_limit",
+    "context": {
+      "source": "degiacomo-vardi-2013",
+      "locator": "Section 2, PDF pp. 1–2, finite-trace temporal operators and Last."
+    },
+    "passage": "The finite semantics admits a final instant. Its strong next operator cannot advance beyond that instant.",
+    "results": [
+      {
+        "name": "PhilLib.LTL.finite_limit",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.infinite_limit",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.LTL.limit_dual",
+    "source": "belnap-1982",
+    "passage": "A liar cannot settle under the revision policies considered, unlike an ordinary truth-teller that can retain its initial verdict.",
+    "results": [
+      {
+        "name": "PhilLib.LTL.limit_dual",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.stable_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.oscillation_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.liar_recurs",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.explosion_iff",
+    "source": "moore-2021",
+    "passage": "Moore describes removing neither for LP, both for K3, or both exceptional values for classical logic, and the corresponding additions of excluded middle and explosion.",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.explosion_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.excludedMiddle_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.principles_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.premise_inclusion",
+    "context": {
+      "source": "moore-2021",
+      "locator": "PDF pp. 5–6, truth tables and designated values."
+    },
+    "passage": "The logics differ in admissible truth values while retaining the operations of the underlying four-valued tables.",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.premise_inclusion",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.cut",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.eval_replace",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.allows_eval",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.substitution",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.fresh_iff",
+    "source": "mossakowski-kutz-2011",
+    "passage": "Model expansion supplies the reverse consequence direction for sentences translated along an institution comorphism.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.fresh_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.image_iff",
+    "context": {
+      "source": "goranko-otto-2007",
+      "locator": "Chapter 5, Bounded morphisms, manuscript PDF p. 11."
+    },
+    "passage": "A bounded morphism pairs each state with a bisimilar image. A bounded morphic image requires the map to be onto.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.image_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.strict_of_missed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.missing_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.local_strict",
+    "context": {
+      "source": "lavicka-2022",
+      "locator": "Section 9, manuscript p. 15 on global consequence and necessitation."
+    },
+    "passage": "Their global modal consequence relation closes assumptions under necessitation.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.local_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.replay",
+    "results": [
+      {
+        "name": "PhilLib.Modal.replay",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.d_of_t",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.separate",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.reflexive_imp",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.substitution",
+    "context": {
+      "source": "jerabek-2009",
+      "locator": "Preliminaries on substitutions and rules, PDF p. 4."
+    },
+    "passage": "A substitution commutes with the propositional and modal operations.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.substitution",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.fresh_conservative",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.merging_not_conservative",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.validates_iff",
+    "source": "benzmuller-2015",
+    "passage": "The authors verify relational conditions corresponding to individual modal principles and compare combinations on the modal cube.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.validates_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.s4_frames",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.kd45_frames",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.s5_frames",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Relevance.material",
+    "context": {
+      "source": "restall-1993",
+      "locator": "Opening semantics, PDF pp. 3–4, ternary relation at the base point."
+    },
+    "passage": "At the distinguished point the related pair consists of a point and itself, allowing implication to test the antecedent and consequent across the model.",
+    "results": [
+      {
+        "name": "PhilLib.Relevance.material",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Relevance.relevant_strict_classical",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.RestrictedFitch.complement",
+    "context": {
+      "source": "tennant-2001",
+      "locator": "PDF p. 2, consistency criterion for Cartesian propositions."
+    },
+    "passage": "Tennant restricts the scope of knowability using consistency of the corresponding knowledge claim.",
+    "results": [
+      {
+        "name": "PhilLib.RestrictedFitch.complement",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.RestrictedFitch.conjunction",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.RestrictedFitch.equivalence",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.RestrictedFitch.learnable",
+    "context": {
+      "source": "tennant-2001",
+      "locator": "PDF p. 2, restriction of the knowability thesis."
+    },
+    "passage": "Restricting which truths the principle covers can block a substitution involving knowledge itself.",
+    "results": [
+      {
+        "name": "PhilLib.RestrictedFitch.learnable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.RestrictedFitch.unknown",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.RestrictedFitch.not_closed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.RestrictedFitch.restricted_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.premise",
+    "source": "tarski-1936",
+    "passage": "Tarski defines consequence by truth of the conclusion in every model of the premises.",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.premise",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.consequence_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Semantics.not_consequence_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.entails_theory_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.mutual_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Sound.refute",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Sound.refute",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Extends.of_correct",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Translation.conservative_of_expansions",
+    "source": "mossakowski-kutz-2011",
+    "passage": "Surjectivity on model objects allows consequence to be reflected as well as preserved for the translated sentences.",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Translation.conservative_of_expansions",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.conservative_image",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.compose_conservative",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.proof_conservative",
+        "origin": "local"
+      }
+    ],
+    "related": [
+      "PhilLib.Semantics.Translation.expansion_iff",
+      "PhilLib.Semantics.Translation.expansion_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.Translation.relative_satisfiability",
+    "source": "mossakowski-kutz-2011",
+    "passage": "A comorphism preserves consequence and takes satisfiability backwards. Model expansion gives the converse implication for consequence.",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.Translation.relative_satisfiability",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.preserve",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.expand_countermodel",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.Translation.reflect",
+        "origin": "adapted"
+      }
+    ],
+    "related": [
+      "PhilLib.Semantics.Translation.conservative_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Semantics.weaken",
+    "context": {
+      "source": "tarski-1936",
+      "locator": "English reprint pp. 417–418, consequence and absence of models."
+    },
+    "passage": "The defining clause ranges over all premise models. Contradictory classes have no models.",
+    "results": [
+      {
+        "name": "PhilLib.Semantics.weaken",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.models_assume",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.cut",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.vacuous",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Semantics.strict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Agenda.spare",
+    "source": "list-polak-2010",
+    "passage": "A group winning one pair against unanimous opposition can extend that influence to all pairs. A stronger version allows additional supporters.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Agenda.spare",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Ballot.triple",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.ArrowRule.right",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.ArrowRule.left",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.ArrowRule.spread",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.ArrowRule.divide",
+    "source": "list-polak-2010",
+    "passage": "The contraction argument reduces a winning group to an individual. Contagion then transfers power to comparisons with further supporters.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.ArrowRule.divide",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.ArrowRule.inhabited",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.ArrowRule.singleton",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.ArrowRule.dictator",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.dictator_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Ballot.extend_iff",
+    "source": "gibbard-1973",
+    "passage": "Gibbard promotes a selected set above its complement while retaining comparisons inside that set, using a fixed ordering to resolve ties.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Ballot.extend_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.RangeIs.mem",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.narrow_same",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.narrow_strategy",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.binary_exception",
+    "context": {
+      "source": "gibbard-1973",
+      "locator": "Section 3, p. 595, theorem and corollary for voting schemes."
+    },
+    "passage": "The impossibility claim presupposes at least three possible outcomes.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.binary_exception",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.veto_strategy",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Condorcet.order_strict",
+    "context": {
+      "source": "black-1948",
+      "locator": "Pp. 24–27, single-peaked preferences and the majority comparison with a middle peak."
+    },
+    "passage": "Black uses a common ordering of alternatives and single-peaked preferences to control majority comparisons.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Condorcet.order_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Condorcet.cycle_excluded",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.reduction",
+    "source": "gibbard-1973",
+    "passage": "Promoted binary choices generate a social ordering. A triple tests its coherence. The resulting dictatorship yields control over the choice outcome.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.reduction",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.duel_swap",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.pair_win",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.induced_iia",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.induced_total",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.promoted_win",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.induced_trans",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.top_of_monotone",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.switch_list",
+    "source": "gibbard-1973",
+    "passage": "The proof changes strategies successively and rules out a change favoring a supposedly dominated outcome. Its corollaries enforce unanimity and constrain the chosen alternative.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.switch_list",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.strategy_monotone",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.unanimous_top",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.efficient",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.SocialChoice.in_promoted",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Weak.projection",
+    "source": "arrow-1950",
+    "passage": "Strict preference by a dictator fixes the social verdict. Indifference can leave room for further decisions.",
+    "results": [
+      {
+        "name": "PhilLib.SocialChoice.Weak.projection",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Weak.projection_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.SocialChoice.Weak.conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Statute.opposed_conflict",
+    "context": {
+      "source": "appeals-1889",
+      "locator": "Riggs v. Palmer, 115 N.Y. 506, Earl at 509–511 and Gray dissenting at 516–520."
+    },
+    "passage": "Earl appeals to the purpose of succession law. Gray disputes judicial power to change the statutory disposition.",
+    "results": [
+      {
+        "name": "PhilLib.Statute.opposed_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Statute.overlap_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Statute.purpose_intent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.ever_iff",
+    "results": [
+      {
+        "name": "PhilLib.Tense.ever_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tense.eternal_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.isolated_exchange",
+    "results": [
+      {
+        "name": "PhilLib.Tense.isolated_exchange",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tense.exchange_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tense.local_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Time.Examples.delayed_open",
+    "context": {
+      "source": "rumberg-2023",
+      "locator": "Sections 3.2.1–3.2.2, PDF pp. 9–10, future truth and settledness."
+    },
+    "passage": "Peircean future truth requires a later witness on every history. Ockhamist evaluation fixes a history.",
+    "results": [
+      {
+        "name": "PhilLib.Time.Examples.delayed_open",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.Examples.fork_settled_equivalent_uniform",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.Examples.fork_unsettled",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.Examples.fork_refutes_future_em",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Time.Examples.determinacy_strict_excludedMiddle",
+    "context": {
+      "source": "rumberg-2023",
+      "locator": "Sections 3.2.1–3.2.2, the two clauses for the future."
+    },
+    "passage": "Changing whether truth is assessed relative to one history or all histories changes the placement of the event witness.",
+    "results": [
+      {
+        "name": "PhilLib.Time.Examples.determinacy_strict_excludedMiddle",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.Examples.inevitable_strict_possible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.Examples.shared_strict_inevitable",
+        "origin": "local"
+      }
+    ]
+  }
+]

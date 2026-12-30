@@ -1,5 +1,7 @@
 # Hempel's ravens and Bayesian relevance
 
+For a common prior and four observations, continue with the [joint confirmation study](RavenScope.md).
+
 [Library](../README.md) · [Formalization](../PhilLib/Science/Ravens.lean) · [Bayesian tables](../PhilLib/Science/Confirmation.lean) · [Tests](../PhilLibTest/Ravens.lean)
 
 ## Three requirements on confirmation

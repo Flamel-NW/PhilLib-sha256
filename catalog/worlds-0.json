@@ -1,0 +1,552 @@
+{
+  "tag": "0.3.0-dev before world generalization",
+  "source": "c518b5bb5e9ff0c3dfa19f70835fb1e570abfce28a798ee2800a93b57472d2fe",
+  "toolchain": "leanprover/lean4:v4.37.1",
+  "public": {
+    "PhilLib.Box": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Box {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) : PhilLib.Intension W"
+    ],
+    "PhilLib.Counterfactual.CEM": [
+      "PhilLib.Logic.Counterfactual",
+      "def",
+      "PhilLib.Counterfactual.CEM {W : Type} (s : PhilLib.Counterfactual.Selection W) (w : W) (p : PhilLib.Intension W) : Prop"
+    ],
+    "PhilLib.Counterfactual.Selection": [
+      "PhilLib.Logic.Counterfactual",
+      "abbrev",
+      "PhilLib.Counterfactual.Selection (W : Type) : Type"
+    ],
+    "PhilLib.Counterfactual.Single": [
+      "PhilLib.Logic.SelectionMaps",
+      "def",
+      "PhilLib.Counterfactual.Single {W : Type} (w : W) (p : PhilLib.Intension W) (s : PhilLib.Counterfactual.Selection W) : Prop"
+    ],
+    "PhilLib.Counterfactual.Would": [
+      "PhilLib.Logic.Counterfactual",
+      "def",
+      "PhilLib.Counterfactual.Would {W : Type} (s : PhilLib.Counterfactual.Selection W) (p q : PhilLib.Intension W) : PhilLib.Intension W"
+    ],
+    "PhilLib.Counterfactual.cem_all_iff_noTies": [
+      "PhilLib.Logic.Counterfactual",
+      "theorem",
+      "PhilLib.Counterfactual.cem_all_iff_noTies {W : Type} (rank : W → W → Nat) (w : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Counterfactual.CEM W (@PhilLib.Counterfactual.closest W rank) w p) (∀ (u v : W), @Eq Nat (rank w u) (rank w v) → @Eq W u v)"
+    ],
+    "PhilLib.Counterfactual.cem_iff_atMostOne": [
+      "PhilLib.Logic.Counterfactual",
+      "theorem",
+      "PhilLib.Counterfactual.cem_iff_atMostOne {W : Type} (s : PhilLib.Counterfactual.Selection W) (w : W) (p : PhilLib.Intension W) : Iff (@PhilLib.Counterfactual.CEM W s w p) (∀ (u v : W), s w p u → s w p v → @Eq W u v)"
+    ],
+    "PhilLib.Counterfactual.cem_iff_unique": [
+      "PhilLib.Logic.Counterfactual",
+      "theorem",
+      "PhilLib.Counterfactual.cem_iff_unique {W : Type} (s : PhilLib.Counterfactual.Selection W) (w : W) (p : PhilLib.Intension W) (hex : @Exists W fun v => s w p v) : Iff (@PhilLib.Counterfactual.CEM W s w p) (@Exists W fun u => And (s w p u) (∀ (v : W), s w p v → @Eq W v u))"
+    ],
+    "PhilLib.Counterfactual.closest": [
+      "PhilLib.Logic.Counterfactual",
+      "def",
+      "PhilLib.Counterfactual.closest {W : Type} (rank : W → W → Nat) : PhilLib.Counterfactual.Selection W"
+    ],
+    "PhilLib.Counterfactual.closest_nonempty": [
+      "PhilLib.Logic.Counterfactual",
+      "theorem",
+      "PhilLib.Counterfactual.closest_nonempty {W : Type} (rank : W → W → Nat) (w : W) (p : PhilLib.Intension W) (hp : @Exists W fun u => p u) : @Exists W fun v => @PhilLib.Counterfactual.closest W rank w p v"
+    ],
+    "PhilLib.Counterfactual.single_iff": [
+      "PhilLib.Logic.SelectionMaps",
+      "theorem",
+      "PhilLib.Counterfactual.single_iff {W : Type} (w : W) (p : PhilLib.Intension W) : @PhilLib.Comparison.Equivalent (PhilLib.Counterfactual.Selection W) (@PhilLib.Counterfactual.Single W w p) fun s => And (@PhilLib.Counterfactual.CEM W s w p) (@Exists W fun u => s w p u)"
+    ],
+    "PhilLib.Counterfactual.single_strict": [
+      "PhilLib.Logic.SelectionMaps",
+      "theorem",
+      "PhilLib.Counterfactual.single_strict {W : Type} (w : W) (p : PhilLib.Intension W) : @PhilLib.Comparison.Strict (PhilLib.Counterfactual.Selection W) (@PhilLib.Counterfactual.Single W w p) fun s => @PhilLib.Counterfactual.CEM W s w p"
+    ],
+    "PhilLib.Diamond": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Diamond {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) : PhilLib.Intension W"
+    ],
+    "PhilLib.Entails": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Entails {W : Type} (p q : PhilLib.Intension W) : Prop"
+    ],
+    "PhilLib.Epistemology.BelievesKnowledge": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "def",
+      "PhilLib.Epistemology.BelievesKnowledge {W : Type} (K B : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Epistemology.FactiveConjunctive": [
+      "PhilLib.Epistemology.Knowledge",
+      "structure",
+      "PhilLib.Epistemology.FactiveConjunctive {W : Type} (K : PhilLib.Epistemology.Operator W) : Prop"
+    ],
+    "PhilLib.Epistemology.KD45": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "structure",
+      "PhilLib.Epistemology.KD45 {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Epistemology.Knowable": [
+      "PhilLib.Epistemology.Knowledge",
+      "def",
+      "PhilLib.Epistemology.Knowable {W : Type} (M : PhilLib.Relation W) (K : PhilLib.Epistemology.Operator W) : Prop"
+    ],
+    "PhilLib.Epistemology.KnowledgeImpliesBelief": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "def",
+      "PhilLib.Epistemology.KnowledgeImpliesBelief {W : Type} (K B : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Epistemology.KnowsBeliefs": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "def",
+      "PhilLib.Epistemology.KnowsBeliefs {W : Type} (K B : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Epistemology.Omniscient": [
+      "PhilLib.Epistemology.Knowledge",
+      "def",
+      "PhilLib.Epistemology.Omniscient {W : Type} (K : PhilLib.Epistemology.Operator W) : Prop"
+    ],
+    "PhilLib.Epistemology.Operator": [
+      "PhilLib.Epistemology.Knowledge",
+      "abbrev",
+      "PhilLib.Epistemology.Operator (W : Type) : Type"
+    ],
+    "PhilLib.Epistemology.believes_knowledge_iff": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "theorem",
+      "PhilLib.Epistemology.believes_knowledge_iff {W : Type} (K B : PhilLib.Relation W) : Iff (@PhilLib.Epistemology.BelievesKnowledge W K B) (∀ (w v u : W), B w v → K v u → B w u)"
+    ],
+    "PhilLib.Epistemology.boxAt": [
+      "PhilLib.Epistemology.Knowledge",
+      "def",
+      "PhilLib.Epistemology.boxAt {W : Type} (R : PhilLib.Relation W) (w : W) (p : PhilLib.Intension W) : Prop"
+    ],
+    "PhilLib.Epistemology.boxAt_eq_iff": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.boxAt_eq_iff {W : Type} (R S : PhilLib.Relation W) (w v : W) : Iff (@Eq (PhilLib.Intension W → Prop) (@PhilLib.Epistemology.boxAt W R w) (@PhilLib.Epistemology.boxAt W S v)) (@Eq (W → Prop) (R w) (S v))"
+    ],
+    "PhilLib.Epistemology.collapse_iff": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "theorem",
+      "PhilLib.Epistemology.collapse_iff {W : Type} {K B : PhilLib.Relation W} (hk : @PhilLib.Frame.S5 W K) (hb : @PhilLib.Frame.Serial W B) : Iff (And (@PhilLib.Epistemology.KnowledgeImpliesBelief W K B) (@PhilLib.Epistemology.BelievesKnowledge W K B)) (@Eq (PhilLib.Relation W) K B)"
+    ],
+    "PhilLib.Epistemology.fitch": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.fitch {W : Type} {M : PhilLib.Relation W} {K : PhilLib.Epistemology.Operator W} (h : @PhilLib.Epistemology.FactiveConjunctive W K) (possible : @PhilLib.Epistemology.Knowable W M K) : @PhilLib.Epistemology.Omniscient W K"
+    ],
+    "PhilLib.Epistemology.fitch_constructive": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.fitch_constructive {W : Type} {M : PhilLib.Relation W} {K : PhilLib.Epistemology.Operator W} (h : @PhilLib.Epistemology.FactiveConjunctive W K) (possible : @PhilLib.Epistemology.Knowable W M K) (p : PhilLib.Intension W) (w : W) (hp : p w) : Not (Not (K p w))"
+    ],
+    "PhilLib.Epistemology.knowable_iff_identity": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.knowable_iff_identity {W : Type} {M R : PhilLib.Relation W} (hm : @PhilLib.Frame.Reflexive W M) (hr : @PhilLib.Frame.Reflexive W R) : Iff (@PhilLib.Epistemology.Knowable W M (@PhilLib.Box W R)) (∀ (w v : W), Iff (R w v) (@Eq W v w))"
+    ],
+    "PhilLib.Epistemology.knowable_iff_omniscient": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.knowable_iff_omniscient {W : Type} {M : PhilLib.Relation W} {K : PhilLib.Epistemology.Operator W} (h : @PhilLib.Epistemology.FactiveConjunctive W K) (hm : @PhilLib.Frame.Reflexive W M) : Iff (@PhilLib.Epistemology.Knowable W M K) (@PhilLib.Epistemology.Omniscient W K)"
+    ],
+    "PhilLib.Epistemology.knowledge_belief_iff": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "theorem",
+      "PhilLib.Epistemology.knowledge_belief_iff {W : Type} (K B : PhilLib.Relation W) : Iff (@PhilLib.Epistemology.KnowledgeImpliesBelief W K B) (∀ (w v : W), B w v → K w v)"
+    ],
+    "PhilLib.Epistemology.knows_beliefs_iff": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "theorem",
+      "PhilLib.Epistemology.knows_beliefs_iff {W : Type} (K B : PhilLib.Relation W) : Iff (@PhilLib.Epistemology.KnowsBeliefs W K B) (∀ (w v u : W), K w v → B v u → B w u)"
+    ],
+    "PhilLib.Epistemology.moore_unknowable": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.moore_unknowable {W : Type} {K : PhilLib.Epistemology.Operator W} (h : @PhilLib.Epistemology.FactiveConjunctive W K) (p : PhilLib.Intension W) (w : W) : Not (K (fun v => And (p v) (Not (K p v))) w)"
+    ],
+    "PhilLib.Epistemology.negative_introspection": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.negative_introspection {W : Type} {R : PhilLib.Relation W} (h : @PhilLib.Frame.Euclidean W R) (p : PhilLib.Intension W) : @PhilLib.Entails W (fun w => Not (@PhilLib.Box W R p w)) (@PhilLib.Box W R fun w => Not (@PhilLib.Box W R p w))"
+    ],
+    "PhilLib.Epistemology.of_reflexive": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.of_reflexive {W : Type} {R : PhilLib.Relation W} (h : @PhilLib.Frame.Reflexive W R) : @PhilLib.Epistemology.FactiveConjunctive W (@PhilLib.Box W R)"
+    ],
+    "PhilLib.Epistemology.positive_introspection": [
+      "PhilLib.Epistemology.Knowledge",
+      "theorem",
+      "PhilLib.Epistemology.positive_introspection {W : Type} {R : PhilLib.Relation W} (h : @PhilLib.Frame.Transitive W R) (p : PhilLib.Intension W) : @PhilLib.Entails W (@PhilLib.Box W R p) (@PhilLib.Box W R (@PhilLib.Box W R p))"
+    ],
+    "PhilLib.Epistemology.s5_iff_factive_kd45": [
+      "PhilLib.Epistemology.KnowledgeBelief",
+      "theorem",
+      "PhilLib.Epistemology.s5_iff_factive_kd45 {W : Type} : @PhilLib.Comparison.Equivalent (PhilLib.Relation W) (@PhilLib.Frame.S5 W) fun r => And (@PhilLib.Epistemology.KD45 W r) (@PhilLib.Frame.T W r)"
+    ],
+    "PhilLib.Frame.B": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.B {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.D": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.D {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Euclidean": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Euclidean {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Five": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Five {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Four": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Four {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Reach": [
+      "PhilLib.Logic.Frames",
+      "inductive",
+      "PhilLib.Frame.Reach {W : Type} (R : PhilLib.Relation W) (x : W) : W → Prop"
+    ],
+    "PhilLib.Frame.Reflexive": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Reflexive {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.S4": [
+      "PhilLib.Logic.Frames",
+      "structure",
+      "PhilLib.Frame.S4 {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.S5": [
+      "PhilLib.Logic.Frames",
+      "structure",
+      "PhilLib.Frame.S5 {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Serial": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Serial {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Symmetric": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Symmetric {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.T": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.T {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Transitive": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Transitive {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.b_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.b_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.B W R) (@PhilLib.Frame.Symmetric W R)"
+    ],
+    "PhilLib.Frame.collapse_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.collapse_iff {W : Type} (R : PhilLib.Relation W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Entails W p (@PhilLib.Box W R p)) (∀ (w v : W), R w v → @Eq W v w)"
+    ],
+    "PhilLib.Frame.d_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.d_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.D W R) (@PhilLib.Frame.Serial W R)"
+    ],
+    "PhilLib.Frame.five_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.five_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.Five W R) (@PhilLib.Frame.Euclidean W R)"
+    ],
+    "PhilLib.Frame.four_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.four_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.Four W R) (@PhilLib.Frame.Transitive W R)"
+    ],
+    "PhilLib.Frame.s4_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.s4_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.S4 W R) (And (@PhilLib.Frame.T W R) (@PhilLib.Frame.Four W R))"
+    ],
+    "PhilLib.Frame.s5_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.s5_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.S5 W R) (And (@PhilLib.Frame.T W R) (@PhilLib.Frame.Five W R))"
+    ],
+    "PhilLib.Frame.t_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.t_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.T W R) (@PhilLib.Frame.Reflexive W R)"
+    ],
+    "PhilLib.Intension": [
+      "PhilLib.Logic.Basic",
+      "abbrev",
+      "PhilLib.Intension (W : Type) : Type"
+    ],
+    "PhilLib.Ontological.Stable": [
+      "PhilLib.Religion.Ontological",
+      "def",
+      "PhilLib.Ontological.Stable {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) : Prop"
+    ],
+    "PhilLib.Ontological.StableAt": [
+      "PhilLib.Religion.Ontological",
+      "def",
+      "PhilLib.Ontological.StableAt {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) : PhilLib.Intension W"
+    ],
+    "PhilLib.Ontological.ToActual": [
+      "PhilLib.Religion.Ontological",
+      "def",
+      "PhilLib.Ontological.ToActual {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Ontological.ToNecessary": [
+      "PhilLib.Religion.Ontological",
+      "def",
+      "PhilLib.Ontological.ToNecessary {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Ontological.actual_iff_B": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.actual_iff_B {W : Type} : @PhilLib.Comparison.Equivalent (PhilLib.Relation W) (@PhilLib.Ontological.ToActual W) (@PhilLib.Frame.B W)"
+    ],
+    "PhilLib.Ontological.actual_iff_symmetric": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.actual_iff_symmetric {W : Type} : @PhilLib.Comparison.Equivalent (PhilLib.Relation W) (@PhilLib.Ontological.ToActual W) (@PhilLib.Frame.Symmetric W)"
+    ],
+    "PhilLib.Ontological.forward_actual": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.forward_actual {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} {w : W} (sym : @PhilLib.Frame.Symmetric W R) (h : @PhilLib.Ontological.StableAt W R p w) (hp : @PhilLib.Diamond W R p w) : p w"
+    ],
+    "PhilLib.Ontological.forward_equivalent": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.forward_equivalent {W : Type} {R : PhilLib.Relation W} (s : @PhilLib.Frame.Serial W R) (eu : @PhilLib.Frame.Euclidean W R) (p : PhilLib.Intension W) : @PhilLib.Comparison.Equivalent (@Subtype W fun v => @PhilLib.Ontological.StableAt W R p v) (fun x => @PhilLib.Diamond W R p (@Subtype.val W (fun v => @PhilLib.Ontological.StableAt W R p v) x)) fun x => @PhilLib.Box W R p (@Subtype.val W (fun v => @PhilLib.Ontological.StableAt W R p v) x)"
+    ],
+    "PhilLib.Ontological.forward_necessary": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.forward_necessary {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} {w : W} (eu : @PhilLib.Frame.Euclidean W R) (h : @PhilLib.Ontological.StableAt W R p w) (hp : @PhilLib.Diamond W R p w) : @PhilLib.Box W R p w"
+    ],
+    "PhilLib.Ontological.local_of_stable": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.local_of_stable {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} (h : @PhilLib.Ontological.Stable W R p) : @PhilLib.Valid W (@PhilLib.Ontological.StableAt W R p)"
+    ],
+    "PhilLib.Ontological.necessary_iff_euclidean": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.necessary_iff_euclidean {W : Type} : @PhilLib.Comparison.Equivalent (PhilLib.Relation W) (@PhilLib.Ontological.ToNecessary W) (@PhilLib.Frame.Euclidean W)"
+    ],
+    "PhilLib.Ontological.necessary_iff_five": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.necessary_iff_five {W : Type} : @PhilLib.Comparison.Equivalent (PhilLib.Relation W) (@PhilLib.Ontological.ToNecessary W) (@PhilLib.Frame.Five W)"
+    ],
+    "PhilLib.Ontological.possibility_necessity_iff": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.possibility_necessity_iff {W : Type} {R : PhilLib.Relation W} (p : PhilLib.Intension W) (w : W) : And (Iff (Iff (@PhilLib.Diamond W R p w) (@PhilLib.Box W R p w)) (Iff (@PhilLib.Diamond W R (fun v => Not (p v)) w) (@PhilLib.Box W R (fun v => Not (p v)) w))) (Iff (Iff (@PhilLib.Diamond W R p w) (@PhilLib.Box W R p w)) (And (@Exists W fun x => R w x) (∀ (x y : W), R w x → R w y → Iff (p x) (p y))))"
+    ],
+    "PhilLib.Ontological.possible_necessity": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.possible_necessity {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} {w : W} (h : @PhilLib.Ontological.StableAt W R p w) (hp : @PhilLib.Diamond W R p w) : @PhilLib.Diamond W R (@PhilLib.Box W R p) w"
+    ],
+    "PhilLib.Ontological.premises_conflict": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.premises_conflict {W : Type} {R : PhilLib.Relation W} (s : @PhilLib.Frame.Serial W R) (eu : @PhilLib.Frame.Euclidean W R) (w : W) : @PhilLib.Comparison.Conflict (@Subtype (PhilLib.Intension W) fun q => @PhilLib.Ontological.Stable W R q) (fun p => @PhilLib.Diamond W R (@Subtype.val (PhilLib.Intension W) (fun q => @PhilLib.Ontological.Stable W R q) p) w) fun p => @PhilLib.Diamond W R (fun v => Not (@Subtype.val (PhilLib.Intension W) (fun q => @PhilLib.Ontological.Stable W R q) p v)) w"
+    ],
+    "PhilLib.Ontological.premises_conflict_iff": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.premises_conflict_iff {W : Type} {R : PhilLib.Relation W} (w : W) : Iff (@PhilLib.Comparison.Conflict (@Subtype (PhilLib.Intension W) fun q => @PhilLib.Ontological.Stable W R q) (fun p => @PhilLib.Diamond W R (@Subtype.val (PhilLib.Intension W) (fun q => @PhilLib.Ontological.Stable W R q) p) w) fun p => @PhilLib.Diamond W R (fun v => Not (@Subtype.val (PhilLib.Intension W) (fun q => @PhilLib.Ontological.Stable W R q) p v)) w) (And (@Exists W fun x => R w x) (∀ (x y : W), R w x → R w y → @PhilLib.Frame.Reach W R x y))"
+    ],
+    "PhilLib.Ontological.reverse_actual": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.reverse_actual {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} {w : W} (h : @PhilLib.Ontological.Stable W R p) (hn : @PhilLib.Diamond W R (fun v => Not (p v)) w) : Not (p w)"
+    ],
+    "PhilLib.Ontological.reverse_equivalent": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.reverse_equivalent {W : Type} {R : PhilLib.Relation W} (s : @PhilLib.Frame.Serial W R) (eu : @PhilLib.Frame.Euclidean W R) (p : PhilLib.Intension W) : @PhilLib.Comparison.Equivalent (@Subtype W fun v => @PhilLib.Ontological.StableAt W R p v) (fun x => @PhilLib.Diamond W R (fun v => Not (p v)) (@Subtype.val W (fun v => @PhilLib.Ontological.StableAt W R p v) x)) fun x => @PhilLib.Box W R (fun v => Not (p v)) (@Subtype.val W (fun v => @PhilLib.Ontological.StableAt W R p v) x)"
+    ],
+    "PhilLib.Ontological.reverse_necessary": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.reverse_necessary {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} {w : W} (eu : @PhilLib.Frame.Euclidean W R) (h : @PhilLib.Ontological.StableAt W R p w) (hn : @PhilLib.Diamond W R (fun v => Not (p v)) w) : @PhilLib.Box W R (fun v => Not (p v)) w"
+    ],
+    "PhilLib.Ontological.stable_along": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.stable_along {W : Type} {R : PhilLib.Relation W} {q : PhilLib.Intension W} {x y : W} (h : @PhilLib.Ontological.Stable W R q) (route : @PhilLib.Frame.Reach W R x y) (a : q x) : q y"
+    ],
+    "PhilLib.Ontological.stable_forward": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.stable_forward {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} (s : @PhilLib.Frame.Serial W R) (sym : @PhilLib.Frame.Symmetric W R) (h : @PhilLib.Ontological.Stable W R p) : @PhilLib.Comparison.Equivalent W (@PhilLib.Diamond W R p) p"
+    ],
+    "PhilLib.Ontological.stable_forward_iff": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.stable_forward_iff {W : Type} {R : PhilLib.Relation W} (w : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Ontological.Stable W R p → Iff (@PhilLib.Diamond W R p w) (p w)) (And (@Exists W fun x => R w x) (∀ (x : W), R w x → @PhilLib.Frame.Reach W R x w))"
+    ],
+    "PhilLib.Ontological.stable_reverse": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.stable_reverse {W : Type} {R : PhilLib.Relation W} {p : PhilLib.Intension W} (s : @PhilLib.Frame.Serial W R) (sym : @PhilLib.Frame.Symmetric W R) (h : @PhilLib.Ontological.Stable W R p) : @PhilLib.Comparison.Equivalent W (@PhilLib.Diamond W R fun v => Not (p v)) fun v => Not (p v)"
+    ],
+    "PhilLib.Ontological.stable_reverse_iff": [
+      "PhilLib.Religion.Ontological",
+      "theorem",
+      "PhilLib.Ontological.stable_reverse_iff {W : Type} {R : PhilLib.Relation W} (w : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Ontological.Stable W R p → Iff (@PhilLib.Diamond W R (fun x => Not (p x)) w) (Not (p w))) (@Exists W fun x => And (R w x) (@PhilLib.Frame.Reach W R x w))"
+    ],
+    "PhilLib.Quantified.All": [
+      "PhilLib.Logic.Quantified",
+      "def",
+      "PhilLib.Quantified.All {W D : Type} (E : PhilLib.Quantified.Domain W D) (P : W → D → Prop) : PhilLib.Intension W"
+    ],
+    "PhilLib.Quantified.Barcan": [
+      "PhilLib.Logic.Quantified",
+      "def",
+      "PhilLib.Quantified.Barcan {W D : Type} (R : PhilLib.Relation W) (E : PhilLib.Quantified.Domain W D) : Prop"
+    ],
+    "PhilLib.Quantified.ConstantAlong": [
+      "PhilLib.Logic.Quantified",
+      "def",
+      "PhilLib.Quantified.ConstantAlong {W D : Type} (R : PhilLib.Relation W) (E : PhilLib.Quantified.Domain W D) : Prop"
+    ],
+    "PhilLib.Quantified.ConverseBarcan": [
+      "PhilLib.Logic.Quantified",
+      "def",
+      "PhilLib.Quantified.ConverseBarcan {W D : Type} (R : PhilLib.Relation W) (E : PhilLib.Quantified.Domain W D) : Prop"
+    ],
+    "PhilLib.Quantified.Decreasing": [
+      "PhilLib.Logic.Quantified",
+      "def",
+      "PhilLib.Quantified.Decreasing {W D : Type} (R : PhilLib.Relation W) (E : PhilLib.Quantified.Domain W D) : Prop"
+    ],
+    "PhilLib.Quantified.Domain": [
+      "PhilLib.Logic.Quantified",
+      "abbrev",
+      "PhilLib.Quantified.Domain (W D : Type) : Type"
+    ],
+    "PhilLib.Quantified.Increasing": [
+      "PhilLib.Logic.Quantified",
+      "def",
+      "PhilLib.Quantified.Increasing {W D : Type} (R : PhilLib.Relation W) (E : PhilLib.Quantified.Domain W D) : Prop"
+    ],
+    "PhilLib.Quantified.barcan_iff": [
+      "PhilLib.Logic.Quantified",
+      "theorem",
+      "PhilLib.Quantified.barcan_iff {W D : Type} (R : PhilLib.Relation W) : @PhilLib.Comparison.Equivalent (PhilLib.Quantified.Domain W D) (@PhilLib.Quantified.Barcan W D R) (@PhilLib.Quantified.Decreasing W D R)"
+    ],
+    "PhilLib.Quantified.both_iff": [
+      "PhilLib.Logic.Quantified",
+      "theorem",
+      "PhilLib.Quantified.both_iff {W D : Type} (R : PhilLib.Relation W) : @PhilLib.Comparison.Equivalent (PhilLib.Quantified.Domain W D) (fun E => And (@PhilLib.Quantified.Barcan W D R E) (@PhilLib.Quantified.ConverseBarcan W D R E)) (@PhilLib.Quantified.ConstantAlong W D R)"
+    ],
+    "PhilLib.Quantified.converse_iff": [
+      "PhilLib.Logic.Quantified",
+      "theorem",
+      "PhilLib.Quantified.converse_iff {W D : Type} (R : PhilLib.Relation W) : @PhilLib.Comparison.Equivalent (PhilLib.Quantified.Domain W D) (@PhilLib.Quantified.ConverseBarcan W D R) (@PhilLib.Quantified.Increasing W D R)"
+    ],
+    "PhilLib.Quantified.equivalence_iff_return": [
+      "PhilLib.Logic.Quantified",
+      "theorem",
+      "PhilLib.Quantified.equivalence_iff_return {W D : Type} [Nonempty D] (R : PhilLib.Relation W) : Iff (@PhilLib.Comparison.Equivalent (PhilLib.Quantified.Domain W D) (@PhilLib.Quantified.Barcan W D R) (@PhilLib.Quantified.ConverseBarcan W D R)) (∀ (x y : W), R x y → @PhilLib.Frame.Reach W R y x)"
+    ],
+    "PhilLib.Quantified.symmetric_equivalence": [
+      "PhilLib.Logic.Quantified",
+      "theorem",
+      "PhilLib.Quantified.symmetric_equivalence {W D : Type} {R : PhilLib.Relation W} (hs : @PhilLib.Frame.Symmetric W R) : @PhilLib.Comparison.Equivalent (PhilLib.Quantified.Domain W D) (@PhilLib.Quantified.Barcan W D R) (@PhilLib.Quantified.ConverseBarcan W D R)"
+    ],
+    "PhilLib.Relation": [
+      "PhilLib.Logic.Basic",
+      "abbrev",
+      "PhilLib.Relation (W : Type) : Type"
+    ],
+    "PhilLib.Valid": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Valid {W : Type} (p : PhilLib.Intension W) : Prop"
+    ],
+    "PhilLib.box_and": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_and {W : Type} (R : PhilLib.Relation W) (p q : PhilLib.Intension W) (w : W) : Iff (@PhilLib.Box W R (fun v => And (p v) (q v)) w) (And (@PhilLib.Box W R p w) (@PhilLib.Box W R q w))"
+    ],
+    "PhilLib.box_chain_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_chain_iff {W : Type} (R S T : PhilLib.Relation W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Entails W (@PhilLib.Box W R p) (@PhilLib.Box W S (@PhilLib.Box W T p))) (∀ (w v u : W), S w v → T v u → R w u)"
+    ],
+    "PhilLib.box_diamond_return_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_diamond_return_iff {W : Type} (R S : PhilLib.Relation W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Entails W p (@PhilLib.Box W R (@PhilLib.Diamond W S p))) (∀ (w v : W), R w v → S v w)"
+    ],
+    "PhilLib.box_elim_iff_edge": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_elim_iff_edge {W : Type} (R : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Box W R p w → p v) (R w v)"
+    ],
+    "PhilLib.box_mono": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_mono {W : Type} (R : PhilLib.Relation W) {p q : PhilLib.Intension W} (h : @PhilLib.Entails W p q) : @PhilLib.Entails W (@PhilLib.Box W R p) (@PhilLib.Box W R q)"
+    ],
+    "PhilLib.box_mp": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_mp {W : Type} {R : PhilLib.Relation W} {p q : PhilLib.Intension W} {w : W} (h : @PhilLib.Box W R (fun v => p v → q v) w) (hp : @PhilLib.Box W R p w) : @PhilLib.Box W R q w"
+    ],
+    "PhilLib.box_transfer_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_transfer_iff {W : Type} (R S : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Box W R p w → @PhilLib.Box W S p v) (∀ (u : W), S v u → R w u)"
+    ],
+    "PhilLib.diamond_dual": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_dual {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) (w : W) : Iff (@PhilLib.Diamond W R p w) (Not (@PhilLib.Box W R (fun v => Not (p v)) w))"
+    ],
+    "PhilLib.diamond_intro_iff_edge": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_intro_iff_edge {W : Type} (R : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), p v → @PhilLib.Diamond W R p w) (R w v)"
+    ],
+    "PhilLib.diamond_mp": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_mp {W : Type} {R : PhilLib.Relation W} {p q : PhilLib.Intension W} {w : W} (h : @PhilLib.Box W R (fun v => p v → q v) w) (hp : @PhilLib.Diamond W R p w) : @PhilLib.Diamond W R q w"
+    ],
+    "PhilLib.diamond_transfer_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_transfer_iff {W : Type} (R S : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Diamond W R p w → @PhilLib.Diamond W S p v) (∀ (u : W), R w u → S v u)"
+    ],
+    "PhilLib.necessitate": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.necessitate {W : Type} (R : PhilLib.Relation W) {p : PhilLib.Intension W} (hp : @PhilLib.Valid W p) : @PhilLib.Valid W (@PhilLib.Box W R p)"
+    ]
+  }
+}

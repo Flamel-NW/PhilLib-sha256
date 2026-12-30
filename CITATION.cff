@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite Xiuyuan Zheng as the author of PhilLib (Flamel-NW/PhilLib). Include the exact revision and the Lean declarations used. Cite the philosophical sources separately."
+title: "PhilLib: Analytic Philosophy in Lean 4"
+type: software
+authors:
+  - family-names: "Zheng"
+    given-names: "Xiuyuan"
+version: "0.3.0"
+date-released: "2026-12-30"
+url: "https://github.com/Flamel-NW/PhilLib/releases/tag/0.3.0"
+license: Apache-2.0
+repository-code: "https://github.com/Flamel-NW/PhilLib"
+keywords:
+  - analytic philosophy
+  - formalization
+  - Lean 4
+  - interactive theorem proving
+  - countermodels

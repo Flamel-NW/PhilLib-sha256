@@ -35,19 +35,19 @@ theorem substitutable (denote : S → D) (pred : D → Prop) :
 
 namespace Venus
 
+/-- Two modes of presentation of the same referent. -/
 inductive Guise where
   | morning | evening
   deriving DecidableEq
 
 /-- Two modes of presentation refer to the same object in a one-object Venus model. -/
 def denote : Guise → Unit := fun _ => ()
+/-- The observer recognizes the morning guise alone. -/
 def recognized : Guise → Prop := fun s => s = .morning
 
 /-- The subject recognizes only the morning star. Reference alone cannot recover recognition. -/
-theorem recognition_not_extensional : ¬ Determines denote recognized := by
-  intro h
-  have e := h .morning .evening rfl
-  simp [recognized] at e
+theorem recognition_not_extensional : ¬ Determines denote recognized :=
+  Determines.refute_verdict (x := .morning) (y := .evening) rfl rfl (by simp [recognized])
 
 end Venus
 
@@ -55,6 +55,7 @@ end Venus
 def The (F G : D → Prop) : Prop :=
   ∃ x, F x ∧ (∀ y, F y → y = x) ∧ G x
 
+/-- Exactly one individual satisfies the description. -/
 def Unique (F : D → Prop) : Prop := ∃ x, F x ∧ ∀ y, F y → y = x
 
 /-- Given a unique instance, the quantificational analysis reduces to predication about it. -/

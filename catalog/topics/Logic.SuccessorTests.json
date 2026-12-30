@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "kind": "comparison",
+    "scope": "Compare the expressive resources needed to tell two selected worlds apart with those needed to identify a full set of alternatives from necessity verdicts.",
+    "reviewQuestion": "Are the possible alternatives arbitrary sets, and which truth functions can the test language express at once?",
+    "guide": "SuccessorTests.md",
+    "sources": [
+      "kripke-1963",
+      "lewis-1973"
+    ]
+  },
+  "readings": [
+    {
+      "label": "Recovering the full row",
+      "topics": [
+        "frames",
+        "consequence"
+      ],
+      "interpretation": "On all sets of alternatives, complete recovery from the admitted box verdicts amounts to having a test false only at each given point. This is the model isolation criterion for the empty background theory.",
+      "limit": "The necessity argument deletes a point from the full set. Requiring a particular frame condition could prevent this comparison. A box report need not name a relation or a formula in an object language.",
+      "results": [
+        {
+          "name": "PhilLib.SuccessorTests.report_box",
+          "origin": "local"
+        },
+        {
+          "name": "PhilLib.SuccessorTests.recover_iff_omits",
+          "origin": "local"
+        },
+        {
+          "name": "PhilLib.SuccessorTests.recover_iff_box",
+          "origin": "local"
+        },
+        {
+          "name": "PhilLib.SuccessorTests.rows_equivalent",
+          "origin": "local"
+        }
+      ],
+      "evidence": {
+        "locator": "PhilLib.Logic.Basic, Box and Entails. PhilLib.Foundations.Reflection, Translation.Isolates with no premises.",
+        "scope": "Compare all the alternatives with all but one. In the other direction, the test omitting a given point detects its membership. Constant relations realize any two rows at a specified evaluation point.",
+        "action": "retain"
+      }
+    },
+    {
+      "label": "Recovering a selection verdict",
+      "topics": [
+        "frames",
+        "stalnaker"
+      ],
+      "interpretation": "Knowing every row from its reports lets the tests distinguish any two worlds and therefore recover full conditional excluded middle from its restricted version. The converse fails for a pair of Boolean test slots.",
+      "limit": "The two slots can receive the same test. Arbitrary selectors are allowed. Restricting selectors or closing the test vocabulary under additional operations can change the comparison.",
+      "results": [
+        {
+          "name": "PhilLib.SuccessorTests.recoversCEM_of_rows",
+          "origin": "local"
+        },
+        {
+          "name": "PhilLib.SuccessorTests.rows_strict",
+          "origin": "local"
+        }
+      ],
+      "evidence": {
+        "locator": "PhilLib.Logic.Counterfactual, cemFor_recovery_iff and PhilLib.Logic.SuccessorTests, rows_strict.",
+        "scope": "Apply the row criterion to singleton alternatives. One positive test on two worlds separates the points but can miss deletion from a larger row. Assigning the two complementary tests witnesses recovery.",
+        "action": "retain",
+        "context": {
+          "source": "lewis-1973",
+          "locator": "p. 58, set-selection background as discussed in the conditional excluded middle reading."
+        },
+        "passage": "The selected alternatives motivate the semantics used here. The report, expressive criteria and Boolean witnesses are local constructions."
+      }
+    },
+    {
+      "label": "Finite coverage and Boolean operations",
+      "topics": [
+        "frames",
+        "stalnaker",
+        "consequence"
+      ],
+      "interpretation": "On a finite world space, a family with a false test, complements and binary disjunction recovers rows precisely when it recovers full conditional excluded middle.",
+      "limit": "The proof combines finitely many tests. With infinitely many alternatives a family closed under these finite operations can still fail to express the complement of one distinguished point.",
+      "results": [
+        {
+          "name": "PhilLib.SuccessorTests.BooleanTests.exceptOn",
+          "origin": "local"
+        },
+        {
+          "name": "PhilLib.SuccessorTests.finite_equivalent",
+          "origin": "local"
+        }
+      ],
+      "evidence": {
+        "locator": "PhilLib.Logic.SuccessorTests, BooleanTests and the induction in BooleanTests.exceptOn.",
+        "scope": "For each point use pairwise distinction and complements to orient the tests, then join them along a covering list. Repetition and the empty list are allowed. Row recovery implies the other direction without using coverage.",
+        "action": "retain"
+      }
+    }
+  ],
+  "boundary": {
+    "risk": "domain",
+    "term": "PhilLib.SuccessorTests.necessityReport",
+    "result": "PhilLib.SuccessorTests.recover_iff_omits",
+    "assumption": "Reports concern arbitrary sets, including the empty set. Point separation is weaker than detection of all deletions, even among nonempty sets.",
+    "probe": "Give two different nonempty rows the same report on the positive Boolean test. Then add the missing complement, and separately test the sole empty versus populated rows in a one-world model."
+  },
+  "concepts": [
+    {
+      "title": "Recovery of alternatives from restricted tests",
+      "terms": [
+        "PhilLib.SuccessorTests.necessityReport",
+        "PhilLib.SuccessorTests.RecoversRows",
+        "PhilLib.SuccessorTests.RecoversCEM",
+        "PhilLib.SuccessorTests.OmitsEach",
+        "PhilLib.SuccessorTests.BooleanTests"
+      ],
+      "scope": "Profiles compare single points. Necessity reports aggregate a whole set. Finiteness and closure assumptions govern the passage between them."
+    }
+  ],
+  "comparisons": [
+    {
+      "theorem": "PhilLib.SuccessorTests.rows_equivalent",
+      "term": "PhilLib.SuccessorTests.OmitsEach",
+      "kind": "definition",
+      "analysis": "The empty theory leaves every point in scope for the isolation test. On one world, even full agreement between point profiles cannot tell the empty row from the universal row without a false test.",
+      "probes": [
+        "sr_one_world",
+        "sr_two_signs"
+      ],
+      "lemmas": [
+        "PhilLib.SuccessorTests.recover_iff_omits"
+      ]
+    },
+    {
+      "theorem": "PhilLib.SuccessorTests.rows_strict",
+      "term": "PhilLib.SuccessorTests.necessityReport",
+      "kind": "model",
+      "analysis": "Every set is a possible row and duplicate test slots are allowed. Two distinct nonempty rows already refute the converse. Filling one slot with the complementary test restores recovery.",
+      "probes": [
+        "sr_two_rows",
+        "sr_two_signs"
+      ],
+      "lemmas": [
+        "PhilLib.SuccessorTests.recoversCEM_of_rows"
+      ]
+    },
+    {
+      "theorem": "PhilLib.SuccessorTests.finite_equivalent",
+      "analysis": "The covering list permits a finite disjunction of tests oriented by complements. The false test starts the induction. The converse uses no finite cover or closure.",
+      "test": "Keep Boolean closure on the natural numbers with an extra limit point. Tests eventually agree with their value at the limit, so they can distinguish any pair but cannot omit only the limit. On a finite space remove closure by repeating a positive test. The other finite clients keep the remaining closure laws while dropping the false test, complementation or binary joins in turn. The constants alone test the role of point separation.",
+      "probes": [
+        "sr_limit",
+        "sr_two_rows",
+        "sr_constants",
+        "sr_no_bottom",
+        "sr_no_neg",
+        "sr_no_join"
+      ],
+      "lemmas": [
+        "PhilLib.SuccessorTests.BooleanTests.exceptOn"
+      ]
+    }
+  ]
+}

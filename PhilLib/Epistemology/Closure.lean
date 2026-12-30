@@ -16,12 +16,16 @@ open Comparison Gettier Tracking
 
 variable {W : Type}
 
+/-- An analysis selects a set of propositions at a fixed point. -/
 abbrev Analysis (W : Type) := Intension W → Prop
 
+/-- The propositions admitted by the analysis are closed under modus ponens. -/
 def Closed (A : Analysis W) :=
   ∀ p q : Intension W, A p → A (fun w => p w → q w) → A q
 
+/-- The propositions passing the relevant-alternatives analysis at the given world. -/
 def Relevant (m : Gettier.Model W) (w : W) : Analysis W := fun p => Knows m p w
+/-- The propositions satisfying the justified true belief analysis at the given world. -/
 def Justified (m : Gettier.Model W) (w : W) : Analysis W := fun p => JTB m p w
 
 /-- Conjunctive belief and truth at relevant alternatives both preserve modus ponens. -/

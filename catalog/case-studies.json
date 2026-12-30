@@ -1,0 +1,350 @@
+[
+  {
+    "id": "gettier-one",
+    "title": "Gettier I · The successful applicant",
+    "scenario": "Smith expects Jones to be hired and has counted Jones’s ten coins. In fact Smith gets the job and, unbeknownst to him, has ten coins too. Smith’s conclusion concerns the successful candidate, whose identity his evidence gets wrong.",
+    "target": "Does justification together with true belief suffice for knowledge? The premise that Jones will win is false. Truth of the conclusion comes from a different person’s pocket.",
+    "assumptions": "The evidence and belief alternatives satisfy the premise. The conclusion follows at every such world. AcceptedStep additionally records that Smith actually made and accepted this inference on that basis. Premise use and the event are explicit inputs. A separate model starts from justified belief in the premise and requires transfer only along accepted deductions.",
+    "rival": "A no-false-lemmas test rejects this inference regardless of which additional worlds count. A relevant-alternatives account asks whether a possible winner with the wrong number of coins has been ruled out.",
+    "variation": "With nine coins in Smith’s pocket the accepted step survives but its conclusion fails. Without any extra alternatives the relevance test passes while the basis still fails the clean-premise test. Removing the act of deduction leaves modal support intact. In the least extension of the selective rule, withdrawing the step removes the justified belief in the conclusion. Other sources of justification could restore it.",
+    "limit": "The model encodes the evidence by the alternatives it supports. It neither derives warrant from the president’s testimony nor attributes either repair to Gettier. Evidence about the winner under a description need not support the corresponding claim about Smith by name.",
+    "sources": [
+      {
+        "key": "gettier-1963",
+        "locator": "p. 121, analysis (a) and two preliminaries, and p. 122, Case I, (d)–(e).",
+        "reading": "Gettier suggests that the company president assured Smith of Jones’s appointment and that Smith counted Jones’s coins ten minutes earlier. Smith draws the conclusion about whoever gets the job. Gettier requires acceptance on the basis of the deduction and allows justification for a false premise."
+      }
+    ],
+    "suite": "ClassicCases",
+    "proofs": [
+      "PhilLib.FalseLemmas.step_jtb",
+      "PhilLib.FalseLemmas.least_basis",
+      "PhilLib.FalseLemmas.Job.description_only",
+      "PhilLib.FalseLemmas.Job.vary_count",
+      "PhilLib.FalseLemmas.Job.case_one",
+      "PhilLib.FalseLemmas.Job.relevant_iff",
+      "PhilLib.FalseLemmas.augmentation_strict"
+    ]
+  },
+  {
+    "id": "gettier",
+    "title": "Gettier II · The Ford and the three cities",
+    "scenario": "Smith accepts three disjunctions. Each says Jones owns a Ford or Brown is in a city Smith picked at random. The cities are Boston, Barcelona and Brest-Litovsk. Jones owns no Ford. Only the Barcelona disjunction happens to be true.",
+    "target": "Is a true disjunction known just because it was competently deduced from a justified belief? The evidence for ownership is unrelated to what makes this disjunction true.",
+    "assumptions": "The support relations admit ownership worlds. Smith accepts the three named deductions. Rental and nonownership are separate facts at the actual world. Knowledge in the modal reconstruction also requires truth across the designated relevant alternatives.",
+    "rival": "On the causal reading a letter can connect the location to the belief. The relevance model can independently vary which alternatives matter. These tests track different features of the case.",
+    "variation": "Admitting an additional nonowner world with Brown in Boston defeats the Barcelona knowledge test. Excluding all extra worlds restores it. In the separate causal test, removing only the edge to the letter breaks the appropriate path while preserving true belief. Even with only the three accepted steps, every permitted extension contains the justified true belief about Barcelona. The least one omits the residual disjunction, which full closure would include.",
+    "limit": "The three-world Ford abstraction preserves ownership and the Barcelona disjunction. It can forget rental and Brown’s location when ownership holds. The causal path is a separate model with other links fixed, without a theory of postal reliability. The selective test uses justified belief as one predicate. The judgment that Smith lacks knowledge still requires a separate criterion.",
+    "sources": [
+      {
+        "key": "gettier-1963",
+        "locator": "pp. 122–123, Case II, (f) and disjunctions (g)–(i).",
+        "reading": "Jones’s earlier Fords and his present offer of a ride support ownership. Smith has no idea where Brown is. He deduces and accepts three disjunctions. The car is rented and Brown is in Barcelona by coincidence."
+      },
+      {
+        "key": "goldman-1967",
+        "locator": "pp. 357–358, the Ford case and the postmarked letter.",
+        "reading": "Goldman contrasts the missing causal connection with a route through evidence from Barcelona. His example motivates varying the link from the location fact to the evidence."
+      }
+    ],
+    "suite": "ClassicCases",
+    "proofs": [
+      "PhilLib.FalseLemmas.Cities.three_inferences",
+      "PhilLib.FalseLemmas.least_basis",
+      "PhilLib.FalseLemmas.Cities.selective_case",
+      "PhilLib.FalseLemmas.Cities.selective_strict",
+      "PhilLib.FalseLemmas.Cities.knowledge_iff",
+      "PhilLib.FalseLemmas.Cities.collapse_preserves",
+      "PhilLib.FalseLemmas.step_jtb",
+      "PhilLib.Gettier.Ford.lucky_truth",
+      "PhilLib.Gettier.Ford.not_known",
+      "PhilLib.Epistemology.ford_strict",
+      "PhilLib.CausalKnowledge.report_iff"
+    ]
+  },
+  {
+    "id": "barn",
+    "title": "Fake Barn County",
+    "scenario": "A competent traveler correctly identifies a barn from the road. In the new district, convincing façades would normally elicit the same report. The threat comes from the surroundings even before any actual encounter with a fake.",
+    "target": "Can a true, directly supported belief without a false inferential premise still fail as perceptual knowledge? A test over used premises passes vacuously here.",
+    "assumptions": "The actual object is a barn and the rival is a façade. A fixed report rule operates on a projection of the percept. Defeat requires a relevant rival with the same operative cues. The actual barn must also be recognized.",
+    "rival": "The no-false-lemmas repair tests the basis of an inference. A discrimination account also asks whether nearby alternatives would be confused. A different pixel need not be a different operative cue.",
+    "variation": "Keep the reports fixed but exclude the façade from relevance and the adverse verdict disappears. Keep the façade relevant but supply a diagnostic cue and discrimination succeeds. Suppressing all affirmative responses fails even in a safe district.",
+    "limit": "This is a two-object recognition test. Frequency, distance, causal salience and the choice of relevant rivals are inputs. Goldman’s broader account of perceptual knowledge is outside the equivalence.",
+    "sources": [
+      {
+        "key": "goldman-1976",
+        "locator": "pp. 772–773, Henry, p. 777 on relevance, p. 783 on perceptual equivalence and pp. 785–786 on (3C).",
+        "reading": "Henry is looking at a genuine barn and has not yet seen a replica. Goldman distinguishes causally operative features from other aspects of a percept and leaves the selection of relevant alternatives open."
+      }
+    ],
+    "suite": "ClassicCases",
+    "proofs": [
+      "PhilLib.FalseLemmas.Barn.cue_reduction",
+      "PhilLib.FalseLemmas.Barn.direct",
+      "PhilLib.FalseLemmas.Barn.relevant_iff",
+      "PhilLib.FalseLemmas.independent_checks"
+    ]
+  },
+  {
+    "id": "twin-earth",
+    "title": "Twin Earth",
+    "scenario": "In 1750 the two speakers use “water” in matching narrow psychological states. The local liquid on Earth is H₂O. Its superficially indistinguishable counterpart is XYZ.",
+    "target": "Can narrow state determine meaning if meaning fixes extension across both uses? The extension difference challenges the conjunction of the two principles.",
+    "assumptions": "A common sample domain includes lake water, rain and XYZ. The respective local exemplars are representative. A common classifier determines which samples belong with each exemplar. Meaning assignments remain free.",
+    "rival": "One may preserve an internal meaning code while allowing extension to depend on the local environment. Descriptions with changing bearers illustrate that logical option. Their behavior does not by itself settle the semantics of “water”.",
+    "variation": "Group by chemistry and rain belongs with the lake while XYZ does not. Group by appearance alone and the extension contrast disappears. Keep chemistry and fix one meaning code across uses and the cross-use extension principle fails.",
+    "limit": "Equality of a single narrow state abstracts from rival psychological criteria. The toy classifier supplies a sameness relation. It leaves the underlying chemistry, acquisition, anomalous samples and division of linguistic labor unexplained.",
+    "sources": [
+      {
+        "key": "putnam-1973",
+        "locator": "pp. 700–703, assumptions (1) and (2), the two Oscars in 1750 and the same-liquid relation.",
+        "reading": "Speakers can match psychologically in the narrow sense and defer to their local samples despite ignorance of the underlying chemistry. The classification of samples as the same liquid depends on the kind of substance involved."
+      },
+      {
+        "key": "chalmers-twins",
+        "locator": "Twenty-First Excursus, §1(i), discussion of extensions and intensions, and §2.",
+        "reading": "Chalmers distinguishes standards for being twins and the scope of what their matching states determine. A difference in extension need not alone settle a claim about shared intension."
+      }
+    ],
+    "suite": "ClassicCases",
+    "proofs": [
+      "PhilLib.Language.Externalism.Water.extension_iff",
+      "PhilLib.Language.Externalism.Water.twin_iff",
+      "PhilLib.Language.Externalism.Water.chemical_variation",
+      "PhilLib.Language.Externalism.twin_trilemma",
+      "PhilLib.Language.Externalism.descriptive_twins"
+    ]
+  },
+  {
+    "id": "newcomb",
+    "title": "Newcomb’s problem",
+    "scenario": "A predictor puts $1,000,000 in the opaque box exactly when it forecasts taking that box alone. The agent can take it alone or add a transparent box containing $1,000. The prediction is believed highly reliable.",
+    "target": "Which comparisons survive changing the act while holding the forecast fixed, and what changes if one holds the correctness of the prediction fixed?",
+    "assumptions": "The binary forecast fixes the contents. Higher dollar payoffs are preferred and expected values use linear utility. The conditional table has equally weighted nonempty rows. A common weighting of correct and incorrect predictions further assumes equal hit rates conditional on either act.",
+    "rival": "With the same contents, taking both always gains the bonus. Conditional on the act, a reliable predictor can make the opaque prize sufficiently more likely for one-boxers to reverse the expected-payoff comparison.",
+    "variation": "A prediction made after the choice from unchanged earlier data still gives the same bonus gain. Holding correctness fixed instead switches the forecast when the act changes. One box wins on a hit and both win on a miss. With the standard stakes, 999 hits per 1,000 yield a reversal while 1,001 per 2,000 give an evidential tie.",
+    "limit": "The numerical rates are test inputs. The binary forecast omits Nozick’s separate rule for anticipated randomization. The model compares payoffs under specified dependencies and leaves the normative choice between rules open.",
+    "sources": [
+      {
+        "key": "nozick-1969",
+        "locator": "Nozick (1969), pp. 114–116, pp. 132–133 (variants 1–2 and cell III), pp. 143–144 nn. 1, 6 and 8",
+        "reading": "Nozick presents both arguments, returns to influence in two delayed versions and favors dominance in cell III. His notes distinguish partitions by box contents and by prediction accuracy."
+      }
+    ],
+    "suite": "DecisionCases",
+    "proofs": [
+      "PhilLib.Newcomb.forecast_payoff",
+      "PhilLib.Newcomb.bonus_iff_fixed_forecast",
+      "PhilLib.Newcomb.delayed_gain",
+      "PhilLib.Newcomb.recover_forecast",
+      "PhilLib.Newcomb.correctness_crossing",
+      "PhilLib.Newcomb.correctness_value",
+      "PhilLib.Newcomb.both_partitions_iff",
+      "PhilLib.Newcomb.reversal_iff",
+      "PhilLib.Newcomb.recommendation_conflict",
+      "PhilLib.ConditionalChoice.mechanism_reversal"
+    ]
+  },
+  {
+    "id": "frankfurt",
+    "title": "Frankfurt’s standby controller",
+    "scenario": "Black wants Jones to act in a particular way. He watches for a sign of a contrary inclination and can force the outcome. Jones acts as Black wishes without intervention.",
+    "target": "Does responsibility require the possibility of a different action? With alternatives individuated by final outcomes, a reliable controller prevents that difference.",
+    "assumptions": "The actual signal triggers no intervention. An intervention secures the target. The comparison assumes responsibility in the open case and preservation of that verdict when the idle controller is added. It never derives responsibility from nonintervention alone.",
+    "rival": "A finer test counts a different route to the same outcome. A defender of alternate possibilities may instead reject transfer of responsibility or doubt that a prior sign infallibly predicts a free decision.",
+    "variation": "A missed warning permits a different final act. With reliable detection, responsibility in the open case, transfer and the outcome version of PAP have pairwise models but no common model. The route test permits both positive attributions.",
+    "limit": "An inclination is a signal in a binary policy. The two verdicts do not measure degrees of blame. The route flag alone cannot show that a difference is morally relevant or under the agent’s control. The two actual histories are interpreted as having the same reasons. The policy itself records no reasons.",
+    "sources": [
+      {
+        "key": "frankfurt-1969",
+        "locator": "pp. 835–836, Jones₄ and Black, including n. 3 on predicting a choice.",
+        "reading": "Black is ready to intervene before a contrary decision. Jones acts for his own reasons. Frankfurt asks why the presence of this idle mechanism should change an otherwise favorable responsibility judgment."
+      },
+      {
+        "key": "capes-swenson-2017",
+        "locator": "pp. 968–970, the fine-grained response and doing something on one’s own.",
+        "reading": "The objection considers a finer description of what the agent is responsible for. Distinguishing acting on one’s own from acting through interference need not posit two action tokens."
+      }
+    ],
+    "suite": "ClassicCases",
+    "proofs": [
+      "PhilLib.Agency.missed_alarm_iff",
+      "PhilLib.Agency.standby_trilemma",
+      "PhilLib.Agency.routes_compatible",
+      "PhilLib.Agency.frankfurt",
+      "PhilLib.Agency.pap_conflict",
+      "PhilLib.Agency.eligible_conflict_iff"
+    ]
+  },
+  {
+    "id": "godel-schmidt",
+    "title": "Gödel and Schmidt",
+    "scenario": "In Kripke’s fiction Schmidt discovers the incompleteness of arithmetic. Gödel obtains the manuscript and receives the credit. A learner hears the name “Gödel” and associates only the discovery with it.",
+    "target": "Does the learner refer to the unique discoverer, Schmidt, or inherit the teacher’s reference to Gödel? How does each reading evaluate the learner’s claim that Gödel made the discovery?",
+    "assumptions": "The initial naming picks out Gödel. Both readings accept a teacher’s borrowing. One also treats the learner’s borrowing as successful. The other requires a unique satisfier of one description at the learner’s use. Discovery and public credit are separate facts.",
+    "rival": "The discovery rule assigns Schmidt and makes the learner’s claim true. The successful relay assigns Gödel and makes the claim false. A learner who deliberately fixes a new use by the discovery can refer to Schmidt.",
+    "variation": "Describing the person who receives public credit restores agreement until credit shifts to Schmidt. If nobody discovers the result, the descriptive test lacks an assignment while the relay continues to name Gödel.",
+    "limit": "The successful borrowing is an input. The model supplies no criterion for choosing successful links, deriving public attribution from utterances or weighting a cluster of descriptions. The imagined manuscript history makes no claim about actual authorship.",
+    "sources": [
+      {
+        "key": "kripke-1980",
+        "locator": "Kripke (1980), Lecture II, pp. 83–84, 85 n. 36, 86–87, 88–89, 91 and 96–97",
+        "reading": "Kripke asks whether a mistaken description transfers reference to the actual discoverer. He distinguishes deliberate private naming from ordinary transmission and cautions that a causal connection alone may fail."
+      }
+    ],
+    "suite": "IdentityCases",
+    "proofs": [
+      "PhilLib.Language.GodelSchmidt.common_history",
+      "PhilLib.Language.GodelSchmidt.learner_origin",
+      "PhilLib.Language.GodelSchmidt.relay_iff",
+      "PhilLib.Language.GodelSchmidt.description_iff",
+      "PhilLib.Language.GodelSchmidt.agreement_iff",
+      "PhilLib.Language.GodelSchmidt.conflict_iff",
+      "PhilLib.Language.GodelSchmidt.discovery_conflict",
+      "PhilLib.Language.GodelSchmidt.opposite_verdicts",
+      "PhilLib.Language.GodelSchmidt.public_credit",
+      "PhilLib.Language.GodelSchmidt.no_discoverer",
+      "PhilLib.Language.GodelSchmidt.fresh_naming_iff",
+      "PhilLib.Language.Transmission.mistaken_borrower",
+      "PhilLib.Language.Transmission.descriptive_agreement"
+    ]
+  },
+  {
+    "id": "sleeping-beauty",
+    "title": "Sleeping Beauty",
+    "scenario": "A fair toss produces one brief awakening on Heads and two on Tails. Memory erasure makes the Monday and Tuesday awakenings indistinguishable. H₁ is Heads on Monday. T₁ and T₂ are Monday and Tuesday within the same Tails trial.",
+    "target": "At which stage should Beauty assign one half to Heads, and how does learning that today is Monday constrain the waking probabilities?",
+    "assumptions": "Sunday assigns equal mass to the toss outcomes. Waking weights h, t and u on H₁, T₁ and T₂ are nonnegative integers with h + t positive. Learning Monday conditions on H₁ or T₁, so the Heads fraction changes from h/(h + t + u) to h/(h + t). Both authors accept t = u.",
+    "rival": "Elga places the fair half after the Monday announcement, yielding waking weights proportional to (1, 1, 1). Lewis preserves the fair half on awakening, yielding (2, 1, 1) and a Monday probability of two thirds.",
+    "variation": "With unequal Tails weights, (1, 1, 2) gives a waking quarter and a Monday half. Both stages can give one half together exactly when h = t and u = 0. Positive Tuesday weight rules out that combination even without Tails symmetry.",
+    "limit": "The model encodes the numerical implications of the competing premises. It does not derive the relevance of self-location, the admissibility of chance information or invariance under changing the timing of the toss. Zero Tuesday weight is a boundary test.",
+    "sources": [
+      {
+        "key": "elga-2000",
+        "locator": "Elga (2000), Analysis 60(2), pp. 143–147, §§1–2, especially the two toss timings and conditioning on Tails and Monday",
+        "reading": "Elga distinguishes three awakenings, gives equal weight to the Tails locations and considers a fair toss after the first awakening to motivate one half upon learning Monday."
+      },
+      {
+        "key": "lewis-2001",
+        "locator": "Lewis (2001), Analysis 61(3), pp. 171–175, §§1–5, particularly (1)–(6), (E1)–(E5) and (L1)–(L6)",
+        "reading": "Lewis shares the Tails symmetry and Monday update. He takes the centered evidence on awakening to be irrelevant to the toss, retains the Sunday half and derives two thirds after the announcement."
+      }
+    ],
+    "suite": "DecisionCases",
+    "proofs": [
+      "PhilLib.SleepingBeauty.waking_coherent",
+      "PhilLib.SleepingBeauty.monday_update",
+      "PhilLib.SleepingBeauty.heads_rates",
+      "PhilLib.SleepingBeauty.monday_increase_iff",
+      "PhilLib.SleepingBeauty.fair_weights",
+      "PhilLib.SleepingBeauty.elga_iff",
+      "PhilLib.SleepingBeauty.lewis_iff",
+      "PhilLib.SleepingBeauty.both_halves_iff",
+      "PhilLib.SleepingBeauty.waking_trilemma",
+      "PhilLib.SleepingBeauty.positive_tuesday_conflict"
+    ]
+  },
+  {
+    "id": "mary",
+    "title": "Mary’s room",
+    "scenario": "Mary studies color vision using only black-and-white materials. Jackson asks what she learns on first seeing color. PhilLib uses the sight of a ripe tomato and holds fixed the acquisition of three abilities across the compared episodes.",
+    "target": "Does this learning show that some earlier fact about other people’s color vision falls outside the physical inventory?",
+    "assumptions": "The comparisons preserve what Mary already knows and give her all three skills. Completeness covers prior physical facts. Informational physicalism classifies every represented fact as physical. A gain about others requires a fact already true before release.",
+    "rival": "Lewis’s ability hypothesis allows the new skills without a newly discovered fact about others. In the model Mary can know every earlier fact before release and still gain all three abilities.",
+    "variation": "Recording Mary’s own first sight of red adds a fact without exposing any earlier gap. If she instead learns how red looked to others, either her physical education was incomplete or that fact falls outside the physical inventory.",
+    "limit": "The tomato example tracks a retinal response, the appearance of red to others and Mary’s own first experience. It takes fact identity and physical classification as inputs. It leaves open whether a new way of thinking about one fact counts as new information.",
+    "sources": [
+      {
+        "key": "jackson-1982",
+        "locator": "p. 127 on physical information and §I, p. 130 on Mary and the color monitor.",
+        "reading": "Jackson gives Mary the physical information about color vision and asks whether her first experience of color reveals something missing from that information."
+      },
+      {
+        "key": "jackson-1986",
+        "locator": "§I, pp. 292–293, third clarification, and §II(i), pp. 293–294, claims (1′)–(3′) and the ability objection.",
+        "reading": "The relevant ignorance concerns facts about other people that already held in the room. A new fact about Mary’s own first experience does not by itself reveal such ignorance."
+      },
+      {
+        "key": "lewis-experience-1988",
+        "locator": "2004 reprint in There’s Something About Mary, ch. 5, pp. 77–78 on the captive scientist and pp. 98–102 on the ability hypothesis.",
+        "reading": "Lewis describes remembering, imagining and recognizing experiences as abilities. He allows ordinary information to accompany these gains while disputing the need for a special kind of phenomenal information."
+      }
+    ],
+    "suite": "RoomCases",
+    "proofs": [
+      "PhilLib.Mary.missing_fact",
+      "PhilLib.Mary.missed_not_prior",
+      "PhilLib.Mary.only_new_events",
+      "PhilLib.Mary.tomato_release",
+      "PhilLib.Mary.tomato_complete",
+      "PhilLib.Mary.tomato_prior",
+      "PhilLib.Mary.skills_only",
+      "PhilLib.Mary.knowledge_trilemma",
+      "PhilLib.Mary.prior_strict"
+    ]
+  },
+  {
+    "id": "chinese-room",
+    "title": "The Chinese room",
+    "scenario": "A person follows shape rules for a script, a restaurant story and a question about whether a customer ate. The two coded stories concern a burned hamburger and a pleased customer leaving a generous tip. The operator returns the expected answer in each case.",
+    "target": "If the operator follows the program without understanding the Chinese stories, does that also defeat program sufficiency for the entire system?",
+    "assumptions": "The same formal rules apply with a ledger or with memorized records. The operator’s ignorance at both locations is a premise. The disputed transfer principle says that understanding by the internalized system would entail understanding by the person.",
+    "rival": "The systems reply can grant the operator’s ignorance while assigning understanding to the organized whole, even after internalization. This attribution rejects transfer.",
+    "variation": "Memorizing the records preserves outputs on every finite input list. If transfer holds, ignorance after memorization refutes sufficiency for the system. Allowing the operator to understand after memorization removes that conflict.",
+    "limit": "The machine runs a two-story code. Matching two answers falls short of testing unrestricted conversation. Literal understanding remains an attribution, and the proof settles no empirical claim about minds or machines.",
+    "sources": [
+      {
+        "key": "searle-1980",
+        "locator": "pp. 417–418, restaurant stories and three batches of symbols, and p. 419, the systems reply and Searle’s internalization response.",
+        "reading": "Searle distinguishes correct answers from following a specified program. He grants the operator both while denying understanding. The systems reply changes the bearer, and Searle responds by moving the records and calculations inside the person."
+      }
+    ],
+    "suite": "RoomCases",
+    "proofs": [
+      "PhilLib.ChineseRoom.rules_strict",
+      "PhilLib.ChineseRoom.room_runs",
+      "PhilLib.ChineseRoom.internalization",
+      "PhilLib.ChineseRoom.systems_trilemma",
+      "PhilLib.ChineseRoom.operator_failure",
+      "PhilLib.ChineseRoom.system_failure",
+      "PhilLib.ChineseRoom.systems_reply"
+    ]
+  },
+  {
+    "id": "theseus",
+    "title": "The ship of Theseus",
+    "scenario": "The Athenians keep a ship in service by replacing old planks. Hobbes adds a builder who saves the removed planks and reassembles them in their original order after the last replacement.",
+    "target": "Can each repair preserve numerical identity and the return of the original planks also suffice for identity, while two ships present together remain distinct?",
+    "assumptions": "Each visit replaces one original plank in a fixed sequence. The model observes the completed repair and the reconstruction together. Ship labels can recur across dates. A separate constraint forbids sharing a label between distinct simultaneous stages.",
+    "rival": "Following the uninterrupted series of repairs selects the vessel in service. Tracking the same planks in the same slots selects the reconstruction. Neither successor relation alone forces an identification without a sufficiency premise.",
+    "variation": "With repairs alone, two labelings disagree about survival and both respect the date constraint. Adding the reconstruction leaves every repair intact. Each pair of identity demands still has a model, but all three together force a collision.",
+    "limit": "The reconstruction uses any positive finite number of slots, one complete round of replacement and ideal preservation of the removed timber. It leaves seaworthiness, interruptions of use, functional continuity and competing accounts of ship identity open.",
+    "sources": [
+      {
+        "key": "plutarch-theseus",
+        "locator": "Plutarch, Life of Theseus 23.1, translated by Bernadotte Perrin",
+        "reading": "The Athenians periodically replace old timbers. Plutarch records disagreement over whether the vessel remains the same. The account leaves the number and order of replacements open."
+      },
+      {
+        "key": "hobbes-1655",
+        "locator": "Hobbes (1655), De Corpore, part II, chapter 11, first paragraph of the excerpt on PDF p. 1",
+        "reading": "Hobbes imagines complete replacement and a second ship assembled from the saved planks in their original order. Accepting both claims to numerical identity would identify the two ships."
+      }
+    ],
+    "suite": "IdentityCases",
+    "proofs": [
+      "PhilLib.Theseus.one_at_a_time",
+      "PhilLib.Theseus.repair_path",
+      "PhilLib.Theseus.repair_successor",
+      "PhilLib.Theseus.disjoint_hulls",
+      "PhilLib.Theseus.hull_inventory",
+      "PhilLib.Theseus.timber_exact",
+      "PhilLib.Theseus.timber_successor",
+      "PhilLib.Theseus.service_model",
+      "PhilLib.Theseus.timber_model",
+      "PhilLib.Theseus.repair_only",
+      "PhilLib.Theseus.reassembly_trilemma"
+    ]
+  }
+]

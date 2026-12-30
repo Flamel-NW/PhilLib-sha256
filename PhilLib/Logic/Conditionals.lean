@@ -13,20 +13,26 @@ namespace PhilLib.Counterfactual
 open Comparison
 variable {W : Type}
 
+/-- An evaluation point and the two clauses of a conditional. -/
 structure Case (W : Type) where
   point : W
   antecedent : Intension W
   consequent : Intension W
 
+/-- The antecedent entails the consequent throughout the whole domain. -/
 def Universal (c : Case W) := Entails c.antecedent c.consequent
 
+/-- The consequent holds at every closest antecedent world. -/
 def Ranked (r : W → W → Nat) (c : Case W) :=
   Would (closest r) c.antecedent c.consequent c.point
 
+/-- The antecedent implies the consequent at the evaluation point. -/
 def Material (c : Case W) := c.antecedent c.point → c.consequent c.point
 
+/-- Each world is among the closest worlds to itself, allowing ties. -/
 def WeakCenter (r : W → W → Nat) := ∀ w v, r w w ≤ r w v
 
+/-- Each world is uniquely closest to itself. -/
 def Center (r : W → W → Nat) := ∀ w v, v ≠ w → r w w < r w v
 
 /-- Universal entailment implies the ranked conditional with no assumptions on the ranking. -/
@@ -106,7 +112,7 @@ theorem strict_to_ranked : Strict Universal (Ranked distance) := by
 /-- A false but possible antecedent separates material from ranked implication. -/
 theorem ranked_to_material : Strict (Ranked distance) Material := by
   refine ⟨(modus_ponens_iff _).mpr ?_, ⟨⟨none, changed, fun v => v = none⟩,
-    fun _ => rfl, strengthening_fails.2⟩, strict_to_ranked.compatible.imp (fun _ h => h.2)⟩
+    fun _ => rfl, strengthening_fails.2⟩, strict_to_ranked.weaker⟩
   intro w v
   simp [distance]
 

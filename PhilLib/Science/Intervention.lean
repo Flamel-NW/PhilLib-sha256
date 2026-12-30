@@ -29,6 +29,7 @@ theorem consistency (m : Model U X Y) (u : U) :
 
 /-- Two models give identical observations on the same background states. -/
 def direct : Model Bool Bool Bool := ⟨id, fun _ x => x⟩
+/-- A shared background determines treatment and outcome with no treatment effect. -/
 def commonCause : Model Bool Bool Bool := ⟨id, fun u _ => u⟩
 
 /-- Direct causation and a common cause agree observationally in every background state. -/
@@ -50,6 +51,7 @@ structure Homogeneous (U X Y : Type) where
   assign : U → X
   outcome : X → Y
 
+/-- Embed a homogeneous response in the larger class of causal models. -/
 def Homogeneous.toModel (m : Homogeneous U X Y) : Model U X Y :=
   ⟨m.assign, fun _ => m.outcome⟩
 
@@ -72,10 +74,8 @@ theorem identified (x : X) :
 /-- Even homogeneous responses leave an unobserved treatment value unidentified. -/
 theorem missing_coverage :
     ¬ Determines (fun m : Homogeneous Unit Bool Bool => observe m.toModel)
-      (fun m => intervene true m.toModel) := by
-  intro h
-  have e := h ⟨fun _ => false, id⟩ ⟨fun _ => false, fun _ => false⟩ rfl
-  have bad : true = false := congrFun e ()
-  cases bad
+      (fun m => intervene true m.toModel) :=
+  Determines.refute (x := ⟨fun _ => false, id⟩) (y := ⟨fun _ => false, fun _ => false⟩)
+    rfl (fun e => Bool.false_ne_true (congrFun e ()).symm)
 
 end PhilLib.Science

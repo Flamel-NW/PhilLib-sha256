@@ -1,0 +1,53 @@
+[
+  {
+    "theorem": "PhilLib.Standards.compatibility_iff",
+    "kind": "field",
+    "term": "PhilLib.Standards.Bridge",
+    "analysis": "Only recorded samples constrain outcomes. Equal evidence must give one verdict per content across these records, while absent records impose no checks.",
+    "probes": [
+      "std_missing",
+      "std_pair_identity",
+      "std_classifier"
+    ],
+    "lemmas": [
+      "PhilLib.Standards.extension_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Standards.conflict_iff",
+    "kind": "definition",
+    "term": "PhilLib.Standards.Clash",
+    "analysis": "A split on the evidence base is insufficient for conflict if the same case already requires incompatible verdicts. Identity is the finest test on cases.",
+    "probes": [
+      "std_local_split",
+      "std_pair_conflict"
+    ],
+    "lemmas": [
+      "PhilLib.Standards.extension_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Standards.all_cutoffs_iff",
+    "kind": "definition",
+    "term": "PhilLib.Standards.Stable",
+    "analysis": "For each cutoff a potentially different extension is allowed. Testing all rates detects differences that a single fixed threshold can hide.",
+    "probes": [
+      "std_cutoff",
+      "std_pair_identity"
+    ],
+    "lemmas": []
+  },
+  {
+    "theorem": "PhilLib.Standards.cutoff_strict",
+    "kind": "model",
+    "term": "PhilLib.Standards.paired",
+    "analysis": "The witness distinguishes rates of one and three quarters using a shared current-token classifier. Both pass the weaker cutoff.",
+    "probes": [
+      "std_cutoff",
+      "std_classifier"
+    ],
+    "lemmas": [
+      "PhilLib.Standards.all_cutoffs_iff"
+    ]
+  }
+]

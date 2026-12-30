@@ -24,10 +24,14 @@ def Unanimous (p q r : Preference A) : Prop :=
 def Decisive (p : Preference A) (x y : A) (r : Preference A) : Prop :=
   (p x y → r x y) ∧ (p y x → r y x)
 
+/-- Candidate social relations satisfying the strict ranking axioms. -/
 abbrev Order := {r : Preference Candidate // StrictRanking r}
 
+/-- The social ranking respects every unanimous strict preference of the two agents. -/
 def Pareto (r : Order) := Unanimous (byRank rank₁) (byRank rank₃) r.val
+/-- Lewd decides the social ordering of alternatives b and c. -/
 def LewdRight (r : Order) := Decisive (byRank rank₁) b c r.val
+/-- Prude decides the social ordering of alternatives a and c. -/
 def PrudeRight (r : Order) := Decisive (byRank rank₃) a c r.val
 
 /-- For this profile, the requirements on an arbitrary social relation coincide

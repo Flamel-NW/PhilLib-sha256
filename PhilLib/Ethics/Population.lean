@@ -14,20 +14,27 @@ namespace PhilLib.Population
 
 open Comparison
 
+/-- A nonempty population summarized by its size and total nonnegative welfare. -/
 structure Population where
   size : Nat
   welfare : Nat
   positive : 0 < size
 
+/-- An ordered pair of populations for comparing welfare criteria. -/
 abbrev Pair := Population × Population
+/-- Ordered comparisons between populations of equal size. -/
 abbrev Fixed := {p : Pair // p.1.size = p.2.size}
+/-- Ordered comparisons where the first population is larger. -/
 abbrev Larger := {p : Pair // p.2.size < p.1.size}
 
+/-- Compare populations by aggregate welfare alone. -/
 def Total (x y : Population) := y.welfare < x.welfare
 
+/-- Compare mean welfare by multiplying by the two positive population sizes. -/
 def Average (x y : Population) :=
   y.welfare * x.size < x.welfare * y.size
 
+/-- Compare total welfare after charging a fixed cost per person. -/
 def Critical (c : Nat) (x y : Population) :=
   y.welfare + c * x.size < x.welfare + c * y.size
 
@@ -120,6 +127,7 @@ theorem critical_average_reversal (c : Nat) : Reversal (Critical c) Average := b
     (average_decline p _).mpr ?_⟩
   simp [p]
 
+/-- A population of the specified positive size with equal individual welfare. -/
 def uniform (n w : Nat) (hn : 0 < n) : Population := ⟨n, w * n, hn⟩
 
 /-- On uniform populations, average welfare ignores the number of lives. -/
@@ -153,5 +161,28 @@ theorem critical_leximin_reversal (c : Nat) :
     Reversal Distribution.Leximin (fun x y => Critical c (ofTwo x) (ofTwo y)) := by
   obtain ⟨x, y, h, ht⟩ := Distribution.leximin_total_reversal
   exact ⟨x, y, h, (fixed_critical c ⟨(ofTwo y, ofTwo x), rfl⟩).mpr ht⟩
+
+/-- Allowing arbitrary population pairs, even a unit critical charge can reverse total welfare. The exact condition is positivity. -/
+theorem critical_total_reversal_iff (c : Nat) : Reversal Total (Critical c) ↔ 0 < c := by
+  constructor
+  · rintro ⟨x,y,h,k⟩
+    cases c with
+    | zero => exact False.elim (Nat.lt_asymm h ((zero_critical (y,x)).mp k))
+    | succ n => exact Nat.succ_pos n
+  · intro hc
+    refine ⟨⟨3,1,by decide⟩,⟨1,0,by decide⟩,Nat.zero_lt_one,?_⟩
+    change 1 + c * 1 < 0 + c * 3
+    omega
+
+/-- Among larger populations, strict implication from the critical comparison to the total comparison holds precisely for a positive charge. -/
+theorem larger_critical_total_iff (c : Nat) :
+    Strict (fun p : Larger => Critical c p.val.1 p.val.2)
+      (fun p => Total p.val.1 p.val.2) ↔ 0 < c := by
+  refine ⟨?_,larger_critical_total c⟩
+  intro s
+  obtain ⟨p,h,deny⟩ := s.converseFails
+  cases c with
+  | zero => exact False.elim (deny ((zero_critical p.val).mpr h))
+  | succ n => exact Nat.succ_pos n
 
 end PhilLib.Population

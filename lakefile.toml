@@ -1,5 +1,7 @@
 name = "PhilLib"
-version = "0.2.0"
+version = "0.3.0"
+description = "Reusable Lean 4 formalizations of analytic philosophy, with explicit assumptions, comparisons and countermodels."
+license = "Apache-2.0"
 defaultTargets = ["PhilLib"]
 testDriver = "PhilLibTest"
 

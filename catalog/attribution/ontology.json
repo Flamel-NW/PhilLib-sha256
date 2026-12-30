@@ -1,0 +1,1751 @@
+[
+  {
+    "key": "PhilLib.Abstraction.equinumerous_equivalence",
+    "source": "frege-1884",
+    "locator": "Die Grundlagen der Arithmetik (1884), §§68–75. The Reader selections give §§68–69 and summarize the subsequent argument. The zero criterion is explicit in §75 of the German original.",
+    "supplement": "frege-reader-1997",
+    "assessment": "Frege composes one-to-one correlations to justify equality of numbers. The quotient packages the equivalence laws and implements numerical abstraction with a separate result type. The arbitrary singleton test is a library consequence. Section 75 states both directions of the zero criterion.",
+    "results": [
+      {
+        "name": "PhilLib.Abstraction.equinumerous_equivalence",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Abstraction.hume",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Abstraction.singleton",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abstraction.zero_iff",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.extensional_model",
+    "source": "frege-1893",
+    "locator": "Grundgesetze I, §§9–10, especially printed p. 16, modernized transcription of the discussion of value-ranges.",
+    "assessment": "Pointwise agreement provides the criterion. Interpreting the codomain as predicates makes the identity map available and avoids the same-domain paradox. Matching an object to itself gives equinumerosity, while two different singleton extensions defeat its converse.",
+    "results": [
+      {
+        "name": "PhilLib.Abstraction.extensional_model",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abstraction.coextension_refines",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abstraction.strict_criteria",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.no_basicLawV",
+    "source": "frege-reader-1997",
+    "locator": "Frege to Russell, 22 June 1902, reference to Grundgesetze §20, p. 36. Checked against the opening of the indexed Woodward translation.",
+    "assessment": "The letter concedes the failure of Rule V. The diagonal argument here uses the implication from equal values to coextension and full predicate formation. Its quantified conclusion rules out every such operator into the very domain being classified.",
+    "results": [
+      {
+        "name": "PhilLib.Abstraction.no_basicLawV",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Art.agreement_iff",
+    "source": "dickie-what-is-art",
+    "locator": "Reprint p. 433, candidacy for appreciation, indexed passage.",
+    "assessment": "Dickie supplies the public act of conferring candidacy. Recursion for earlier intentions is a second test imported into the comparison. The archive fixes an authorized agent and allows conferral to vary independently of precedent, which explains why the four witnesses do not settle the historical conditions on institutional authority.",
+    "results": [
+      {
+        "name": "PhilLib.Art.agreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Art.conferred",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Art.precedent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Art.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Art.forget",
+    "source": "levinson-1979",
+    "locator": "Defining Art Historically, p. 236 (indexed PDF p. 5), revised definition with the proprietary-right proviso.",
+    "assessment": "The stranger case tests Levinson’s restriction on whose intention can count. The direction obtained by erasing the standing test and the exact condition for preservation are library results. Even an excluded presentation can have an independent eligible predecessor.",
+    "results": [
+      {
+        "name": "PhilLib.Art.forget",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Art.preservation_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Art.standing_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Art.least_iff",
+    "source": "levinson-1979",
+    "locator": "Defining Art Historically, indexed text at p. 236 on intended regard and the later historical formulation (R).",
+    "assessment": "The lack of a first work under a purely backward-looking test formalizes the initiation problem. Seeds are an explicit parameter. Leastness and uniqueness depend on the inductive clauses and the requirement that each precedent have a strictly smaller natural date.",
+    "results": [
+      {
+        "name": "PhilLib.Art.least_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Art.recursion_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Art.first_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.butFor_equivalent_intervention",
+    "source": "halpern-2015",
+    "locator": "Section 2, Definition 2.1, AC2(a), AC2(am) and Proposition 2.2, arXiv manuscript.",
+    "assessment": "Halpern’s result on but-for causes motivates choosing the actual background as one allowed contingency. The observational encoding and the avoidability criterion follow from the library’s two-input table. Allowing a nonactual value for the second input goes beyond AC2(am).",
+    "results": [
+      {
+        "name": "PhilLib.Causation.butFor_equivalent_intervention",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Causation.butFor_implies_contingent",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Causation.sufficient_contingent_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.overdetermination_verdict",
+    "source": "halpern-2015",
+    "locator": "Section 3, Example 3.1, arXiv PDF pp. 4–5, both fire equations at the context (1,1).",
+    "assessment": "The disjunctive fire table is the cited witness. The symmetric verdict on all overdetermining tables and the conjunctive verdict recast the example in terms of contingency, dependence and background-independent sufficiency. The copy and ignored-input cases are additional controls.",
+    "results": [
+      {
+        "name": "PhilLib.Causation.overdetermination_verdict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Causation.Examples.redundant_overdetermined",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Causation.Examples.joint_verdict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Causation.Examples.direct_verdict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Causation.Examples.irrelevant_verdict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CauseMembership.part_iff",
+    "source": "halpern-2015",
+    "locator": "Section 2, AC1, AC2(am), AC3 and Section 3, Example 3.1, arXiv PDF pp. 4–5.",
+    "assessment": "Halpern’s disjunctive fire shows how an input belongs to a minimal joint cause without qualifying alone. Lean adds the implication and a joint witness to make this strict. Eliminating the joint clause to obtain an equivalence is specific to the available interventions on two inputs.",
+    "results": [
+      {
+        "name": "PhilLib.CauseMembership.part_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CauseMembership.alone_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Constitution.identity_at_issue",
+    "source": "gibbard-1975",
+    "locator": "Goliath and Lumpl, formula (3), linked PDF p. 6, and the surrounding distinction between contingent and necessary identity.",
+    "assessment": "Gibbard’s intended possibility requires room for identity here and divergence elsewhere. A single stage function on rigid arguments enforces substitution across scenarios. The two nonidentity arguments and the intermediate profile implications diagnose what follows from that restriction, without deriving Gibbard’s own conclusion.",
+    "results": [
+      {
+        "name": "PhilLib.Constitution.identity_at_issue",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.identical_modal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.modal_actual",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.temporal_distinct",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.survival_diverges",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.survival_distinct",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Cosmological.psr_iff",
+    "source": "leibniz-1714",
+    "locator": "Monadology, §§32 and 36–38, translated text on sufficient reason and the contingent series.",
+    "assessment": "The cosmological inference is reconstructed by replacing an explanation outside the series with a well-founded predecessor relation. Nonemptiness then gives some noncontingent root. Transitivity brings it into direct explanatory contact with the selected item. The equivalence concerning unexplained existents simply rewrites the restricted principle.",
+    "results": [
+      {
+        "name": "PhilLib.Cosmological.psr_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Cosmological.root_explains",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Cosmological.existence",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterpart.conjunction_iff",
+    "source": "lewis-1968",
+    "locator": "Counterpart Theory and Quantified Modal Logic, pp. 115–116, discussion of transitivity and the paired twin examples.",
+    "assessment": "Lewis allows multiple counterparts of one subject and a counterpart shared by twins. Lean combines these possibilities on one symmetric atlas to exhibit nonuniqueness and a failure of transitivity. Lawfulness of that atlas and the all-predicate conjunction criterion depend on the local encoding.",
+    "results": [
+      {
+        "name": "PhilLib.Counterpart.conjunction_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterpart.lawful_twins",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterpart.multiple",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Counterpart.nontransitive",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterpart.identity_iff",
+    "source": "lewis-1968",
+    "locator": "Pages 114–115 on P2 and P5–P6 and p. 118 on the one-variable cases of T2i–T2j.",
+    "assessment": "Lewis supplies the translation clauses. Replacing counterpart matching by literal equality simplifies the existential directly. Quantifying over arbitrary world-sensitive tests, including single-candidate tests, recovers inclusion and yields the reverse order on necessities and the criterion for agreement with identity.",
+    "results": [
+      {
+        "name": "PhilLib.Counterpart.identity_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterpart.could_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterpart.must_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterpart.agreement_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.rigid_self",
+    "source": "koslicki-2018",
+    "locator": "Chapter 5, §5.2.2.1, ND1 and its counterexamples, linked PDF pp. 7–8.",
+    "assessment": "Koslicki discusses the excessive reach of existential necessitation. Treating it as inclusion between existence profiles yields the preorder laws and mutual dependence by covariance. Passing to its asymmetric part yields a strict relation and the library’s conflict witnesses, including a pair of distinct co-varying individuals.",
+    "results": [
+      {
+        "name": "PhilLib.Dependence.rigid_self",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.rigid_trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.covary_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.asymmetric_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.asymmetric_trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.asymmetric_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.singleton_iff",
+    "source": "koslicki-2018",
+    "locator": "Chapter 5, §§5.2.2.1–5.2.2.2, ND1 and ND2, linked PDF pp. 7–9.",
+    "assessment": "Koslicki distinguishes a particular requisite from some occupant of a role. A singleton role or an always eligible bearer supplies the extra premises of the transfer proofs. The case of permanent existence with a lost role exploits the library’s world-sensitive eligibility.",
+    "results": [
+      {
+        "name": "PhilLib.Dependence.singleton_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.generic_of_rigid",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.uniform_implies_generic",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.role_loss",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Design.odds",
+    "source": "sober-2004",
+    "locator": "Chapter 6, pp. 118–120, likelihood principle (LP) and vertebrate eye comparison (E).",
+    "assessment": "Sober’s comparison concerns the likelihood of an observation given each rival. The count-based odds identity is arithmetic on hits and misses. Closure under binary and finite pooling uses nonempty case counts and the induced weights, without any estimate of empirical design likelihoods.",
+    "results": [
+      {
+        "name": "PhilLib.Design.odds",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Design.mix",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Design.mixtures",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.categorical_implies",
+    "source": "plantinga-1976",
+    "locator": "Pp. 105–106, point 1, essential existence versus necessary existence.",
+    "assessment": "Plantinga distinguishes having existence essentially from existing necessarily. The strict comparison implements his contingent-subject contrast for a designated predication. Weakening an unconditional claim and isolating necessary existence as the exact extra condition follow in Lean, the latter requiring an existence-entailing property.",
+    "results": [
+      {
+        "name": "PhilLib.Essence.categorical_implies",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Essence.categorical_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Essence.categorical_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.membership_necessary",
+    "source": "fine-1994",
+    "locator": "Essence and Modality, pp. 4–5, Socrates and his singleton. Passage also discussed by Zalta (2006), linked manuscript p. 16.",
+    "assessment": "The conditional necessity and objection reconstruct Fine’s asymmetry using co-presence and a stipulated negative essence judgment. Inessentiality has to be supplied. The reverse dependence follows separately from the stronger containment and existence clauses in Setting.",
+    "results": [
+      {
+        "name": "PhilLib.Essence.membership_necessary",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Essence.singleton_objection",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Essence.singleton_requires_member",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.against_iff",
+    "source": "draper-1989",
+    "locator": "Section I, pp. 333–334, claim C and its prima facie significance.",
+    "assessment": "Draper’s named alternative leaves room for other competitors. The count table instead uses every non-theistic case together. Its likelihood and posterior equivalence, exclusion counterexample and example of a remaining majority concern this coarser partition.",
+    "results": [
+      {
+        "name": "PhilLib.Evil.against_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.exclusion_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.majority_compatible",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.contest_iff",
+    "source": "draper-1989",
+    "locator": "Section I, pp. 333–334, comparative epistemic probabilities in claim C.",
+    "assessment": "Draper motivates a separate indifference hypothesis. The other non-theistic cases form a residual cell whose weight and likelihood can change the pooled verdict. Four positive tables show independence of the two signs and provide no empirical assessment of either probability.",
+    "results": [
+      {
+        "name": "PhilLib.Evil.contest_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.rival_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.obstacle",
+    "source": "rowe-1979",
+    "locator": "The Problem of Evil and Some Varieties of Atheism, pp. 335–336, note 1 and numbered argument, linked PDF p. 3.",
+    "assessment": "Rowe’s prevention argument survives as an obstacle to simultaneous knowledge and power. The conflict adds separate models for each side. The policy equivalence and the case with a sufficient reason arise from encoding costs in one predicate. They leave the actual existence of such a reason open.",
+    "results": [
+      {
+        "name": "PhilLib.Evil.obstacle",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Evil.attributes_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.compatible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.gratuitous_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.pooled_iff",
+    "source": "draper-1989",
+    "locator": "Section I, pp. 333–334, claim C and the entailment from indifference to the denial of theism.",
+    "assessment": "The residual block is an addition to the comparison with indifference. Summing counts explains why dominance by each rival suffices and why a residual likelihood equal to the theistic one leaves the sign unchanged. These are consequences of the weighting rule.",
+    "results": [
+      {
+        "name": "PhilLib.Evil.pooled_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.both_against",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.neutral_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.absolute_iff",
+    "source": "kim-1989",
+    "locator": "The Myth of Nonreductive Materialism, pp. 43–45, discussion of partial and independently sufficient causes in the indexed scan.",
+    "assessment": "Kim considers overdetermination as a response to exclusion. The library models a permission relation on ordered pairs. Removing all permissions restores the ban, while applying the rule in both orders explains why both permissions are required for a mixed pair.",
+    "results": [
+      {
+        "name": "PhilLib.Exclusion.absolute_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Exclusion.mixed_required",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.sufficient_physical",
+    "source": "kim-1989",
+    "locator": "The Myth of Nonreductive Materialism, pp. 43–45, causal closure and overdetermination, indexed scan.",
+    "assessment": "Kim’s exclusion argument is reconstructed for one effect under uniqueness of sufficient causes. The trilemma adds witnesses after dropping each premise, and a shared mental and physical cause realizes the identity response. The intermediate biconditional unpacks the quantifiers over mental causes.",
+    "results": [
+      {
+        "name": "PhilLib.Exclusion.sufficient_physical",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Exclusion.distinction_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Exclusion.exclusion_trilemma",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Exclusion.efficacy_compatible",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FolkTheory.joint_iff",
+    "source": "lewis-terms-1970",
+    "locator": "How to Define Theoretical Terms, pp. 432–433, cases of zero, one and many realizations, PDF pp. 6–7.",
+    "assessment": "Lewis ties reference to a unique realization of the full vocabulary. Extracting a named component implements that policy. The comparisons with the alternative pointwise test require an available name or a singleton vocabulary to recover the full tuple.",
+    "results": [
+      {
+        "name": "PhilLib.FolkTheory.joint_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FolkTheory.all_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FolkTheory.single_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FolkTheory.partial_gap",
+    "source": "lewis-terms-1970",
+    "locator": "How to Define Theoretical Terms, p. 433, multiply realized theories, PDF p. 7.",
+    "assessment": "A theory with two terms can fix one component under every realization while leaving the other open. The Boolean assignments and strict comparison measure the difference between Lewis’s joint criterion and the library’s componentwise alternative.",
+    "results": [
+      {
+        "name": "PhilLib.FolkTheory.partial_gap",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FolkTheory.joint_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FolkTheory.refers_iff",
+    "source": "lewis-terms-1970",
+    "locator": "How to Define Theoretical Terms, pp. 432–433, PDF pp. 6–7, unique and multiple realizations.",
+    "assessment": "Agreement on an individual coordinate defines the rival test. Applying it to every name and using function extensionality recovers the whole-vocabulary uniqueness condition associated with Lewis. The nonempty vocabulary lets one extract an actual assignment.",
+    "results": [
+      {
+        "name": "PhilLib.FolkTheory.refers_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FolkTheory.uniqueness",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FormalGame.play_sound",
+    "source": "hilbert-1926",
+    "locator": "English translation p. 199, consistency test after group V of the axioms.",
+    "assessment": "Hilbert tests whether a derivation reaches a contradiction. Here the alphabet, copying, clash and explosion rules determine the entire game. Its valuation construction, soundness and the two strictness witnesses depend on exactly those rules and the selected interpretation.",
+    "results": [
+      {
+        "name": "PhilLib.FormalGame.play_sound",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FormalGame.play_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FormalGame.intended_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FormalGame.rules_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FregeStep.remove",
+    "source": "frege-1884",
+    "locator": "Die Grundlagen der Arithmetik, §§75–77, especially the deletion clause of §76.",
+    "assessment": "Deletion of a member instantiates Frege’s definition of immediate succession with a concept representative. The converse test on quotient classes uses the zero criterion and need not restrict the carrier to finite numbers, so it cannot identify the natural sequence on its own.",
+    "results": [
+      {
+        "name": "PhilLib.FregeStep.remove",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FregeStep.nonzero_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.asymmetry",
+    "source": "schaffer-2009",
+    "locator": "On What Grounds What, p. 376, indexed PDF p. 30, partial relative grounding and starting points.",
+    "assessment": "Schaffer describes an asymmetric, transitive ordering with starting points. The library proves asymmetry from just the strict-order assumptions. The foundation proof interprets the path condition as well-foundedness and uses transitivity to reach a fundamental partial ground or the item itself.",
+    "results": [
+      {
+        "name": "PhilLib.Grounding.asymmetry",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Grounding.has_foundation",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.founded_strict",
+    "source": "schaffer-2009",
+    "locator": "On What Grounds What, p. 376, indexed PDF p. 30, the requirement on every path.",
+    "assessment": "One fundamental predecessor per derivative item leaves open a different descending path without a base. The strict comparison uses that distinction to separate two formal readings and does not ascribe the weaker one to Schaffer.",
+    "results": [
+      {
+        "name": "PhilLib.Grounding.founded_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.regress_strict",
+    "source": "schaffer-2009",
+    "locator": "On What Grounds What, p. 376, indexed PDF p. 30, strict ordering and foundations.",
+    "assessment": "Reversing natural-number order retains strictness but gives every point another predecessor. The three lemmas isolate how a regress can satisfy the order clauses once the separate path condition is dropped.",
+    "results": [
+      {
+        "name": "PhilLib.Grounding.regress_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Grounding.regress_no_base",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Grounding.regress_not_wellFounded",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.Spheres.exchange",
+    "source": "black-1952",
+    "locator": "The Identity of Indiscernibles, p. 156, B’s example of a symmetric universe of two spheres.",
+    "assessment": "Black’s challenge is reconstructed by restricting unary tests to automorphism invariants. Swapping the Boolean points supplies the automorphism. The simultaneous demonstration of weak relational discernibility uses the added criterion of an irreflexive relation.",
+    "results": [
+      {
+        "name": "PhilLib.Identity.Spheres.exchange",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.Spheres.weakly_discernible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.Spheres.invariant_failure",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.leibniz",
+    "source": "black-1952",
+    "locator": "Linked reprint pp. 1–2, opening dispute over identity predicates and qualitative criteria.",
+    "assessment": "The speakers dispute which predicates count. For any supplied family, substitution and equality of profiles yield the direction from identity and recast its converse as determination. Monotonicity under adding tests does not justify admitting any particular test.",
+    "results": [
+      {
+        "name": "PhilLib.Identity.leibniz",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.profile_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.pii_equivalent_determination",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.pii_mono",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.pii_of_thisnesses",
+    "source": "black-1952",
+    "locator": "Linked reprint p. 1, speaker A’s opening proof using identity with a and B’s reply.",
+    "assessment": "A’s maneuver gives separation when all individual selectors are available, in particular under unrestricted predication. Adjoining those tests to an arbitrary prior family is the library’s construction. B’s circularity objection survives that construction.",
+    "results": [
+      {
+        "name": "PhilLib.Identity.pii_of_thisnesses",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Identity.pii_all",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Identity.pii_enriched",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Inventory.all_iff",
+    "source": "linsky-1994",
+    "locator": "In Defense of the Simplest Quantified Modal Logic, pp. 8–9, the two kinds of possibilism and actualism.",
+    "assessment": "The cited distinction motivates separate quantifier and occurrence ranges. Testing every predicate recovers range equality, classical negation gives a witness to failure, and broad quantification exposes all novel occupants. These are range tests with a shared stock of labels.",
+    "results": [
+      {
+        "name": "PhilLib.Inventory.all_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Inventory.witness_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Inventory.broad_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Laws.inference_needed",
+    "source": "lewis-1983",
+    "locator": "New Work for a Theory of Universals, pp. 365–366, Laws and Causation, PDF pp. 24–25, the inference from N(F,G).",
+    "assessment": "Lewis asks how the second-order tie guarantees the regularity. A freely interpreted governing pair with a failed instance formalizes that missing inference. It would be inadmissible if the proposed necessitation were already imposed.",
+    "results": [
+      {
+        "name": "PhilLib.Laws.inference_needed",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Laws.law_some",
+    "source": "lewis-1983",
+    "locator": "P. 367, Laws and Causation, ideal deductive systems and the tie clause.",
+    "assessment": "Lewis counts what all equally best systems entail. Restricting his rule to true candidates and predicate inclusions recovers actual regularity. Existence of an optimum, the rival union, chaining and the exact test for equal model classes support the library’s additional comparisons.",
+    "results": [
+      {
+        "name": "PhilLib.Laws.law_some",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.some_regular",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.law_regular",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Laws.law_chain",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.ties_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Laws.supervenes",
+    "source": "lewis-1994",
+    "locator": "Opening account of Humean supervenience and pp. 478–479 on best systems.",
+    "assessment": "The dependence claim recasts Lewis’s mosaic argument by assuming that the observed distribution already fixes the competing systems and their scores. Varying the governing relation alone then produces the incompatibility and its separate Boolean realizations even with the inference principle.",
+    "results": [
+      {
+        "name": "PhilLib.Laws.supervenes",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Laws.incompatible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.governance_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Machine.trace_role",
+    "source": "putnam-1967",
+    "locator": "Reprint pp. 75–76, section II on machine tables and functional organization.",
+    "assessment": "Putnam’s machine proposal permits probabilistic transitions. The deterministic implementation here makes equal roles preserve all finite output traces by induction. Existence of labels on occupied roles is the factorization of the supplied mental classification.",
+    "results": [
+      {
+        "name": "PhilLib.Machine.trace_role",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Machine.labels_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Machine.type_iff",
+    "source": "putnam-1967",
+    "locator": "Reprint pp. 76–77, section III on the range of organisms for a physical-chemical state.",
+    "assessment": "Putnam’s multiple-realization objection becomes an implication from different implementations of one role to a repeated mental label. Partition matching then fails at that grain. The exact matching criterion, independent substrate bit, conflict and strictness witnesses belong to the local latch model.",
+    "results": [
+      {
+        "name": "PhilLib.Machine.type_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Machine.many",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Machine.latch_many",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Machine.latch_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Machine.latch_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.obstruction",
+    "source": "benacerraf-1973",
+    "locator": "Mathematical Truth, p. 671, causal requirement on knowing that a sentence is true, indexed PDF p. 12.",
+    "assessment": "The access problem changes from causal connection with the referents of a sentence to direct contact with a known object. Causal isolation then suffices for the obstruction. The trilemma and the mixed-domain conflict add separate realizations and isolate abstractness from mind independence.",
+    "results": [
+      {
+        "name": "PhilLib.MathAccess.obstruction",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MathAccess.access_trilemma",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MathAccess.contact_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.reliable_iff",
+    "source": "baras-2016",
+    "locator": "Our Reliability is in Principle Explainable, abstract and §1, opening two pages of the online edition.",
+    "assessment": "The error-coverage criterion expresses the library’s chosen tolerance policy. The other results reconstruct the challenge reported by Baras, strengthening a reason for doubt into a necessary condition on justification and adding separate witnesses. Baras himself argues that explanation is possible.",
+    "results": [
+      {
+        "name": "PhilLib.MathAccess.reliable_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MathAccess.undercut",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MathAccess.explanatory_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.sample_iff",
+    "source": "piazza-2009",
+    "locator": "Platonism, and Mind-Independent Existence, discussion of MD3 and the mathematical Platonist, pp. 170–171 in the indexed copy.",
+    "assessment": "Piazza investigates what the independence of numbers amounts to. Lean treats it as a variable judgment alongside abstraction and knowledge. The sample calculation, strictness over mere existence and four-way test exploit freedom to assign those judgments separately.",
+    "results": [
+      {
+        "name": "PhilLib.MathAccess.sample_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MathAccess.realism_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MathAccess.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.BinaryParts.supplemented_conflict",
+    "source": "sider-gunk-1993",
+    "locator": "Author manuscript p. 2, definition of atomless gunk and proposal of lifeless gunk worlds.",
+    "assessment": "Sider motivates the possibility of an atomless world. Finite binary addresses provide a supplemented atomless order and equality supplies an atomic order on that same carrier. The conflict tests the extra supplementation constraint without settling metaphysical possibility.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.BinaryParts.supplemented_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.discrete",
+    "source": "sider-gunk-1993",
+    "locator": "Author manuscript p. 2, the possibility of a world consisting only of gunk.",
+    "assessment": "The cited world motivates the atomlessness test. Equality and reversed numerical order witness both policies on a nonempty carrier. Their conflict relies on nonemptiness, and the numerical model gives no witness under strong supplementation.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.discrete",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.atomless_order",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.atomism_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.extensionality",
+    "source": "smid-2021",
+    "locator": "Pp. S4358–S4359, MD4, MA1–MA5, MT1 and the argument by contrapositive of MA4.",
+    "assessment": "Smid’s extensionality discussion uses sameness of proper parts for composites. The proof here adapts the supplementation argument to sameness of overlap profiles, then applies the MD4 test to obtain uniqueness without assuming MA5. The chain showing the weakness of order alone is a library example.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.extensionality",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Mereology.fusion_unique",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Mereology.order_alone_insufficient",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.gunk_iff_no_atom",
+    "source": "sider-gunk-1993",
+    "locator": "Author manuscript p. 2, two formulations of atomless gunk immediately before the gunk-world proposal.",
+    "assessment": "Sider explicitly describes a gunky object both by absence of atomic parts and by every part having proper parts. The Lean equivalence formalizes these two tests. Negating atomism across the domain gives the further existential consequence, which permits atoms elsewhere.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.gunk_iff_no_atom",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Mereology.not_atomic_iff_gunk",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.proper_strict",
+    "source": "sider-gunk-1993",
+    "locator": "Author manuscript pp. 1–2, atom as an object with no proper part.",
+    "assessment": "Being without proper parts supplies the meaning of an atom. The strict order calculation, identification with a minimal element and induction to an atomic part are library deductions. The last requires well-founded descent and therefore does not apply to every mereological order.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.proper_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.atom_iff_fundamental",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.atomic_of_wellFounded",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.weak_of_strong",
+    "source": "smid-2021",
+    "locator": "Pp. S4358–S4359, MD1–MD3 and MA1–MA4, especially the contrapositive of MA4.",
+    "assessment": "The definitions of overlap and strong supplementation supply the premises. The weaker remainder condition follows using antisymmetry. Recovering the order from inclusion of whole overlap profiles depends on allowing all objects as tests and uses no claim of unrestricted composition.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.weak_of_strong",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.strong_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.dual_failure",
+    "source": "descartes-1641",
+    "locator": "Sixth Meditation, paragraph on clear conceptions of thinking self and extended body, Bennett version PDF p. 30.",
+    "assessment": "Descartes’ contrast between the thinking self and extended body motivates the categories. Primitive bearer classifications and the rule restricting physical properties to material bearers do the inferential work. Each biconditional separately demands a positive instance of the other side of the proposed duality.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.dual_failure",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.substance_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.property_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.dual_realization",
+    "source": "chalmers-1995",
+    "locator": "Linked PDF p. 11, naturalistic dualism and bridging principles.",
+    "assessment": "Chalmers’s psychophysical bridges motivate considering co-instantiation of different kinds. One shared bearer demonstrates compatibility with local sufficiency. The exclusion witnesses follow from the library’s type and subject classifications and give no derivation of substance dualism from naturalistic dualism.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.dual_realization",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.token_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.type_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.identity_realized",
+    "source": "kim-1989",
+    "locator": "The Myth of Nonreductive Materialism, pp. 38–39, indexed scan on nomological sufficiency and structure-specific laws.",
+    "assessment": "Kim’s distinction motivates testing a weaker realization condition. The inventory permits a mental property to realize itself and makes the realizer share the bearer. The common and coincident models exploit the difference between an inventory entry and its extension to refute the converse.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.identity_realized",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.realized_token",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.common_identity",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.coincident",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.identity_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.laws_realize",
+    "source": "kim-1989",
+    "locator": "The Myth of Nonreductive Materialism, pp. 37–38, indexed PDF pp. 8–9, discussion of the disjunction move.",
+    "assessment": "Forgetting one direction of a law gives a sufficient condition. The converse constructs the union of suitable realizers within each class, adapting a move Kim discusses but sets aside. Closure under such unions assumes away the question whether they determine genuine physical properties.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.laws_realize",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.disjunctive_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.single_iff",
+    "source": "kim-1989",
+    "locator": "The Myth of Nonreductive Materialism, pp. 38–39, indexed PDF pp. 9–10, species-specific psychophysical biconditionals.",
+    "assessment": "Kim’s structure types are represented by a classification of bearers. A single class removes relativization and a refinement restricts the same laws to fewer cases. The last implication depends on the same-bearer convention for realization.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.single_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.refine_laws",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.local_token",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.split_realized",
+    "source": "kim-1989",
+    "locator": "The Myth of Nonreductive Materialism, p. 38, indexed PDF p. 9, contrast between sufficient states and species-specific laws.",
+    "assessment": "Two chosen physical kinds provide the separate realization and failure-of-coverage computations. Their combination sharpens Kim’s distinction into a strict comparison within one class. The vocabulary lacks the physical disjunction that would remove this counterexample.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.split_realized",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.no_uniform",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.law_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Nominalism.maximal_iff",
+    "source": "rodriguez-pereyra-1999",
+    "locator": "Sections 1.1–1.2, property classes, maximality and the imperfect community difficulty, indexed passages.",
+    "assessment": "The library compares two reconstructions of property extensions. Maximality rewrites closure, and the link, exhaustiveness and perfection clauses divide the two inclusions. Their conjunction allows the identity test to transfer without establishing the adequacy of maximal communities as a theory of properties.",
+    "results": [
+      {
+        "name": "PhilLib.Nominalism.maximal_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nominalism.predicate_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nominalism.cluster_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nominalism.agreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nominalism.pii_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Nominalism.triangle_sharing",
+    "source": "rodriguez-pereyra-1999",
+    "locator": "Resemblance Nominalism and the Imperfect Community, §1.2, Table 2 and the discussion of the pairwise criterion.",
+    "assessment": "The imperfect community objection survives the stronger condition that each resemblance be explained by a shared predicate. Table 2 supplies the three-element incidence matrix. The formal result adds the link and cluster conditions on this fixed domain. The strict comparison adds a common positive instance and depends on keeping the predicate inventory fixed.",
+    "results": [
+      {
+        "name": "PhilLib.Nominalism.triangle_sharing",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nominalism.imperfect",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Nominalism.common_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.local_of_stable",
+    "source": "plantinga-necessity-1978",
+    "locator": "The Nature of Necessity, ch. X, pp. 214–215, (34)–(39), maximal greatness and excellence, indexed text.",
+    "assessment": "The forward argument is represented by a proposition whose truth requires its necessity. Possibility, actuality and necessity then have distinct frame requirements. Restricting global stability to a point and both deductions from possible negation are local tests of that representation. Exemplification by an individual has dropped out.",
+    "results": [
+      {
+        "name": "PhilLib.Ontological.local_of_stable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.possible_necessity",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ontological.forward_actual",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ontological.forward_necessary",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ontological.reverse_necessary",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.reverse_actual",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.premises_conflict",
+    "source": "plantinga-necessity-1978",
+    "locator": "Chapter X, pp. 218–219, (49)–(54), rival possibility arguments as motivation.",
+    "assessment": "Plantinga’s rival property premises motivate testing an opposing possibility. Simply negating the same proposition is a library substitution. Serial Euclidean frames, a reflexive transitive counterexample and a local two-world test distinguish the roles of global stability, frame strength and separate satisfiability.",
+    "results": [
+      {
+        "name": "PhilLib.Ontological.premises_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.s4_both_premises",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.two_world_trilemma",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Persistence.all_parts_unsliced",
+    "source": "sider-1997",
+    "locator": "Author manuscript pp. 9–10, atemporal formulation of instantaneous temporal parts, especially clauses (ii)–(iii).",
+    "assessment": "Sider provides the confinement and overlap requirements. A persisting bearer with all its fixed parts present at each date cannot supply a confined part. The conflict also needs examples of both slice policies in that particular atemporal background.",
+    "results": [
+      {
+        "name": "PhilLib.Persistence.all_parts_unsliced",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Persistence.persistence_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Persistence.sliced_fusion",
+    "source": "sider-1997",
+    "locator": "Author manuscript pp. 9–10, atemporal formulation and the consequence on p. 10 with note 20.",
+    "assessment": "Sider discusses fusion under atemporal temporal locality. Lean starts instead with slices already supplied at each occupied instant and uses overlap to recover the whole. Overlap of confined objects forces agreement of dates because their common part has a nonempty lifespan inherited by both.",
+    "results": [
+      {
+        "name": "PhilLib.Persistence.sliced_fusion",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Persistence.same_time",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.Split.branches",
+    "source": "parfit-1984",
+    "locator": "Reasons and Persons, ch. 12, §89, pp. 254–256, My Division.",
+    "assessment": "Parfit’s branching case becomes one source and two later stages linked by continuity. The trilemma adds separate models for each deletion. Requiring one label per stage and one stage per label at a date excludes readings with different people sharing the earlier stage.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.Split.branches",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.Split.fission_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.continuous_transitive",
+    "source": "parfit-1984",
+    "locator": "Reasons and Persons, ch. 10, §78, pp. 205–207, transitivity and the Psychological Criterion, PDF pp. 223–224.",
+    "assessment": "Parfit appeals to chains of strong connectedness to secure transitivity. Lean admits an arbitrary direct edge as a one-step chain and concatenates positive-length paths. Exact recovery of the edge relation under transitivity follows without any threshold, causal test or identity verdict.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.continuous_transitive",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.direct_implies_continuous",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.direct_iff_transitive",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.excludes_fission",
+    "source": "parfit-1984",
+    "locator": "Chapter 12, p. 266, the nonbranching reply to Williams.",
+    "assessment": "The nonbranching reply is reconstructed as a constraint on competing successors at one date. Single-stage identity with preservation and the explicit uniqueness filter each rule out such a split. Only the exact test for a change in the relation needs the forward-time assumption.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.excludes_fission",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.uniqueness_iff_no_fission",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.unique_excludes_fission",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.memory_strict",
+    "source": "reid-1785",
+    "locator": "Essays on the Intellectual Powers of Man, Essay III, ch. 6, brave officer paragraph, linked excerpt p. 2.",
+    "assessment": "Reid’s three episodes give the failure of transitivity recreated at the first three numerical stages. The comparison extends the pattern to the entire successor relation. The label result generalizes separately by composing equalities along any finite chain.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.memory_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.preserves_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Positions.induction_iff",
+    "source": "dedekind-1888",
+    "locator": "English translation, §§71, 80 and 132, including the injection argument on printed p. 46.",
+    "assessment": "Induction is recast as full generation from a distinguished base. The iteration-count argument adapts Dedekind’s injectivity reasoning to external natural indices without assuming generation. Locating and recounting coordinates are the library’s checks on the selected inverse.",
+    "results": [
+      {
+        "name": "PhilLib.Positions.induction_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Positions.distinct",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Positions.located",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Positions.counted",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Positions.invariant_iff",
+    "source": "dedekind-1888",
+    "locator": "English translation, §§73, 132 and 134, abstraction from elements and similarity of presentations.",
+    "assessment": "Dedekind motivates comparing corresponding positions. Valuation agreement under every structure-preserving map becomes pointwise agreement on numeral terms. Tagged implementations separate literal equality from agreement in position, without deciding the ontology of numbers.",
+    "results": [
+      {
+        "name": "PhilLib.Positions.invariant_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Positions.codes_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Positions.terms",
+    "source": "dedekind-1888",
+    "locator": "English translation, §§126 and 132, recursion and similarity of simply infinite systems, PDF pp. 48 and 51–52.",
+    "assessment": "Preservation of iterates checks the coordinate definition of transport. Invertibility realizes Dedekind’s similarity argument, and uniqueness combines generation with the recursion principle for maps preserving both chosen operations. Full generation is stronger than a first-order induction scheme.",
+    "results": [
+      {
+        "name": "PhilLib.Positions.terms",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Positions.inverse",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Positions.categorical",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Prevention.cost_iff",
+    "source": "rowe-1979",
+    "locator": "P. 336, premises 1–2 concerning prevention, loss of a greater good and comparable harm, linked PDF p. 3.",
+    "assessment": "The action-level statement of gratuitousness represents Rowe’s two qualifications on the very same available plan. Classical quantifier negation supplies the cost equivalence. Since a free plan already witnesses preventability, the final exclusion can dispense with a separate power premise.",
+    "results": [
+      {
+        "name": "PhilLib.Prevention.cost_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Prevention.gratuitous_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Prevention.knowledge_good",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.instantiates_iff",
+    "source": "williams-1953",
+    "locator": "On the Elements of Being I, p. 9 (PDF p. 8), grouping by precise similarity.",
+    "assessment": "Williams’s grouping of similars is implemented by a quotient whose instances have exactly resembling representatives. This assumes an equivalence relation and chooses a class construction. The two further results identify shared classes and bundle extensionality in that representation.",
+    "results": [
+      {
+        "name": "PhilLib.Qualities.instantiates_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Qualities.common_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Qualities.pii_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.particular_implies",
+    "source": "williams-1953",
+    "locator": "On the Elements of Being I, p. 9 (PDF p. 8), groups (1) and (2), concurrence and precise similarity.",
+    "assessment": "The distinction between concurrent qualities and exact similarity leaves several possible criteria of bundle identity. Exclusive ownership works when there are no empty bundles. Recovering numerical quality agreement from qualitative agreement requires the extra uniqueness assumption.",
+    "results": [
+      {
+        "name": "PhilLib.Qualities.particular_implies",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Qualities.pii_implies",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Qualities.bundle_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.shared_implies",
+    "source": "williams-1953",
+    "locator": "On the Elements of Being I, linked PDF pp. 4–8, lollipop colors, concurrence and precise similarity.",
+    "assessment": "Williams’s distinct yet matching color instances motivate separating sharing one quality from sharing a kind. Reflexivity supplies the forward direction and unique representation adds its converse. The conflict is with actual common ownership in one inventory, which is stronger than the possibility that a universal have multiple instances.",
+    "results": [
+      {
+        "name": "PhilLib.Qualities.shared_implies",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Qualities.shared_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Qualities.sharing_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Substance.all_iff",
+    "source": "wiggins-1967",
+    "locator": "Identity and Spatio-Temporal Continuity, pp. 1–2, linked PDF pp. 7–8, introduction of a covering concept.",
+    "assessment": "Wiggins asks which sortal can cover an identity judgment. Here the model independently fixes the bearer, so the equivalences measure whether the supplied criteria recover that assignment. A changing phase excludes the universal test given this prior soundness constraint.",
+    "results": [
+      {
+        "name": "PhilLib.Substance.all_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Substance.classification_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Substance.some_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Substance.phase_excludes",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.Profile.invariant_strict_shared",
+    "source": "shagrir-2002",
+    "locator": "Author manuscript §§1–3, scenarios (II) and (III), especially pp. 14–15 and 20 on the rival matchings.",
+    "assessment": "Shagrir uses a swap of local duplicates and a case in which the only physical match fails mentally. Both strict comparisons reconstruct those patterns with two Boolean indices, unary profiles and explicit realizations of the stronger tests. They establish strictness on this model class.",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.Profile.invariant_strict_shared",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Supervenience.Profile.shared_strict_separate",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.classify_weak",
+    "source": "moyer-2008",
+    "locator": "Manuscript p. 3, §I, characterization by a function for each world versus one common function.",
+    "assessment": "The within-world implication realizes Moyer’s functional reading by composing profiles with world-specific labels. The exact test for cross-world agreement is a library result. It compares labels only where the two worlds actually realize the same input.",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.classify_weak",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Supervenience.match_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.intermediate_of_isomorphic",
+    "source": "shagrir-2002",
+    "locator": "Author manuscript §§2–3, pp. 14–15 and 20–21, shared versus universal matching and local twins.",
+    "assessment": "The first two implications transfer Shagrir’s hierarchy to unary profiles on a common domain. The final within-world argument uses his swap pattern, which requires the swap to preserve all admitted physical structure. Applying individual determination pointwise and specializing to the identity permutation give the other two library consequences.",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.intermediate_of_isomorphic",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Supervenience.weakGlobal_of_intermediate",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Supervenience.isomorphic_of_strong",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.global_of_isomorphic",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.weak_of_isomorphic",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.weak_of_strong",
+    "source": "moyer-2008",
+    "locator": "Manuscript §I, pp. 3–5, the implication quoted from Kim and the two-world objection before recombination.",
+    "assessment": "Moyer reports the strong-to-weak implication from Kim. The finite flip reconstructs the objection to the converse that Moyer examines critically, without imposing recombination. Requiring each physical value to identify its world supplies an independent bridge in Lean.",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.weak_of_strong",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Supervenience.strong_of_weak",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.weak_not_strong",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Taste.anchor_iff",
+    "source": "hume-1757",
+    "locator": "Of the Standard of Taste, ST 23, Mil 241, the joint verdict of true judges.",
+    "assessment": "Hume lists qualifications for a true judge. Treating qualification as an external predicate permits a chosen judge to serve as the reference point. A third dissenting observer then separates restricted from general agreement without deriving the qualifications.",
+    "results": [
+      {
+        "name": "PhilLib.Taste.anchor_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Taste.qualified_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Taste.disagreement_independent",
+    "source": "hume-1757",
+    "locator": "Of the Standard of Taste, ST 23–24, Mil 241, joint verdict and the identification of qualified critics.",
+    "assessment": "The independent description and response assignments and the constant standard of correctness are supplied by PhilLib. Once actual responses diverge, copying them cannot coincide with a fixed verdict for all observers. This constraint does not establish disagreement among Hume’s true judges.",
+    "results": [
+      {
+        "name": "PhilLib.Taste.disagreement_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Taste.correctness_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Taste.formal_context",
+    "source": "walton-1970",
+    "locator": "Categories of Art, §§II–III, especially the imagined guernicas, linked PDF p. 15.",
+    "assessment": "Walton’s example motivates holding visible form fixed while varying the category of assessment. The strict test implements that contrast by letting a verdict copy its category. Projection and the exact criterion for redundancy of the category follow from quantification over all such verdicts.",
+    "results": [
+      {
+        "name": "PhilLib.Taste.formal_context",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Taste.category_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Taste.contextual_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.TemporalOntology.growth",
+    "source": "loss-2021",
+    "locator": "Stage setting, §2.1, The growing-block theory, GB1 and GB2, indexed author manuscript p. 2 and following.",
+    "assessment": "Loss separates fresh existence from persistence. The accumulated inventory ensures persistence by transitivity and is least among expanding inventories containing the local occupants. The further agreement test concerns constant populations and permits a stock with no new labels.",
+    "results": [
+      {
+        "name": "PhilLib.TemporalOntology.growth",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.least",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.constant_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.TemporalOntology.proper_of_fresh",
+    "source": "loss-2021",
+    "locator": "Stage setting, §2.1, The growing-block theory, GB1 and GB2, indexed manuscript following the two Broad quotations.",
+    "assessment": "The two clauses yield strict inclusion when represented along a single chronology. The predecessor condition, failure at a limit, separation from mere accumulation and conflict with an eternal stock are library tests. The limit fails novelty even though every particular earlier stock is smaller.",
+    "results": [
+      {
+        "name": "PhilLib.TemporalOntology.proper_of_fresh",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.predecessor_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.limit_separates",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.fresh_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.fresh_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Witnesses.none_iff",
+    "source": "kripke-1965",
+    "locator": "Semantical Analysis of Intuitionistic Logic I, pp. 95–96, clauses (e)–(f), indexed PDF pp. 4–5.",
+    "assessment": "The no-witness criterion specializes Kripke’s forcing clauses to a constant family of candidates. The density equivalence uses classical reasoning about extensions. The two implications involving a fixed candidate retain its availability throughout, which is stronger than availability of some witness at a later stage.",
+    "results": [
+      {
+        "name": "PhilLib.Witnesses.none_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Witnesses.dense",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Witnesses.present_named",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Witnesses.named_irrefutable",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Worlds.actual_iff",
+    "source": "lewis-1986",
+    "locator": "On the Plurality of Worlds, §1.9, pp. 92–93 in the digitized text, the indexical analysis.",
+    "assessment": "Lewis locates actuality at the world of utterance. The library implements this by worldmates of a speaker already placed in that world. Reaching an outsider also needs another inhabited world and a comprehensive quantifier range.",
+    "results": [
+      {
+        "name": "PhilLib.Worlds.actual_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Worlds.other_world",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Worlds.worldbound",
+    "source": "lewis-1986",
+    "locator": "On the Plurality of Worlds, §1.6, pp. 69–70, maximal sums and worldmates, with the qualification concerning universals just before §1.6.",
+    "assessment": "Lewis uses nonoverlap to motivate maximality. The atlas derives nonoverlap from closure, connectedness and extensionality of world membership. Recovering isolation and exact co-membership and proving the tie laws depend on those choices and coverage of the selected individuals. No unrestricted stock of universals is required.",
+    "results": [
+      {
+        "name": "PhilLib.Worlds.worldbound",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Worlds.maximal_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Worlds.concrete_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Worlds.tie_equivalence",
+        "origin": "local"
+      }
+    ]
+  }
+]

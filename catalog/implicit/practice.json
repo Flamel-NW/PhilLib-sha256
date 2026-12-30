@@ -1,0 +1,1696 @@
+[
+  {
+    "theorem": "PhilLib.Intention.alert_strict",
+    "kind": "model",
+    "term": "PhilLib.Intention.switchCase",
+    "analysis": "Changing only the predicted alert adds a foreseen outcome because both other descriptions always pass this particular filter.",
+    "probes": [
+      "hp_dark"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.foresight_iff",
+    "kind": "model",
+    "term": "PhilLib.Intention.switchCase",
+    "analysis": "The coincidence for an unanticipated alert relies on foresight already covering the switch and illumination. Arbitrary foresight can also omit a means.",
+    "probes": [
+      "hp_dark"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.plan_iff",
+    "kind": "definition",
+    "term": "PhilLib.Intention.switchCase",
+    "analysis": "The complement of alert exhausts this three-description plan. Additional irrelevant descriptions would invalidate that characterization.",
+    "probes": [
+      "hp_dark"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.same_plan",
+    "kind": "definition",
+    "term": "PhilLib.Intention.switchCase",
+    "analysis": "Adoption depends on ends and means alone. Replacing all predictions preserves the plan extension.",
+    "probes": [
+      "hp_dark"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Histories.controller",
+    "kind": "model",
+    "term": "PhilLib.Histories.branches",
+    "analysis": "The two decision branches agree on past and law by construction. Distinct past labels can remove an alternative with the very same controller.",
+    "probes": [
+      "hp_past"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Histories.deterministic_strict",
+    "kind": "model",
+    "term": "PhilLib.Histories.Binary",
+    "analysis": "A constant action readout can hide changes of future. Requiring settlement for every endomorphism of futures eliminates this gap.",
+    "probes": [
+      "hp_readout"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Histories.fixes",
+    "kind": "field",
+    "term": "PhilLib.Histories.Model",
+    "analysis": "A single function from futures to acts rules out outcome differences at identical futures. Its injectivity is unused.",
+    "probes": [
+      "hp_readout"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Histories.responsibility",
+    "kind": "definition",
+    "term": "PhilLib.Histories.Requires",
+    "analysis": "The contradiction needs settled actions only at positively attributed histories. Determination of entire futures is excessive.",
+    "probes": [
+      "hp_settled"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Histories.settled_iff",
+    "kind": "definition",
+    "term": "PhilLib.Histories.access",
+    "analysis": "Alternatives range over the whole equality class of past and laws. Restricting this class changes what a settled choice reveals.",
+    "probes": [
+      "hp_past"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Initiation.direct_strict",
+    "kind": "definition",
+    "term": "PhilLib.Initiation.Source",
+    "analysis": "The relay counts because a source may initiate an earlier event. Merely placing the target on a zero-length path would not supply initiating production.",
+    "probes": [
+      "hp_empty_path"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Initiation.event_iff",
+    "kind": "definition",
+    "term": "PhilLib.Initiation.link",
+    "analysis": "Every causal path has a final event edge. Reflexive reachability permits an empty path even without a producer.",
+    "probes": [
+      "hp_empty_path"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Initiation.exclusion",
+    "kind": "definition",
+    "term": "PhilLib.Initiation.Exclusive",
+    "analysis": "Uniqueness blocks agent and event production through disjoint tags. A ban on mixed pairs at the target suffices without same-kind uniqueness.",
+    "probes": [
+      "hp_kinds"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Initiation.independent",
+    "kind": "model",
+    "term": "PhilLib.Initiation.pair",
+    "analysis": "Independent switches for the two producer tags permit the joint cell. Barring mixed production alone removes it.",
+    "probes": [
+      "hp_kinds"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.action_iff",
+    "kind": "definition",
+    "term": "PhilLib.Intention.Intended",
+    "analysis": "Induction starts at a goal. A cycle of candidate means cannot generate an intention without an end.",
+    "probes": [
+      "hp_cycle"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.aim_strict",
+    "kind": "model",
+    "term": "PhilLib.Intention.lamp",
+    "analysis": "The flip is adopted as a means but not an end. Even zero foresight leaves that strictness witness intact.",
+    "probes": [
+      "hp_dark"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.closure",
+    "kind": "definition",
+    "term": "PhilLib.Intention.Intended",
+    "analysis": "Minimal closure quantifies over every closed superset including the inductively generated one. Testing just the full set misses ungrounded cycles.",
+    "probes": [
+      "hp_cycle"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.foresight_strict",
+    "kind": "model",
+    "term": "PhilLib.Intention.lamp",
+    "analysis": "Universal foresight makes the forward implication automatic in this episode. The same means can be intended without being predicted on another plan.",
+    "probes": [
+      "hp_dark"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.commitment_iff",
+    "kind": "field",
+    "term": "PhilLib.Intention.Prospect",
+    "analysis": "Preservation of prior adoption supplies one direction before the omission test begins. An omission condition alone cannot prevent lost prior intentions.",
+    "probes": [
+      "hp_finish"
+    ],
+    "lemmas": [
+      "PhilLib.Intention.preserves_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.keeps",
+    "kind": "field",
+    "term": "PhilLib.Intention.Prospect",
+    "analysis": "Each completion must retain prior goals as intentions and carry over means to adopted ends. Literal preservation of all goals and links is stronger.",
+    "probes": [
+      "hp_finish"
+    ],
+    "lemmas": [
+      "PhilLib.Intention.preserves_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.settled_iff",
+    "kind": "field",
+    "term": "PhilLib.Intention.Prospect",
+    "analysis": "Agreement gives a possible instance of every required step through the live field. Empty completions break this direction.",
+    "probes": [
+      "hp_no_finish"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.ticket_strict",
+    "kind": "model",
+    "term": "PhilLib.Intention.trip",
+    "analysis": "The ticket is introduced in every completion but omitted from the prior plan. Keeping just one departure preserves this extra commitment.",
+    "probes": [
+      "hp_one_train"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.train_iff",
+    "kind": "model",
+    "term": "PhilLib.Intention.trip",
+    "analysis": "The completion index is encoded in the sole train edge. Selecting one completion fixes that service independently of the other one.",
+    "probes": [
+      "hp_one_train"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.train_strict",
+    "kind": "model",
+    "term": "PhilLib.Intention.trip",
+    "analysis": "Distinct admissible departures witness the difference between universally required and merely possible steps. A singleton family collapses it.",
+    "probes": [
+      "hp_one_train"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.causal_strict",
+    "kind": "field",
+    "term": "PhilLib.Reasons.Episode",
+    "analysis": "Guidance entails causation by a record field. The strict witness further needs a taken cause that fails to guide.",
+    "probes": [
+      "hp_guidance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.explanation_strict",
+    "kind": "field",
+    "term": "PhilLib.Reasons.Episode",
+    "analysis": "Existential transfer reuses the guiding reason as cause. An implication on taken reasons suffices even without global causal guidance.",
+    "probes": [
+      "hp_guidance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.factive_iff",
+    "kind": "definition",
+    "term": "PhilLib.Reasons.Factive",
+    "analysis": "Obtaining is the only additional conjunct in factive motivation. Favoring the action remains independent of this comparison.",
+    "probes": [
+      "hp_against"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.independent",
+    "kind": "model",
+    "term": "PhilLib.Reasons.casesFour",
+    "analysis": "Independent truth and guidance coordinates yield all four cells with favoring fixed. Removing favoring even allows an obtaining motive with no normative support.",
+    "probes": [
+      "hp_against"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.nondeviance",
+    "kind": "field",
+    "term": "PhilLib.Reasons.Episode",
+    "analysis": "The forward link from motive to causal reason is supplied by guidedCause, so the stated test only checks the converse on taken reasons.",
+    "probes": [
+      "hp_guidance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.overlap_strict",
+    "kind": "model",
+    "term": "PhilLib.Reasons.Episode",
+    "analysis": "Strictness exploits distinct candidates for the favorable reason and the motivating reason. A singleton reason domain forces overlap.",
+    "probes": [
+      "hp_one_reason"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.plan_iff",
+    "kind": "definition",
+    "term": "PhilLib.Reasons.Rationalized",
+    "analysis": "Goal coverage and means closure force one inclusion. The upper bound rules out guided descriptions beyond the plan.",
+    "probes": [
+      "hp_extra"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.agreement_iff",
+    "kind": "definition",
+    "term": "PhilLib.Art.Follows",
+    "analysis": "Institutional status requires an artifact and conferral by an official. Strictly earlier predecessors make the recursive agreement test decisive.",
+    "probes": [
+      "hp_art_cycle"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.first_iff",
+    "kind": "definition",
+    "term": "PhilLib.Art.Historical",
+    "analysis": "Derivations must start from an admitted seed. Even a self-supporting practice cannot create that starting work.",
+    "probes": [
+      "hp_art_cycle"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.independent",
+    "kind": "model",
+    "term": "PhilLib.Art.sample",
+    "analysis": "The archive permits conferral without a historical link and historical following without conferral. Requiring historical credentials for conferral removes the former.",
+    "probes": [
+      "hp_conferral"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.least_iff",
+    "kind": "definition",
+    "term": "PhilLib.Art.Closed",
+    "analysis": "Least closure excludes self-support even when a larger closed class exists. This aspect of induction survives cyclic links.",
+    "probes": [
+      "hp_art_cycle"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.recursion_iff",
+    "kind": "definition",
+    "term": "PhilLib.Art.Follows",
+    "analysis": "Uniqueness among recursive solutions uses well-founded dates. Allow a self-link without seeds and both empty and full extensions solve the relaxed equation.",
+    "probes": [
+      "hp_art_cycle"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.category_iff",
+    "kind": "definition",
+    "term": "PhilLib.Taste.Contextual",
+    "analysis": "Recovering the category partition uses the category itself as a possible verdict. A one-value response language cannot distinguish categories.",
+    "probes": [
+      "hp_value"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.contextual_strict",
+    "kind": "model",
+    "term": "PhilLib.Taste.Contextual",
+    "analysis": "The example gives the category full identifying power and the response two values. Restricting responses to a singleton erases strictness.",
+    "probes": [
+      "hp_value"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.disagreement_independent",
+    "kind": "field",
+    "term": "PhilLib.Taste.Panel",
+    "analysis": "The two conjunctive tests share a response-verdict identity condition. A common verdict does not force the judges to report it.",
+    "probes": [
+      "hp_panel"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.formal_context",
+    "kind": "definition",
+    "term": "PhilLib.Taste.Formal",
+    "analysis": "Agreement on the enriched input always includes agreement on form. The size of the value domain affects only the reverse transfer.",
+    "probes": [
+      "hp_value"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.standard_iff",
+    "kind": "definition",
+    "term": "PhilLib.Taste.Shared",
+    "analysis": "A standard is recovered only on descriptions realized by the panel. Neither its values elsewhere nor agreement with personal response follows.",
+    "probes": [
+      "hp_panel"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.forget",
+    "kind": "field",
+    "term": "PhilLib.Art.Provenance",
+    "analysis": "Forgetting title uses the records field to turn an authorized plan into a recorded intention. No completeness of authorized plans is needed.",
+    "probes": [
+      "hp_title"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.preservation_iff",
+    "kind": "definition",
+    "term": "PhilLib.Art.screened",
+    "analysis": "Closure is tested under the original links because authorized links are already sound. Authorizing every recorded intention makes filtering inert.",
+    "probes": [
+      "hp_title"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Art.standing_strict",
+    "kind": "model",
+    "term": "PhilLib.Art.visitor",
+    "analysis": "The borrowed object loses its only plan when the visitor lacks title. Giving every intention a title holder precludes this strictness.",
+    "probes": [
+      "hp_title"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Taste.qualified_strict",
+    "kind": "definition",
+    "term": "PhilLib.Taste.Among",
+    "analysis": "A dissenting third response is left untested. With proposition-valued reports every omitted judge in a nonsingleton population permits such a separation.",
+    "probes": [
+      "hp_judges"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Agency.independent",
+    "kind": "field",
+    "term": "PhilLib.Agency.Situation",
+    "analysis": "The override policy may depend on the contemplated decision. A standby policy makes absence of actual interference compatible with a lack of alternatives.",
+    "probes": [
+      "hp_pap"
+    ],
+    "lemmas": [
+      "PhilLib.Agency.eligible_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Agency.pap_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Agency.ActualSuffices",
+    "analysis": "The conflict relies on positive attribution at an unblocked case lacking alternatives. Restricting eligibility avoids the conflict exactly when all such cases are excluded.",
+    "probes": [
+      "hp_pap"
+    ],
+    "lemmas": [
+      "PhilLib.Agency.eligible_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Character.coverage",
+    "kind": "model",
+    "term": "PhilLib.Character.Profile",
+    "analysis": "Necessity of full coverage exploits arbitrary profiles that can fail at an omitted circumstance. When there is only one circumstance a single good episode already settles disposition.",
+    "probes": [
+      "hp_character"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Character.episode_independent",
+    "kind": "model",
+    "term": "PhilLib.Character.Profile",
+    "analysis": "A good episode can coexist with misconduct elsewhere only if circumstances can differ. On one circumstance it already entails general conformity.",
+    "probes": [
+      "hp_character"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Character.motive_strict",
+    "kind": "definition",
+    "term": "PhilLib.Character.ActsWell",
+    "analysis": "Conformity can leave understanding or motive unsatisfied, but a counterexample needs at least one circumstance. Strictness disappears on the empty domain.",
+    "probes": [
+      "hp_no_case"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.cost_frontier",
+    "kind": "model",
+    "term": "PhilLib.Consequences.Curriculum",
+    "analysis": "The fee frontier reflects fixed benefits of two and three and charging only mixed codes. The smaller gain sets the indifference point.",
+    "probes": [
+      "hp_teaching"
+    ],
+    "lemmas": [
+      "PhilLib.Consequences.teaching_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.teaching_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Consequences.teach",
+    "analysis": "The stated fee of three is sufficient. Conflict with the zero-fee curriculum holds for exactly the charges above two.",
+    "probes": [
+      "hp_teaching"
+    ],
+    "lemmas": [
+      "PhilLib.Consequences.teaching_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.teaching_tie",
+    "kind": "definition",
+    "term": "PhilLib.Consequences.Net",
+    "analysis": "Weak optimality admits both codes at equality. Strict preference at the boundary would discard the shared winner.",
+    "probes": [
+      "hp_teaching"
+    ],
+    "lemmas": [
+      "PhilLib.Consequences.teaching_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.distributed_iff",
+    "kind": "model",
+    "term": "PhilLib.Complaints.burden",
+    "analysis": "Distribution wins because each burden of three is below the concentrated peak. A peak of four also suffices.",
+    "probes": [
+      "hp_concentrated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.matched",
+    "kind": "definition",
+    "term": "PhilLib.Complaints.Reject",
+    "analysis": "The challenger selects one objection that exceeds all rival complaints. With no claimants acceptance is universal even without a peak.",
+    "probes": [
+      "hp_no_complaints"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.reversal",
+    "kind": "definition",
+    "term": "PhilLib.Complaints.MaxBetter",
+    "analysis": "Variation within the pair lets one high complaint dominate while total burden falls. Equal burdens rule this out.",
+    "probes": [
+      "hp_equal_burdens"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.tie",
+    "kind": "model",
+    "term": "PhilLib.Complaints.Pair",
+    "analysis": "One unchanged peak can hide a strict improvement elsewhere. The two entries must be able to move separately.",
+    "probes": [
+      "hp_equal_burdens"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.unanimity",
+    "kind": "definition",
+    "term": "PhilLib.Complaints.MaxBetter",
+    "analysis": "Lowering both coordinates lowers the maximum. The converse gap requires unequal individual changes and vanishes on diagonal pairs.",
+    "probes": [
+      "hp_equal_burdens"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.utility_conflict",
+    "kind": "model",
+    "term": "PhilLib.Complaints.welfare",
+    "analysis": "The bounded subtraction rule rewards a lower total even when the peak rises. Lowering five to four retains the conflict without any truncation.",
+    "probes": [
+      "hp_concentrated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.total_iff",
+    "kind": "definition",
+    "term": "PhilLib.Consequences.Unbeaten",
+    "analysis": "A strict welfare improvement is defined by the same natural score that Act maximizes. Complementation works even without fixed sizes.",
+    "probes": [
+      "hp_constant"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.uniform_conflict",
+    "kind": "model",
+    "term": "PhilLib.Consequences.Code",
+    "analysis": "Equal components bind two decisions together. With independent choices the same gains permit a common optimum.",
+    "probes": [
+      "hp_free_code"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.welfare_conflict",
+    "kind": "model",
+    "term": "PhilLib.Consequences.menu",
+    "analysis": "The menu increases total welfare by less than the proportional increase in size. Equal sizes would preserve the same maximizing acts.",
+    "probes": [
+      "hp_constant"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.control_iff",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.OughtControl",
+    "analysis": "Testing every content includes the ideal row itself. At each world one nonempty action cell contained in that row guarantees all obligatory contents.",
+    "probes": [
+      "hp_empty_cell",
+      "hp_dead_control"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.control_possible",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.Ensure",
+    "analysis": "The existence clause supplies an actual feasible witness. A universal guarantee on an empty cell would prove even impossible contents.",
+    "probes": [
+      "hp_empty_cell"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.control_recovery",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.possible",
+    "analysis": "The proposed singleton control test is conditional on global liveness because a dead row defeats both universal principles regardless of other rows.",
+    "probes": [
+      "hp_dead_control"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.control_strict",
+    "kind": "model",
+    "term": "PhilLib.Deontic.Options",
+    "analysis": "The example permits uncontrolled branching at every point and no alternative action cell. A dead row elsewhere would hide the separation.",
+    "probes": [
+      "hp_dead_control"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.ability_iff",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.OughtImpliesCan",
+    "analysis": "Quantifying over all contents lets an ideal row separate disjoint alternatives. Valid contents alone miss this obstruction.",
+    "probes": [
+      "hp_vocabulary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.ability_strict",
+    "kind": "model",
+    "term": "PhilLib.Deontic.SharedSuccessor",
+    "analysis": "With identity feasibility every obligation needs the actual point to be ideal. A serial ideal row can miss it entirely.",
+    "probes": [
+      "hp_vocabulary"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.actual_only",
+    "kind": "model",
+    "term": "PhilLib.Deontic.SharedSuccessor",
+    "analysis": "Equality feasibility reduces the shared witness to the current world, turning the general intersection condition into reflexivity.",
+    "probes": [
+      "hp_row"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.box_dilemma_iff",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.Dilemma",
+    "analysis": "An empty ideal row boxes all predicates but a dilemma still needs two individually possible incompatible contents. A singleton carrier blocks these witnesses.",
+    "probes": [
+      "hp_one_act"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.dilemma_trilemma",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.Agglomerates",
+    "analysis": "Only agglomeration for the incompatible pair and ability for their conjunction generate the contradiction. Global closure is stronger than this step.",
+    "probes": [
+      "hp_pair"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.single_relation",
+    "kind": "model",
+    "term": "PhilLib.Deontic.OughtImpliesCan",
+    "analysis": "Using the identical relation as both standards reduces nonempty intersection to seriality. Distinct relations require an actual overlap.",
+    "probes": [
+      "hp_row"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.diminishing_iff_transfers",
+    "kind": "model",
+    "term": "PhilLib.Distribution.Scale",
+    "analysis": "The increasing scale prevents subtraction from clipping losses. Without it, two different losses can truncate to zero and a unit transfer can raise the additive score while the strict difference test fails.",
+    "probes": [
+      "hp_truncation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.leximin_total_reversal",
+    "kind": "model",
+    "term": "PhilLib.Distribution.Allocation",
+    "analysis": "The reversal trades a gain at the minimum against a fall in the total. Internally equal allocations cannot reverse.",
+    "probes": [
+      "hp_diagonal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.maximin_leximin",
+    "kind": "definition",
+    "term": "PhilLib.Distribution.Leximin",
+    "analysis": "The extra tie-break by the better-off recipient supplies strictness. Equal personal shares remove that degree of freedom.",
+    "probes": [
+      "hp_diagonal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.pareto_leximin",
+    "kind": "model",
+    "term": "PhilLib.Distribution.Allocation",
+    "analysis": "The leximin comparison forgets personal labels. Equal-share alternatives reduce it to improvement for both recipients.",
+    "probes": [
+      "hp_diagonal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.pareto_maximin_independent",
+    "kind": "definition",
+    "term": "PhilLib.Distribution.Pareto",
+    "analysis": "Independence needs freedom to improve just the higher share or to compensate one loss with a higher floor. Equal-share alternatives block both patterns.",
+    "probes": [
+      "hp_diagonal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.pareto_total",
+    "kind": "definition",
+    "term": "PhilLib.Distribution.Total",
+    "analysis": "Strict Pareto raises a sum because neither coordinate can fall. Reversing that inference fails outside the equal-share subdomain.",
+    "probes": [
+      "hp_diagonal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.priority_leximin_reversal",
+    "kind": "model",
+    "term": "PhilLib.Distribution.Bounded",
+    "analysis": "The reversal relies on unequal distributions and the chosen finite increasing transform. On equal allocations all admissible transforms rank by level.",
+    "probes": [
+      "hp_bounded"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.priority_total_reversal",
+    "kind": "model",
+    "term": "PhilLib.Distribution.priority",
+    "analysis": "The selected diminishing increments can outweigh a total gain. Equal shares within the scale bound force agreement instead.",
+    "probes": [
+      "hp_bounded"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.transfer_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Distribution.PigouDalton",
+    "analysis": "A single equal-sum improvement already forces what sum indifference bars. Richness beyond the pair (1,1) and (0,2) is unnecessary for incompatibility.",
+    "probes": [
+      "hp_balanced"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.independent",
+    "kind": "field",
+    "term": "PhilLib.DoubleEffect.Case",
+    "analysis": "Causal mediation and intentional adoption can be set separately. A bridge from every mediator to a chosen means removes the unintended mediated case.",
+    "probes": [
+      "hp_mediator",
+      "hp_four"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.means_block",
+    "kind": "field",
+    "term": "PhilLib.DoubleEffect.Case",
+    "analysis": "The good is an end by the aims field. Closure of intention then makes side-effect status alone sufficient to block harm as a means.",
+    "probes": [
+      "hp_harm"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.proportion_strict",
+    "kind": "definition",
+    "term": "PhilLib.DoubleEffect.Permitted",
+    "analysis": "Proportionality is a separate conjunct with no dependence on eligibility, intention or causal role. The means prohibition survives its deletion.",
+    "probes": [
+      "hp_harm",
+      "hp_four"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.common",
+    "kind": "definition",
+    "term": "PhilLib.DoubleEffect.CommonVictim",
+    "analysis": "The same episode may supply both existential witnesses. Requiring different episodes would already fail on a singleton with both roles.",
+    "probes": [
+      "hp_episode"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.common_strict",
+    "kind": "model",
+    "term": "PhilLib.DoubleEffect.Involvement",
+    "analysis": "A single victim can appear in two different episodes with disjoint roles. Collapsing episodes restores equivalence.",
+    "probes": [
+      "hp_episode"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.permitted_direct",
+    "kind": "field",
+    "term": "PhilLib.DoubleEffect.Involvement",
+    "analysis": "Strategic involvement is not tied to the harm mediating the good. Adding that implication rules out the permitted joint witness.",
+    "probes": [
+      "hp_strategic"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.liberal_paradox",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.Sen.Order",
+    "analysis": "The carrier demands a strict ranking. An asymmetric relation can realize all three constraints by leaving the social cycle intact.",
+    "probes": [
+      "hp_cycle_votes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.rights_conflict",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.Sen.Order",
+    "analysis": "Bundling both rights leaves the same cycle. Conflict needs an output condition that forbids it, even if weaker than full ranking.",
+    "probes": [
+      "hp_cycle_votes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.same_constraints",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.Decisive",
+    "analysis": "For these ballots the rights and unanimity force precisely the cycle edges. The comparison imposes no transitivity on their extensions.",
+    "probes": [
+      "hp_cycle_votes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.critical_average_reversal",
+    "kind": "model",
+    "term": "PhilLib.Population.Population",
+    "analysis": "A suitably high initial mean leaves room for a gain above the charge but below the mean. The construction varies the initial population with the charge.",
+    "probes": [
+      "hp_interval"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.critical_leximin_reversal",
+    "kind": "definition",
+    "term": "PhilLib.Population.ofTwo",
+    "analysis": "Fixed size cancels the charge while the aggregate representation erases distribution. The inherited reversal concerns leximin versus total welfare.",
+    "probes": [
+      "hp_aggregate"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.fixed_average",
+    "kind": "field",
+    "term": "PhilLib.Population.Population",
+    "analysis": "Positive size licenses strict cancellation after matching the sizes. A zero multiplier would erase every inequality.",
+    "probes": [
+      "hp_fixed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.fixed_critical",
+    "kind": "model",
+    "term": "PhilLib.Population.Fixed",
+    "analysis": "A common size makes the two critical charges equal. This cancellation needs no restriction on the coefficient.",
+    "probes": [
+      "hp_fixed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.mere_addition_reversal",
+    "kind": "definition",
+    "term": "PhilLib.Population.extend",
+    "analysis": "The model adds one person and a welfare increment to the aggregate. Total welfare rises while average welfare falls exactly when that increment is positive and below the prior mean.",
+    "probes": [
+      "hp_interval"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.two_average",
+    "kind": "definition",
+    "term": "PhilLib.Population.ofTwo",
+    "analysis": "Both outcomes represent two-person totals. Equal sums tie on average even when the distribution changes.",
+    "probes": [
+      "hp_aggregate"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.zero_critical",
+    "kind": "definition",
+    "term": "PhilLib.Population.Critical",
+    "analysis": "Zero charge gives total welfare on every pair. Varying size is essential to detect any positive charge uniformly.",
+    "probes": [
+      "hp_charge"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.detach_iff",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.DetachAt",
+    "analysis": "The universal consequent test includes the antecedent itself. Applying it to the actual singleton detects any different optimal point.",
+    "probes": [
+      "hp_singleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.reparation_conflict",
+    "kind": "model",
+    "term": "PhilLib.Deontic.Best",
+    "analysis": "Actual failure to go and a nonempty optimal set requiring going already defeat detachment for that failure. Neither telling clause enters this obstruction.",
+    "probes": [
+      "hp_failure"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.scope_separation",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.Best",
+    "analysis": "The dyadic reading selects different optima under violation while the monadic version uses one live optimum set. Detaching the violation would conflict even before comparing the two telling duties.",
+    "probes": [
+      "hp_failure"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Deontic.unrestricted_iff",
+    "kind": "definition",
+    "term": "PhilLib.Deontic.DetachAt",
+    "analysis": "The whole vocabulary of true antecedents can be reduced to the actual singleton for this ranking semantics.",
+    "probes": [
+      "hp_singleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.count_iff",
+    "kind": "field",
+    "term": "PhilLib.Complaints.Rescue",
+    "analysis": "Occupancy gives a maximal loss on the unsaved side whichever side is rescued. An empty side can make saving the other uniquely acceptable before counting.",
+    "probes": [
+      "hp_vacant"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.numbers_iff",
+    "kind": "definition",
+    "term": "PhilLib.Complaints.Count",
+    "analysis": "Because both rescues tie on peak loss, equality of populations exactly prevents additional exclusions by counting.",
+    "probes": [
+      "hp_sizes"
+    ],
+    "lemmas": [
+      "PhilLib.Complaints.rescue_strict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.rescue_strict",
+    "kind": "model",
+    "term": "PhilLib.Complaints.crossing",
+    "analysis": "Two versus one is merely the smallest positive size split. Every unequal occupied pair gives a strict refinement.",
+    "probes": [
+      "hp_sizes"
+    ],
+    "lemmas": [
+      "PhilLib.Complaints.rescue_strict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.coherence_necessary",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Coherent",
+    "analysis": "A pairwise comparison cannot change across profiles with unchanged votes. Opposite protected chains force such a change using transitivity and asymmetry alone.",
+    "probes": [
+      "hp_rights"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.independent_conditions",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Profile",
+    "analysis": "Coherence compares different ballots across the domain. On one safe profile coherence cannot separately fail.",
+    "probes": [
+      "hp_one_profile"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.least_relation",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.required",
+    "analysis": "The three-candidate table collects all mandatory edges but imposes no other comparison. Its viability therefore detects feasibility without choosing a completion.",
+    "probes": [
+      "hp_least"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.ranking_viable",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Viable",
+    "analysis": "Existence of unbeaten options on each live menu leaves room for incomparability. The least acceptable rule can be viable without always ranking.",
+    "probes": [
+      "hp_incomplete"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.required_viable",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Safe",
+    "analysis": "Barring the two cycles suffices for viability of the required edges. Conversely viability of that specific relation already forces safety.",
+    "probes": [
+      "hp_least"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.safe_minimal",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.RespectsPareto",
+    "analysis": "The deletion certificate fixes unanimity as background. Even without unanimity the two forced chains contradict ranking with rights and independence.",
+    "probes": [
+      "hp_rights"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.strict_domains",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.AdmitsIIA",
+    "analysis": "Local safety must be supplemented by consistency across equal pairwise ballots. On singleton domains no additional obstruction remains.",
+    "probes": [
+      "hp_one_profile"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.strict_feasibility",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Feasible",
+    "analysis": "Strict ranking feasibility is tested one profile at a time. Viability of the least relation detects exactly the same safe profiles.",
+    "probes": [
+      "hp_least"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.strict_iia_conflict",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Safe",
+    "analysis": "The safe domain still contains incompatible chains across profiles. The contradiction survives dropping the unanimity requirement on the social output.",
+    "probes": [
+      "hp_rights"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.strict_viable_domains",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.IIA",
+    "analysis": "Requiring one independent strict rule across profiles creates the gap. The incomplete required relation preserves independence on the whole safe domain.",
+    "probes": [
+      "hp_incomplete"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.unrestricted_rules",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Acceptable",
+    "analysis": "The unrestricted ranking may vary its completion across profiles. The viable independent rule can leave extra comparisons undecided.",
+    "probes": [
+      "hp_incomplete"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.viable_asymmetric",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Asymmetric",
+    "analysis": "A longer cycle is consistent with no two-way edge. In the book profile it destroys viability on the full menu.",
+    "probes": [
+      "hp_cycle_votes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.viable_asymmetric_domains",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.AdmitsIIA",
+    "analysis": "The book profile prevents viability even separately. The mandatory edges can still be kept asymmetrically, without a strict completion.",
+    "probes": [
+      "hp_cycle_votes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.viable_domains",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.required",
+    "analysis": "The required relation itself respects independence. Viability of its output at each admitted profile removes any need to coordinate completions.",
+    "probes": [
+      "hp_least"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.viable_feasibility",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Feasible",
+    "analysis": "Local completion is enough on a single safe profile. Requiring a common independent rule on a larger domain can distinguish these output standards.",
+    "probes": [
+      "hp_one_profile"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.viable_safe",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Sen.RightsScope.Viable",
+    "analysis": "Every required cycle persists under added comparisons and leaves the full menu without an unbeaten candidate. Asymmetry alone misses that obstruction.",
+    "probes": [
+      "hp_cycle_votes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.crossing_strict",
+    "kind": "definition",
+    "term": "PhilLib.Distribution.Aligned",
+    "analysis": "An aligned transfer need only respect one labeling of the proposal. Swap invariance closes the gap to arbitrary progressive transfers.",
+    "probes": [
+      "hp_crossing"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.transfer_conflict_without_crossing",
+    "kind": "definition",
+    "term": "PhilLib.Distribution.NoCrossing",
+    "analysis": "Even aligned transfers can force the improvement from (0,2) to (1,1). Role crossings are dispensable for conflict with sum indifference.",
+    "probes": [
+      "hp_balanced"
+    ]
+  },
+  {
+    "theorem": "PhilLib.UniversalLaw.welfare_conflict",
+    "kind": "model",
+    "term": "PhilLib.UniversalLaw.borrowing",
+    "analysis": "The welfare table strictly rewards deception and universal borrowing destroys the trust condition. A welfare tie admits the viable truthful alternative.",
+    "probes": [
+      "hp_borrow"
+    ],
+    "lemmas": [
+      "PhilLib.UniversalLaw.borrowing_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Statute.complete_iff",
+    "kind": "definition",
+    "term": "PhilLib.Statute.Secure",
+    "analysis": "Extensional recovery uses all questions, including membership in each method. Restricting the issue language can mask distinct reading sets.",
+    "probes": [
+      "hp_language"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Statute.opposed_conflict",
+    "kind": "field",
+    "term": "PhilLib.Statute.Method",
+    "analysis": "Nonemptiness forces the two answers to concern at least one admissible reading. An inconsistent filter would secure both by vacuity.",
+    "probes": [
+      "hp_empty_reading"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Statute.overlap_iff",
+    "kind": "definition",
+    "term": "PhilLib.Statute.Secure",
+    "analysis": "The disjointness argument can ask about membership in the first method itself. Invariant questions need not separate disjoint methods.",
+    "probes": [
+      "hp_language"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Statute.purpose_intent",
+    "kind": "model",
+    "term": "PhilLib.Statute.purpose",
+    "analysis": "Distinct singletons and the full issue space supply opposite verdicts plus shared truths and shared failures. Only insensitive questions erase those differences.",
+    "probes": [
+      "hp_language"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Statute.scope_iff",
+    "kind": "definition",
+    "term": "PhilLib.Statute.Secure",
+    "analysis": "Inclusion reverses under the universal test. Recovering inclusion of readings needs at least an issue that exposes any extra reading.",
+    "probes": [
+      "hp_language"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Statute.text_strict",
+    "kind": "model",
+    "term": "PhilLib.Statute.text",
+    "analysis": "The broad text filter leaves a reading out of the purpose filter. Proper narrowing, rather than the labels of the methods, accounts for strictness.",
+    "probes": [
+      "hp_narrow"
+    ],
+    "lemmas": [
+      "PhilLib.Statute.narrowing_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.agreement_iff",
+    "kind": "definition",
+    "term": "PhilLib.Recognition.Incorporated",
+    "analysis": "Both predicates require a recognized source. Coincidence places no constraint on the moral tests away from that extension.",
+    "probes": [
+      "hp_outside"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.authority_strict",
+    "kind": "model",
+    "term": "PhilLib.Recognition.mixed",
+    "analysis": "One sourced rule survives and another is defeated. With only defective rules the nonempty stronger side required by strictness disappears.",
+    "probes": [
+      "hp_rules"
+    ],
+    "lemmas": [
+      "PhilLib.Recognition.authority_strict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.collateral_strict",
+    "kind": "field",
+    "term": "PhilLib.Recognition.Circumstances",
+    "analysis": "The defective directive has no authority and a decisive bar can override independent demands. Removing bars collapses strictness here.",
+    "probes": [
+      "hp_bars"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.exclusion_iff",
+    "kind": "definition",
+    "term": "PhilLib.Recognition.Incorporated",
+    "analysis": "The source conjunct is retained on both sides. Rejection outside the recognized set does not identify a failed moral test.",
+    "probes": [
+      "hp_outside"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.incorporation_iff",
+    "kind": "definition",
+    "term": "PhilLib.Recognition.Incorporated",
+    "analysis": "The strengthening adds qualification conjunctively. Only sourced directives need qualify for extensional equality.",
+    "probes": [
+      "hp_outside"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.overlap",
+    "kind": "model",
+    "term": "PhilLib.Recognition.mixed",
+    "analysis": "Combining the mixed source population with moral qualification tracking absence of grave defects permits agreement and a defeated rule together.",
+    "probes": [
+      "hp_rules"
+    ],
+    "lemmas": [
+      "PhilLib.Recognition.authority_strict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.practical_iff",
+    "kind": "definition",
+    "term": "PhilLib.Recognition.Required",
+    "analysis": "The two clauses protect opposite inclusions because an unbarred collateral route can add a requirement and a prohibition can remove one.",
+    "probes": [
+      "hp_bars"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.practical_independent",
+    "kind": "field",
+    "term": "PhilLib.Recognition.Circumstances",
+    "analysis": "Bars and collateral demands can vary independently of authority. Fixing either route to be absent restores an inclusion.",
+    "probes": [
+      "hp_bars"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Recognition.unjust_iff",
+    "kind": "definition",
+    "term": "PhilLib.Recognition.Authority",
+    "analysis": "Grave defect is encoded as a veto. Recovering positive defect from rejection on recognized directives uses classical double negation.",
+    "probes": [
+      "hp_rules"
+    ],
+    "lemmas": [
+      "PhilLib.Recognition.authority_strict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.consequence_iff",
+    "kind": "model",
+    "term": "PhilLib.NormEmbedding.Point",
+    "analysis": "Classical valuations split into independent factual and normative components and singleton states are available. Admitting empty states adds no countersequent.",
+    "probes": [
+      "hp_empty_live"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.correlation",
+    "kind": "definition",
+    "term": "PhilLib.NormEmbedding.update",
+    "analysis": "Filtering can discard all standards at some factual world. Correlation alone need not have this effect when a matching standard remains at each world.",
+    "probes": [
+      "hp_correlated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.detach",
+    "kind": "definition",
+    "term": "PhilLib.NormEmbedding.conditional",
+    "analysis": "The antecedent keeps its interpretation under embedding. One-way preservation of acceptance at a point already permits detachment.",
+    "probes": [
+      "hp_embed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.factual_iff",
+    "kind": "definition",
+    "term": "PhilLib.NormEmbedding.factual",
+    "analysis": "The projection forgets standards. One retained witness for each initial factual possibility suffices even without free recombination.",
+    "probes": [
+      "hp_correlated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.force_conflict",
+    "kind": "model",
+    "term": "PhilLib.MoralClaims.Pure",
+    "analysis": "The conflict compares pure absence of verdicts with actual totality on an inhabited vocabulary. Merely expressing attitudes can accompany total reporting.",
+    "probes": [
+      "hp_no_claims",
+      "hp_both"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.force_failure",
+    "kind": "model",
+    "term": "PhilLib.NormEmbedding.Point",
+    "analysis": "A false embedded antecedent makes the conditional harmless while the standalone claim can hold. This failure depends on the direction of the shift.",
+    "probes": [
+      "hp_embed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.shift_iff",
+    "kind": "definition",
+    "term": "PhilLib.Comparison.Implies",
+    "analysis": "Quantification over all conclusions permits testing the embedded reading itself. Preservation in the forward direction suffices even when equivalence fails.",
+    "probes": [
+      "hp_embed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.states_iff",
+    "kind": "definition",
+    "term": "PhilLib.NormEmbedding.AtStates",
+    "analysis": "Universal acceptance lets singleton states detect every point failure. Excluding empty states changes the range but has no effect on this consequence test.",
+    "probes": [
+      "hp_empty_live"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.unasserted",
+    "kind": "definition",
+    "term": "PhilLib.NormEmbedding.Accept",
+    "analysis": "The conditional is true at a norm-rejecting point. Nonemptiness rules out vacuous endorsement, which in any event would also endorse the antecedent.",
+    "probes": [
+      "hp_empty_live"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.actual_error_iff",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.ActualTotal",
+    "analysis": "Local totality closes the gap between lack of success and universal actual falsity. No verdict at another state is needed.",
+    "probes": [
+      "hp_actual"
+    ],
+    "lemmas": [
+      "PhilLib.MoralClaims.no_success_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.bivalence_iff",
+    "kind": "field",
+    "term": "PhilLib.MoralClaims.Speech",
+    "analysis": "A returned verdict guarantees aptitude by the sound field. The belief and totality data alone impose no such constraint on a freely assigned aptitude predicate.",
+    "probes": [
+      "hp_unsound"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.gap_strict",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.Gap",
+    "analysis": "Actual falsity rules out every gap. The witness for strictness also needs no success, since a gap can coexist with a different true claim.",
+    "probes": [
+      "hp_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.global_strict",
+    "kind": "model",
+    "term": "PhilLib.MoralClaims.assertion",
+    "analysis": "Varying a nonactual verdict creates the separation while all actual verdicts are false. One available state removes this freedom.",
+    "probes": [
+      "hp_single"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.missing_verdict",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.Gap",
+    "analysis": "The split uses aptitude from propositional status and a failure of success across the vocabulary. A gap by itself would not establish that failure.",
+    "probes": [
+      "hp_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.components",
+    "kind": "field",
+    "term": "PhilLib.MoralClaims.Practice",
+    "analysis": "Belief and attitude are independent coordinates. Even stable successful cognitive reports can carry the practical attitude.",
+    "probes": [
+      "hp_both"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.error_conflict",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.Success",
+    "analysis": "A true actual verdict contradicts uniform actual falsity directly. A claim is needed for the successful side to be inhabited.",
+    "probes": [
+      "hp_actual",
+      "hp_no_claims"
+    ],
+    "lemmas": [
+      "PhilLib.MoralClaims.no_success_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.error_iff",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.Cognitive",
+    "analysis": "Universal bivalence already supplies the needed actual totality. Neither belief nor remote verdicts enter the step from no success to uniform falsity.",
+    "probes": [
+      "hp_actual"
+    ],
+    "lemmas": [
+      "PhilLib.MoralClaims.no_success_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.invariant_iff",
+    "kind": "field",
+    "term": "PhilLib.MoralClaims.Practice",
+    "analysis": "The actual state supplies a representative verdict function. Equality compares all reported verdicts, leaving belief and attitude untouched.",
+    "probes": [
+      "hp_invariant"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.minimal_strict",
+    "kind": "model",
+    "term": "PhilLib.MoralClaims.constant",
+    "analysis": "A total but uniformly false report omits success. With no claims even the stronger position lacks a witness.",
+    "probes": [
+      "hp_no_claims",
+      "hp_actual"
+    ],
+    "lemmas": [
+      "PhilLib.MoralClaims.no_success_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.no_verdict",
+    "kind": "model",
+    "term": "PhilLib.MoralClaims.stance",
+    "analysis": "Purity withholds every verdict. Distinguishing this from cognitive error through missing verdicts requires an available claim.",
+    "probes": [
+      "hp_no_claims"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.partition",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.Cognitive",
+    "analysis": "This dichotomy is relative to cognition. Actual totality accounts for the negative branch and excludes an unclassified actual gap.",
+    "probes": [
+      "hp_actual"
+    ],
+    "lemmas": [
+      "PhilLib.MoralClaims.no_success_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.pure_conflict",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.Pure",
+    "analysis": "Pure expression excludes both beliefs and verdicts, each independently sufficient for incompatibility with cognition on an inhabited vocabulary.",
+    "probes": [
+      "hp_no_claims",
+      "hp_both"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MoralClaims.robust_strict",
+    "kind": "definition",
+    "term": "PhilLib.MoralClaims.Robust",
+    "analysis": "Holding every verdict fixed under state changes strengthens a successful cognitive report only where variation across states is possible.",
+    "probes": [
+      "hp_invariant"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.blocked_strict",
+    "kind": "definition",
+    "term": "PhilLib.Fairness.Beats",
+    "analysis": "The first clause already rewards liberty against its loss. The winning scheme need not pass the opportunity test in this branch.",
+    "probes": [
+      "hp_priority"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.conversion_strict",
+    "kind": "model",
+    "term": "PhilLib.Fairness.Conversion",
+    "analysis": "Identical conversion rules can collapse distinct incomes. Testing all allocations matters for inferring global schedule agreement, even before injectivity.",
+    "probes": [
+      "hp_income"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.currencies_independent",
+    "kind": "definition",
+    "term": "PhilLib.Fairness.Same",
+    "analysis": "Different slopes shift the equality locus. All four patterns rely on the available allocations, including zero where the two equalities coincide.",
+    "probes": [
+      "hp_income"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.currency_iff",
+    "kind": "model",
+    "term": "PhilLib.Fairness.Conversion",
+    "analysis": "Diagonal pairs test cross-person agreement and other pairs test injectivity. If feasible incomes are bounded, equality on feasible pairs identifies less.",
+    "probes": [
+      "hp_income"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.equality_conflict",
+    "kind": "model",
+    "term": "PhilLib.Fairness.improved",
+    "analysis": "The unequal alternative strictly lifts the floor in this menu. A higher total with an unchanged floor can leave an equal allocation unbeaten.",
+    "probes": [
+      "hp_tied"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.total_reversal",
+    "kind": "definition",
+    "term": "PhilLib.Fairness.Beats",
+    "analysis": "The supplied reversal operates inside eligibility through the minimum. A priority violation gives another route to reversal, while a floor tie alone yields no strict comparison.",
+    "probes": [
+      "hp_priority",
+      "hp_tied"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.consent_strict",
+    "kind": "field",
+    "term": "PhilLib.Title.Transfer",
+    "analysis": "Local licensing is only one component of a valid path. Holding both endpoints and the origin fixed while revoking permission also defeats validity.",
+    "probes": [
+      "hp_license"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.endpoint_conflict",
+    "kind": "field",
+    "term": "PhilLib.Title.History",
+    "analysis": "The population allows the same final holder under different origins. Even fixing a valid origin leaves the license coordinate free to change validity.",
+    "probes": [
+      "hp_license"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.no_cure",
+    "kind": "definition",
+    "term": "PhilLib.Title.Entitled",
+    "analysis": "An appended transfer can only continue an existing title. Fresh acquisition creates a different record and can reach the same endpoint.",
+    "probes": [
+      "hp_reset"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.path_iff",
+    "kind": "definition",
+    "term": "PhilLib.Title.Chain",
+    "analysis": "The path test requires a linked sequence with every step licensed as well as a good start. Dropping a license leaves the endpoint calculation unchanged.",
+    "probes": [
+      "hp_license"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Civic.acceptance_iff",
+    "kind": "definition",
+    "term": "PhilLib.Civic.Overlap",
+    "analysis": "Selecting reasons separately uses classical choice over supporters. In a one-reason domain the assignment can be constant whenever individual support exists.",
+    "probes": [
+      "hp_reason"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Civic.both_rights_conflict",
+    "kind": "model",
+    "term": "PhilLib.Civic.Polity",
+    "analysis": "The rights and unanimity already conflict on the stipulated rankings. The basic guarantee is compatible with each side separately and redundant in the contradiction.",
+    "probes": [
+      "hp_polity"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Civic.common_strict",
+    "kind": "model",
+    "term": "PhilLib.Civic.Common",
+    "analysis": "A shared reason always gives each citizen one. Strictness uses at least two possible reasons so that the individual witnesses may diverge.",
+    "probes": [
+      "hp_reason"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Civic.decisive_independent",
+    "kind": "model",
+    "term": "PhilLib.Civic.Polity",
+    "analysis": "Ranking and constitutional assignment are independent coordinates. Coupling the basic guarantee to a particular decisiveness rule would restrict the four combinations.",
+    "probes": [
+      "hp_polity"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Civic.equal_strict",
+    "kind": "definition",
+    "term": "PhilLib.Civic.Scheme",
+    "analysis": "Equal assignment permits universal denial. A witness citizen and required liberty are needed to turn that denial into a breach.",
+    "probes": [
+      "hp_no_citizens"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Civic.pairwise_strict",
+    "kind": "model",
+    "term": "PhilLib.Civic.Common",
+    "analysis": "The separating family omits a different reason for each of three people. For two citizens their mutual intersection is already a common ground.",
+    "probes": [
+      "hp_two"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Civic.scheme_iff",
+    "kind": "definition",
+    "term": "PhilLib.Civic.Equal",
+    "analysis": "One citizen supplies a representative package for the proof. Even without citizens a common package can be chosen by taking the basic list itself.",
+    "probes": [
+      "hp_no_citizens"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.agreement_iff_unique",
+    "kind": "field",
+    "term": "PhilLib.Title.Inquiry",
+    "analysis": "The field ensuring a viable history prevents vacuous agreement about holders from coexisting with empty existential support. The actual defect plays no role here.",
+    "probes": [
+      "hp_no_history"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.resale_no_cure",
+    "kind": "definition",
+    "term": "PhilLib.Title.Entitled",
+    "analysis": "Ordinary sales preserve every earlier step. Replacing the record through an independent acquisition would change the persistence question.",
+    "probes": [
+      "hp_reset"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.secure_implies_possible",
+    "kind": "field",
+    "term": "PhilLib.Title.Inquiry",
+    "analysis": "Viability supplies a valid witness for the existential conclusion. Without it the universal premise may be true of everyone while nobody has possible title.",
+    "probes": [
+      "hp_no_history"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Title.secure_strict",
+    "kind": "model",
+    "term": "PhilLib.Title.Possible",
+    "analysis": "The Bool carrier allows two different owners to remain possible. With only one potential owner broadening the set of histories preserves agreement.",
+    "probes": [
+      "hp_owner"
+    ]
+  }
+]

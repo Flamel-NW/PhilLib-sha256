@@ -1,0 +1,453 @@
+{
+  "alternatives": {
+    "result": "PhilLib.Agency.pap_conflict",
+    "basis": "primary",
+    "work": "Harry Frankfurt, Alternate Possibilities and Moral Responsibility (1969, abridged)",
+    "url": "https://iweb.langara.ca/rjohns/files/2016/10/frankfurt_pap_edited.pdf",
+    "locator": "Opening principle and the Black and Jones intervention case",
+    "finding": "The device closes the alternative while remaining idle in the actual sequence. The conflict also needs an attribution to that sequence. The device alone supplies no verdict of responsibility.",
+    "rival": "A defender of alternatives can count a prior sign or a different way of acting. That enlarges the outcome space and may restore an alternative.",
+    "action": "qualify"
+  },
+  "responsibility": {
+    "result": "PhilLib.Histories.source_strict",
+    "basis": "primary",
+    "work": "Harry Frankfurt, Alternate Possibilities and Moral Responsibility (1969, abridged)",
+    "url": "https://iweb.langara.ca/rjohns/files/2016/10/frankfurt_pap_edited.pdf",
+    "locator": "Black stays out of the sequence when Jones decides independently",
+    "finding": "The strictness witness assumes attribution in the standby and open cases. The text motivates the contrast without proving that ownership alone settles blame.",
+    "rival": "A historical account may withhold ownership after manipulation. That removes the standby attribution on which the separation relies.",
+    "action": "qualify"
+  },
+  "determinism": {
+    "result": "PhilLib.Histories.deterministic_strict",
+    "basis": "primary",
+    "work": "Peter van Inwagen, The Incompatibility of Free Will and Determinism (1975)",
+    "url": "https://eclass.uoa.gr/modules/document/file.php/PHS688/Inwagen-IncompatibilityFreeDeterminism-1975.pdf",
+    "locator": "Section I, specification of a state and the laws",
+    "finding": "Agreement on the full continuation entails agreement on one recorded action. A settled action can occur in otherwise different futures. Only histories compatible with fixed antecedents should enter this test.",
+    "rival": "If futures are individuated solely by this act, the observation becomes injective and the converse follows. No incompatibilist conclusion follows from projection alone.",
+    "action": "qualify"
+  },
+  "action-causation": {
+    "result": "PhilLib.Initiation.direct_strict",
+    "basis": "primary",
+    "work": "Roderick Chisholm, Human Freedom and the Self (1964)",
+    "url": "https://iweb.langara.ca/rjohns/files/2016/10/chisholm_free_will.pdf",
+    "locator": "Discussion of immanent and transeunt causation in the reprint",
+    "finding": "An agent producing the target directly also originates a chain. A chain through an intervening event need not have an agent as its final direct cause. Agency in the text concerns some event involved in the action.",
+    "rival": "Excluding any event contribution to the target needs a further restriction on joint causes. Distinct sorts of producers alone permit both.",
+    "action": "qualify"
+  },
+  "intention": {
+    "result": "PhilLib.Intention.foresight_strict",
+    "basis": "primary",
+    "work": "Donald Davidson, Actions, Reasons, and Causes (1963)",
+    "url": "https://math-wiki.com/images/f/f6/Donald_davidson.pdf",
+    "locator": "Section I, switch, light and prowler example, reprint pp. 4–5",
+    "finding": "Davidson has the agent alert the prowler unwittingly. The existing lamp case gives the agent advance awareness. Its extra foreseen effect therefore belongs to a deliberate variant.",
+    "rival": "Hold the selected means and goal fixed and vary awareness of the alert. The plan stays the same while the strict surplus of foreseen effects can disappear.",
+    "action": "revise",
+    "repair": "PhilLib.Intention.alert_strict"
+  },
+  "reasons": {
+    "result": "PhilLib.Reasons.causal_strict",
+    "basis": "primary",
+    "work": "Donald Davidson, Actions, Reasons, and Causes (1963)",
+    "url": "https://math-wiki.com/images/f/f6/Donald_davidson.pdf",
+    "locator": "Section I, primary reasons, C1 and the second thesis, reprint pp. 3–5",
+    "finding": "The text relates a pro-attitude and a belief to an action under a description. The four cases compress the pair into a consideration and encode guidance separately. They illustrate why causal efficacy can be too permissive.",
+    "rival": "A causal theorist can require the right causal route. With a bridge from that restricted relation to guidance, the deviant witness no longer separates the analyses.",
+    "action": "qualify"
+  },
+  "dilemmas": {
+    "result": "PhilLib.Deontic.dilemma_trilemma",
+    "basis": "primary",
+    "work": "Michael Kühler, The Phenomenological Trouble with Moral Dilemmas (2012)",
+    "url": "https://www.uni-muenster.de/imperia/md/content/kfg-normenbegruendung/intern/publikationen/kuehler/35_k__hler_-_moral_dilemmas.pdf",
+    "locator": "Working paper 2012/35, pp. 4–5, reconstruction of the inconsistency argument",
+    "finding": "Conjoining two obligations that cannot jointly be fulfilled contradicts an ability condition on the conjunction. The minimal package concerns obligations of the same strength at one point.",
+    "rival": "On a prima facie reading each duty contributes a reason. A rule for conjoining final obligations need not operate on those reasons.",
+    "action": "qualify"
+  },
+  "deontic": {
+    "result": "PhilLib.Deontic.single_relation",
+    "basis": "primary",
+    "work": "Christoph Benzmüller, Ali Farjami and Xavier Parent, A Dyadic Deontic Logic in HOL",
+    "url": "https://www.mi.fu-berlin.de/inf/groups/ag-ki/publications/dyadic-deontic-logic/C71.pdf",
+    "locator": "Section 2 and the Chisholm formalization in Figure 2",
+    "finding": "The paper distinguishes conditional obligation from monadic obligations. Equating ideal and feasible successors yields a seriality result with no violation context. The new comparison uses ranked optima as an alternative semantics.",
+    "rival": "Unrestricted factual detachment would export the reparative duty to the original ideal. Holding fixed the violation, this conflicts with the ranked package even though the conditional duties have a model.",
+    "action": "revise",
+    "repair": "PhilLib.Deontic.reparation_conflict"
+  },
+  "leximin": {
+    "result": "PhilLib.Distribution.maximin_leximin",
+    "basis": "primary",
+    "work": "Peter Hammond, Interpersonally Comparable Utility (1998 draft)",
+    "url": "https://web.stanford.edu/~hammond/icu.pdf",
+    "locator": "Chapter 22, discussion of extending maximin lexicographically, PDF p. 13",
+    "finding": "On the ordered profiles, strict improvement at the minimum suffices for strict leximin improvement. Equal minima leave room for a decision at a later rank.",
+    "rival": "With weak preference, maximin treats ties as mutually acceptable. Refining such ties can remove weak comparisons, so the direction must be checked again.",
+    "action": "qualify"
+  },
+  "prioritarian": {
+    "result": "PhilLib.Distribution.diminishing_iff_transfers",
+    "basis": "primary",
+    "work": "Derek Parfit, Equality or Priority?",
+    "url": "https://andrewmbailey.com/money/readings/parfit.pdf",
+    "locator": "Indexed excerpt on the Priority View and absolute levels of benefit",
+    "finding": "Giving extra importance to benefits at low levels motivates the marginal test. Its converse from transfers uses additive aggregation, a discrete range and a shared transformation. Parfit supplies no such discrete representation theorem here.",
+    "rival": "A nonseparable weighting can depend on the entire profile. The two marginal gains then cease to be functions of the two starting levels alone.",
+    "action": "qualify"
+  },
+  "total": {
+    "result": "PhilLib.Population.fixed_average",
+    "basis": "primary",
+    "work": "Derek Parfit, Reasons and Persons (1984)",
+    "url": "https://eclass.uoa.gr/modules/document/file.php/PHS688/Metaphysics_Bibliography/Parfit%20Reasons%20and%20Persons.pdf",
+    "locator": "Part IV, chapter 17, §§130–131, pp. 385–387, impersonal principles",
+    "finding": "For positive equal population sizes, common denominators preserve the sum ordering. This conclusion concerns aggregate welfare and omits the identity of the beneficiaries.",
+    "rival": "If numbers vary, an added worthwhile life can lower the mean while raising the sum. A person-affecting test would need identities as well.",
+    "action": "qualify"
+  },
+  "average": {
+    "result": "PhilLib.Population.mere_addition_reversal",
+    "basis": "primary",
+    "work": "Derek Parfit, Reasons and Persons (1984)",
+    "url": "https://eclass.uoa.gr/modules/document/file.php/PHS688/Metaphysics_Bibliography/Parfit%20Reasons%20and%20Persons.pdf",
+    "locator": "Chapter 17, §§130–131, the Impersonal Average Principle",
+    "finding": "A positive addition below the previous average reverses the two strict rankings in the constructed pair. Nonnegative totals and positive headcounts suffice for this example.",
+    "rival": "A threshold for worthwhile addition need not coincide with the current mean. The example alone does not derive the full mere addition paradox.",
+    "action": "qualify"
+  },
+  "critical": {
+    "result": "PhilLib.Population.zero_critical",
+    "basis": "primary",
+    "work": "Jean-Yves Duclos and Bouba Housseini, Quality, Quantity and Duration of Lives (2015)",
+    "url": "https://www.cirano.qc.ca/files/publications/2015s-12.pdf",
+    "locator": "Section 2.2, critical-level generalized utilitarianism, PDF p. 18",
+    "finding": "With identity utility and a zero reference level the size correction vanishes. The Lean comparison moves the two penalties across the inequality so natural subtraction cannot erase a deficit.",
+    "rival": "Under transformed individual utility one gets the sum of transformed contributions. Ordering by the original total then needs extra assumptions on the transformation.",
+    "action": "qualify"
+  },
+  "consequentialism": {
+    "result": "PhilLib.Consequences.uniform_conflict",
+    "basis": "primary",
+    "work": "Brad Hooker, Ideal Code, Real World (2000)",
+    "url": "https://academic.oup.com/book/6595",
+    "locator": "Publisher’s book abstract, general internalization of a code",
+    "finding": "A code is assessed by the consequences of its internalization. The two-context calculation replaces that assessment with a sum and restricts the feasible codes to uniform choices. The conflict uses both restrictions.",
+    "rival": "Permit codes to respond to context without additional cost. Both local optima can then be enacted by a single code.",
+    "action": "qualify"
+  },
+  "utilitarianism": {
+    "result": "PhilLib.Consequences.total_iff",
+    "basis": "primary",
+    "work": "Jeremy Bentham, An Introduction to the Principles of Morals and Legislation",
+    "url": "https://laits.utexas.edu/poltheory/bentham/ipml/ipml.c04.html",
+    "locator": "Chapter IV, §§IV–V, summing effects across affected persons",
+    "finding": "Choosing an unbeaten act for total welfare coincides with maximizing the supplied score. Bentham also counts pains and consequences over time. The score here is an input in natural numbers.",
+    "rival": "A signed balance may rank acts whose totals both truncate to zero. That representation can turn strict betterness into a tie.",
+    "action": "qualify"
+  },
+  "deontology": {
+    "result": "PhilLib.UniversalLaw.trust_iff",
+    "basis": "primary",
+    "work": "Immanuel Kant, Groundwork of the Metaphysics of Morals (1785)",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785_chapter2.pdf",
+    "locator": "Section II, Akademie 4:422, false promise example",
+    "finding": "Universal abuse defeats the practice required for this maxim. The loan model makes one remaining nonabuser enough for viability. Kant’s argument does not specify that threshold.",
+    "rival": "If lenders require a quorum of trustworthy borrowers, one exception ceases to suffice while total abuse still destroys the practice.",
+    "action": "qualify"
+  },
+  "contractualism": {
+    "result": "PhilLib.Complaints.minimax",
+    "basis": "primary",
+    "work": "T. M. Scanlon, What We Owe to Each Other (1998)",
+    "url": "https://doi.org/10.4159/9780674248953",
+    "locator": "Chapter 5, rescue cases and the explicit departure from the Complaint Model",
+    "finding": "Minimizing the highest complaint is exact for the simplified rule with attained peaks. Scanlon allows numbers to matter in equal-stakes rescue and explicitly departs from the simple model there.",
+    "rival": "With positive groups facing equal losses, let numbers decide a tie. The permissible sets coincide exactly at equal sizes. Two against one yields strict inclusion.",
+    "action": "revise",
+    "repair": "PhilLib.Complaints.rescue_strict"
+  },
+  "virtue-ethics": {
+    "result": "PhilLib.Character.motive_strict",
+    "basis": "primary",
+    "work": "Aristotle, Nicomachean Ethics",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+    "locator": "Book II, chapter 4, conditions on the agent performing just acts",
+    "finding": "Knowledge, choice for the act’s own sake and stable character motivate a stronger requirement than outward conformity. The proof ranges over stipulated character records.",
+    "rival": "Reading the question as whether the act is of a just kind allows an unvirtuous performer. Practical wisdom would require further structure on deliberation.",
+    "action": "qualify"
+  },
+  "double-effect": {
+    "result": "PhilLib.DoubleEffect.independent",
+    "basis": "primary",
+    "work": "Thomas Aquinas, Summa Theologiae",
+    "url": "https://www.newadvent.org/summa/3064.htm",
+    "locator": "II–II, q. 64, a. 7, response on self-defense",
+    "finding": "The text distinguishes intention from a further effect and restricts the degree of force. The model separates an unselected harm from a harm outside the causal route. Their independence depends on leaving the two relations unconstrained.",
+    "rival": "If all known indispensable means enter the plan, some harmful intermediaries must count as intended. Cases of public authority also require their own qualification.",
+    "action": "qualify"
+  },
+  "realism": {
+    "result": "PhilLib.MoralClaims.robust_strict",
+    "basis": "primary",
+    "work": "J. L. Mackie, Ethics: Inventing Right and Wrong (1977)",
+    "url": "https://spot.colorado.edu/~heathwoo/readings/mackie.pdf",
+    "locator": "Chapter 1, opening statement of the denial of objective values",
+    "finding": "The target is objectivity. The strictness proof distinguishes success on some claim from success with verdicts invariant across the specified stances. Invariance is a proxy whose force depends on what may vary.",
+    "rival": "A response-dependent theory can agree across all represented stances. Coincidence of verdicts cannot settle explanatory mind independence.",
+    "action": "qualify"
+  },
+  "cognitivism": {
+    "result": "PhilLib.MoralClaims.partition",
+    "basis": "primary",
+    "work": "G. E. Moore, Principia Ethica (1903)",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/phi110-1516F/phi110-handouts/Moore-prncpethc-sels-2up.pdf",
+    "locator": "Chapter I, §§8–9, the predicate good and its definition",
+    "finding": "Treating goodness as predicated is compatible with asking whether the claim has a determinate extension. The passage supplies no proof of total verdicts across all stances. The old partition presupposes this stronger condition.",
+    "rival": "A belief can express assessable content despite a failed presupposition. Separating aptitude from verdict shows precisely which totality clause recovers the old predicate.",
+    "action": "revise",
+    "repair": "PhilLib.MoralClaims.bivalence_iff"
+  },
+  "noncognitivism": {
+    "result": "PhilLib.MoralClaims.pure_conflict",
+    "basis": "primary",
+    "work": "A. J. Ayer, Language, Truth and Logic",
+    "url": "https://www.daimon.org/lib/ebooks/LTL-Ayer.pdf",
+    "locator": "Chapter VI, analysis of normative ethical symbols",
+    "finding": "The pure case with no belief or verdict conflicts with the bivalent cognitive practice. Ayer distinguishes emotive ethical force from the factual description that may accompany it.",
+    "rival": "A hybrid can combine expression of attitude with belief. Expressive force alone then supplies no premise for the pure conflict.",
+    "action": "qualify"
+  },
+  "error-theory": {
+    "result": "PhilLib.MoralClaims.error_iff",
+    "basis": "primary",
+    "work": "J. L. Mackie, Ethics: Inventing Right and Wrong (1977)",
+    "url": "https://spot.colorado.edu/~heathwoo/readings/mackie.pdf",
+    "locator": "Chapter 1, discussion of the claim to objectivity and error theory",
+    "finding": "The objectivity claim motivates the focus on positive ascriptions. The equivalence between failure and universal falsity relies on bivalence. Extending the range to negations would destroy that reading.",
+    "rival": "A gap yields failure without falsity. For belief-expressive truth-apt claims, total verdicts at actuality suffice to recover the inference even with gaps elsewhere.",
+    "action": "revise",
+    "repair": "PhilLib.MoralClaims.gap_strict"
+  },
+  "expressivism": {
+    "result": "PhilLib.NormEmbedding.shift_iff",
+    "basis": "primary",
+    "work": "P. T. Geach, Assertion (1965)",
+    "url": "https://phil302ethicaltheory.weebly.com/uploads/1/2/8/7/12874574/geach_-_assertion.pdf",
+    "locator": "Conditional about bad actions and a younger brother, concluding discussion",
+    "finding": "Geach challenges an account tied solely to acts of assertion. Preserving every consequent in the Lean detachment test requires the standalone content to entail its embedded counterpart. This tests just one inference pattern.",
+    "rival": "A compositional semantics can demand equality across occurrences. One-way inclusion then passes the detachment test while falling short of the stronger demand.",
+    "action": "qualify"
+  },
+  "liberalism": {
+    "result": "PhilLib.Civic.common_strict",
+    "basis": "primary",
+    "work": "John Rawls, Justice as Fairness: Political not Metaphysical (1985)",
+    "url": "https://johnjthrasher.com/wp-content/uploads/2013/11/Rawls_1985_Justice_as_fairness_political_not_metaphysical.pdf",
+    "locator": "pp. 225–226, overlapping consensus",
+    "finding": "People may affirm one political conception on different grounds. Existence of an identical ground for all is strictly stronger than separate support in the example. The target conception is held fixed.",
+    "rival": "An agreement reached from temporary bargaining advantage can meet the bare support test. Stability for moral reasons needs restrictions on admissible grounds.",
+    "action": "qualify"
+  },
+  "egalitarianism": {
+    "result": "PhilLib.Fairness.currencies_independent",
+    "basis": "primary",
+    "work": "Amartya Sen, Equality of What? (1979 lecture)",
+    "url": "https://tannerlectures.org/documents/sen80/",
+    "locator": "Section 4, basic capabilities and the limitations of primary goods",
+    "finding": "The conversion example makes equal holdings and equal converted amounts independent under different individual functions. A scalar conversion illustrates one obstacle to using goods as a proxy for capability.",
+    "rival": "A common injective conversion restores equivalence. Real opportunity sets may be incomparable and need richer objects than a number.",
+    "action": "qualify"
+  },
+  "libertarianism": {
+    "result": "PhilLib.Title.path_iff",
+    "basis": "primary",
+    "work": "Robert Nozick, Anarchy, State, and Utopia (1974)",
+    "url": "https://www.philosophyandlaw.org/Philosophers/Nozick/NozickExcerptFromAnarchyStateAndUtopia.pdf",
+    "locator": "Chapter 7, section I, pp. 150–153, acquisition, transfer and rectification",
+    "finding": "The chain criterion applies to a just acquisition followed by valid transfers. Nozick expressly identifies rectification of injustice as a further problem. A broken chain blocks this proof of title.",
+    "rival": "Possible title looks to one eligible just history. Secure title asks for unanimity among them. The tests coincide exactly when the counterfactual holder is unique. Ordinary resale establishes neither remedy.",
+    "action": "revise",
+    "repair": "PhilLib.Title.agreement_iff_unique"
+  },
+  "rawls": {
+    "result": "PhilLib.Fairness.eligible_iff",
+    "basis": "primary",
+    "work": "John Rawls, Justice as Fairness: Political not Metaphysical (1985)",
+    "url": "https://johnjthrasher.com/wp-content/uploads/2013/11/Rawls_1985_Justice_as_fairness_political_not_metaphysical.pdf",
+    "locator": "pp. 227–228, formulation of the two principles",
+    "finding": "With prior requirements met by the candidate, the model excludes ineligible rivals and compares the minimum goods of eligible schemes. The binary screen suppresses distinctions among prior violations.",
+    "rival": "A lexical ranking of inadequate schemes or a different account of the least advantaged requires additional comparisons. Pure maximin alone does not enforce the screen.",
+    "action": "qualify"
+  },
+  "liberal": {
+    "result": "PhilLib.SocialChoice.Sen.liberal_paradox",
+    "basis": "primary",
+    "work": "Amartya Sen, The Impossibility of a Paretian Liberal (1970)",
+    "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f25/wrap/readings/Amartya-Sen-Paretian-liberal-1970.pdf",
+    "locator": "p. 154, condition L* and Theorem II, indexed excerpt",
+    "finding": "Two decisive pairs and a unanimous comparison generate the obstruction in a particular profile. Sen quantifies over domains and decision functions. The local trilemma tests this profile.",
+    "rival": "If rights are permissions to choose actions rather than unconditional control of social pairs, the two imposed edges need separate justification.",
+    "action": "qualify"
+  },
+  "iia": {
+    "result": "PhilLib.SocialChoice.Sen.RightsScope.strict_iia_conflict",
+    "basis": "primary",
+    "work": "Kenneth Arrow, A Difficulty in the Concept of Social Welfare (1950)",
+    "url": "https://www.stat.uchicago.edu/~lekheng/meetings/mathofranking/ref/arrow.pdf",
+    "locator": "Condition 3, agreement of individual orderings on the available alternatives",
+    "finding": "For strict comparisons of distinct alternatives a bit fixes the other direction. In the presence of indifference, agreement on a single strict direction need not specify the restriction to the pair.",
+    "rival": "Require both directions to agree. On weak ballots this weakens the invariance demand strictly, so the existing restricted-domain conflict cannot simply be transferred.",
+    "action": "revise",
+    "repair": "PhilLib.SocialChoice.weak_iia"
+  },
+  "arrow": {
+    "result": "PhilLib.SocialChoice.arrow",
+    "basis": "primary",
+    "work": "Kenneth Arrow, A Difficulty in the Concept of Social Welfare (1950)",
+    "url": "https://www.stat.uchicago.edu/~lekheng/meetings/mathofranking/ref/arrow.pdf",
+    "locator": "Ordering assumptions and Condition 3 on irrelevant alternatives",
+    "finding": "The paper allows indifference. The Lean projection theorem uses strict individual rankings, a finite voter roll, three distinguished alternatives, unanimity and pair independence. It proves a variant with its own premises.",
+    "rival": "If ties are allowed a dictator can settle strict conflicts while another rule breaks individual ties. Exact projection then requires a stronger indifference clause.",
+    "action": "revise",
+    "repair": "PhilLib.SocialChoice.strict_iia_iff"
+  },
+  "majority": {
+    "result": "PhilLib.SocialChoice.Sen.same_constraints",
+    "basis": "primary",
+    "work": "Duncan Black, On the Rationale of Group Decision-making (1948)",
+    "url": "https://datalaundering.com/download/JofPE-1948-56-23-34.pdf",
+    "locator": "pp. 29–30, single-peaked preferences and the majority ordering",
+    "finding": "Matching the three edges of a cycle with rights constraints concerns one configuration. Black isolates a domain in which a common ordering of options prevents the cycle. The repair proves transitivity for three strict ballots.",
+    "rival": "Allow a voter to rank a middle alternative last on the shared axis. The protection argument can fail. The older profile shows that transitivity is no longer guaranteed.",
+    "action": "revise",
+    "repair": "PhilLib.SocialChoice.peaks_order"
+  },
+  "gibbard": {
+    "result": "PhilLib.SocialChoice.range_iff",
+    "basis": "primary",
+    "work": "Allan Gibbard, Manipulation of Voting Schemes (1973)",
+    "url": "https://kylewoodward.com/blog-data/pdfs/references/gibbard-econometrica-1973A.pdf",
+    "locator": "p. 595, corollary for voting schemes",
+    "finding": "The decisive set of options is the attainable range. In the strict-ballot proof one voter gets their best attainable option with at least three attainable alternatives and the stated roll.",
+    "rival": "Allow only two attainable outcomes. Strategy-proof threshold rules can evade dictatorship. Allowing ties also changes how a unique winner is selected.",
+    "action": "qualify"
+  },
+  "art": {
+    "result": "PhilLib.Art.least_iff",
+    "basis": "primary",
+    "work": "Jerrold Levinson, Defining Art Historically (1979)",
+    "url": "https://is.muni.cz/el/phil/podzim2020/DU2345/um/week_1_introduction_what_is_art/Levinson_Defining_Art_Historically.pdf",
+    "locator": "Formulation (R), indexed passage on proprietary right and intended regard",
+    "finding": "The least closed history theorem uses a bare intention predicate. The historical proposal also restricts whose intention can count. A submitted plan can lack proprietary standing.",
+    "rival": "Require the title holder’s intention. Every screened history survives forgetting standing, but a stranger’s projected mode of regard need no longer extend a lineage.",
+    "action": "revise",
+    "repair": "PhilLib.Art.standing_strict"
+  },
+  "judgment": {
+    "result": "PhilLib.Taste.standard_iff",
+    "basis": "primary",
+    "work": "David Hume, Of the Standard of Taste (1757)",
+    "url": "https://davidhume.org/texts/empl1/st",
+    "locator": "Paragraph identifying true judges and their joint verdict",
+    "finding": "Factorization through description says nothing about who counts as a judge. Hume specifies qualifications including practice, comparison and freedom from prejudice.",
+    "rival": "Fix a qualified panel independently. Agreement among its members can coexist with a dissenting observer. Unanimity within the panel is itself a strong reading of joint verdict.",
+    "action": "revise",
+    "repair": "PhilLib.Taste.qualified_strict"
+  },
+  "aesthetic-value": {
+    "result": "PhilLib.Taste.contextual_strict",
+    "basis": "primary",
+    "work": "Kendall Walton, Categories of Art (1970)",
+    "url": "https://kevinjpatton.com/teaching/phil_3230/readings/Kendall%20Walton%20-%20Categories%20of%20art.pdf",
+    "locator": "Sections II–III, standard features and the Guernicas example",
+    "finding": "The example motivates dependence on the category in which features are perceived. Adding an unconstrained category index permits more verdict functions than fixing a visible feature alone.",
+    "rival": "A historically correct category rule constrains admissible indices. When category is determined by the visible features on a sample, the strict separation disappears there.",
+    "action": "qualify"
+  },
+  "positivism": {
+    "result": "PhilLib.Recognition.incorporation_iff",
+    "basis": "primary",
+    "work": "H. L. A. Hart, Positivism and the Separation of Law and Morals (1958)",
+    "url": "https://legal-wires.com/content/files/2024/11/Hart.pdf",
+    "locator": "Part I, pp. 597–599, moral criteria in legal systems",
+    "finding": "Contingent moral tests are compatible with the distinction under discussion. A conjunctive incorporation test gives the same extension as pedigree exactly when every sourced norm already qualifies.",
+    "rival": "A rule authorizing appeal to morality in the absence of a sourced norm can expand the extension. That rule has a different logical form.",
+    "action": "qualify"
+  },
+  "natural-law": {
+    "result": "PhilLib.Recognition.collateral_iff",
+    "basis": "primary",
+    "work": "Thomas Aquinas, Summa Theologiae",
+    "url": "https://www.newadvent.org/summa/2096.htm#article4",
+    "locator": "I–II, q. 96, a. 4, unjust laws, scandal and disturbance",
+    "finding": "Aquinas distinguishes unjust demands that may be complied with to avoid further harm from demands contrary to divine good. In the model grave defect leaves a collateral requirement only if no bar applies.",
+    "rival": "If the question is whether the enactment itself binds in conscience, external reasons to comply cannot by themselves rehabilitate its authority.",
+    "action": "qualify"
+  },
+  "legal-interpretation": {
+    "result": "PhilLib.Statute.opposed_conflict",
+    "basis": "primary",
+    "work": "Riggs v. Palmer, 115 N.Y. 506 (1889)",
+    "url": "https://www.nycourts.gov/reporter/archives/riggs_palmer.htm",
+    "locator": "Earl’s opinion on legislative purpose and common law maxims, Gray’s dissent on testamentary rules",
+    "finding": "The opinions divide over allowing a killer to take under the will. The model isolates opposed constraints on permissible resolutions. Its purpose and intent labels do not assign the judges to two exclusive schools.",
+    "rival": "A court might treat public policy as an independent ground for an exception. That changes the admissible readings before the conflict test is applied.",
+    "action": "qualify"
+  },
+  "comparisons": {
+    "result": "PhilLib.Vagueness.sorites",
+    "basis": "internal",
+    "work": "PhilLib, comparison calculus",
+    "url": null,
+    "locator": "Comparison.Trilemma and Vagueness.sorites, positive length chains",
+    "finding": "The interface demands pairwise witnesses as well as joint impossibility. In the sorites instance the two endpoints are distinct and global tolerance links them.",
+    "rival": "A bare proof of joint impossibility could conceal a contradictory pair. It cannot discharge the stronger interface on its own.",
+    "action": "qualify"
+  },
+  "determination": {
+    "result": "PhilLib.Language.extensional_iff",
+    "basis": "primary",
+    "work": "William W. Armstrong, Dependency Structures of Data Base Relationships (1974)",
+    "url": "https://apollo.inf.upol.cz/~urbanec/teaching/2021/data2/files/armstrong.pdf",
+    "locator": "Section 1, functional dependencies",
+    "finding": "Agreement in the determining coordinate forces agreement in the dependent coordinate. In the propositional instance the value on each represented referent can be reconstructed by existential image.",
+    "rival": "A causal or explanatory dependence requires direction beyond agreement in a data set. Even mutual functional determination need not supply that explanation.",
+    "action": "qualify"
+  },
+  "minimality": {
+    "result": "PhilLib.Vagueness.sorites_minimal",
+    "basis": "primary",
+    "work": "Jaroslav Bendík and Kuldeep Meel, Counting Minimal Unsatisfiable Subsets (2021)",
+    "url": "https://www.cs.toronto.edu/~meel/Papers/cav21-bm.pdf",
+    "locator": "Definition 1, minimal unsatisfiable subsets",
+    "finding": "The inclusion test corresponds here to deletion witnesses for three named commitments. One commitment packages the entire tolerance schema. The background remains fixed.",
+    "rival": "Cardinality minimality would compare this conflict with all others. Splitting tolerance into separate premises would also change what deletion tests establish.",
+    "action": "qualify"
+  },
+  "consequence": {
+    "result": "PhilLib.Modal.local_strict",
+    "basis": "primary",
+    "work": "Alfred Tarski, On the Concept of Logical Consequence (1936, English translation)",
+    "url": "https://homepages.uc.edu/~martinj/History_of_Logic/Definition_of_Truth_and_Logical_Consequence/Tarski%20-%20The%20Concept%20of%20Logical%20Consequence.pdf",
+    "locator": "p. 417, definition following the model construction, PDF p. 6",
+    "finding": "Truth preservation requires fixing what counts as a model of the premises. Passing from pointed worlds to truth throughout a model changes that class. The strict modal comparison is PhilLib’s instance.",
+    "rival": "Under global hypotheses the atom holds at every successor. A local hypothesis licenses that move only with additional frame or valuation restrictions.",
+    "action": "qualify"
+  },
+  "translations": {
+    "result": "PhilLib.Modal.fresh_iff",
+    "basis": "primary",
+    "work": "Joseph Goguen and Rod Burstall, Institutions: Abstract Model Theory for Specification and Programming (1992)",
+    "url": "https://courses.grainger.illinois.edu/cs522/sp2016/InstitutionsAbstractModelTheory.pdf",
+    "locator": "Definition 1, satisfaction condition",
+    "finding": "Satisfaction under change of signature motivates the reduct map. The equivalence for adding a fresh letter also uses the ability to extend every source valuation.",
+    "rival": "If target models must satisfy an extra constraint on old letters, some countermodels may have no expansion and reflection of consequence can fail.",
+    "action": "qualify"
+  }
+}

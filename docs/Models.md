@@ -10,6 +10,24 @@ The numbered sections below introduce the original models. The following guides 
 
 | Guide | Questions |
 | --- | --- |
+| [Recovering alternatives](SuccessorTests.md) | When does distinguishing individual worlds let us reconstruct whole sets of accessible worlds? |
+| [Theory register](Theories.md) | Which readings have formal evidence and which are still on the agenda? |
+| [Core relations](CoreRelations.md) | Which distinctions require extra assumptions about existence, coverage or appropriate basing? |
+| [Expansion guide](Expansion.md) | Which models and counterexamples support the 52 additional entries? |
+| [P2 guide](P2.md) | Which assumptions and countermodels distinguish the 25 newly covered entries in the four core areas? |
+| [Shared vocabulary](Concepts.md) | Which definitions, arguments and countermodels can a new topic reuse? |
+| [Theories and translations](Semantics.md) | How do model consequence, derivation, conservative translation and quantified descriptions interact? |
+| [Logic](LogicP2.md) | When does a modal translation reflect consequence? Which terms license quantifier inferences? |
+| [Epistemology](EpistemologyP2.md) | How do evidence, basing, reliability, regress and alternatives constrain justification and knowledge? |
+| [Metaphysics](MetaphysP2.md) | What distinguishes dependence, essence, constitution, persistence and qualitative identity? |
+| [Philosophy of language](LangRelations.md) | Which aspects of reference and projection depend on context, environment or order? |
+| [Fidelity report](Fidelity.md) | Where did the original explanations need correction? |
+| [Scope and review register](Audit.md) | What does each group of results establish? What remains open to independent review? |
+| [Background assumptions](Background.md) | What survives restriction, and which commitments can be dropped? |
+| [Frame scope](Scope.md) | When does the separation between S5 and KD45 disappear? |
+| [Four research cases](Pilots.md) | Which conclusions survive changes to knowledge, sampling, personal identity and social choice? |
+| [Bounded checks](PilotData.md) | Which small frames, samples, stage diagrams and preference profiles exhibit the predicted effects? |
+| [Using the graph](GraphGuide.md) | What do edges, witnesses and direct proof connections mean? |
 | [How to compare positions](Interactions.md) | What distinguishes a strict implication, independence, a conflict and a reversal? Which assumptions govern quantified modality, conditional reasoning, closure, semantics, duties, confirmation and abstraction? |
 | [Belief change and consequence](BeliefChange.md) | When do revision and contraction recover each other? Can an announcement undermine itself? Which inferences separate classical logic, K3, LP and FDE? |
 | [Bayesian agreement](Agreement.md) | Can two agents know each other's posteriors yet disagree? |
@@ -46,7 +64,7 @@ See Stalnaker (1968), *A Theory of Conditionals*, Lewis (1973), *Counterfactuals
 
 ### Fitch's paradox
 
-[Knowledge](../PhilLib/Epistemology/Knowledge.lean) uses independent parameters for metaphysical possibility and knowledge. If someone knows `p ∧ ¬Kp`, conjunction elimination yields `Kp` and `K¬Kp`. Factivity then yields `¬Kp`. Extending knowability to such compound propositions rules out unknown truths. The theorem `fitch_constructive` first obtains a double negation, and `fitch` then invokes classical logic. The proof does not apply directly if knowability is restricted to atoms or to propositions without knowledge operators. See [Fitch's Paradox of Knowability](https://plato.stanford.edu/entries/fitch-paradox/) and [Epistemic Logic](https://plato.stanford.edu/entries/logic-epistemic/).
+[Knowledge](../PhilLib/Epistemology/Knowledge.lean) uses independent parameters for metaphysical possibility and knowledge. If someone knows `p ∧ ¬Kp`, conjunction elimination yields `Kp` and `K¬Kp`. Factivity then yields `¬Kp`. Extending knowability to such compound propositions rules out unknown truths. The theorem `fitch_constructive` first obtains a double negation, and `fitch` then invokes classical logic. To block the proof, a restriction on knowability must exclude the relevant Moore proposition. Restricting the syntax to atoms alone does not establish that exclusion when every predicate can be an atomic valuation. See [Fitch's Paradox of Knowability](https://plato.stanford.edu/entries/fitch-paradox/) and [Epistemic Logic](https://plato.stanford.edu/entries/logic-epistemic/).
 
 ### Gettier's disjunction case
 

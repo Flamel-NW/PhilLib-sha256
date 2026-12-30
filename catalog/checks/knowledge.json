@@ -1,0 +1,852 @@
+[
+  {
+    "key": "PhilLib.Newcomb.statewise_gain",
+    "basis": "primary",
+    "source": "nozick-1969",
+    "locator": "pp. 114–116, setup and second argument for taking both boxes.",
+    "scope": "The statewise comparison fixes the existing contents under either intervention. Multiplication by row mass is valid even on a zero row, but strict preference in Problem uses positive support and a positive bonus.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Newcomb.statewise_gain",
+      "PhilLib.Newcomb.row_gain",
+      "PhilLib.Newcomb.causal_two",
+      "PhilLib.Newcomb.one_value"
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.evidential_one",
+    "basis": "primary",
+    "source": "nozick-1969",
+    "locator": "p. 115, first argument for taking the opaque box. The cutoff is a reconstruction.",
+    "scope": "The equal-mass hypothesis gives the two conditional values a common denominator. The cutoff is a comparison of payoffs, not a threshold on the predictor's unconditional success probability.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Newcomb.evidential_one",
+      "PhilLib.Newcomb.evidential_two",
+      "PhilLib.Newcomb.evidential_tie"
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.reversal_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Newcomb.causal_two, evidential_one, evidential_two and the two constructors of Act.",
+    "scope": "With equal row totals and linear payoffs, the difference in full counts times the prize must exceed the total weighted bonus for reversal. Below that cutoff the rankings coincide. At equality the evidential rule ties. Symmetric prediction yields a hit-minus-miss comparison, and equal full counts remove the signal.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Newcomb.reversal_iff",
+      "PhilLib.Newcomb.agreement_iff",
+      "PhilLib.Newcomb.symmetric_cutoff",
+      "PhilLib.Newcomb.agreement_without_signal"
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.recommendation_conflict",
+    "basis": "primary",
+    "source": "nozick-1969",
+    "locator": "Pp. 114–116, two opening arguments about the sealed boxes.",
+    "scope": "The ninety-percent table realizes the reversal using monetary utility. An asymmetric recommendation above the cutoff cannot honor both rules, though each rule works separately. Over the whole class, causal preference for two boxes also covers cases in which evidential preference goes the other way.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Newcomb.recommendation_conflict",
+      "PhilLib.Newcomb.standard_reversal",
+      "PhilLib.Newcomb.two_box_implication"
+    ]
+  },
+  {
+    "key": "PhilLib.Agreement.mass_positive",
+    "basis": "primary",
+    "source": "aumann-1976",
+    "locator": "p. 1237, proof of the Proposition by decomposition of a common information event.",
+    "scope": "The sum identity holds without dividing by the mass of the remainder. Positivity enters when conditioning on an actual cell or cancelling the mass of a nonempty event. Lean uses natural weights and Boolean events.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Agreement.mass_positive",
+      "PhilLib.Agreement.cell_positive",
+      "PhilLib.Agreement.mass_split",
+      "PhilLib.Agreement.aggregate"
+    ]
+  },
+  {
+    "key": "PhilLib.Agreement.common_iff_all_levels",
+    "basis": "primary",
+    "source": "aumann-1976",
+    "locator": "pp. 1236–1238, Theorem, Proposition and the common-knowledge characterization.",
+    "scope": "The finite-depth characterization itself has no Prior argument. The agreement step uses a shared full-support finite rational prior, a common target and a closed witness containing the actual state. Same compares fractions by cross multiplication.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Agreement.common_iff_all_levels",
+      "PhilLib.Agreement.agreement"
+    ]
+  },
+  {
+    "key": "PhilLib.Agreement.Example.mutual_disagreement",
+    "basis": "primary",
+    "source": "aumann-1976",
+    "locator": "Pp. 1236–1238, proposition and the four-state counterexample on p. 1237.",
+    "scope": "The six-state variant realizes the same failure at two thirds versus one third. The strict comparison adds a satisfiable common-knowledge case. The unequal-prior example holds the uninformative partition fixed and changes the masses instead.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Agreement.Example.mutual_disagreement",
+      "PhilLib.Agreement.Example.common_stronger",
+      "PhilLib.Agreement.Example.different_priors"
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.harper_acceptance",
+    "basis": "primary",
+    "source": "agm-1985",
+    "locator": "§§1–2, Levi construction and revision postulate (+6) linking revision to contraction.",
+    "scope": "Taking a union of live-world sets intersects the accepted propositions. Both round trips compare extensional functions at a fixed prior, so reconstructing an input via its double complement uses classical logic. The biconditionals belong to this encoding.",
+    "action": "retain",
+    "members": [
+      "PhilLib.BeliefRevision.harper_acceptance",
+      "PhilLib.BeliefRevision.levi_harper_iff",
+      "PhilLib.BeliefRevision.harper_levi_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.ranked_success",
+    "basis": "primary",
+    "source": "agm-1985",
+    "locator": "§2, revision postulates (+2)–(+4), and §3, supplementary postulates (+7) and (+8).",
+    "scope": "Expansion intersects live-world sets, reversing the inclusion direction for accepted beliefs. The natural-valued rank ensures minima on satisfiable inputs. The unrestricted language includes impossible inputs, where success does not establish consistency.",
+    "action": "retain",
+    "members": [
+      "PhilLib.BeliefRevision.ranked_success",
+      "PhilLib.BeliefRevision.consistent_iff",
+      "PhilLib.BeliefRevision.superexpansion",
+      "PhilLib.BeliefRevision.conditional_expansion",
+      "PhilLib.BeliefRevision.ranked_inclusion",
+      "PhilLib.BeliefRevision.vacuity"
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.ranked_levi_harper",
+    "basis": "primary",
+    "source": "agm-1985",
+    "locator": "§2, contraction postulates for inclusion, success and recovery and revision postulate (+6).",
+    "scope": "A nonvalid target has a counterexample, allowing minimization over its complement. Valid targets have no such world. The tests cover selected contraction axioms, without deriving a partial-meet representation theorem.",
+    "action": "retain",
+    "members": [
+      "PhilLib.BeliefRevision.ranked_levi_harper",
+      "PhilLib.BeliefRevision.ranked_contraction",
+      "PhilLib.BeliefRevision.contraction_success"
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.restrict_selection",
+    "basis": "primary",
+    "source": "agm-1985",
+    "locator": "§3, the two supplementary revision postulates. The factoring equivalence concerns semantic changes.",
+    "scope": "The bidirectional result assumes success and nonempty output on every satisfiable input. The restriction lemma separately requires a live overlap. Natural rankings give one example of such a change.",
+    "action": "retain",
+    "members": [
+      "PhilLib.BeliefRevision.restrict_selection",
+      "PhilLib.BeliefRevision.factoring_iff_supplementary",
+      "PhilLib.BeliefRevision.ranked_factoring"
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.monotone_iff_flat",
+    "basis": "internal",
+    "source": null,
+    "locator": "BeliefRevision.revise and Counterfactual.cem_all_iff_noTies.",
+    "scope": "Singleton inputs force a constant row if selection is monotone under enlarging the input. Pair inputs expose every tie when all propositions must be decided. The conflict uses two worlds, and either condition can hold alone. Here monotonicity concerns inclusion of selected worlds. The beliefs true throughout those worlds vary contravariantly.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.BeliefRevision.monotone_iff_flat",
+      "PhilLib.BeliefRevision.decisive_iff_no_ties",
+      "PhilLib.BeliefRevision.monotonicity_decisiveness_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.lower_box",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Appendix, Propositions A.2 and A.5, constructions from a belief frame.",
+    "scope": "The reflexive closure gives the box of true belief even without KD45. The paper constructs the S5 relation via a shared successor. For KD45 this agrees with equality of successor sets, as tested in KnowledgeFidelity.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.BeliefScope.lower_box",
+      "PhilLib.Epistemology.BeliefScope.cell_s5",
+      "PhilLib.Epistemology.BeliefScope.successor_cell"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.awareness_iff",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "§2, formulas L1 and L2 and their relation conditions on pp. 472–473.",
+    "scope": "On a KD45 frame the L2 condition gives equal belief rows along a knowledge edge. Replacing inclusion of belief edges by inclusion of all cell pairs in the L1 test additionally assumes S5 knowledge.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.BeliefScope.awareness_iff",
+      "PhilLib.Epistemology.BeliefScope.inclusion_iff",
+      "PhilLib.Epistemology.BeliefScope.bounds_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.lower_admissible",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "Appendix, Proposition A.2 on unique S5 extension and Proposition A.5 on reflexive closure.",
+    "scope": "The S5 uniqueness result has a direct precedent. Lean also compares S4 and S5 on the same restricted class and asks when the two endpoints coincide. The restricted class always contains the cell expansion.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.BeliefScope.lower_admissible",
+      "PhilLib.Epistemology.BeliefScope.s5_iff_cell",
+      "PhilLib.Epistemology.BeliefScope.endpoints_iff",
+      "PhilLib.Epistemology.BeliefScope.agreement_iff",
+      "PhilLib.Epistemology.BeliefScope.strict_of_nonfactive"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.reversed_conflict",
+    "basis": "primary",
+    "source": "wisniewski-2025",
+    "locator": "§1.1, KB1–KB3, and §2.4, pp. 10–11, note 10 and the derivations of (1) and IKB.",
+    "scope": "The Lean proof transfers this collapse to a fixed nonfactive KD45 relation under S5 knowledge. It adds separate feasibility witnesses, using the belief-cell partition for Kp → Bp and identity for Bp → BKp. The conflict does not apply after substituting KBp for BKp.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.BeliefScope.reversed_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.independent_of_split",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Epistemology.BeliefScope.inclusion_iff, awareness_iff and pairFamily in PhilLib.Logic.MinimalConflict.",
+    "scope": "Holding belief fixed, PhilLib constructs four knowledge relations when one cell has two points and another cell exists. Incomparability forces exactly this split. The minimality result uses the same witnesses to test the deletion of each bridge. A unique expansion alone does not imply either deletion matters.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.BeliefScope.independent_of_split",
+      "PhilLib.Epistemology.BeliefScope.split_of_incomparable",
+      "PhilLib.Epistemology.BeliefScope.independence_iff",
+      "PhilLib.Epistemology.BeliefScope.minimal_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.locality",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "§3, explicit definability, and Appendix Proposition A.5, the true-belief formula.",
+    "scope": "The locality argument is a fixed-frame induction in the belief language. The implication from definability to the lower relation requires transitive belief, reflexive knowledge and L1. One observed valuation would not suffice.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.BeliefScope.locality",
+      "PhilLib.Epistemology.BeliefScope.expresses_iff_lower"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.expresses_cell_iff",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "§4.1, Theorems 4.1 and 4.4 on explicit and implicit definability.",
+    "scope": "Uniform definition across the logic and expression on a single fixed frame have different quantifiers. A factive belief frame permits the latter. The conflict keeps S4 and both bridges fixed while comparing axiom 5 with expression of one designated atom.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.BeliefScope.expresses_cell_iff",
+      "PhilLib.Epistemology.BeliefScope.definition_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.relevant_closed",
+    "basis": "primary",
+    "source": "halpern-1991",
+    "locator": "Section 3, axiom K and normal reasoning before Theorem 3.1.",
+    "scope": "Distribution supports detachment for each fixed accessibility relation. The library applies it to conjunctions of truth and box tests, including an extra normal-world test of justification. The text supplies the modal step alone.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.relevant_closed",
+      "PhilLib.Epistemology.justified_closed",
+      "PhilLib.Epistemology.closed_congr"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.relevant_iff_covered",
+    "basis": "primary",
+    "source": "gettier-1963",
+    "locator": "Pp. 122–123, Case II, Jones, Brown and the disjunction about Barcelona.",
+    "scope": "The Lean test adds a relevant world with neither disjunct, whereas belief and normality point to the Ford world. This realizes a strict separation from JTB. The exact coverage condition uses all predicates to test whether each relevant world is actual, believed possible or normal.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.relevant_iff_covered",
+      "PhilLib.Epistemology.ford_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.tracking_closure_conflict",
+    "basis": "primary",
+    "source": "dretske-1970",
+    "locator": "pp. 1015–1016, zoo case and the epistemic implication at issue.",
+    "scope": "The four-world ranking is a later modeling choice. Closed analyses cannot match all tracking verdicts there. Locating the difference specifically at the conclusion requires agreement on the two premises.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.tracking_closure_conflict",
+      "PhilLib.Epistemology.no_gettier_model_representation",
+      "PhilLib.Epistemology.locate_disagreement"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FrameScope.inclusion",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "§2, p. 473, characterizations of the KD45 belief and S5 knowledge frames.",
+    "scope": "The comparison places both conditions on a single relation. The equivalence test under a background only constrains its KD45 members. If the background admits none, agreement follows vacuously.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.FrameScope.inclusion",
+      "PhilLib.Epistemology.FrameScope.background_iff",
+      "PhilLib.Epistemology.FrameScope.factive_agreement"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FrameScope.small_agreement",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "§2, pp. 472–473, nonempty frames and the two frame classes.",
+    "scope": "The text assumes a nonempty set of worlds. The Lean classification additionally includes the empty type, on which universal frame conditions hold vacuously. Strictness requires access to the constant-target countermodel.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.FrameScope.small_agreement",
+      "PhilLib.Epistemology.FrameScope.strict_of_distinct",
+      "PhilLib.Epistemology.FrameScope.strict_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Gettier.jtb_of_knows",
+    "basis": "primary",
+    "source": "gettier-1963",
+    "locator": "p. 121, analysis (a) of knowledge and assumptions concerning justification.",
+    "scope": "The source motivates the three conjuncts. Lean separately defines knowledge using belief and relevance. Reflexive relevance and inclusion of normal worlds imply truth and justification. Neither is a conclusion of the historical challenge to JTB.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Gettier.jtb_of_knows",
+      "PhilLib.Gettier.sufficiency_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Gettier.Ford.false_lemma",
+    "basis": "primary",
+    "source": "gettier-1963",
+    "locator": "Case II, pp. 122–123, propositions (f) and (h).",
+    "scope": "Brown is in Barcelona and Jones does not own a Ford. The inference to the disjunction is represented extensionally. The source's psychological history and other disjunctive inferences are omitted. A third relevant alternative defeats the library's knowledge condition.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Gettier.Ford.false_lemma",
+      "PhilLib.Gettier.Ford.lucky_truth",
+      "PhilLib.Gettier.Ford.not_known",
+      "PhilLib.Gettier.Ford.jtb_insufficient"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.of_reflexive",
+    "basis": "primary",
+    "source": "halpern-1991",
+    "locator": "Section 3, frame conditions immediately before Theorem 3.1.",
+    "scope": "The text explicitly connects T, 4 and 5 to reflexivity, transitivity and Euclideanness. Each Lean direction uses its own condition. The conjunction projection also follows on arbitrary relational frames.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.of_reflexive",
+      "PhilLib.Epistemology.positive_introspection",
+      "PhilLib.Epistemology.negative_introspection"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.moore_unknowable",
+    "basis": "primary",
+    "source": "fitch-1963",
+    "locator": "Pp. 137–138, conjunction elimination, truth classes and Theorems 1–2. Linked scan transcription, checked against the numbered prose.",
+    "scope": "Fitch applies conjunction elimination to membership in a truth class and uses truth of the negative conjunct. His construction does not require conjunction introduction. Lean specializes it to knowledge. The double negation conclusion and the classical step are distinguished here as in Artemov and Protopopescu (§5.2, p. 25).",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.moore_unknowable",
+      "PhilLib.Epistemology.fitch_constructive",
+      "PhilLib.Epistemology.fitch"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.knowable_iff_omniscient",
+    "basis": "primary",
+    "source": "fitch-1963",
+    "locator": "Pp. 138–139, Theorems 1, 2 and 4.",
+    "scope": "The classical forward direction uses the individual argument. Reflexive possibility gives the reverse by taking the actual world. Full predicates and reflexive epistemic accessibility then identify the knowledge relation with identity, without equating the two relations in advance.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.knowable_iff_omniscient",
+      "PhilLib.Epistemology.knowable_iff_identity"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.knowledge_belief_iff",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "§2, pp. 472–473, axioms L1 and L2 and the frame clauses.",
+    "scope": "L1 means every belief edge is a knowledge edge. L2 tests a knowledge step followed by a belief step. Reversing that order tests a distinct formula outside the cited pair of axioms.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.knowledge_belief_iff",
+      "PhilLib.Epistemology.believes_knowledge_iff",
+      "PhilLib.Epistemology.knows_beliefs_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.collapse_iff",
+    "basis": "primary",
+    "source": "halpern-samet-segev-2009",
+    "locator": "§2, pp. 472–473, for the KD45 and S5 frame conditions and the contrasting bridge L2.",
+    "scope": "The equality theorem uses Bp → BKp, which reverses the two nested operators of L2. Replacing this with L2 would invalidate the collapse claim. The S5 characterization with T concerns a single relation.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.collapse_iff",
+      "PhilLib.Epistemology.s5_iff_factive_kd45"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.biased_kd45",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Epistemology.biased, PhilLib.Frame.s4_not_s5 and the universal and empty relations on Bool.",
+    "scope": "A constant target supplies a nonfactive KD45 frame. Universal knowledge accessibility realizes both links on it, while belief in one’s own knowledge fails. The four-way S4 and KD45 test concerns a different problem, varying a single relation on two worlds.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.biased_kd45",
+      "PhilLib.Epistemology.knows_beliefs_without_converse",
+      "PhilLib.Epistemology.s4_kd45_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+    "basis": "primary",
+    "source": "ditmarsch-2005",
+    "locator": "Pages 119–120, public announcement semantics via model restriction.",
+    "scope": "Truthful announcement restricts the model to the truth set. Here the old carrier remains and only surviving worlds must keep a successor. The KD45 characterization extends the update beyond the epistemic setting of the text.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+      "PhilLib.PublicAnnouncement.stable_kd45_iff_s5",
+      "PhilLib.PublicAnnouncement.kd45_unstable"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.reduction",
+    "basis": "primary",
+    "source": "ditmarsch-2005",
+    "locator": "Pages 119–122, restriction semantics and the displayed reduction for knowledge.",
+    "scope": "The reduction for knowledge matches the source. Lean rechecks the second precondition after the first restriction. Agreement with ranked revision additionally assumes reflexivity, true input and exact agreement of successors with prior minima.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PublicAnnouncement.reduction",
+      "PhilLib.PublicAnnouncement.composition",
+      "PhilLib.PublicAnnouncement.learn_fact",
+      "PhilLib.PublicAnnouncement.announcement_revision"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.persistent_implies_successful",
+    "basis": "primary",
+    "source": "van-ditmarsch-hoek-kooi-2005",
+    "locator": "Definition 4 on p. 125 and the success and knowledge discussion on p. 126.",
+    "scope": "Successful is evaluated on one given relation at all its worlds, including vacuous cases. The article distinguishes global formula validity from actual execution. The Lean learning test uses a single agent and reflexivity.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PublicAnnouncement.persistent_implies_successful",
+      "PhilLib.PublicAnnouncement.successful_iff_learned"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.moore_self_refuting",
+    "basis": "primary",
+    "source": "ditmarsch-2005",
+    "locator": "Pages 124–125, unsuccessful updates and Definition 4 on success.",
+    "scope": "The text tests whether announcing a formula preserves it. Lean specializes to single-agent Moore content and derives a frame property by quantifying over every factual predicate. Its link to static knowability assumes two reflexivities.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PublicAnnouncement.moore_self_refuting",
+      "PhilLib.PublicAnnouncement.moore_success_iff",
+      "PhilLib.PublicAnnouncement.universal_moore_iff_collapse",
+      "PhilLib.PublicAnnouncement.knowability_iff_moore_success"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.TwoWorlds.initial_s5",
+    "basis": "primary",
+    "source": "van-ditmarsch-hoek-kooi-2005",
+    "locator": "pp. 125–126, Figure 9 and the contrast between ¬Kp and p ∧ ¬Kp.",
+    "scope": "The model reevaluates the formula on a restricted relation. Its successful sentence is ¬Kp and need not mean ignorance of whether p. Persistence additionally tests a different true announcement.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PublicAnnouncement.TwoWorlds.initial_s5",
+      "PhilLib.PublicAnnouncement.TwoWorlds.moore_countermodel",
+      "PhilLib.PublicAnnouncement.TwoWorlds.persistence_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.belief_mp",
+    "basis": "primary",
+    "source": "nozick-1981",
+    "locator": "Chapter 3, Knowledge and Skepticism, initial tracking conditions (3) and (4). Safety by radius is a separate test.",
+    "scope": "The single perceived world forces consistency of belief and closure under modus ponens. Every valid claim is automatically believed. The model fixes one method throughout, abstracting from competing ways of forming a belief.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Tracking.belief_mp",
+      "PhilLib.Tracking.tracks_of_valid",
+      "PhilLib.Tracking.safe_antitone",
+      "PhilLib.Tracking.sensitive_of_safe"
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.zebra_entails",
+    "basis": "primary",
+    "source": "dretske-1970",
+    "locator": "pp. 1015–1016, zoo example.",
+    "scope": "The ordinary mule and its misperception policy decide sensitivity to the zebra claim. The painted mule is farther away. Dretske supplies the skeptical alternative, while the ranks, additional horse and numerical radii are features of this reconstruction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Tracking.Zoo.zebra_entails",
+      "PhilLib.Tracking.Zoo.zebra_safe_one",
+      "PhilLib.Tracking.Zoo.zebra_tracks",
+      "PhilLib.Tracking.Zoo.implication_tracks"
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.conclusion_believed",
+    "basis": "primary",
+    "source": "dretske-1970",
+    "locator": "p. 1016, the claimed contrast between the zebra judgment and denial of a disguised mule.",
+    "scope": "The tracked implication is valid throughout the world type. The closest painted-mule world still yields the zebra perception, defeating sensitivity at the conclusion while belief remains closed under modus ponens. This particular ranking is supplied by the library.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Tracking.Zoo.conclusion_believed",
+      "PhilLib.Tracking.Zoo.conclusion_not_sensitive",
+      "PhilLib.Tracking.Zoo.conclusion_not_tracked",
+      "PhilLib.Tracking.Zoo.closure_fails"
+    ]
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+    "basis": "primary",
+    "source": "sosa-apt",
+    "locator": "Oxford handout, PDF p. 1, point 6(a)–(d), sensitivity and basis-relative safety.",
+    "scope": "Sosa contrasts the direction of sensitivity and safety and attends to the belief basis. A single observation map stands in for this basis. The striped horse, ranks and radius two are chosen to separate the tests.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+      "PhilLib.Tracking.Zoo.conclusion_safe_two",
+      "PhilLib.Tracking.Zoo.sensitivity_safety_separation"
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.raises_iff",
+    "basis": "primary",
+    "source": "fitelson-2007",
+    "locator": "PDF p. 7, the difference, ratio and likelihood-ratio measures.",
+    "scope": "For positive row and evidence totals, positive change and a likelihood advantage over the complement reduce to one determinant. The comparison uses an inequality even at a zero rival likelihood where the displayed quotient needs care.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Confirmation.raises_iff",
+      "PhilLib.Confirmation.favors_iff",
+      "PhilLib.Confirmation.bayes_likelihood"
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.prediction_strict",
+    "basis": "primary",
+    "source": "fitelson-2007",
+    "locator": "PDF p. 7, probability increase and the difference measure.",
+    "scope": "The difference measure tests an increase. Lean adds a distinct majority criterion, a nontrivial probability-one prediction test and four joint witnesses. No cutoff at one half follows from the relevance measure.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Confirmation.prediction_strict",
+      "PhilLib.Confirmation.probability_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Confirmation.complement_conflict",
+    "basis": "primary",
+    "source": "fitelson-2007",
+    "locator": "PDF p. 7, difference measure and complementary likelihoods.",
+    "scope": "Probability change is relative to a prior. Swapping the two rows reverses its sign. The second theorem uses evidence of probability one in this table, which can fall short of logical validity.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Confirmation.complement_conflict",
+      "PhilLib.Confirmation.tautology_neutral"
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.observation_s5",
+    "basis": "primary",
+    "source": "aumann-1976",
+    "locator": "Pp. 1236–1237, especially the individual knowledge condition following the proposition on p. 1237.",
+    "scope": "Aumann identifies knowledge with containment of the information cell in the event. Here equal observations induce those cells. Recovery of a value and tests for every predicate are extra characterizations on the realized range.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Identification.observation_s5",
+      "PhilLib.Identification.determination_equivalent_known",
+      "PhilLib.Identification.known_equivalent_tests",
+      "PhilLib.Identification.known_equivalent_reconstruction"
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.refinement_equivalent_knowledge",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Identification.Indistinguishable, Known and refinement_equivalent_knowledge.",
+    "scope": "For exact observations the cell is a fiber. Containment transfers every known proposition, and taking the coarse cell as a test proposition recovers refinement. Adding a record preserves knowledge of a fixed target even if the record is uninformative. These proofs use no common prior.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Identification.refinement_equivalent_knowledge",
+      "PhilLib.Identification.known_with_extra"
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.direct_ignorance",
+    "basis": "primary",
+    "source": "pearl-2009",
+    "locator": "Definition 2, p. 109, identifiability by agreement across models.",
+    "scope": "The comparison uses equality of entire functions on labeled backgrounds, unlike statistical identification from a distribution. In experiment_strict the additional record is the exact response under treatment true for every background, not a sample mean.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identification.direct_ignorance",
+      "PhilLib.Identification.intervention_unknown",
+      "PhilLib.Identification.covered_intervention_known",
+      "PhilLib.Identification.experiment_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.strong_equivalent_known",
+    "basis": "primary",
+    "source": "moyer-2008",
+    "locator": "Manuscript PDF pp. 3 and 13, functional formulations of individual and global supervenience.",
+    "scope": "Moyer distinguishes world-relative functions from a single function across worlds and discusses global distributions. Lean codes weak determination by adding the world label and compares whole assignments on fixed individuals. Its epistemic reading adds an ideal observer.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Identification.strong_equivalent_known",
+      "PhilLib.Identification.weak_equivalent_known",
+      "PhilLib.Identification.global_equivalent_known"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.consistency",
+    "basis": "primary",
+    "source": "pearl-2009",
+    "locator": "Definition 2 on identifiability and equation (36) on consistency.",
+    "scope": "Consistency follows by reducing two definitions with a common response function. The two models share every naturally observed treatment and outcome, including both treatment values. They need not agree on a response at the other treatment for a particular background.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.consistency",
+      "PhilLib.Science.same_observations",
+      "PhilLib.Science.different_interventions",
+      "PhilLib.Science.not_identified"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.identified",
+    "basis": "internal",
+    "source": null,
+    "locator": "Science.Homogeneous.toModel, Covered and Determines.",
+    "scope": "Homogeneity factors the outcome through treatment alone. Equality of observations at one background receiving the target therefore fixes its response everywhere. With one background and Boolean treatments and outcomes, two homogeneous laws can agree on the sole observed treatment while disagreeing at the missing value.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.identified",
+      "PhilLib.Science.missing_coverage"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.extend_weak",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "§5, p. 14, S3 and the four observations.",
+    "scope": "Full profiles generalizes the S3 argument to arbitrary laws, adding explicit exclusion of counterexamples to obtain uniqueness. For contraposition alone PhilLib can adjoin any selected material satisfiers to matching. This constructs every admissible profile for one fixed law, with no simultaneous extension claim.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ravens.Scope.extend_weak",
+      "PhilLib.Ravens.Scope.weak_profiles",
+      "PhilLib.Ravens.Scope.full_profiles"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.realizable_cells",
+    "basis": "primary",
+    "source": "hawthorne-2010",
+    "locator": "Pp. 1–2, full likelihood ratios and odds form of Bayes’ theorem.",
+    "scope": "The frequency test adapts this comparison by cross multiplication, including cells where a likelihood ratio would be undefined. PhilLib realizes positive cells with ordered pairs, using a second white raven for falsity, preserves both row totals on collapse and excludes a first white raven under the hypothesis.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ravens.Scope.realizable_cells",
+      "PhilLib.Ravens.Scope.row_totals",
+      "PhilLib.Ravens.Scope.supports_iff",
+      "PhilLib.Ravens.Scope.white_raven_excluded"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.weak_fit_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Ravens.Scope.WeakFit, FullFit, weak_profiles and full_profiles.",
+    "scope": "For the four observations, counterexamples cannot raise probability. Matching forces positive updates for a black raven and a white shoe. Full invariance also forces a black shoe. Separate count tables show strict loss of constraints first by dropping black-shoe support, then by testing only the white shoe. The two existence tests need not use the same rule.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.Scope.weak_fit_iff",
+      "PhilLib.Ravens.Scope.full_fit_iff",
+      "PhilLib.Ravens.Scope.full_fit_strict",
+      "PhilLib.Ravens.Scope.weak_fit_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.balance_iff",
+    "basis": "primary",
+    "source": "hawthorne-2010",
+    "locator": "July 23 manuscript, opening likelihood decomposition for a black raven and the paragraph before comparison (1).",
+    "scope": "The authors explicitly treat neutrality of observing a raven as a special case in their likelihood decomposition. Lean adds an exhaustive two-row table and positive white-raven mass. Cross multiplication permits zero black ravens in the rival row, where the full likelihood ratio can be undefined. The balance and shoe reversal are further consequences.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ravens.Scope.balance_iff",
+      "PhilLib.Ravens.Scope.raven_positive",
+      "PhilLib.Ravens.Scope.shoe_reversal",
+      "PhilLib.Ravens.Scope.raven_only_iff",
+      "PhilLib.Ravens.Scope.joint_neutrality"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.weak_independent",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Ravens.Scope.weak_fit_iff, full_fit_iff and shoe_reversal.",
+    "scope": "In the exhaustive four-cell partition this fixes total nonraven frequency across rows. The shoe effects therefore cannot both be positive, excluding full agreement despite separate witnesses. Four populations realize every pairing of neutrality with weaker agreement, which leaves black-shoe support optional.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.Scope.weak_independent",
+      "PhilLib.Ravens.Scope.full_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.neutrality_strict",
+    "basis": "primary",
+    "source": "quiggin-2025",
+    "locator": "December preprint, p. 2, §§2.1–2.2, one raven and one shoe, then sampling without replacement.",
+    "scope": "Quiggin makes the colors of one raven and one shoe independent. Learning the shoe color is then neutral about the raven. With fair colors and uniform observation order, the corresponding Lean rows are (2,1,1) and (0,1,1,2). This checks one instance of joint neutrality. The general sufficient pair, deletion witnesses and failure of necessity for positive support alone are library comparisons.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ravens.Scope.neutrality_strict",
+      "PhilLib.Ravens.Scope.neutrality_minimal"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.nonblack_predicts",
+    "basis": "primary",
+    "source": "fitelson-hawthorne-2010",
+    "locator": "pp. 251–252, conditional versus unconditional Bayesian confirmation and the role of background information.",
+    "scope": "The source discusses changing background information. The Lean selection fixes nonblackness first. It compares the final posterior with two different priors and requires a positive white-shoe count in the hypothesis row. The reversal is a compatibility witness, not an ordering of two effect sizes.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.Scope.nonblack_predicts",
+      "PhilLib.Ravens.Scope.selection_reversal",
+      "PhilLib.Ravens.Scope.selection_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.contraposition",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "Sections 3(b) and 4, S₁ and S₂ and the equivalence condition.",
+    "scope": "The universal law and its contrapositive are logically equivalent. Lean establishes agreement at every object and transfers support via a rule respecting all such agreement on the given carrier.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.contraposition",
+      "PhilLib.Ravens.invariant_implies_contrapositive"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.matching_properties",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "Part I, §5, S₁ and S₂ in the raven example. The least rule is a reconstruction.",
+    "scope": "Matching supports both same-truth-value patterns. Minimality needs positivity and contraposition invariance. Exclusion of counterexamples is a verified property of the witness rule and is unnecessary for the lower bound.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.matching_properties",
+      "PhilLib.Ravens.support_of_neither",
+      "PhilLib.Ravens.matching_least",
+      "PhilLib.Ravens.contrapositive_support"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.support_of_satisfaction",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "Part I, §5, S₃ and its universally satisfied antecedent.",
+    "scope": "The construction can take the consequent to be the original material conditional itself. Full extensional invariance then transfers support. Strict separation from the weaker condition needs a specified point of the observation type.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.support_of_satisfaction",
+      "PhilLib.Ravens.invariance_strict",
+      "PhilLib.Ravens.material_characterization"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.pointwise_trilemma",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "Sections 3(b)–4, noninstances and the equivalence condition.",
+    "scope": "The clash involves positive instances and irrelevance of noninstances. Lean formalizes the latter as withholding positive support on one law and proves a pairwise satisfiability criterion with pointwise invariance.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ravens.pointwise_trilemma",
+      "PhilLib.Ravens.pointwise_trilemma_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.contraposition_trilemma",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "§5, p. 14, S1–S3 and cases a–d.",
+    "scope": "The two trilemmas add the rival irrelevance demand to these transfers and supply pairwise witnesses. PhilLib proves the exact obstruction for contraposition by using matching when there is no observation lacking both properties. On an inhabited carrier a universally true consequent separates that test from full invariance.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ravens.contraposition_trilemma",
+      "PhilLib.Ravens.contraposition_trilemma_iff",
+      "PhilLib.Ravens.trilemma_strict",
+      "PhilLib.Ravens.hempel_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.white_shoe_conflict",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "Sections 4–5, pp. 12–14, especially S₃ and confirmation by any nonraven on p. 14.",
+    "scope": "The disjunctive formulation lets even a black nonraven count as a positive instance. The Lean shoe witnesses distinguish this route from contraposition. Full pointwise invariance suffices but is stronger than the particular rewrites.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.white_shoe_conflict",
+      "PhilLib.Ravens.black_shoe_support"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.cells_realized",
+    "basis": "primary",
+    "source": "fitelson-hawthorne-2010",
+    "locator": "pp. 251–252, positive relevance relative to background information.",
+    "scope": "The evidence event fixes the first object to be a white shoe. The second object allows the universal claim over this pair to fail. Admissible asks for a witness per occupied cell, without imposing a unique weighting or exchangeability.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ravens.cells_realized",
+      "PhilLib.Ravens.all_admissible",
+      "PhilLib.Ravens.opposed_updates",
+      "PhilLib.Ravens.neutral_update"
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.compatibility_iff_raises",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Ravens.Agrees, compatibility_iff_raises and nonraising_conflict.",
+    "scope": "An invariant positive rule must count the white shoe. The resulting local agreement test therefore reduces to probability raising. For a nonraising table, withholding all positive judgments witnesses agreement alone, so the conflict treats neutral and adverse evidence alike.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ravens.compatibility_iff_raises",
+      "PhilLib.Ravens.nonraising_conflict"
+    ]
+  }
+]

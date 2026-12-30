@@ -1,0 +1,74 @@
+[
+  {
+    "theorem": "PhilLib.Agency.standby_trilemma",
+    "kind": "definition",
+    "term": "PhilLib.Agency.SameResponsibility",
+    "analysis": "The comparison transfers the verdict between two selected histories. The clash needs only forward transfer from a responsible open choice and the instance of PAP at standby. Neither a universal invariance principle nor reverse transfer is essential.",
+    "probes": [
+      "cc_local_pap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ChineseRoom.rules_strict",
+    "kind": "definition",
+    "term": "PhilLib.ChineseRoom.Passes",
+    "analysis": "The test includes both story paths. A device that always gives the burned-story answer can pass that path alone. Agreement even on both paths leaves rules off those paths undetermined.",
+    "probes": [
+      "cc_story"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ChineseRoom.systems_trilemma",
+    "kind": "definition",
+    "term": "PhilLib.ChineseRoom.Transfer",
+    "analysis": "Operator and system are separate bearers even inside a single head. One transfer from system understanding to the operator on the memorized run suffices for the local denial. Matching behavior cannot supply this premise.",
+    "probes": [
+      "cc_memory"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FalseLemmas.Barn.cue_reduction",
+    "kind": "field",
+    "term": "PhilLib.FalseLemmas.Barn.Sight",
+    "analysis": "The older episode fixes a successful affirmative response. Merely excluding a matching facade does not ensure it. A subject who never reports a barn passes the old test with risk switched off but fails discrimination.",
+    "probes": [
+      "cc_response"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.Externalism.Water.twin_iff",
+    "kind": "model",
+    "term": "PhilLib.Language.Externalism.Water.usage",
+    "analysis": "The two tokens have the same narrow state. Local samples determine extensions by a shared classifier. Distinct tokens or samples alone cannot force distinct classes, as rain and lake water illustrate.",
+    "probes": [
+      "cc_sample"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Language.GodelSchmidt.discovery_conflict",
+    "kind": "model",
+    "term": "PhilLib.Language.GodelSchmidt.relay",
+    "analysis": "Preservation all the way to the learner matters. Deleting the final borrowing link permits the discovery assignment while also admitting a different referent. The earlier history alone does not settle the question.",
+    "probes": [
+      "cc_last_link"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SleepingBeauty.waking_trilemma",
+    "kind": "field",
+    "term": "PhilLib.SleepingBeauty.Weights",
+    "analysis": "The support condition guarantees positive Monday mass only. Both half judgments force zero Tuesday weight and positive Tails-Monday weight. Even weak priority for Tuesday over Tails-Monday is then impossible.",
+    "probes": [
+      "cc_priority"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FalseLemmas.Cities.selective_strict",
+    "kind": "definition",
+    "term": "PhilLib.FalseLemmas.SupportsSteps",
+    "analysis": "The comparison fixes a justified ownership belief in both positions. A model can add the residual city disjunction and still omit a tautology. What matters is transfer along every entailment of that basis, a demand stronger even than taking all four city steps.",
+    "probes": [
+      "cc_unlisted"
+    ]
+  }
+]

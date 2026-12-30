@@ -19,6 +19,126 @@ variable {T H : Type}
 /-- Two nodes can lie along one line of time. -/
 def Comparable (r : Relation T) (x y : T) := x = y ∨ r x y ∨ r y x
 
+/-! ## Time windows and dated occurrences
+
+A context may be an instant, a history or a point of observation. The window
+selects the available dates. The interface assumes no ordering, determinism,
+common clock, or existence of a next instant. -/
+
+section
+variable {I J U E : Type}
+
+/-- Some date in the window of context i satisfies the event predicate.
+When contexts are dates this has the shape of a relational diamond. -/
+def During (window : I → T → Prop) (p : Intension T) (i : I) :=
+  ∃ t, window i t ∧ p t
+
+/-- A second window may depend on the date reached in the first one. -/
+def followedBy (r : I → T → Prop) (s : T → U → Prop) (i : I) (u : U) :=
+  ∃ t, r i t ∧ s t u
+
+/-- Keep both the date and the label of each occurrence. Multiple labels per
+date and multiple dates per label are allowed. -/
+def occurrences (window : I → T → Prop) (atDate : T → E → Prop) (i : I) (z : T × E) :=
+  window i z.1 ∧ atDate z.1 z.2
+
+/-- Looking through two windows agrees with nesting the two existential tests. -/
+theorem during_followedBy (r : I → T → Prop) (s : T → U → Prop) (p : Intension U) (i : I) :
+    During (followedBy r s) p i ↔ During r (During s p) i :=
+  ⟨fun ⟨u,⟨t,a,b⟩,h⟩ => ⟨t,a,u,b,h⟩, fun ⟨t,a,u,b,h⟩ => ⟨u,⟨t,a,b⟩,h⟩⟩
+
+/-- Every test in the new vocabulary agrees with its pullback exactly when
+the new window is the image of the old one. For dated occurrences use a map
+on date-label pairs. No injectivity or global surjectivity is assumed. -/
+theorem during_map_iff (r : I → T → Prop) (s : J → U → Prop) (f : T → U) (i : I) (j : J) :
+    (∀ p, During r (p ∘ f) i ↔ During s p j) ↔
+      ∀ u, (∃ t, r i t ∧ f t = u) ↔ s j u := by
+  constructor
+  · intro h u
+    refine ⟨fun a => ?_, fun b => (h (fun x => x = u)).mpr ⟨u,b,rfl⟩⟩
+    obtain ⟨_,b,rfl⟩ := (h (fun x => x = u)).mp a
+    exact b
+  · intro image p
+    constructor
+    · rintro ⟨t,a,b⟩
+      exact ⟨f t,(image _).mp ⟨t,a,rfl⟩,b⟩
+    · rintro ⟨u,a,b⟩
+      obtain ⟨t,c,rfl⟩ := (image u).mpr a
+      exact ⟨t,c,b⟩
+
+/-- Unrestricted existence is recovered for all date predicates exactly
+when the window covers every date, including in the empty-date case. -/
+theorem during_total_iff (r : I → T → Prop) (i : I) :
+    (∀ p, During r p i ↔ ∃ t, p t) ↔ ∀ t, r i t := by
+  constructor
+  · intro h t
+    obtain ⟨_,a,rfl⟩ := (h (fun u => u = t)).mpr ⟨t,rfl⟩
+    exact a
+  · exact fun all _ => ⟨fun ⟨t,_,a⟩ => ⟨t,a⟩, fun ⟨t,a⟩ => ⟨t,all t,a⟩⟩
+
+/-- A guarded next step followed by a second window represents a future
+operator exactly when it recovers the whole future row. The chosen step
+has no effect at disabled contexts. A general order need not admit this split. -/
+theorem during_next_iff (future : I → U → Prop) (next : I → T) (enabled : I → Prop)
+    (suffix : T → U → Prop) :
+    (∀ p i, During future p i ↔ enabled i ∧ During suffix p (next i)) ↔
+      ∀ i u, future i u ↔ enabled i ∧ suffix (next i) u := by
+  constructor
+  · intro h i u
+    have e := h (fun x => x = u) i
+    constructor
+    · intro a
+      obtain ⟨ok,_,b,rfl⟩ := e.mp ⟨u,a,rfl⟩
+      exact ⟨ok,b⟩
+    · rintro ⟨ok,b⟩
+      obtain ⟨_,a,rfl⟩ := e.mpr ⟨ok,u,b,rfl⟩
+      exact a
+  · intro split p i
+    constructor
+    · rintro ⟨u,e,a⟩
+      obtain ⟨ok,b⟩ := (split i u).mp e
+      exact ⟨ok,u,b,a⟩
+    · rintro ⟨ok,u,b,a⟩
+      exact ⟨u,(split i u).mpr ⟨ok,b⟩,a⟩
+
+/-- A query about a dated occurrence can bind the label at the date reached.
+The same label must witness both occurrence and the queried property. -/
+theorem during_occurrences (r : I → T → Prop) (e p : T → E → Prop) (i : I) :
+    During (occurrences r e) (fun z => p z.1 z.2) i ↔
+      During r (fun t => ∃ x, e t x ∧ p t x) i :=
+  ⟨fun ⟨⟨t,x⟩,⟨a,b⟩,c⟩ => ⟨t,a,x,b,c⟩, fun ⟨t,a,x,b,c⟩ => ⟨(t,x),⟨a,b⟩,c⟩⟩
+
+/-- Moving the label quantifier outside the window, with a fixed admissibility
+test, preserves every query iff each visible occurrence has an admissible label. -/
+theorem during_exchange_iff (r : I → T → Prop) (e : T → E → Prop) (i : I) (admits : E → Prop) :
+    (∀ p : T → E → Prop, During r (fun t => ∃ x, e t x ∧ p t x) i ↔
+      ∃ x, admits x ∧ During r (fun t => e t x ∧ p t x) i) ↔
+      ∀ t, r i t → ∀ x, e t x → admits x := by
+  constructor
+  · intro h t a x b
+    obtain ⟨y,c,_,_,_,eq⟩ := (h (fun _ y => y = x)).mp ⟨t,a,x,b,rfl⟩
+    exact eq ▸ c
+  · exact fun h _ => ⟨fun ⟨t,a,x,b,c⟩ => ⟨x,h t a x b,t,a,b,c⟩,
+      fun ⟨x,_,t,a,b,c⟩ => ⟨t,a,x,b,c⟩⟩
+
+end
+
+/-- A comparable date is past, present or future. This need not reach all
+dates and the disjuncts may overlap when precedence is not strict. -/
+theorem during_comparable (r : Relation T) (p : Intension T) (t : T) :
+    During (Comparable r) p t ↔ Diamond (fun u v => r v u) p t ∨ p t ∨ Diamond r p t := by
+  constructor
+  · rintro ⟨u,(rfl | e | e),a⟩
+    · exact .inr (.inl a)
+    · exact .inr (.inr ⟨u,e,a⟩)
+    · exact .inl ⟨u,e,a⟩
+  · rintro (⟨u,e,a⟩ | a | ⟨u,e,a⟩)
+    · exact ⟨u,.inr (.inr e),a⟩
+    · exact ⟨t,.inl rfl,a⟩
+    · exact ⟨u,.inr (.inl e),a⟩
+
+/-! ## Branching futures -/
+
 /-- A rooted future cone with a covering family of maximal chains.
 The present itself is omitted. Histories may share a label-independent extension. -/
 structure Cone (T H : Type) where
@@ -49,8 +169,11 @@ def Shared (p : Intension T) := ∃ t, (∀ h, c.onPath h t) ∧ p t
 /-- Historical necessity of Fp or historical necessity of its negation. -/
 def Settled (p : Intension T) := Inevitable c p ∨ ∀ h, ¬ Along c p h
 
+/-- Every two future nodes are comparable in the temporal order. -/
 def Linear := ∀ x y, Comparable c.before x y
+/-- Every event has the same eventuality verdict across histories. -/
 def Determinate := ∀ p, Settled c p
+/-- Along each given history, an event either eventually occurs or does not. -/
 def ExcludedMiddle := ∀ p h, Along c p h ∨ ¬ Along c p h
 
 /-- The Peircean schema Fp or F(¬p). Both occurrences of F quantify over histories. -/
@@ -147,13 +270,13 @@ theorem linear_equivalent_determinate :
   intro m
   rw [determinacy_equivalent_collapse m]
   constructor
-  · rintro hl p ⟨_, t, _, hp⟩ h
-    exact ⟨t, all_nodes_of_linear m hl h t, hp⟩
+  · exact fun hl p a h => ((during_total_iff m.onPath h).mpr
+      (all_nodes_of_linear m hl h) p).mpr ((possible_iff m p).mp a)
   · intro collapse x y
     obtain ⟨h, hx⟩ := m.cover x
-    have possible := (possible_iff m (fun t => t = y)).mpr ⟨y, rfl⟩
-    obtain ⟨t, ht, rfl⟩ := collapse _ possible h
-    exact m.chain h x t hx ht
+    have total : ∀ t, m.onPath h t := (during_total_iff m.onPath h).mp fun p =>
+      ⟨fun a => (possible_iff m p).mp ⟨h,a⟩,fun a => collapse p ((possible_iff m p).mpr a) h⟩
+    exact m.chain h x y hx (total y)
 
 /-- In a linear cone every possible event has a common witness across histories. -/
 theorem linear_equivalent_shared :

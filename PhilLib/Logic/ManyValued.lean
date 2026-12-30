@@ -12,15 +12,20 @@ namespace PhilLib.ManyValued
 
 open Comparison
 
+/-- Independent positive and negative support conditions. -/
 structure Value where
   pos : Prop
   neg : Prop
 
+/-- Negation exchanges the two support conditions. -/
 def Value.negate (v : Value) : Value := ⟨v.neg, v.pos⟩
 
+/-- Positive and negative support cannot both be present. -/
 def NoGlut (v : Value) := ¬ (v.pos ∧ v.neg)
+/-- Positive or negative support is present. -/
 def NoGap (v : Value) := v.pos ∨ v.neg
 
+/-- The four regimes for admitting pairs of truth and falsity support. -/
 inductive Logic where
   | classical | k3 | lp | fde
 
@@ -33,6 +38,7 @@ def Allows : Logic → Value → Prop
   | .lp => NoGap
   | .fde => fun _ => True
 
+/-- Expressions built from atoms, negation, conjunction and disjunction. -/
 inductive Formula (A : Type) where
   | atom (a : A)
   | neg (p : Formula A)
@@ -83,10 +89,12 @@ theorem noGap_eval {v : A → Value} (hv : ∀ a, NoGap (v a)) (p : Formula A) :
       · exact .inl (.inr b)
       · exact .inr ⟨a,b⟩
 
+/-- A finite list of premises with a single conclusion. -/
 structure Sequent (A : Type) where
   premises : List (Formula A)
   conclusion : Formula A
 
+/-- Every admissible valuation supporting all premises also supports the conclusion. -/
 def Consequence (L : Logic) (s : Sequent A) :=
   ∀ v : A → Value, (∀ a, Allows L (v a)) →
     (∀ p, p ∈ s.premises → (eval v p).pos) → (eval v s.conclusion).pos
@@ -96,7 +104,9 @@ theorem restrict_values {L M : Logic} (h : Implies (Allows M) (Allows L)) :
     Implies (Consequence (A := A) L) (Consequence M) :=
   fun _ hs v hv => hs v (fun a => h _ (hv a))
 
+/-- The sequent with a contradiction as premise and an arbitrary conclusion. -/
 def explosion (p q : Formula A) : Sequent A := ⟨[.conj p (.neg p)], q⟩
+/-- The premise-free sequent concluding a formula or its negation. -/
 def excludedMiddle (p : Formula A) : Sequent A := ⟨[], .disj p (.neg p)⟩
 
 /-- Atomic consistency suffices for explosion at every formula. -/
@@ -111,7 +121,9 @@ theorem excludedMiddle_of_noGap {L : Logic} (h : Implies (Allows L) NoGap)
   fun _ hv _ => noGap_eval (fun a => h _ (hv a)) p
 
 /- Two distinct atoms suffice for both separating examples. -/
+/-- The first atom used in separating valuations. -/
 def p : Formula Bool := .atom true
+/-- The second atom used in separating valuations. -/
 def q : Formula Bool := .atom false
 
 /-- A permitted glut on p and a false-only value on q refute explosion. -/
@@ -133,7 +145,9 @@ theorem gap_refutes_excludedMiddle {L : Logic} (gap : Allows L ⟨False, False�
     h (fun _ => ⟨False, False⟩) (fun _ => gap) (fun _ he => nomatch he)
   exact bad.elim id id
 
+/-- Every contradiction over the two-atom vocabulary entails every conclusion. -/
 def Explosive (L : Logic) := ∀ a b : Formula Bool, Consequence L (explosion a b)
+/-- Every instance of excluded middle over the two-atom vocabulary is valid. -/
 def ExcludedMiddle (L : Logic) := ∀ a : Formula Bool, Consequence L (excludedMiddle a)
 
 /-- Over these four logics explosion is equivalent to excluding gluts. -/

@@ -13,14 +13,17 @@ namespace PhilLib.Ravens
 
 open Comparison
 
+/-- A presentation of a law by antecedent and consequent predicates. -/
 structure Law (A : Type) where
   antecedent : A → Prop
   consequent : A → Prop
 
 variable {A : Type}
 
+/-- Evaluate the material conditional at a single object. -/
 def Law.holds (h : Law A) (x : A) := h.antecedent x → h.consequent x
 
+/-- Negate both predicates and reverse their order. -/
 def Law.contrapose (h : Law A) : Law A :=
   ⟨fun x => ¬ h.consequent x, fun x => ¬ h.antecedent x⟩
 
@@ -30,6 +33,7 @@ theorem contraposition (h : Law A) :
   intro x
   exact ⟨fun f nh a => nh (f a), fun g a => Classical.byContradiction (fun b => g b a)⟩
 
+/-- A positive confirmation judgment for a presentation and an observed object. -/
 abbrev Rule (A : Type) := Law A → A → Prop
 
 /-- Positive clause of Nicod's criterion, with no assumption about other cases. -/
@@ -201,12 +205,14 @@ theorem hempel_trilemma (h : Law A) (x : A)
     Trilemma Positive Invariant (Irrelevant h) :=
   (trilemma_strict x).forward h (contraposition_trilemma h x ha hb)
 
+/-- Two colors crossed with ravens and shoes. -/
 inductive Observation where
   | blackRaven | whiteRaven | blackShoe | whiteShoe
   deriving DecidableEq
 
 open Observation
 
+/-- The law whose antecedent is being a raven and whose consequent is being black. -/
 def ravensBlack : Law Observation :=
   ⟨fun x => x = blackRaven ∨ x = whiteRaven,
     fun x => x = blackRaven ∨ x = blackShoe⟩
@@ -227,9 +233,12 @@ theorem black_shoe_support {r : Rule Observation} (pos : Positive r) (inv : Inva
 
 open Confirmation
 
+/-- A possible sample consisting of two ordered objects. -/
 abbrev World := Observation × Observation
 
+/-- Both objects satisfy the universal conditional about ravens. -/
 def Hypothesis (w : World) := ravensBlack.holds w.1 ∧ ravensBlack.holds w.2
+/-- The first of the two observed objects is a white shoe. -/
 def Evidence (w : World) := w.1 = whiteShoe
 
 /-- Each of the four hypothesis-evidence cells has a witness. The unobserved

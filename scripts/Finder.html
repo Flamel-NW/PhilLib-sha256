@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>PhilLib · Declaration finder</title>
+<style>
+:root{--ink:#142d31;--ink2:#425c60;--paper:#f8f8f4;--line:#d9ded9;--soft:#eef1ec;--accent:#006b61;--mint:#d8efe6;--rust:#934a22;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,select,input{font:inherit;color:inherit;background:white;min-width:0}
+button,select{cursor:pointer}
+button{border:none}
+button:disabled{opacity:.44;cursor:default}
+:focus-visible{outline:3px solid #e99444;outline-offset:2px}
+[hidden]{display:none!important}
+header{display:flex;align-items:center;gap:15px;padding:0 25px;background:var(--ink);color:white;height:64px}
+header strong{font:600 26px/1 Georgia,serif;letter-spacing:-.8px}
+header .subtitle{border-left:1px solid #638387;padding-left:16px;font-size:14px}
+header nav{display:flex;gap:21px;margin-left:auto}header a{color:#e1f2ed;font-size:14px;text-decoration:none}
+header a:hover{text-decoration:underline}
+#version{color:#acd2c8;font:12px var(--mono)}
+.layout{display:grid;grid-template-columns:clamp(345px,33vw,484px) minmax(0,1fr);height:calc(100dvh - 64px)}
+aside{height:100%;min-height:0;display:flex;flex-direction:column;border-right:1px solid var(--line);background:var(--paper)}
+.filters{padding:20px 20px 0}
+.search{display:flex;align-items:center;gap:10px;border:1px solid #95aba4;border-radius:6px;background:white;padding:0 12px}
+.search:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px #bae2d8}
+.search input{flex:1;height:43px;border:none;outline:none;font-size:15px}
+.search kbd{background:var(--soft);color:var(--ink2);padding:1px 6px;border-radius:3px}
+.pickers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:11px}
+select{width:100%;border:1px solid #c6d0c9;border-radius:5px;padding:8px 4px 8px 7px;font-size:13px;text-overflow:ellipsis}
+.bar,footer,.line,.codebar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar,footer{justify-content:space-between;font-size:13px;color:var(--ink2)}
+.bar{padding:13px 0 11px}
+.quiet{font-weight:600;padding:2px 0;font-size:13px;background:transparent;color:var(--accent)}
+.quiet:hover{text-decoration:underline}
+#results{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;border-block:1px solid var(--line)}
+.hit{display:block;padding:13px 18px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.hit:hover{background:#edf1ed}
+.hit[aria-current]{background:var(--mint);box-shadow:inset 4px 0 var(--accent)}
+.hit:focus-visible{outline-offset:-3px}
+.hit b{display:block;overflow-wrap:anywhere;font:600 14px/1.4 var(--mono)}
+.hit small,.muted{color:var(--ink2);font-size:13px}
+.hit small{display:flex;gap:12px;justify-content:space-between;margin-bottom:4px}
+.hit p{margin:4px 0 0;font-size:13px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+footer{padding:12px 20px}
+.outline{border-radius:5px;border:1px solid #b9cbc3;padding:6px 13px;font-size:13px;font-weight:600;color:var(--accent)}
+.outline:not(:disabled):hover{background:var(--soft)}
+main{overflow:auto;scroll-behavior:auto;min-width:0}
+article{max-width:1030px;padding:clamp(21px,3.1vw,52px) clamp(22px,4vw,64px) 80px;margin:auto;overflow-wrap:anywhere}
+p{margin:7px 0 12px}
+h1,h2,h3{margin:0}
+h1{font:600 clamp(25px,2.3vw,38px)/1.2 var(--mono);letter-spacing:-.04em;margin:8px 0 14px}
+h2{font:600 23px/1.25 Georgia,serif;letter-spacing:-.4px;margin:24px 0 11px}
+h3{font-size:16px;margin:12px 0 7px}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;font-weight:700;color:var(--ink2)}
+.badge{background:var(--soft);padding:3px 8px;border-radius:4px;font-size:12px;font-weight:600}
+.badge.type{background:var(--mint);color:#08594c}
+.badge.role{background:#f9ebdb;color:var(--rust)}
+.ns{color:var(--ink2);font:14px/1.55 var(--mono);margin-top:22px}
+.lead{font:19px/1.55 Georgia,serif;max-width:74ch}
+.code{border-radius:7px;background:#172f33;color:#f5faf8;margin-top:19px;overflow:hidden}
+.codebar{padding:9px 16px;border-bottom:1px solid #436064;justify-content:space-between;gap:6px}
+.codebar button{background:transparent;color:#daeee8;padding:4px;font-size:13px;font-weight:600}
+.codebar button:hover{text-decoration:underline}
+.codebar code{color:#afe3d9}
+pre,code{font-family:var(--mono);font-size:14px}
+pre{margin:0;padding:18px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2}
+.source{background:var(--soft);border-radius:6px;margin:11px 0}
+nav.tabs{display:flex;border-bottom:1px solid var(--line);gap:21px;margin-top:19px;flex-wrap:wrap}
+.tabs button{padding:12px 0;font-weight:600;color:var(--ink2);border-bottom:3px solid transparent;font-size:14px}
+.tabs button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+#panel{padding-top:2px}
+.links{display:flex;flex-wrap:wrap;gap:7px 15px;margin:13px 0;font-size:14px}
+.note{border-left:3px solid #c98855;padding:11px 16px;margin:16px 0;background:#fff8ee}
+.note p{margin-bottom:2px}
+.card{border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin:12px 0}
+.card p:last-child{margin-bottom:0}
+.list{display:flex;flex-direction:column}
+.list a{display:block;padding:8px 0;border-bottom:1px solid var(--line);font:14px/1.5 var(--mono)}
+.list small{display:block;font:13px/1.45 system-ui;color:var(--ink2);margin-top:3px}
+#blank{margin:24px}#back{display:none}
+#message{position:fixed;bottom:20px;right:20px;max-width:90vw;background:var(--ink);color:white;box-shadow:0 4px 24px #1122;border-radius:6px;padding:10px 16px;z-index:2}
+#message:empty{display:none}
+@media(max-width:800px){
+header{height:56px;padding:0 15px;gap:11px}
+header strong{font-size:22px}
+header .subtitle{font-size:13px;padding-left:10px}
+header nav{gap:11px}header nav a:nth-child(n+2),#version{display:none}
+.layout{display:block;height:calc(100dvh - 56px)}
+aside,main{height:100%}
+body:not(.reading) main,body.reading aside{display:none}
+#back{display:block;padding:14px 22px 0}
+article{padding-top:15px}
+nav.tabs{gap:0;justify-content:space-between}
+.tabs button{font-size:12px}
+@media(max-width:355px){nav.tabs{display:grid;grid-template-columns:1fr 1fr}}
+.codebar{padding:8px 12px}
+pre{padding:13px;font-size:13px}
+}
+</style>
+</head>
+<body>
+<header><strong>PhilLib</strong><span class="subtitle">Declaration finder</span><span id="version"></span>
+<nav><a href="Matrix.html">Matrices</a><a href="Explorer.html">Comparisons</a><a href="Imports.md">Imports</a><a href="../README.md">Guide</a></nav>
+</header>
+<div class="layout">
+<aside aria-label="Find a declaration">
+<div class="filters">
+<div class="search">
+<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></g></svg>
+<input id="q" type="search" placeholder="Name, theory, author or type" aria-label="Search by name, theory, author or type" autocomplete="off" spellcheck="false"><kbd>/</kbd>
+</div>
+<div class="pickers">
+<select id="area" aria-label="Area"><option value="">All areas</option></select>
+<select id="category" aria-label="Declaration kind"><option value="">All declarations</option></select>
+<select id="role" aria-label="Attribution"><option value="">All attributions</option></select>
+<select id="kind" aria-label="Comparison"><option value="">Any relation</option></select>
+</div>
+<div class="bar"><span id="count" role="status"></span><button id="reset" class="quiet">Reset filters</button></div>
+</div>
+<div id="results" aria-label="Results"></div>
+<footer><button class="outline" id="prev">Previous</button><span id="page"></span><button class="outline" id="next">Next</button></footer>
+</aside>
+<main id="detail" tabindex="-1"><button class="quiet" id="back">← Results</button>
+<article id="article"></article>
+</main></div>
+<div id="message" role="status"></div>
+<script id="data" type="application/json">__CATALOG__</script>
+<script id="index">
+'use strict';
+function indexCatalog(data){
+  const names=new Map(data.entries.map(d=>[d.name,d]));
+  const topics=new Map(data.topics.map(t=>[t.id,t]));
+  const usedBy=data.entries.map(()=>[]);
+  const norm=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[._\s-]+/g,' ').trim();
+  const featured=['PhilLib.Counterfactual.cem_iff_atMostOne','PhilLib.Gettier.Ford.jtb_insufficient',
+    'PhilLib.Comparison.Strict','PhilLib.Identity.Spheres.no_invariant_representation',
+    'PhilLib.Deontic.dilemma_trilemma','PhilLib.Determines','PhilLib.Time.During'];
+  const list=data.entries.map((d,i)=>{
+    const g=data.readings[d.key],ref=data.sources[d.source||d.context];
+    for(const j of new Set([...d.signature,...d.bodyRefs]))usedBy[j].push(i);
+    const tags=(g?.topics||[]).map(id=>{
+      const t=topics.get(id);return [id,t.title,...(t.aliases||[])].join(' ');
+    });
+    const label=norm(d.name.slice(8)),short=norm(d.name.split('.').at(-1)),pos=featured.indexOf(d.name);
+    const terms=[d.name,d.mod,d.sig,d.doc,d.kind,d.category,...d.concepts,...tags,g?.label,
+      g?.interpretation,...(g?.cases||[]),ref?.authors,ref?.title,ref?.year,d.source,d.context];
+    return {d,i,area:d.mod.split('.')[1],short,label,content:norm(terms.filter(Boolean).join(' ')),
+      priority:pos<0?featured.length:pos};
+  });
+  function search({q='',area='',category='',role='',kind=''}){
+    const phrase=norm(q),tokens=phrase.split(' ').filter(Boolean);
+    return list.filter(x=>(!area||x.area===area)&&(!category||x.d.category===category)
+      &&(!role||x.d.role===role)&&(!kind||x.d.kind===kind)&&tokens.every(t=>x.content.includes(t)))
+      .map(x=>({x,rank:!phrase?0:[x.short,x.label,'phillib '+x.label].includes(phrase)?0:
+        x.short.startsWith(phrase)?1:x.label.includes(phrase)?2:x.content.includes(phrase)?3:4}))
+      .sort((a,b)=>a.rank-b.rank||a.x.priority-b.x.priority||a.x.i-b.x.i).map(x=>x.x);
+  }
+  return {names,topics,usedBy,search};
+}
+</script>
+<script id="app">
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('data').textContent);
+const {entries,areas,readings,sources}=data;
+const index=indexCatalog(data);
+const roleText={attested:'Attested result',adapted:'Reconstruction',local:'Local deduction',unresolved:'Unresolved'};
+const cats={def:'Definition',abbrev:'Abbreviation',theorem:'Theorem',lemma:'Lemma',structure:'Structure',inductive:'Inductive',class:'Class'};
+const size=40,controls=['q','area','category','role','kind'];
+const titles=['Reading','Lean source','Dependencies','References'];
+let current='',results=[],page=0,tab=0,timeout;
+function el(tag,txt,cls){
+  const e=document.createElement(tag);
+  if(txt!=null)e.textContent=txt;
+  if(cls)e.className=cls;
+  return e;
+}
+function add(p,tag,t,c){const e=el(tag,t,c);p.append(e);return e}
+function link(p,text,url,cls){const a=add(p,'a',text,cls);a.href=url;return a}
+function choices(id,values,labels={}){
+  for(const v of [...new Set(values.filter(Boolean))].sort()){
+    add($(id),'option',labels[v]||v).value=v;
+  }
+}
+choices('area',Object.keys(areas).map(x=>x.split('.')[1]));
+choices('category',entries.map(d=>d.category),cats);
+choices('kind',entries.map(d=>d.kind));
+choices('role',entries.map(d=>d.role),roleText);
+$('version').textContent='v'+data.version;
+function navLink(p,d,cls){
+  const a=link(p,'','#'+encodeURIComponent(d.name),cls);
+  a.onclick=e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();go(d.name,true);
+    if(mobile())$('detail').focus();
+  };
+  return a;
+}
+function renderPage(){
+  const box=$('results'),range=results.slice(page*size,(page+1)*size);
+  box.replaceChildren();
+  $('count').textContent=results.length.toLocaleString('en-US')+' '+(results.length===1?'result':'results');
+  $('prev').disabled=!page;
+  $('next').disabled=(page+1)*size>=results.length;
+  $('page').textContent=range.length?'Page '+(page+1)+' of '+Math.ceil(results.length/size):'No pages';
+  if(!range.length){
+    const m=add(box,'div');m.id='blank';
+    add(m,'h3','No matching declaration');
+    add(m,'p','Try a shorter name or remove a filter. Attribution applies only to theorems.','muted');
+  }
+  for(const {d,area} of range){
+    const a=navLink(box,d,'hit');a.dataset.name=d.name;
+    if(current===d.name)a.setAttribute('aria-current','true');
+    const meta=add(a,'small',area);
+    add(meta,'span',d.kind||cats[d.category]);
+    add(a,'b',d.name.slice(8));add(a,'p',d.doc);
+  }
+  box.scrollTop=0;
+}
+const mobile=()=>matchMedia('(max-width:800px)').matches;
+function search(){
+  results=index.search(Object.fromEntries(controls.map(id=>[id,$(id).value])));page=0;tab=0;
+  current=results[0]?.d.name||'';
+  renderPage();show(current);
+  if(!mobile())address(current,false);
+}
+function address(name,push){
+  const url=new URL(location.href);
+  url.hash=name?encodeURIComponent(name):'';
+  if(url.href!==location.href){
+    try{history[push?'pushState':'replaceState']({},'',url.href)}
+    catch{if(push)location.hash=url.hash}
+  }
+}
+function go(name,push){
+  if(!index.names.has(name))return;
+  current=name;tab=0;
+  if(push)address(name,true);
+  document.body.classList.add('reading');
+  for(const a of $('results').querySelectorAll('a')){
+    if(a.dataset.name===name)a.setAttribute('aria-current','true');
+    else a.removeAttribute('aria-current');
+  }
+  show(name);
+}
+function readLink(){
+  let name='';
+  try{name=decodeURIComponent(location.hash.slice(1))}catch{}
+  if(!index.names.has(name)){
+    document.body.classList.remove('reading');
+    if(location.hash)$('article').replaceChildren(el('h2','Unknown declaration'),el('p','Check the revision or search by name.'));
+    else if(results.length){current=results[0].d.name;show(current);renderPage()}
+    return;
+  }
+  let pos=results.findIndex(x=>x.d.name===name);
+  if(pos<0){
+    for(const c of controls)$(c).value='';
+    results=index.search({});pos=results.findIndex(x=>x.d.name===name);
+  }
+  page=Math.floor(pos/size);current=name;renderPage();go(name,false);
+  $('results').querySelector('[aria-current]')?.scrollIntoView({block:'nearest'});
+}
+function back(){
+  document.body.classList.remove('reading');address('',false);
+  ($('results').querySelector('[aria-current]')||$('q')).focus();
+}
+async function copy(text){
+  try{await navigator.clipboard.writeText(text);$('message').textContent='Lean snippet copied'}
+  catch{window.prompt('Copy the Lean snippet',text);return}
+  clearTimeout(timeout);timeout=setTimeout(()=>{$('message').textContent=''},1900);
+}
+function listLinks(parent,items){
+  const group=add(parent,'div',null,'list');
+  for(const d of items){
+    const a=navLink(group,d);a.textContent=d.name;add(a,'small',d.doc);
+  }
+  if(!items.length)add(parent,'p','None indexed.','muted');
+}
+function citation(p,id,heading,locator){
+  const ref=sources[id];
+  if(!ref)return;
+  const card=add(p,'div',null,'card');
+  add(card,'span',heading,'eyebrow');add(card,'h3',ref.title);
+  if(ref.authors)add(card,'p',[ref.authors,ref.year].filter(Boolean).join(' · '),'muted');
+  if(ref.edition)add(card,'p',ref.edition,'muted');
+  if(locator)add(card,'p',locator);
+  const links=add(card,'div',null,'links');
+  link(links,'Bibliography','Bibliography.md#'+id);
+  link(links,'Publication ↗',ref.url);
+  if(ref.textUrl)link(links,'Reading copy ↗',ref.textUrl);
+  if(ref.editionUrl)link(links,'Edition record ↗',ref.editionUrl);
+}
+function renderTab(d,g,m){
+  const p=$('panel');p.replaceChildren();
+  [...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(tab===i)));
+  if(tab===0){
+    add(p,'h2',g?.label||'Model and scope');
+    add(p,'p',g?.interpretation||m.scope);
+    const note=add(p,'div',null,'note');
+    add(note,'span',g?'Interpretive limit':'Question for review','eyebrow');
+    add(note,'p',g?.limit||m.question);
+    if(g){
+      const links=add(p,'div',null,'links');
+      for(const id of g.topics)link(links,index.topics.get(id).title,'Theories.md#topic-'+id);
+      if(d.kind)link(links,'Comparison diagram','Graph.html#'+d.name);
+      if(g.cases.length)add(p,'p','Cases · '+g.cases.join(' · '),'muted');
+    }
+    if(d.review){
+      add(p,'h3','Assumptions');add(p,'p',d.review.analysis);
+      const links=add(p,'div',null,'links');link(links,'Review record',d.review.note);
+      for(const [i,probe] of d.review.probes.entries()){
+        const a=link(links,'Test '+(i+1),probe.url);
+        if(probe.description)a.title=probe.description;
+      }
+    }
+    if(g?.names.length>1){
+      add(p,'h3','In this reading');
+      listLinks(p,g.names.filter(n=>n!==d.name).map(n=>index.names.get(n)));
+    }
+    if(d.concepts.length)add(p,'p','Concepts · '+d.concepts.join(' · '),'muted');
+    if(g)add(p,'p',m.scope,'muted');
+    const links=add(p,'div',null,'links');
+    link(links,'Topic guide',m.guide);link(links,'Module review','Audit.md#'+d.mod.toLowerCase().replaceAll('.',''));
+    link(links,'Import map','Imports.md');
+  }
+  if(tab===1){
+    add(p,'h2','Declaration');add(p,'pre',d.body,'source');
+    if(d.explicit){add(p,'h3','With implicit arguments');add(p,'pre',d.explicit,'source')}
+    add(p,'p','Transitive axioms · '+d.axioms,'muted');
+    link(p,'Open Lean file at line '+d.url.split('#L')[1],d.url);
+  }
+  if(tab===2){
+    add(p,'h2','Direct references');
+    add(p,'p','Only named declarations in this index are shown. A reference shared by the signature and the body is listed under the signature.','muted');
+    const used=index.usedBy[entries.indexOf(d)];
+    for(const [label,ids] of [['In the signature',d.signature],['In the body only',d.bodyRefs],['Used by',used]]){
+      add(p,'h3',label+' · '+ids.length);
+      listLinks(p,ids.map(i=>entries[i]));
+    }
+  }
+  if(tab===3){
+    add(p,'h2',d.role?roleText[d.role]:'Module reading list');
+    const explained={attested:'The record attributes the result or witness to a source.',adapted:'A formal reconstruction of a result in the cited work.',local:'PhilLib takes responsibility for this deduction. The label makes no claim of priority.',unresolved:'Historical attribution remains open.'};
+    if(d.role)add(p,'p',explained[d.role]);
+    if(g){
+      link(p,'Derivation record',d.note);add(p,'h3','Group assessment');
+      if(g.assessment)add(p,'p',g.assessment);
+      if(g.passage)add(p,'p',g.passage,'muted');
+      if(!g.reference)add(p,'p',g.locator,'muted');
+    }
+    const ref=d.source||d.context;
+    if(ref)citation(p,ref,d.source?'Attributed source':'Context for the reading',ref===g?.reference?g.locator:null);
+    const rest=m.refs.filter(id=>id!==ref);
+    if(rest.length){
+      add(p,'p','These works provide module context. Their inclusion alone does not attribute this declaration to them.','muted');
+      for(const id of rest)citation(p,id,'Module reference');
+    }else if(!ref)add(p,'p','This module supplies internal definitions and deductions.','muted');
+  }
+}
+function show(name){
+  const a=$('article');a.replaceChildren();$('detail').scrollTop=0;
+  if(!name){
+    add(a,'h2','No results');add(a,'p','Remove an active filter or search by a short Lean name.');return;
+  }
+  const d=index.names.get(name),m=areas[d.mod],g=readings[d.key];
+  const head=add(a,'div',null,'line');
+  add(head,'span',cats[d.category],'badge type');
+  if(d.role)add(head,'span',roleText[d.role],'badge role');
+  if(d.kind)add(head,'span',d.kind,'badge');
+  const status=add(head,'span',m.level,'muted');
+  status.title='Module maturity from the internal audit';
+  const dot=d.name.lastIndexOf('.');
+  add(a,'div',d.name.slice(0,dot),'ns');
+  add(a,'h1',d.name.slice(dot+1));
+  add(a,'p',d.doc,'lead');
+  const box=add(a,'div',null,'code'),bar=add(box,'div',null,'codebar');
+  add(bar,'code','import '+d.mod);
+  const button=add(bar,'button','Copy import + #check');
+  button.onclick=()=>copy('import '+d.mod+'\n\n#check '+d.name+'\n');
+  add(box,'pre',d.sig);
+  const tabs=add(a,'nav',null,'tabs');tabs.id='tabs';tabs.setAttribute('aria-label','Declaration details');
+  titles.forEach((t,i)=>{const b=add(tabs,'button',t);b.onclick=()=>{tab=i;renderTab(d,g,m)}});
+  add(a,'div').id='panel';document.title=d.name+' · PhilLib';renderTab(d,g,m);
+}
+for(const id of controls)$(id).addEventListener(id==='q'?'input':'change',search);
+$('prev').onclick=()=>{if(page>0){page--;renderPage()}};
+$('next').onclick=()=>{if((page+1)*size<results.length){page++;renderPage()}};
+$('reset').onclick=()=>{for(const c of controls)$(c).value='';search();$('q').focus()};
+$('back').onclick=back;
+$('q').addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&results.length){go(results[0].d.name,true);$('detail').focus()}
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!['INPUT','SELECT'].includes(e.target.tagName)){
+    e.preventDefault();if(mobile())back();$('q').focus();$('q').select();
+  }
+});
+window.addEventListener('hashchange',readLink);
+window.addEventListener('popstate',readLink);
+results=index.search({});current=results[0].d.name;renderPage();readLink();
+</script>
+</body>
+</html>

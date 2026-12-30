@@ -1,0 +1,506 @@
+[
+  {
+    "module": "PhilLib.Epistemology.Agreement",
+    "term": "PhilLib.Agreement.Common",
+    "result": "PhilLib.Agreement.Example.common_stronger",
+    "risk": "strength",
+    "assumption": "A single closed event must support both reports throughout each partition cell it reaches. One round of mutual knowledge need not supply this event.",
+    "probe": "Use the mutual-disagreement model before dropping positivity. Changing the prior as well would no longer isolate the depth of knowledge."
+  },
+  {
+    "module": "PhilLib.Epistemology.Armchair",
+    "term": "PhilLib.Armchair.Deduction",
+    "result": "PhilLib.Armchair.four_way",
+    "risk": "strength",
+    "assumption": "Factivity of available contents does not ensure closure under modus ponens. The reconstruction lists deduction as a separate commitment.",
+    "probe": "Keep the premises available and withhold their conclusion. Test this deletion separately from withholding the conditional itself."
+  },
+  {
+    "module": "PhilLib.Epistemology.Basing",
+    "term": "PhilLib.Evidence.Based",
+    "result": "PhilLib.Evidence.basing_separates",
+    "risk": "definition",
+    "assumption": "Suitable basing is an independent input to the doxastic verdict. Equal evidence and acceptance do not fix how a belief was formed.",
+    "probe": "Hold evidence and the belief fixed and change only the basing link. A stronger theory would have to supply a dependence law for that link."
+  },
+  {
+    "module": "PhilLib.Epistemology.BeliefRevision",
+    "term": "PhilLib.BeliefRevision.Decisive",
+    "result": "PhilLib.BeliefRevision.monotonicity_decisiveness_conflict",
+    "risk": "domain",
+    "assumption": "Decisiveness quantifies over every proposition as a test of revised worlds. An empty selection can decide both ways.",
+    "probe": "Use two equally ranked possibilities and a singleton test. Restricting the vocabulary to constant propositions hides this tie."
+  },
+  {
+    "module": "PhilLib.Epistemology.BeliefScope",
+    "term": "PhilLib.Epistemology.BeliefScope.Expresses",
+    "result": "PhilLib.Epistemology.BeliefScope.expresses_iff_lower",
+    "risk": "levels",
+    "assumption": "Explicit definition requires one finite belief formula working at all worlds and valuations on the frame. Uniqueness of an expansion is a different quantifier pattern.",
+    "probe": "Compare a nonfactive belief cell with the reflexive lower bound. The latter admits the conjunction of belief and truth as a definition."
+  },
+  {
+    "module": "PhilLib.Epistemology.CausalKnowledge",
+    "term": "PhilLib.CausalKnowledge.Appropriate",
+    "result": "PhilLib.CausalKnowledge.appropriate_strict",
+    "risk": "strength",
+    "assumption": "The appropriate-route test demands admissibility throughout a route. Having some causal connection need not provide inferential reconstruction.",
+    "probe": "Run the double-error relay with the same causal edges. Relaxing eligibility to every link removes the obstruction."
+  },
+  {
+    "module": "PhilLib.Epistemology.Closure",
+    "term": "PhilLib.Epistemology.Closed",
+    "result": "PhilLib.Epistemology.tracking_closure_conflict",
+    "risk": "direction",
+    "assumption": "The conflict tests exact agreement with the tracking extension at a point together with closure. It does not exclude every closed weakening of tracking.",
+    "probe": "Keep the zoo input and compare a tracked proposition with its recognized consequence. A rule requiring additional normality might reject the premise."
+  },
+  {
+    "module": "PhilLib.Epistemology.Coherence",
+    "term": "PhilLib.Coherence.SingleSupport",
+    "result": "PhilLib.Coherence.single_strict",
+    "risk": "strength",
+    "assumption": "One other member must support a claim under the stronger criterion. The remaining family can jointly entail it without a single sufficient member.",
+    "probe": "Remove each member in turn from the coherent triple. Compare collective entailment with entailment from each remaining member individually."
+  },
+  {
+    "module": "PhilLib.Epistemology.Conditionalization",
+    "term": "PhilLib.Credence.Update",
+    "result": "PhilLib.Credence.dogmatic_conflict",
+    "risk": "domain",
+    "assumption": "Updating requires positive evidence mass. Clearing denominators without that guard would lose the ordinary meaning of conditioning.",
+    "probe": "Use a prior concentrated away from a possibility that the new book prices positively. Conditioning on a null event is outside this test."
+  },
+  {
+    "module": "PhilLib.Epistemology.Credence",
+    "term": "PhilLib.Credence.Coherent",
+    "result": "PhilLib.Credence.atomic_iff",
+    "risk": "domain",
+    "assumption": "The representation enumerates all atoms of a finite space. Disjoint additivity alone does not give an infinite series decomposition.",
+    "probe": "Test a zero-weight atom before asking for positive prices. For an infinite analogue specify the event algebra and the required additivity."
+  },
+  {
+    "module": "PhilLib.Epistemology.DutchBook",
+    "term": "PhilLib.Credence.NoWeakBook",
+    "result": "PhilLib.Credence.weak_strict",
+    "risk": "direction",
+    "assumption": "A package losing somewhere and gaining nowhere violates the stronger book condition even if there is a state where it breaks even.",
+    "probe": "Compare a point mass with equal weights. A ticket on a null but possible outcome exposes the difference."
+  },
+  {
+    "module": "PhilLib.Epistemology.Evidence",
+    "term": "PhilLib.Evidence.Twins",
+    "result": "PhilLib.Evidence.evidence_trilemma",
+    "risk": "definition",
+    "assumption": "The twins agree on a description that may omit knowledge. The trilemma needs a known proposition false in the matching case.",
+    "probe": "Append knowledge to the description while preserving the two cases. Factivity now prevents them from counting as twins."
+  },
+  {
+    "module": "PhilLib.Epistemology.EvidenceBase",
+    "term": "PhilLib.Evidence.enrich",
+    "result": "PhilLib.Evidence.enrichment_strict",
+    "risk": "rival",
+    "assumption": "The enriched profile records the full knowledge set. Determination by that base is a weaker demand because fewer pairs must agree.",
+    "probe": "Compare constant and identifying descriptions before enrichment. Whether the added coordinate counts as mental remains a separate question."
+  },
+  {
+    "module": "PhilLib.Epistemology.FalseLemmas",
+    "term": "PhilLib.FalseLemmas.Clean",
+    "result": "PhilLib.FalseLemmas.independent_checks",
+    "risk": "definition",
+    "assumption": "The no-false-lemmas condition ranges over recorded premises. Direct perception can pass without any listed premises while a relevant error remains open.",
+    "probe": "Use the barn episode and vary which alternatives matter. Add an explicit false premise separately to test the two failure modes."
+  },
+  {
+    "module": "PhilLib.Epistemology.FitchScope",
+    "term": "PhilLib.Epistemology.FitchScope.CommonGap",
+    "result": "PhilLib.Epistemology.FitchScope.bits_strict",
+    "risk": "strength",
+    "assumption": "A common gap requires one admitted truth missed by all observers at all dates. Separate gaps let the truth depend on the observer and date.",
+    "probe": "Switch on complementary sensors admitting only their two bits. Each observer misses something, but the pair covers both."
+  },
+  {
+    "module": "PhilLib.Epistemology.FrameScope",
+    "term": "PhilLib.Epistemology.KD45",
+    "result": "PhilLib.Epistemology.FrameScope.strict_of_distinct",
+    "risk": "domain",
+    "assumption": "Strictness requires two distinguishable points. Frame predicates alone impose no such size condition on the carrier.",
+    "probe": "Compare a fixed target on two points with a singleton. The small-carrier agreement blocks unconditional strictness."
+  },
+  {
+    "module": "PhilLib.Epistemology.Gettier",
+    "term": "PhilLib.Gettier.Knows",
+    "result": "PhilLib.Gettier.Ford.jtb_insufficient",
+    "risk": "rival",
+    "assumption": "Relevant alternatives and evidential normality are separate inputs. Failure of the analysis depends on the missed counterexample being relevant.",
+    "probe": "Keep the Ford disjunction true by luck and vary relevance alone. The model does not settle which worlds an epistemic standard must admit."
+  },
+  {
+    "module": "PhilLib.Epistemology.InferentialReliability",
+    "term": "PhilLib.InferenceReliability.Conditional",
+    "result": "PhilLib.InferenceReliability.independent",
+    "risk": "strength",
+    "assumption": "Conditional reliability selects true-input trials. Actual justification of the premises need not identify that subsample with the entire batch.",
+    "probe": "Hold actual support fixed and vary performance in the false-input rows. Compare the pooled and restricted proportions at the same cutoff."
+  },
+  {
+    "module": "PhilLib.Epistemology.Jeffrey",
+    "term": "PhilLib.Credence.Rigid",
+    "result": "PhilLib.Credence.sharp_strict",
+    "risk": "direction",
+    "assumption": "Keeping the two within-cell distributions fixed leaves their relative weights free. Learning one cell with certainty imposes a further restriction.",
+    "probe": "Increase the news weight from two thirds to four fifths. Check rigidity within each cell before testing whether the other cell has vanished."
+  },
+  {
+    "module": "PhilLib.Epistemology.Knowledge",
+    "term": "PhilLib.Epistemology.Knowable",
+    "result": "PhilLib.Epistemology.fitch_constructive",
+    "risk": "levels",
+    "assumption": "The unrestricted predicate domain contains a truth asserting its own subject matter is unknown. The constructive argument rules out ignorance before eliminating double negation.",
+    "probe": "Restrict admissible contents and check closure under the Moore construction. Missing closure blocks that step without guaranteeing a nonomniscient model."
+  },
+  {
+    "module": "PhilLib.Epistemology.KnowledgeBelief",
+    "term": "PhilLib.Epistemology.KD45",
+    "result": "PhilLib.Epistemology.s4_kd45_independent",
+    "risk": "definition",
+    "assumption": "The independence proof compares two conditions on a single relation. A model with distinct epistemic and doxastic relations poses a different question.",
+    "probe": "Check the four two-world frames first. Adding a bridge between separate relations requires fresh joint witnesses."
+  },
+  {
+    "module": "PhilLib.Epistemology.Learning",
+    "term": "PhilLib.PublicAnnouncement.LearnWhether",
+    "result": "PhilLib.PublicAnnouncement.whether_strict",
+    "risk": "levels",
+    "assumption": "Learning whether a sentence holds after restriction allows its truth value to change. Learning the original truth demands more.",
+    "probe": "Use the Moore sentence. Settling it by removing ignorance can falsify it, so compare the two temporal evaluations explicitly."
+  },
+  {
+    "module": "PhilLib.Epistemology.MethodTracking",
+    "term": "PhilLib.MethodTracking.Through",
+    "result": "PhilLib.MethodTracking.independent",
+    "risk": "definition",
+    "assumption": "Continuing the same observation method changes the comparison class before choosing nearest worlds. Restricting a previously selected set could leave it empty.",
+    "probe": "Use the switching examples and compare both directions of disagreement with ordinary tracking. A constant method blocks this distinction."
+  },
+  {
+    "module": "PhilLib.Epistemology.PublicAnnouncement",
+    "term": "PhilLib.PublicAnnouncement.PreservesSeriality",
+    "result": "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+    "risk": "domain",
+    "assumption": "Seriality is tested only at surviving points after each announcement. The announcement language admits every singleton.",
+    "probe": "Announce just the actual world at a nonreflexive point. A coarser language might never isolate it and would require a new converse."
+  },
+  {
+    "module": "PhilLib.Epistemology.Regress",
+    "term": "PhilLib.Regress.Rooted",
+    "result": "PhilLib.Regress.termination_strict",
+    "risk": "strength",
+    "assumption": "One finite path to basic support need not exhaust the possible defenses of a claim. Termination controls every route.",
+    "probe": "In the branching example follow the basic branch and then the unending branch from the same start. Forcing unique continuation would remove that particular witness."
+  },
+  {
+    "module": "PhilLib.Epistemology.Reliability",
+    "term": "PhilLib.Reliability.Reliable",
+    "result": "PhilLib.Reliability.generality",
+    "risk": "rival",
+    "assumption": "A fixed cutoff is applied to observed tokens grouped by a process classifier. The population counted for a token changes with the classifier.",
+    "probe": "Keep tokens and threshold fixed and pool both subclasses. The two possible disagreements prevent inferring a uniform direction of bias."
+  },
+  {
+    "module": "PhilLib.Epistemology.Skepticism",
+    "term": "PhilLib.Skepticism.Effective",
+    "result": "PhilLib.Skepticism.Paddock.scrutiny_strict",
+    "risk": "direction",
+    "assumption": "The effective range combines belief and relevance. Adding an already believed-possible alternative can leave that range unchanged.",
+    "probe": "In the paddock keep belief fixed and add the previously excluded mule. For strict loss identify a proposition that separates the new point from the old range."
+  },
+  {
+    "module": "PhilLib.Epistemology.Testimony",
+    "term": "PhilLib.Testimony.Grounds",
+    "result": "PhilLib.Testimony.inheritance_strict",
+    "risk": "definition",
+    "assumption": "Prior justification labels an episode. It need not identify the particular grounds used by a later recipient.",
+    "probe": "Let a justified speaker and a newly justified hearer rely on different grounds. Compare the existence of a reason with transmission of the same reason."
+  },
+  {
+    "module": "PhilLib.Epistemology.Tracking",
+    "term": "PhilLib.Tracking.Safe",
+    "result": "PhilLib.Tracking.Zoo.sensitivity_safety_separation",
+    "risk": "domain",
+    "assumption": "Safety ranges over a fixed radius. Sensitivity selects nearest falsifying worlds even if none falls inside that radius.",
+    "probe": "Use the zebra and disguised-mule propositions at the same radius. Varying the radius separately shows why the selected error set matters."
+  },
+  {
+    "module": "PhilLib.Epistemology.Transmission",
+    "term": "PhilLib.Testimony.PriorSource",
+    "result": "PhilLib.Testimony.prior_strict",
+    "risk": "rival",
+    "assumption": "Strict priority requires that information cannot flow back from the recipient to the source. Reachability alone accepts a circular source.",
+    "probe": "Inspect the two-way exchange before imposing acyclicity. Even a strict predecessor need not be the first speaker or know without testimony."
+  },
+  {
+    "module": "PhilLib.Epistemology.Virtue",
+    "term": "PhilLib.Virtue.Credit",
+    "result": "PhilLib.Virtue.independent",
+    "risk": "strength",
+    "assumption": "Explanatory credit uses a designated route through an ability. Safety instead compares nearby outcomes at radius one.",
+    "probe": "Hold adroitness fixed in all four cases. Changing credit with the outcomes fixed tests whether explanatory success was implicitly identified with safety."
+  },
+  {
+    "module": "PhilLib.Logic.Background",
+    "term": "PhilLib.Comparison.ConflictUnder",
+    "result": "PhilLib.Comparison.trilemma_iff_conflictUnder",
+    "risk": "direction",
+    "assumption": "Conflict under a background demands a witness for each side within that background. Recovering a trilemma additionally needs a joint witness after dropping the background.",
+    "probe": "Choose two globally incompatible positions. Restriction can preserve their conflict without ever allowing the missing pair."
+  },
+  {
+    "module": "PhilLib.Logic.Basic",
+    "term": "PhilLib.Box",
+    "result": "PhilLib.box_mp",
+    "risk": "domain",
+    "assumption": "A box quantifies universally over accessible points. This allows empty rows and does not imply seriality.",
+    "probe": "At a dead end all boxes hold, so distribution survives even when the boxed contents disagree. Test seriality separately before using a successor."
+  },
+  {
+    "module": "PhilLib.Logic.Comparison",
+    "term": "PhilLib.Comparison.Conflict",
+    "result": "PhilLib.Comparison.Conflict.incomparable",
+    "risk": "definition",
+    "assumption": "Conflict includes separate realizations. Those witnesses refute both implications when no joint model exists.",
+    "probe": "Replace one side with an impossible predicate. Joint impossibility persists but the missing witness defeats the inference to incomparability."
+  },
+  {
+    "module": "PhilLib.Logic.ConditionalCalculus",
+    "term": "PhilLib.CK.Validates",
+    "result": "PhilLib.CK.mp_iff",
+    "risk": "levels",
+    "assumption": "A condition on all derivable instances is compared with a condition on the selection itself. The converse needs independently assignable letters.",
+    "probe": "Assign one atom the antecedent and another its selected set. A singleton alphabet cannot support this assignment in general."
+  },
+  {
+    "module": "PhilLib.Logic.Conditionals",
+    "term": "PhilLib.Counterfactual.WeakCenter",
+    "result": "PhilLib.Counterfactual.modus_ponens_iff",
+    "risk": "strength",
+    "assumption": "Weak centering places the point among the minima. It need not make it the only minimum.",
+    "probe": "Tie the actual world with another antecedent world and let the consequent fail only there. Detachment still holds but actual truth no longer guarantees the conditional."
+  },
+  {
+    "module": "PhilLib.Logic.Counterfactual",
+    "term": "PhilLib.Counterfactual.CEM",
+    "result": "PhilLib.Counterfactual.cem_iff_atMostOne",
+    "risk": "direction",
+    "assumption": "Universal testing of consequents detects two selected worlds. An empty selection passes every such test by vacuity.",
+    "probe": "Choose no worlds and then two worlds separated by a singleton. Existence is essential to conclude exact uniqueness."
+  },
+  {
+    "module": "PhilLib.Logic.Defeasible",
+    "term": "PhilLib.Defeasible.Cumulative",
+    "result": "PhilLib.Defeasible.cumulative_iff",
+    "risk": "levels",
+    "assumption": "Equating rules on accepted conclusions with equality of selected sets uses the ability to name those sets as propositions.",
+    "probe": "Restrict expressibility to constant predicates. Differing nonempty choices can then agree on every expressible conclusion."
+  },
+  {
+    "module": "PhilLib.Logic.Determination",
+    "term": "PhilLib.Determines",
+    "result": "PhilLib.Determines.iff_factor",
+    "risk": "domain",
+    "assumption": "The factor map is defined on the image of the base observation. No value is demanded outside that image.",
+    "probe": "Use empty input and target types with an inhabited base codomain. An unrestricted total factor would require an element of the empty target."
+  },
+  {
+    "module": "PhilLib.Logic.Disjunctive",
+    "term": "PhilLib.Defeasible.Disjunctive",
+    "result": "PhilLib.Defeasible.cumulative_strict",
+    "risk": "direction",
+    "assumption": "The disjunction test goes from acceptance on a union to acceptance on at least one disjunct. Cumulativity alone does not reverse its relation to rational monotonicity.",
+    "probe": "Recheck the three-state one-edge model after imposing cut and cautious monotonicity. Removing its sole preferred state still changes the minimal set."
+  },
+  {
+    "module": "PhilLib.Logic.FirstOrder",
+    "term": "PhilLib.FO.lift",
+    "result": "PhilLib.FO.substitution",
+    "risk": "levels",
+    "assumption": "Crossing a binder lifts a simultaneous substitution while preserving the fresh variable. This differs from textual replacement of a name.",
+    "probe": "Try a formula mentioning both an outer variable and the new bound variable. Compare valuations after shifting the outer assignment, including the empty quantifier range."
+  },
+  {
+    "module": "PhilLib.Logic.Frames",
+    "term": "PhilLib.Frame.T",
+    "result": "PhilLib.Frame.t_iff",
+    "risk": "domain",
+    "assumption": "Correspondence quantifies over all valuations. A specially chosen valuation can distinguish the current world from its successors.",
+    "probe": "If the point is not accessible to itself, make precisely the successors true. Testing only the always-true proposition would miss the failure."
+  },
+  {
+    "module": "PhilLib.Logic.Free",
+    "term": "PhilLib.FO.Free.Policy",
+    "result": "PhilLib.FO.Free.empty_name",
+    "risk": "definition",
+    "assumption": "Every term takes an outer value. Being empty means that value fails the inner existence test. The three self-identity verdicts depend on the atomic policy.",
+    "probe": "Make the range total to restore agreement. A semantics with truly partial term evaluation would require a different model."
+  },
+  {
+    "module": "PhilLib.Logic.Goedel",
+    "term": "PhilLib.IPC.goedel",
+    "result": "PhilLib.IPC.material_fails",
+    "risk": "levels",
+    "assumption": "The modal translation boxes implication as well as letters. Atomic persistence cannot by itself turn a local truth table into a test of all extensions.",
+    "probe": "Delay a letter until a later stage. At the first point its material implication to absurdity can hold even though its intuitionistic negation fails."
+  },
+  {
+    "module": "PhilLib.Logic.Interactions",
+    "term": "PhilLib.Epistemology.Knowable",
+    "result": "PhilLib.Interactions.fitch_collapse",
+    "risk": "strength",
+    "assumption": "One reflexive relation simultaneously interprets epistemic necessity and the possibility of knowing. This identifies two roles before testing collapse.",
+    "probe": "Give knowledge the identity relation and possibility universal access on two points. Every truth is knowable there even though actual truth need not be necessary."
+  },
+  {
+    "module": "PhilLib.Logic.Intuitionistic",
+    "term": "PhilLib.IPC.DirectedAbove",
+    "result": "PhilLib.IPC.weak_iff",
+    "risk": "domain",
+    "assumption": "Directedness asks for joint extensions of pairs above one stage. It is weaker than requiring those two stages to be comparable.",
+    "probe": "Use a branching diamond with a common top. Contrast it with a fork without a join rather than treating all branching alike."
+  },
+  {
+    "module": "PhilLib.Logic.Limit",
+    "term": "PhilLib.Closeness.Limit",
+    "result": "PhilLib.Closeness.alternating",
+    "risk": "direction",
+    "assumption": "Attainment is conditional on there being accessible antecedent worlds. Distinct comparative distances do not supply a minimum.",
+    "probe": "Let the alternatives approach without a last improvement and alternate the consequent. Every qualifying sphere contains both answers."
+  },
+  {
+    "module": "PhilLib.Logic.LinearTime",
+    "term": "PhilLib.LTL.Next",
+    "result": "PhilLib.LTL.next_strict",
+    "risk": "domain",
+    "assumption": "Weak next treats the last live point vacuously. Strict implication also requires an earlier point where strong next can hold.",
+    "probe": "Shorten the trace to a single instant. The terminal separation remains, but the witness realizing the stronger requirement disappears."
+  },
+  {
+    "module": "PhilLib.Logic.ManyValued",
+    "term": "PhilLib.ManyValued.Allows",
+    "result": "PhilLib.ManyValued.fde_strict_intersection",
+    "risk": "strength",
+    "assumption": "K3 and LP constrain all atoms together in opposite ways. FDE allows a single assignment to mix the two exceptional values.",
+    "probe": "Give one letter both signs and another neither. Testing only uniform restrictions misses this countervaluation to the intersection converse."
+  },
+  {
+    "module": "PhilLib.Logic.MinimalConflict",
+    "term": "PhilLib.Comparison.MinimalConflict",
+    "result": "PhilLib.Comparison.MinimalConflict.not_implies",
+    "risk": "definition",
+    "assumption": "Every single deletion must restore a model under the same background. Satisfying the background alone cannot certify minimality.",
+    "probe": "Repeat a commitment under another index. Deleting one copy leaves the other and defeats the deletion test for an inconsistent family."
+  },
+  {
+    "module": "PhilLib.Logic.MixedStandards",
+    "term": "PhilLib.MixedStandards.arrow",
+    "result": "PhilLib.MixedStandards.detachable_strict",
+    "risk": "levels",
+    "assumption": "The designated-antecedent arrow acts on semantic values outside the formula datatype. Its detachment comparison ranges over four fixed regimes.",
+    "probe": "Test a glut antecedent and a false-only consequent under both arrows. A claim about unrestricted nesting would require syntax and a new induction."
+  },
+  {
+    "module": "PhilLib.Logic.ModalSystems",
+    "term": "PhilLib.Modal.derives",
+    "result": "PhilLib.Modal.systems_independent",
+    "risk": "levels",
+    "assumption": "The four regions concern membership in two sets of derivable formulas. One frame validating or refuting both frame conditions would not settle that comparison.",
+    "probe": "Check the common theorem and common non-theorem as well as the separating instances. Each negative derivability claim needs a soundness argument."
+  },
+  {
+    "module": "PhilLib.Logic.ModalTranslation",
+    "term": "PhilLib.Modal.BoundedMap",
+    "result": "PhilLib.Modal.BoundedMap.global_iff",
+    "risk": "domain",
+    "assumption": "The two edge requirements operate only at image points. An uncovered component can falsify a global claim without affecting any mapped local test.",
+    "probe": "Append an isolated target world falsifying a letter true throughout the source. Local agreement can persist while global reflection in one direction fails."
+  },
+  {
+    "module": "PhilLib.Logic.Paraconsistency",
+    "term": "PhilLib.ManyValued.material",
+    "result": "PhilLib.ManyValued.detachment_conflict",
+    "risk": "definition",
+    "assumption": "Detachment is tested for a material connective defined by negation and disjunction. The conflict with paraconsistency depends on that operation.",
+    "probe": "Switch to the positive-support arrow while retaining LP. Detachment and a counterexample to explosion can then coexist."
+  },
+  {
+    "module": "PhilLib.Logic.ProofSystem",
+    "term": "PhilLib.Modal.Provable",
+    "result": "PhilLib.Modal.sound",
+    "risk": "levels",
+    "assumption": "Extra Hilbert axioms are valid throughout the model. The necessitation case uses that global scope and cannot treat an assumption at a single point the same way.",
+    "probe": "Let an atom hold only at the evaluation point with an accessible counterexample. Local truth cannot warrant its box."
+  },
+  {
+    "module": "PhilLib.Logic.Quantified",
+    "term": "PhilLib.Quantified.ConstantAlong",
+    "result": "PhilLib.Quantified.both_iff",
+    "risk": "domain",
+    "assumption": "The two schemata force agreement across each edge, using unrestricted predicates on one outer domain. Edgewise constancy need not identify all local domains.",
+    "probe": "Use two disconnected reflexive components with different nonempty ranges. Both schemata can hold while global constancy fails."
+  },
+  {
+    "module": "PhilLib.Logic.RankingAgreement",
+    "term": "PhilLib.Interactions.SameTies",
+    "result": "PhilLib.Interactions.ties_conflict",
+    "risk": "strength",
+    "assumption": "The shared-ties restriction does not require identical ordering. A conflict also requires distinct worlds and enough natural ranks for decisiveness to be realizable.",
+    "probe": "Remove just the ties constraint and cross a flat row with an injective one. Check all four cases on the same carrier."
+  },
+  {
+    "module": "PhilLib.Logic.Relevance",
+    "term": "PhilLib.Relevance.Shares",
+    "result": "PhilLib.Relevance.variable_sharing",
+    "risk": "direction",
+    "assumption": "The variable-sharing test imposes a necessary syntactic restriction on implications in a constant-free language. Sharing alone gives no inference rule.",
+    "probe": "Use a letter and its negation for the failed converse. Adding a truth constant could also invalidate the forward test with no shared letter."
+  },
+  {
+    "module": "PhilLib.Logic.RestrictedFitch",
+    "term": "PhilLib.RestrictedFitch.Closed",
+    "result": "PhilLib.RestrictedFitch.closure",
+    "risk": "direction",
+    "assumption": "Moore closure appears on both sides of this equivalence. It suffices for collapse with factivity and conjunction elimination. It is not shown necessary for every collapse.",
+    "probe": "Restrict the admitted language to factual events. Check closure separately before reusing the proof with a knowledge-containing content."
+  },
+  {
+    "module": "PhilLib.Logic.SelectionMaps",
+    "term": "PhilLib.Counterfactual.Single",
+    "result": "PhilLib.Counterfactual.single_strict",
+    "risk": "strength",
+    "assumption": "Exactly one selection includes existence. Excluded middle alone bounds the size from above even on impossible inputs.",
+    "probe": "Compare the empty selection and a singleton for one fixed antecedent. Neither selection must satisfy the antecedent under the raw interface."
+  },
+  {
+    "module": "PhilLib.Logic.TemporalApplications",
+    "term": "PhilLib.LTL.stream",
+    "result": "PhilLib.LTL.stable_iff",
+    "risk": "levels",
+    "assumption": "The temporal stream follows one name from one starting hypothesis. Stability permits eventual falsehood and need not yield a common value across hypotheses.",
+    "probe": "Initialize a truth-teller oppositely in two runs. Both stabilize while their final answers differ."
+  },
+  {
+    "module": "PhilLib.Logic.Tense",
+    "term": "PhilLib.Tense.Dense",
+    "result": "PhilLib.Tense.expansion_iff",
+    "risk": "definition",
+    "assumption": "On an arbitrary relation an intermediate instant can coincide with an endpoint. Strict temporal density would additionally require irreflexivity.",
+    "probe": "Test the expansion law on a reflexive singleton. Its self-loop witnesses relational density without a distinct intervening moment."
+  },
+  {
+    "module": "PhilLib.Logic.Time",
+    "term": "PhilLib.Time.FutureExcludedMiddle",
+    "result": "PhilLib.Time.future_em_equivalent_intersection",
+    "risk": "strength",
+    "assumption": "The Peircean disjunction quantifies over histories inside each disjunct. With arbitrary predicates it requires pairwise shared future nodes, not a single uniform choice of event.",
+    "probe": "Use the delayed fork and compare it with immediate branching. A common initial stretch can preserve the disjunction without settling every later event."
+  }
+]

@@ -3,4 +3,17 @@
 dist/
 *.olean
 *.ilean
+__pycache__/
 .DS_Store
+private/
+*.bundle
+/ROADMAP.md
+/VISION.md
+/docs/Development-*.md
+/docs/Originality.md
+/docs/OpenSource.md
+/docs/Publication.md
+/docs/Materials.md
+/docs/RelatedWork.md
+/docs/Release.md
+/docs/research/

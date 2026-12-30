@@ -20,6 +20,7 @@ variable {D : Type}
 /-- A criterion determining which unary predicates are admissible. -/
 abbrev Family (D : Type) := (D → Prop) → Prop
 
+/-- The objects agree on every admissible predicate. -/
 def Indiscernible (F : Family D) (x y : D) :=
   ∀ p, F p → (p x ↔ p y)
 
@@ -40,8 +41,8 @@ def profile (F : Family D) (x : D) : Subtype F → Prop :=
 /-- Agreement in every admissible property is equality of property profiles. -/
 theorem profile_iff (F : Family D) (x y : D) :
     profile F x = profile F y ↔ Indiscernible F x y :=
-  ⟨fun e p hp => iff_of_eq (congrFun e ⟨p, hp⟩),
-    fun h => funext fun p => propext (h p.val p.property)⟩
+  Predication.predicate_eq_iff.trans
+    ⟨fun h p hp => h ⟨p,hp⟩, fun h p => h p.val p.property⟩
 
 /-- Identity of indiscernibles holds exactly when profiles recover individual identity. -/
 theorem pii_equivalent_determination :
@@ -53,8 +54,10 @@ theorem pii_equivalent_determination :
 theorem pii_mono {F G : Family D} (incl : ∀ p, F p → G p) (h : PII F) : PII G :=
   fun x y he => h x y (fun p hp => he p (incl p hp))
 
+/-- The family includes a predicate singling out each object. -/
 def Thisnesses (F : Family D) := ∀ a, F (fun x => x = a)
 
+/-- Extend the admissible predicates with every individual singleton. -/
 def Enriched (F : Family D) : Family D :=
   fun p => F p ∨ ∃ a, p = (fun x => x = a)
 
@@ -78,6 +81,7 @@ def Automorphism (R : Relation D) (f : D → D) :=
 def Invariant (R : Relation D) : Family D :=
   fun p => ∀ f, Automorphism R f → ∀ x, p x ↔ p (f x)
 
+/-- Every automorphism of the relation fixes all individuals. -/
 def RigidStructure (R : Relation D) := ∀ f, Automorphism R f → ∀ x, x = f x
 
 /-- The full invariant family separates objects exactly on structures without moving automorphisms. -/
@@ -141,5 +145,28 @@ theorem invariant_conflict :
   rintro ⟨_, incl, h⟩
   exact invariant_failure (pii_mono incl h)
 
+/-- Although a simultaneous exchange preserves the distance relation, no
+binary relation on the two invariant unary profiles can reproduce it. -/
+theorem no_invariant_representation :
+    ¬ ∃ r : (Subtype (Invariant apart) → Prop) → (Subtype (Invariant apart) → Prop) → Prop,
+      ∀ x y, apart x y ↔ r (profile (Invariant apart) x) (profile (Invariant apart) y) :=
+  Predication.blocks_relation (r := apart)
+    ((profile_iff _ _ _).mpr weakly_discernible.1)
+    weakly_discernible.2.2.2 (weakly_discernible.2.2.1 false)
+
 end Spheres
+
+/-- For a profile that separates individuals, every binary relation factors
+through the profiles. This requires no name for an unobserved profile. -/
+theorem relation_of_pii {F : Family D} (h : PII F) (R : Relation D) :
+    ∃ r : (Subtype F → Prop) → (Subtype F → Prop) → Prop,
+      ∀ x y, R x y ↔ r (profile F x) (profile F y) := by
+  have d := (pii_equivalent_determination F).mp h
+  apply (Predication.relation_iff _ _ _).mpr
+  constructor
+  · intro x x' e y
+    exact iff_of_eq (congrArg (fun z => R z y) (d x x' e))
+  · intro y y' e x
+    exact iff_of_eq (congrArg (R x) (d y y' e))
+
 end PhilLib.Identity

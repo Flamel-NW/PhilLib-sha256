@@ -1,0 +1,442 @@
+{
+  "cdt": {
+    "result": "PhilLib.Newcomb.recommendation_conflict",
+    "basis": "primary",
+    "work": "David Lewis, 1981, Causal Decision Theory",
+    "url": "https://paperzz.com/doc/7263386/causal-decision-theory",
+    "locator": "Discussion introducing dependency hypotheses and the partition they form.",
+    "finding": "Lewis makes the causal dependence of outcomes on acts part of the evaluation. The conflict proof fixes a previously filled box and a positive bonus. Its incompatibility requires opposite strict recommendations and an asymmetric ranking.",
+    "rival": "Allow an intervening device to alter contents when the act changes. The same observed outcomes can then support the opposite causal preference. This changes the mechanism of Newcomb’s problem.",
+    "action": "revise",
+    "repair": "PhilLib.ConditionalChoice.mechanism_reversal"
+  },
+  "edt": {
+    "result": "PhilLib.Newcomb.evidential_one",
+    "basis": "primary",
+    "work": "Robert Nozick, 1969, Newcomb’s Problem and Two Principles of Choice",
+    "url": "https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf",
+    "locator": "The example computing conditional expected utility for actions A and B after the Dominance Principle.",
+    "finding": "Nozick contrasts dominance and act-conditional expectations. This theorem computes the latter for monetary payoffs with equal row counts. The numerical threshold is a deduction from that table.",
+    "rival": "Unequal act frequencies require row means. Raw totals can favor one box even when equal conditional fill rates favor taking both.",
+    "action": "revise",
+    "repair": "PhilLib.ConditionalChoice.normalization"
+  },
+  "agreement": {
+    "result": "PhilLib.Agreement.common_iff_all_levels",
+    "basis": "primary",
+    "work": "Robert J. Aumann, 1976, Agreeing to Disagree",
+    "url": "https://www.haverford.edu/sites/default/files/Aumann1976.pdf",
+    "locator": "Pp. 1236–1237, informal definition of common knowledge and formal proposition on equal posteriors.",
+    "finding": "Aumann describes every finite iteration of mutual knowledge. The equivalence connects these levels to a closed event in the two-partition semantics. The common prior enters the separate agreement theorem.",
+    "rival": "Keep only first-order mutual knowledge of the reports. The six-state example permits different posteriors even with a common prior.",
+    "action": "retain"
+  },
+  "agm": {
+    "result": "PhilLib.BeliefRevision.harper_levi_iff",
+    "basis": "primary",
+    "work": "Oliver Schulte, 2006, How Do the Harper and Levi Identities Constrain Belief Change?",
+    "url": "https://www.cs.sfu.ca/~oschulte/files/pubs/identities.pdf",
+    "locator": "Proposition 14, Corollary 15 and the proof of Proposition 14.",
+    "finding": "Schulte characterizes when Harper undoes Levi on contraction functions. Lean fixes an initial region and quantifies over arbitrary operations on predicates. It states inclusion explicitly alongside recovery. Double negation is extensional here.",
+    "rival": "Syntactic operators could return different belief sets for equivalent inputs. Without double-negation invariance the semantic cancellation step would need an extra hypothesis.",
+    "action": "qualify"
+  },
+  "ranked": {
+    "result": "PhilLib.Defeasible.rational_strict",
+    "basis": "primary",
+    "work": "Daniel Lehmann and Menachem Magidor, 1992, What Does a Conditional Knowledge Base Entail?",
+    "url": "https://arxiv.org/pdf/cs/0202022",
+    "locator": "Section 3.4, rule (12), and section 3.6, Definition 14 and Lemma 15.",
+    "finding": "The paper distinguishes rational from cautious monotonicity and derives rational monotonicity for ranked models. The strict comparison ranges over regular choice functions, using an unranked smooth model for the converse failure.",
+    "rival": "Restrict both endpoints to the ranked choice functions of the library. The opposing witness disappears and both monotonicity conditions hold.",
+    "action": "qualify"
+  },
+  "definability": {
+    "result": "PhilLib.Epistemology.BeliefScope.definition_conflict",
+    "basis": "primary",
+    "work": "Joseph Y. Halpern, Dov Samet and Ella Segev, 2009, Defining Knowledge in Terms of Belief (The Modal Logic Perspective)",
+    "url": "https://www.cs.cornell.edu/home/halpern/papers/definability2.pdf",
+    "locator": "Section 4.1, Theorem 4.1, and section 4.1.2 on S5 knowledge.",
+    "finding": "The published undefinability claim concerns a logic with two interaction axioms. The indexed result fixes nonfactive KD45 belief and ranges over compatible S4 expansions. It excludes an explicit belief-language formula together with negative introspection.",
+    "rival": "Factive belief collapses the interval of admissible relations. Knowledge can then be expressed by the belief box itself despite negative introspection.",
+    "action": "qualify"
+  },
+  "closure": {
+    "result": "PhilLib.Skepticism.Paddock.closure_trilemma",
+    "basis": "primary",
+    "work": "Fred I. Dretske, 1970, Epistemic Operators",
+    "url": "https://joelvelasco.net/teaching/4330/dretske70-epistemicoperators.pdf",
+    "locator": "Pages 1016–1017, zoo example and the excluded mule consequence.",
+    "finding": "Dretske motivates a tension between a knowledge attribution and its recognized consequence. Lean uses modus ponens closure, includes the entailment in the admissible background and proves that each pair can hold.",
+    "rival": "Closure under competent deduction requires an actual inferential episode and retained justification. A subject who has made no such deduction need not satisfy the unconditional operator rule.",
+    "action": "qualify"
+  },
+  "relevant": {
+    "result": "PhilLib.Skepticism.expansion_strict",
+    "basis": "primary",
+    "work": "David Lewis, 1996, Elusive Knowledge",
+    "url": "https://joelvelasco.net/teaching/hum9/lewis96-elusiveknowledge.pdf",
+    "locator": "Page 554, the proviso on properly ignoring uneliminated possibilities.",
+    "finding": "Lewis distinguishes proper ignoring from the mere absence of attention. The result requires inclusion of effective alternatives and a genuinely new world. The model supplies relevance externally.",
+    "rival": "If the additional possibility has already been eliminated by evidence, it contributes no new effective world and strict loss of attributed knowledge need not follow.",
+    "action": "qualify"
+  },
+  "jtb": {
+    "result": "PhilLib.FalseLemmas.augmentation_strict",
+    "basis": "primary",
+    "work": "Edmund L. Gettier, 1963, Is Justified True Belief Knowledge?",
+    "url": "https://ifac.univ-nantes.fr/IMG/pdf/gettier.pdf",
+    "locator": "Pages 121–122, Case I, the job and the ten coins.",
+    "finding": "The original case establishes the role of a justified false premise in arriving at a true conclusion. The comparison witnesses a strict strengthening of JTB by clean premises. It leaves the sufficiency of the fourth clause unresolved.",
+    "rival": "Treat justification as factive at the actual state. The false premise cannot satisfy the support rule and the two checks coincide in that restricted model.",
+    "action": "qualify"
+  },
+  "knowability": {
+    "result": "PhilLib.Interactions.fitch_collapse",
+    "basis": "primary",
+    "work": "Frederic B. Fitch, 1963, A Logical Analysis of Some Value Concepts",
+    "url": "https://www.scribd.com/document/391698279/Fitch-1963",
+    "locator": "Pp. 137–139, assumptions on knowing, Theorems 1–2 and 4–5, scan transcription.",
+    "finding": "Theorem 4 concerns one agent. Theorem 5 takes a truth unknown to anyone at any date. Neither states the frame collapse. The focal Lean equivalence uses a shared reflexive relation and quantifies over all extensional propositions. The dated comparison isolates the change in the ignorance premise.",
+    "rival": "Fixing one date makes ignorance easier to satisfy. Later learning witnesses strict inclusion. With a world representing a complete history, existential aggregation over people and dates preserves factivity and conjunction elimination. The existential argument can then use a different truth as witness.",
+    "action": "revise",
+    "repair": "PhilLib.Epistemology.dated_strict"
+  },
+  "epistemic": {
+    "result": "PhilLib.Epistemology.s5_iff_factive_kd45",
+    "basis": "primary",
+    "work": "Joseph Y. Halpern, Dov Samet and Ella Segev, 2009, Defining Knowledge in Terms of Belief (The Modal Logic Perspective)",
+    "url": "https://www.cs.cornell.edu/home/halpern/papers/definability2.pdf",
+    "locator": "Frame characterizations for KD45 belief and S5 knowledge preceding section 3.",
+    "finding": "KD45 uses a serial, transitive and Euclidean relation. S5 uses an equivalence relation. The comparison proves the additional role of factivity on the same relation with every valuation available.",
+    "rival": "Distinct relations for knowledge and belief require bridge principles. Factivity of the knowledge relation alone need not make the belief relation reflexive.",
+    "action": "retain"
+  },
+  "pal": {
+    "result": "PhilLib.PublicAnnouncement.reduction",
+    "basis": "primary",
+    "work": "Johan van Benthem, Jan van Eijck and Barteld Kooi, 2006, Logics of Communication and Change",
+    "url": "https://archive.illc.uva.nl/ESSLLI2008/Materials/vanEijckvanDitmarsch/vanEijckvanDitmarsch.pdf",
+    "locator": "Logics of Communication and Change, preprint section 1, p. 2, reduction axiom for individual knowledge.",
+    "finding": "The reduction tests whether the announcement can be executed at each considered world. The proof restricts edges at both ends on a fixed carrier and evaluates the postcondition in that modified relation.",
+    "rival": "If a failed announcement is evaluated by an executable diamond, the vacuous truth branch disappears. The corresponding reduction needs an additional truth requirement.",
+    "action": "retain"
+  },
+  "tracking": {
+    "result": "PhilLib.Epistemology.tracking_closure_conflict",
+    "basis": "primary",
+    "work": "Robert Nozick, 1981, Philosophical Explanations, Knowledge excerpt",
+    "url": "https://www.andrew.cmu.edu/user/kk3n/epistclass/nozick.pdf",
+    "locator": "Ways and Methods, conditions (1)–(4) in the definition of knowledge via M.",
+    "finding": "Nozick conditions the counterfactuals on using the actual method. The zoo keeps a single observation map for every world. Its closure failure concerns that interpretation of the four conditions.",
+    "rival": "Select the closest alternatives among continued uses of the method. A switch at the nearest false world can remove an error or reveal a farther one, allowing either verdict to change.",
+    "action": "revise",
+    "repair": "PhilLib.MethodTracking.independent"
+  },
+  "safety": {
+    "result": "PhilLib.Virtue.independent",
+    "basis": "primary",
+    "work": "Ernest Sosa, n.d., A Virtue Epistemology, Oxford handout",
+    "url": "https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf",
+    "locator": "Sections 5 and 8 on basis-relative safety and aptness.",
+    "finding": "Sosa distinguishes a specified basis and argues for nonentailment in both directions. The indexed independence proof uses a fixed radius, universal absence of error in range and an adroit-performance restriction.",
+    "rival": "A belief acquired on another basis need not count against the original basis. Holding the radius fixed and restricting to uses of the basis strictly weakens the universal safety test.",
+    "action": "revise",
+    "repair": "PhilLib.MethodTracking.safety_strict"
+  },
+  "bayesian": {
+    "result": "PhilLib.Confirmation.bayes_likelihood",
+    "basis": "primary",
+    "work": "Branden Fitelson, 2007, Likelihoodism, Bayesianism, and Relational Confirmation",
+    "url": "https://fitelson.org/synthese/Fitelson_final.pdf",
+    "locator": "Statement of LL and list of relevance measures d, r and l preceding the comparative schema.",
+    "finding": "The text distinguishes support for a hypothesis from favoring it over a particular rival. The equivalence is for H versus its entire complement with positive hypothesis, rival and evidence masses. Cross-products also cover zero likelihood under the rival.",
+    "rival": "Replace the complement by one selected rival among several. A greater likelihood than that rival can coexist with negative incremental support against their mixture.",
+    "action": "retain"
+  },
+  "identification": {
+    "result": "PhilLib.Identification.experiment_strict",
+    "basis": "primary",
+    "work": "Judea Pearl, 2009, Causal Inference in Statistics (An Overview)",
+    "url": "https://www.cs.columbia.edu/~blei/fogm/2020F/readings/Pearl2009a.pdf",
+    "locator": "Section 3.2.1, p. 109, Definition 2.",
+    "finding": "Pearl requires the target to agree between observationally equivalent models satisfying the assumptions. This proof uses the full pointwise natural record and deterministic response functions. Adding a particular intervention strictly increases what an ideal observer can recover.",
+    "rival": "For a homogeneous response and coverage of the target treatment the observational record already suffices. The experimental advantage for that response disappears.",
+    "action": "qualify"
+  },
+  "nicod": {
+    "result": "PhilLib.Ravens.white_shoe_conflict",
+    "basis": "primary",
+    "work": "Jean Nicod, 1924, The Logical Problem of Induction, English translation",
+    "url": "https://www.fitelson.org/confirmation/nicod.pdf",
+    "locator": "Hypothesis Concerning the Two Elementary Relations of a Fact to a Law, opening paragraphs on confirmation and invalidation.",
+    "finding": "Nicod distinguishes direct support by a positive instance from influences mediated by relations between laws. The white-shoe conflict applies when positivity, invariance and absence of support from noninstances are imposed on a single judgment.",
+    "rival": "Separate direct confirmation from support transferred between equivalent presentations. Direct irrelevance of noninstances can then coexist with invariance of total support. The particular transfer rule is an added premise.",
+    "action": "revise",
+    "repair": "PhilLib.Nicod.two_rules"
+  },
+  "hempel": {
+    "result": "PhilLib.Ravens.hempel_trilemma",
+    "basis": "primary",
+    "work": "Carl G. Hempel, 1945, Studies in the Logic of Confirmation (I)",
+    "url": "https://fitelson.org/confirmation/hempel_studies_1.pdf",
+    "locator": "Section 3(b), comparison of S₁ and S₂ and the four types of objects.",
+    "finding": "The paradox exploits equivalence and exclusion of confirmation by some objects outside the antecedent. The theorem proves pairwise satisfiability and joint conflict for an object outside both predicates. Its invariance requirement compares pointwise material truth conditions.",
+    "rival": "Use incremental confirmation conditional on how the object was sampled. Outcomes outside the antecedent can have varying evidential effects, undermining a uniform irrelevance constraint.",
+    "action": "retain"
+  },
+  "false-lemmas": {
+    "result": "PhilLib.FalseLemmas.independent_checks",
+    "basis": "primary",
+    "work": "Michael Clark, 1963, Knowledge and Grounds (A Comment on Mr. Gettier’s Paper)",
+    "url": "https://fenix.letras.ulisboa.pt/downloadFile/281582350893384/M.%20Clark%2C%20Knowledge%20and%20grounds.pdf",
+    "locator": "Pages 46–48, condition (iv) and the further adaptation of the Jones example.",
+    "finding": "Clark considers the truth of grounds and difficulties for its sufficiency. Lean records premises actually used, which can include indirect ones. It varies the truth of those premises independently of a separate environmental alternatives test among JTB episodes.",
+    "rival": "Restrict grounds to immediate premises. A false premise earlier in a chain can then escape the truth test even when downstream reasoning depends on it.",
+    "action": "qualify"
+  },
+  "causal-knowledge": {
+    "result": "PhilLib.CausalKnowledge.directed_strict",
+    "basis": "primary",
+    "work": "Alvin Goldman, 1967, A Causal Theory of Knowing",
+    "url": "https://www.joelvelasco.net/teaching/4330/goldman67-causaltheory.pdf",
+    "locator": "Pages 364–365, the intention, prediction and subsequent trip downtown.",
+    "finding": "Goldman allows an earlier intention to explain both a successful prediction and the later action. This supports the strict gap between an eligible directed path and allowing an eligible common cause. Eligibility and good reconstruction of inferences are inputs.",
+    "rival": "Demand that the very fact known initiate the process. The prediction witness is then excluded even when both branches are otherwise eligible.",
+    "action": "retain"
+  },
+  "reliabilism": {
+    "result": "PhilLib.Reliability.generality",
+    "basis": "primary",
+    "work": "Alvin Goldman, 1979, What Is Justified Belief?",
+    "url": "https://www.andrew.cmu.edu/user/kk3n/epistclass/goldmanjust.pdf",
+    "locator": "Discussion of process-type generality after (5) and conditional reliability principles (6A)–(6B).",
+    "finding": "The two classifications show why observed success depends on grain. A single unconditional rate covers only the noninferential calibration question. Goldman’s belief-dependent case also considers true inputs and the justification of actual premises.",
+    "rival": "Condition the reference class on true inputs and require justified actual premises for the inferential route. Pooled and conditional verdicts can diverge in either direction.",
+    "action": "revise",
+    "repair": "PhilLib.InferenceReliability.independent"
+  },
+  "virtue": {
+    "result": "PhilLib.Virtue.apt_strict",
+    "basis": "primary",
+    "work": "Ernest Sosa, n.d., A Virtue Epistemology, Oxford handout",
+    "url": "https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf",
+    "locator": "Sections 1–3, the archer and the application of the three dimensions to belief.",
+    "finding": "The source distinguishes success due to competence from success alongside competence. Lean requires a path in an explanatory graph and perfect accuracy of outputs in the specified normal cases. The rescue witness lacks the credit path.",
+    "rival": "Allow ordinary fallible competence. A reliable but occasionally mistaken performer can then pass the ability test, so normal conditions need no longer guarantee accuracy.",
+    "action": "qualify"
+  },
+  "knowledge-first": {
+    "result": "PhilLib.Evidence.evidence_trilemma",
+    "basis": "primary",
+    "work": "Timothy Williamson, 1997, Knowledge as Evidence",
+    "url": "https://fitelson.org/epistemology/williamson.pdf",
+    "locator": "P. 722 and note 11 on physical and mental duplication, and p. 732 on factivity.",
+    "finding": "Williamson identifies evidence with knowledge. PhilLib adds a pair agreeing in a narrow description while a truth known in one case fails in the other. Relative to that description, knowledge inclusion, evidence factivity and determination of evidence form a trilemma.",
+    "rival": "Williamson allows knowledge to contribute to a mental profile. Under E = K, adding knowledge to the description guarantees evidence determination even for the separating pair. The trilemma therefore supplies no general objection to mentalism.",
+    "action": "revise",
+    "repair": "PhilLib.Evidence.enrichment_strict"
+  },
+  "internalism": {
+    "result": "PhilLib.Reliability.access_strict",
+    "basis": "primary",
+    "work": "Earl Conee and Richard Feldman, 2001, Internalism Defended",
+    "url": "https://joelvelasco.net/teaching/4330/FeldmanConee_InternalismDefended.pdf",
+    "locator": "Opening distinction between accessibilism and mentalism, especially the supervenience statement M.",
+    "finding": "The authors distinguish reflective access from dependence on mental life. The strict implication concerns two profiles with mental determination of access and at least one hidden mental difference. It is a result about verdict invariance.",
+    "rival": "If every mental difference is accessible, mutual determination of the two profiles makes the conditions equivalent. Requiring actual access would introduce a further condition.",
+    "action": "qualify"
+  },
+  "externalism": {
+    "result": "PhilLib.Reliability.demon_conflict",
+    "basis": "primary",
+    "work": "Alvin Goldman, 1979, What Is Justified Belief?",
+    "url": "https://www.andrew.cmu.edu/user/kk3n/epistclass/goldmanjust.pdf",
+    "locator": "Objections to historical reliabilism, discussion of a benevolent demon and alternative worlds for assessing reliability.",
+    "finding": "Goldman distinguishes possible assessment environments and discusses a benevolent demon. The formal witness instead degrades output reliability in one of two environments while holding the internal profile fixed. Its threshold of three quarters is illustrative.",
+    "rival": "Assess the process in a common reference environment across duplicates. Their calibration scores could coincide and the argument for incompatible verdicts would lose its witness.",
+    "action": "qualify"
+  },
+  "foundationalism": {
+    "result": "PhilLib.Regress.termination_strict",
+    "basis": "primary",
+    "work": "Laurence BonJour, 1978, Can Empirical Knowledge Have a Foundation?",
+    "url": "https://joelvelasco.net/teaching/4330/bonjour78-canempiricalknowledge.pdf",
+    "locator": "Pages 3–5, account of basic beliefs and the modest version of strong foundationalism.",
+    "finding": "BonJour reconstructs and then criticizes a foundationalist position. The formal result compares termination of every offered chain with existence of at least one finite path to a basic node per claim. Neither path condition confers warrant by itself.",
+    "rival": "Require that the actual justificatory dependence of each belief end in noninferential support. A branch leading to a basic node would not vindicate an agent who relies on the other, circular branch.",
+    "action": "qualify"
+  },
+  "coherentism": {
+    "result": "PhilLib.Coherence.coherence_strict",
+    "basis": "primary",
+    "work": "Laurence BonJour, 1976, The Coherence Theory of Empirical Knowledge",
+    "url": "https://bigfatgenius.com/3340/Bonjour%20-%20Coherence%20Theory%20of%20Empirical%20Knowledge.pdf",
+    "locator": "Page 288, discussion of systematic connections and the inadequacy of consistency alone.",
+    "finding": "BonJour requires connections among beliefs beyond their mutual consistency. The model chooses the strong test that each member follows from the remainder of a consistent family. Strictness is established for this particular deductive surrogate.",
+    "rival": "Allow probabilistic or explanatory reinforcement. Two propositions can support one another without entailing one another, and deletion can change the set of admitted worlds.",
+    "action": "qualify"
+  },
+  "infinitism": {
+    "result": "PhilLib.Regress.infinite_of_nonrepetition",
+    "basis": "primary",
+    "work": "Peter D. Klein, 1999, Human Knowledge and the Infinite Regress of Reasons",
+    "url": "https://bigfatgenius.com/4340/Klein-Human_Knowledge_and_the_Infinite_Regress_of_Reasons.pdf",
+    "locator": "Pages 298–299, the anti-circularity and anti-arbitrariness principles PAC and PAA.",
+    "finding": "Klein asks for available further reasons without circular ancestry. In the reason network every nonbasic claim has a successor, and the proof uses choice to construct an endless fresh path. It does not require an actually completed performance.",
+    "rival": "Demand only that each finite challenge can be extended somewhere with no coherent sequence fixed across challenges. Arbitrarily long finite paths alone need not yield an infinite branch in an infinitely branching tree.",
+    "action": "qualify"
+  },
+  "contextualism": {
+    "result": "PhilLib.Skepticism.Paddock.scrutiny_strict",
+    "basis": "primary",
+    "work": "Stewart Cohen, Contextualism Defended, second edition (2014)",
+    "url": "https://fitelson.org/epistemology/text_ch3.pdf",
+    "locator": "Section 1, printed pp. 69–71, zebra and disguised mule, skeptical triad (1)–(3).",
+    "finding": "Cohen uses the zebra and disguised mule to discuss shifting epistemic standards. Here the attributor adds a live possibility while the subject’s belief and normal-support profiles remain fixed. Strict loss follows for this particular shift.",
+    "rival": "Subject-sensitive invariantism could change the conditions with the subject’s practical stakes. Raising a possibility only in a distant attributor’s conversation need not affect the verdict.",
+    "action": "qualify"
+  },
+  "evidentialism": {
+    "result": "PhilLib.Evidence.based_iff",
+    "basis": "primary",
+    "work": "Richard Feldman and Earl Conee, 1985, Evidentialism",
+    "url": "https://joelvelasco.net/teaching/5311/feldmanconee85-evidentialism.pdf",
+    "locator": "Page 15, EJ and the examples of belief and suspension of judgment.",
+    "finding": "EJ relates a fitting doxastic attitude to possessed evidence. The library models a binary justification predicate and adds holding and basing. Its equivalence universally quantifies over standards that supervene on evidence. It does not identify a correct standard of fit.",
+    "rival": "Fix a particular standard. Differences in proper basing outside the range of fitting attitudes may then leave the combined verdict unchanged despite failure of basing supervenience.",
+    "action": "qualify"
+  },
+  "skepticism": {
+    "result": "PhilLib.Skepticism.Paddock.skeptical_argument",
+    "basis": "primary",
+    "work": "Stewart Cohen, Contextualism Defended, second edition (2014)",
+    "url": "https://fitelson.org/epistemology/text_ch3.pdf",
+    "locator": "Section 1, printed pp. 69–71, zebra and disguised mule, skeptical triad (1)–(3).",
+    "finding": "The source presents this as a paradox to resolve. With recognized implication, static closure and ignorance of the denial within one assessment, the skeptical consequence follows. Its premises remain contestable.",
+    "rival": "A Moorean can keep the ordinary claim and closure, thereby rejecting ignorance of the skeptical denial. Allowing two attribution contexts can also block the single-context inference.",
+    "action": "retain"
+  },
+  "credence": {
+    "result": "PhilLib.Credence.dutch_iff",
+    "basis": "primary",
+    "work": "John G. Kemeny, 1955, Fair Bets and Inductive Probabilities",
+    "url": "https://fitelson.org/probability/kemeny.pdf",
+    "locator": "Sections 1–2 on fairness and the contrast between Theorems 1 and 2.",
+    "finding": "Kemeny distinguishes fairness from strict fairness. The library proves both directions of the sure-loss test for unconditional rational quotes on complete finite spaces, assuming two-sided trading in repeatable unit tickets. It leaves conditional bets outside this equivalence.",
+    "rival": "Exclude portfolios with no gain anywhere and loss somewhere. This stronger constraint also rejects zero-priced possible singletons, which ordinary finite coherence permits.",
+    "action": "qualify"
+  },
+  "testimony": {
+    "result": "PhilLib.Testimony.teacher",
+    "basis": "primary",
+    "work": "Jennifer Lackey, 2017, The Epistemology of Testimony and Religious Belief",
+    "url": "https://philor.org/wp-content/uploads/2022/08/Lackey-Jennifer.-The-Epistemology-of-Testimony-and-Religious-Belief.pdf",
+    "locator": "Chapter 13, p. 206, objection to the necessity part of the transmission view.",
+    "finding": "Lackey describes reliable teaching by a speaker who does not believe the proposition. The countermodel assigns knowledge to the student and denies speaker belief. Positive prior reasons are supplied, so the verdict isolates failure of a speaker condition.",
+    "rival": "Trace the chain to the sources of the teacher’s notes. A transmission principle requiring an earlier knowledgeable source rather than immediate speaker knowledge could survive this case.",
+    "action": "qualify"
+  },
+  "falsification": {
+    "result": "PhilLib.Falsification.test_trilemma",
+    "basis": "primary",
+    "work": "Karl Popper, 1959, The Logic of Scientific Discovery",
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/8/1599/files/2018/04/The-Logic-of-Scientific-Discovery-273zwle.pdf",
+    "locator": "Chapter I, section 6, asymmetry of verification and falsification and the objection involving ad hoc auxiliaries.",
+    "finding": "Popper distinguishes the logical possibility of a counterinstance from methodological resistance to rejection. Lean fixes a derived prediction and the failed observation. It models retaining the hypothesis together with retaining all auxiliaries as a minimally inconsistent response to that failure.",
+    "rival": "Permit rejection of a basic report or correction of a measurement. The failed-prediction premise may then be withdrawn, leaving the original hypothesis and auxiliaries jointly available.",
+    "action": "qualify"
+  },
+  "scientific-realism": {
+    "result": "PhilLib.Science.Adequacy.truth_strict",
+    "basis": "primary",
+    "work": "John Worrall, 1989, Structural Realism (The Best of Both Worlds?)",
+    "url": "https://courses.washington.edu/phil560/Worrall2%20.pdf",
+    "locator": "Discussion of continuity of equations in the transition from Fresnel to Maxwell and Poincaré’s account of the structure preserved.",
+    "finding": "Worrall motivates commitment to structure despite change in underlying descriptions. The original exact truth predicate requires the actual labeled assignment itself. Exact truth entails adequacy, but the strict implication alone does not compare structural realism with fixed-label adequacy.",
+    "rival": "Permit a common permutation of entities preserving the observable domain while requiring agreement even on hidden structure. This can disagree in either direction with literal empirical fit.",
+    "action": "revise",
+    "repair": "PhilLib.Science.StructureFit.incomparable"
+  },
+  "empiricism": {
+    "result": "PhilLib.Science.Adequacy.recovery_iff",
+    "basis": "primary",
+    "work": "Bas C. van Fraassen, 1980, The Scientific Image, chapter 3, To Save the Phenomena",
+    "url": "https://www.princeton.edu/~hhalvors/teaching/phi520_f2012/vanfraassen-chap3.pdf",
+    "locator": "Chapter 3, pp. 43–46, embedding and the empirical substructures of Newtonian models.",
+    "finding": "Van Fraassen allows embedding appearances through isomorphism. The recovery theorem quantifies over arbitrary binary theories with fixed question labels. The ability to discriminate labeled answers is stronger than agreement up to isomorphism.",
+    "rival": "Allow one shared permutation of entities in a binary relational language. Even all observable answers can then fit after relabeling while fixed-label fit fails. Closure under admissible relabelings restores agreement.",
+    "action": "revise",
+    "repair": "PhilLib.Science.StructureFit.empirical_strict"
+  },
+  "explanation": {
+    "result": "PhilLib.Explanation.dn_iff",
+    "basis": "primary",
+    "work": "Carl G. Hempel and Paul Oppenheim, 1948, Studies in the Logic of Explanation",
+    "url": "https://joelvelasco.net/teaching/5330/HempelandOppenheim48-studiesexplanation.pdf",
+    "locator": "Page 137, adequacy conditions R1–R4 and the remark on the empirical content of the explanandum.",
+    "finding": "The source explicitly discusses why testability can follow from deduction when the explanandum has empirical content. The theorem uses one law whose deletion admits a counterexample to the observable outcome. Lawhood itself is supplied.",
+    "rival": "Permit an unobservable result without an independently specified observational implication. A world falsifying the result might then supply no possible empirical test.",
+    "action": "qualify"
+  },
+  "inference-best": {
+    "result": "PhilLib.Abduction.unique_iff",
+    "basis": "primary",
+    "work": "Gilbert Harman, 1965, The Inference to the Best Explanation",
+    "url": "https://fitelson.org/epistemology/harman_ibe.pdf",
+    "locator": "Pages 88–89, the account of inferring a hypothesis in the presence of competing explanations.",
+    "finding": "Harman considers rejecting competing explanations before inferring the truth of a candidate. Strict victory in a fixed numerical ranking of live candidates equals unique maximality. This equivalence settles selection, leaving the move from relative merit to truth open.",
+    "rival": "Order explanatory virtues partially. A unique maximal candidate need not dominate every competitor in an infinite partial order, and some candidates can remain incomparable.",
+    "action": "qualify"
+  },
+  "causal-graphs": {
+    "result": "PhilLib.Science.Graph.direct_iff",
+    "basis": "primary",
+    "work": "Judea Pearl, 2009, Causal Inference in Statistics (An Overview)",
+    "url": "https://www.cs.columbia.edu/~blei/fogm/2020F/readings/Pearl2009a.pdf",
+    "locator": "Section 3, equation (6) and the diagram of the model modified by do(X = x₀).",
+    "finding": "Pearl replaces the treatment equation and preserves the others. The graph here has one treatment, one response and a background. With no mediators, a functional edge is equivalent to a change in at least one individual intervention response.",
+    "rival": "Allow a mediator on the path from treatment to outcome. Two interventions can then change the response even with no direct edge into the outcome equation.",
+    "action": "qualify"
+  },
+  "expected": {
+    "result": "PhilLib.Decision.independence",
+    "basis": "primary",
+    "work": "F. J. Anscombe and Robert J. Aumann, 1963, A Definition of Subjective Probability",
+    "url": "https://pages.stern.nyu.edu/~dbackus/Exotic/1Ambiguity/AnscombeAumann%20AMS%2063.pdf",
+    "locator": "Section 3, p. 201, properties (i)–(iii) of roulette lotteries.",
+    "finding": "The text uses linear utility in the probabilities of prizes. In Lean, adding the same tickets to equal-sized lists realizes a common mixture proportion. The proof establishes preservation and reflection for the represented strict ranking on positive finite lotteries.",
+    "rival": "Append the same list to lotteries of different sizes. Different mixture weights can then reverse an initial comparison even when each prospect is evaluated by expectation.",
+    "action": "retain"
+  },
+  "subjective": {
+    "result": "PhilLib.Decision.representation",
+    "basis": "primary",
+    "work": "F. J. Anscombe and Robert J. Aumann, 1963, A Definition of Subjective Probability",
+    "url": "https://pages.stern.nyu.edu/~dbackus/Exotic/1Ambiguity/AnscombeAumann%20AMS%2063.pdf",
+    "locator": "Section 4, pp. 202–203, theorem on existence of subjective probabilities and benchmark lotteries.",
+    "finding": "The paper derives probabilities for horse outcomes from comparisons involving objective lotteries and explicit preference assumptions. Lean begins with an additive cardinal table and a fixed scale. It characterizes factorization by common tradeoffs and identifies state weights at that normalization.",
+    "rival": "Permit state-dependent utility. State contributions can then vary without common tradeoffs and there need be no state-independent representation on the specified scale.",
+    "action": "qualify"
+  },
+  "risk": {
+    "result": "PhilLib.Decision.Urn.sure_conflict",
+    "basis": "primary",
+    "work": "Daniel Ellsberg, 1961, Risk, Ambiguity, and the Savage Axioms",
+    "url": "https://sites.socsci.uci.edu/~bskyrms/bio/readings/ellsberg.pdf",
+    "locator": "Pages 653–655, urn with 30 red balls and actions I–IV.",
+    "finding": "The reported preferences I over II and IV over III violate sure-thing cancellation. The proof formalizes this incompatibility for asymmetric rankings after rescaling the prize. A separate lower-expectation construction gives one possible explanation of that pattern.",
+    "rival": "Adopt a single subjective prior on the colors. Common yellow consequences cancel, so the two strict preferences cannot both be retained.",
+    "action": "retain"
+  },
+  "self-knowledge": {
+    "result": "PhilLib.Armchair.four_way",
+    "basis": "primary",
+    "work": "Michael McKinsey, 1991, Anti-Individualism and Privileged Access",
+    "url": "https://philarchive.org/archive/MCKAAP",
+    "locator": "Pages 9–12, privileged access, thesis (B) and the Oscar case.",
+    "finding": "McKinsey formulates a tension between first-person access and dependence on the environment. Lean makes availability of the environmental implication and closure independent premises. Minimality is proved over an explicitly factive background, with no general derivation of armchair access to that implication.",
+    "rival": "Keep privileged access to the thought while denying armchair access to its external precondition. A metaphysical dependence can hold without supplying a premise for the armchair deduction.",
+    "action": "qualify"
+  }
+}

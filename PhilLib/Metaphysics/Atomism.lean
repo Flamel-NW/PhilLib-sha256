@@ -17,10 +17,15 @@ open Comparison
 
 variable {A : Type} (P : Relation A)
 
+/-- The first object is a distinct part of the second. -/
 def Proper (x y : A) := P x y ∧ x ≠ y
+/-- Every part of the object equals the object itself. -/
 def Atom (x : A) := ∀ y, P y x → y = x
+/-- Each object has at least one atomic part. -/
 def Atomic := ∀ x, ∃ a, P a x ∧ Atom P a
+/-- Every part of the designated object has a proper part. -/
 def Gunk (x : A) := ∀ y, P y x → ∃ z, Proper P z y
+/-- Every object has a proper part. -/
 def Atomless := ∀ x, ∃ y, Proper P y x
 
 /-- Proper parthood is a strict order under the ordinary parthood assumptions. -/
@@ -98,8 +103,11 @@ namespace Regions
 /-- Nonempty regions avoid introducing an empty common part. -/
 abbrev Region := {s : Nat → Prop // ∃ n, s n}
 
+/-- Parthood by inclusion of inhabited regions of natural numbers. -/
 def part (x y : Region) := ∀ n, x.val n → y.val n
+/-- The region containing exactly one natural number. -/
 def point (n : Nat) : Region := ⟨fun k => k = n, n, rfl⟩
+/-- The region consisting of all numbers at or above the cutoff. -/
 def tail (n : Nat) : Region := ⟨fun k => n ≤ k, n, Nat.le_refl n⟩
 
 /-- Region inclusion is a partial order. -/

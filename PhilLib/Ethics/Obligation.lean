@@ -42,9 +42,13 @@ namespace Chisholm
 /-- The first coordinate records going and the second records telling. -/
 abbrev World := Bool × Bool
 
+/-- The agent goes in worlds with the first component set to true. -/
 def go : Intension World := fun v => v.1 = true
+/-- The agent tells in worlds with the second component set to true. -/
 def tell : Intension World := fun v => v.2 = true
 
+/-- Going and telling is best. Staying and remaining silent is next.
+The two mixed outcomes tie for last place. -/
 def rank (_ : World) : World → Nat
   | (true, true) => 0
   | (false, false) => 1

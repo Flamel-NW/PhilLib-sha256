@@ -22,11 +22,14 @@ structure Table where
   rival : 0 < c + d
   evidence : 0 < a + c
 
+/-- The posterior probability of the hypothesis exceeds its prior. -/
 def Raises (t : Table) :=
   t.a * ((t.a + t.b) + (t.c + t.d)) > (t.a + t.b) * (t.a + t.c)
 
+/-- The evidence is more likely given the hypothesis than given its complement. -/
 def Favors (t : Table) := t.a * (t.c + t.d) > t.c * (t.a + t.b)
 
+/-- The product of the concordant cell counts exceeds that of the discordant cells. -/
 def PositiveAssociation (t : Table) := t.a * t.d > t.b * t.c
 
 /-- Posterior probability above one half, without comparison to the prior. -/

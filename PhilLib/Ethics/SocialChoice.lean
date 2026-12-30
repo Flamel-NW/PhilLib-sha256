@@ -1,17 +1,42 @@
 import Std
 
 /-!
-# Three voters and the Condorcet paradox
+# Preference laws and the Condorcet paradox
 
-The number of voters is fixed. The alternatives and individual strict preferences are arbitrary.
+The preference lemmas apply independently of voter counts. The majority
+example fixes three voters, with arbitrary alternatives and strict preferences.
 -/
 
 namespace PhilLib.SocialChoice
 
-universe u
+universe u v
 variable {A : Type u}
 
+/-- A binary comparison of alternatives, with ranking axioms supplied separately. -/
 abbrev Preference (A : Type u) := A → A → Prop
+
+/-- Irreflexivity and transitivity exclude opposite victories even on
+an incomplete relation. No comparison between distinct options is required. -/
+theorem Preference.asym_of_irrefl_trans {r : Preference A} (irr : ∀ x, ¬ r x x)
+    (tr : ∀ x y z, r x y → r y z → r x z) {x y : A} (h : r x y) : ¬ r y x :=
+  fun k => irr x (tr x y x h k)
+
+/-- For one candidate, only the challengers in the given menu need be
+represented by a higher score. Membership of the candidate is a separate
+condition. Ties survive and no existence of an optimum is asserted. -/
+theorem Preference.undefeated_on_iff (r : Preference A) (score : A → Nat) (menu : A → Prop)
+    (x : A) (agrees : ∀ y, menu y → (r y x ↔ score x < score y)) :
+    (∀ y, menu y → ¬ r y x) ↔ ∀ y, menu y → score y ≤ score x :=
+  forall_congr' fun y => forall_congr' fun hy => (not_congr (agrees y hy)).trans Nat.not_lt
+
+/-- When the type itself is the feasible set, a local representation
+of defeats suffices to characterize maximizing alternatives. -/
+theorem Preference.undefeated_iff (r : Preference A) (score : A → Nat)
+    (x : A) (agrees : ∀ y, r y x ↔ score x < score y) :
+    (∀ y, ¬ r y x) ↔ ∀ y, score y ≤ score x := by
+  have on := Preference.undefeated_on_iff r score (fun _ => True) x (fun y _ => agrees y)
+  exact ⟨fun h y => on.mp (fun z _ => h z) y trivial,
+    fun h y => on.mpr (fun z _ => h z) y trivial⟩
 
 /-- A strict total order excludes indifference between distinct options. -/
 structure StrictRanking (r : Preference A) : Prop where
@@ -22,22 +47,32 @@ structure StrictRanking (r : Preference A) : Prop where
 /-- Strict preferences cannot run in both directions. -/
 theorem StrictRanking.asym {r : Preference A} (hr : StrictRanking r)
     {x y : A} (hxy : r x y) : ¬ r y x :=
-  fun hyx => hr.irrefl x (hr.trans hxy hyx)
+  Preference.asym_of_irrefl_trans hr.irrefl (fun _ _ _ => hr.trans) hxy
 
+/-- Off the diagonal a single comparison determines its reverse on
+strict total rankings. This fails when distinct candidates can tie. -/
+theorem StrictRanking.reverse_iff {r : Preference A} (hr : StrictRanking r)
+    {x y : A} (ne : x ≠ y) : r y x ↔ ¬ r x y :=
+  ⟨hr.asym, (hr.total ne).resolve_left⟩
+
+/-- An injective description map pulls a strict ranking back to the
+alternatives. Unused descriptions present no obstacle. -/
+theorem StrictRanking.pullback {B : Type v} {r : Preference A} (hr : StrictRanking r)
+    (f : B → A) (inj : ∀ x y, f x = f y → x = y) :
+    StrictRanking (fun x y => r (f x) (f y)) :=
+  ⟨fun _ => hr.irrefl _, fun a b => hr.trans a b,
+    fun ne => hr.total (fun e => ne (inj _ _ e))⟩
+
+/-- A lower numerical rank represents a strictly better alternative. -/
 def byRank (rank : A → Nat) : Preference A := fun x y => rank x < rank y
 
 /-- Distinct numerical ranks induce a strict total order. -/
 theorem strictRanking_byRank (rank : A → Nat)
     (hinj : ∀ x y, rank x = rank y → x = y) :
-    StrictRanking (byRank rank) where
-  irrefl x := Nat.lt_irrefl (rank x)
-  trans h₁ h₂ := Nat.lt_trans h₁ h₂
-  total := by
-    intro x y h
-    rcases Nat.lt_trichotomy (rank x) (rank y) with hlt | heq | hgt
-    · exact Or.inl hlt
-    · exact False.elim (h (hinj x y heq))
-    · exact Or.inr hgt
+    StrictRanking (byRank rank) := by
+  have lower : StrictRanking (fun x y : Nat => x < y) :=
+    ⟨Nat.lt_irrefl, fun a b => Nat.lt_trans a b, Nat.lt_or_gt_of_ne⟩
+  exact lower.pullback rank hinj
 
 /-- Any two of the three voters suffice for a majority. -/
 def majority (p q r : Preference A) : Preference A :=
@@ -64,27 +99,32 @@ theorem majority_asym {p q r : Preference A}
   unfold majority at hxy hyx
   grind
 
+/-- An alternative preferred to every distinct rival. -/
 def CondorcetWinner (r : Preference A) (x : A) : Prop :=
   ∀ y, y ≠ x → r x y
 
 namespace Condorcet
 
+/-- The three alternatives of the voting example. -/
 inductive Candidate where
   | a | b | c
   deriving DecidableEq
 
 open Candidate
 
+/-- The first voter ranks a above b above c. -/
 def rank₁ : Candidate → Nat
   | a => 0
   | b => 1
   | c => 2
 
+/-- The second voter ranks b above c above a. -/
 def rank₂ : Candidate → Nat
   | a => 2
   | b => 0
   | c => 1
 
+/-- The third voter ranks c above a above b. -/
 def rank₃ : Candidate → Nat
   | a => 1
   | b => 2
@@ -97,6 +137,7 @@ theorem individual_orders :
   refine ⟨?_, ?_, ?_⟩ <;> apply strictRanking_byRank <;>
     intro x y <;> cases x <;> cases y <;> decide
 
+/-- The pairwise majority relation obtained from the three rankings. -/
 def social : Preference Candidate :=
   majority (byRank rank₁) (byRank rank₂) (byRank rank₃)
 

@@ -1,0 +1,597 @@
+[
+  {
+    "id": "agreement",
+    "role": "published",
+    "source": "aumann-1976",
+    "access": "passage",
+    "locator": "p. 1237, example after the reachability characterization.",
+    "reading": "At α in the uniform four-state example the partitions are {αβ, γδ} and {αβγ, δ}. The event αδ gives reports of one half and one third. PhilLib also has a six-state variant with different weights.",
+    "target": "Does mutual knowledge of both posteriors under a shared prior force agreement?",
+    "rival": "Common knowledge forces agreement in this model. Changing the prior tests a different premise.",
+    "transfer": "Both models exhibit mutual knowledge with unequal reports. Keeping the posterior numbers themselves would exclude the second witness. A change of signals must preserve the posterior test on both actual cells.",
+    "limit": "Two information moves α to γ to δ already reach a false report in the original.",
+    "proofs": [
+      "PhilLib.Agreement.Original.four_state",
+      "PhilLib.Agreement.Original.not_common",
+      "PhilLib.Agreement.Example.mutual_disagreement",
+      "PhilLib.Agreement.Example.common_stronger"
+    ],
+    "related": [
+      "announcement",
+      "updating"
+    ]
+  },
+  {
+    "id": "ontological",
+    "role": "local",
+    "source": "plantinga-necessity-1978",
+    "access": "passage",
+    "locator": "Chapter X, pp. 218–219, the second objection and arguments C and D, (49)–(54).",
+    "reading": "Plantinga discusses near-maximality and no-maximality and challenges the inference from incompatible arguments to rejection of both. PhilLib uses a stable proposition and its negation, losing the structure of exemplification.",
+    "target": "Does possible truth preclude possible falsity for a proposition that persists along accessibility?",
+    "rival": "A reflexive transitive frame can admit both possibilities. Euclidean frames block the split.",
+    "transfer": "Retain two accessible points with opposite valuations and persistence of the positive valuation. Adding Euclidean edges may violate persistence.",
+    "limit": "Local stability at accessible worlds suffices with Euclideanness. Seriality witnesses the possibilities separately. Neither condition establishes theological possibility.",
+    "proofs": [
+      "PhilLib.Ontological.premises_conflict",
+      "PhilLib.Ontological.s4_both_premises",
+      "PhilLib.Ontological.two_world_trilemma"
+    ],
+    "related": [
+      "t",
+      "worlds"
+    ],
+    "copy": "https://discere.pusc.it/pluginfile.php/84744/mod_folder/content/0/Plantinga_Nature%20of%20Necessity.pdf"
+  },
+  {
+    "id": "confounding",
+    "role": "local",
+    "source": "pearl-2009",
+    "access": "passage",
+    "locator": "§3.2.1, Definition 2, pp. 108–109.",
+    "reading": "Pearl asks whether models agreeing on observational distributions must agree on a causal quantity. Here the direct and common-cause equations agree on every labeled record, a stronger antecedent.",
+    "target": "Can the observed treatment and response identify the forced response at treatment true?",
+    "rival": "If response depends on treatment alone, one observed user of the target value suffices. Stratification changes the coverage needed.",
+    "transfer": "Every common summary of equal records keeps them equal. To transport failure, retain a distinct answer for the two models. An averaging operation on targets needs its own check.",
+    "limit": "A single off-policy response difference suffices for the pointwise target. Requiring the treatment always to equal the intervention removes that difference by consistency.",
+    "proofs": [
+      "PhilLib.Science.same_observations",
+      "PhilLib.Science.different_interventions",
+      "PhilLib.Science.not_identified",
+      "PhilLib.Science.identified"
+    ],
+    "related": [
+      "stratified-response",
+      "pole-orientation",
+      "mediated-response",
+      "unbalanced-newcomb"
+    ]
+  },
+  {
+    "id": "ravens",
+    "role": "reconstruction",
+    "source": "hempel-1945",
+    "access": "passage",
+    "locator": "Part I, §5, p. 14, S₁–S₃, objects c and d.",
+    "reading": "Hempel transfers confirmation from the contrapositive for a nonblack nonraven. He uses a further reformulation for the black nonraven. The white shoe names a witness of the first kind.",
+    "target": "Can positive instances, presentation invariance and neutrality of every nonraven coexist?",
+    "rival": "Restrict invariance to contraposition alone, or compare relevance to a specified probabilistic background.",
+    "transfer": "Retain an observation outside both predicates to carry the contraposition conflict across domains. A black nonraven alone can still defeat full invariance while leaving the narrower rule intact.",
+    "limit": "Existence of a double outsider is necessary and sufficient for the narrower trilemma. Conditional relevance in a population requires additional information about sampling.",
+    "proofs": [
+      "PhilLib.Ravens.contraposition_trilemma_iff",
+      "PhilLib.Ravens.white_shoe_conflict",
+      "PhilLib.Ravens.black_shoe_support",
+      "PhilLib.Ravens.Scope.selection_reversal"
+    ],
+    "related": [
+      "transferred-shoe",
+      "uncertain-answer"
+    ]
+  },
+  {
+    "id": "dutch",
+    "role": "boundary",
+    "source": "kemeny-1955",
+    "access": "transcript",
+    "locator": "pp. 264–265 and 269, condition (3′) and the fairness and strict fairness conclusions of Theorems 1–2.",
+    "reading": "Kemeny distinguishes fairness and strict fairness. The library uses finite unconditional tickets and a common integral price scale. The concentrated prior is a library witness.",
+    "target": "Can absence of a sure loss exclude losses that are weak everywhere and strict somewhere?",
+    "rival": "Ordinary coherence permits zero prices for some possible atoms. The stronger test requires positive prices for every atom.",
+    "transfer": "Retain the zero-price atom and the freedom to trade its ticket. Sharp updating on a positive event still assigns it zero. Removing that state changes the sure-loss test.",
+    "limit": "On an inhabited finite list with all singleton tickets available, regularity is the extra condition under coherence. The claim does not address restricted betting menus.",
+    "proofs": [
+      "PhilLib.Credence.dutch_iff",
+      "PhilLib.Credence.weak_iff",
+      "PhilLib.Credence.weak_strict"
+    ],
+    "related": [
+      "updating",
+      "uncertain-answer"
+    ],
+    "copy": "https://www.joelvelasco.net/teaching/3865/kemeny%2055%20-%20fair%20bets%20and%20inductive%20probability.pdf"
+  },
+  {
+    "id": "updating",
+    "role": "local",
+    "source": "jeffrey-2004",
+    "access": "passage",
+    "locator": "Chapter 3, §3.1, pp. 51–53, conditioning, certainty and invariance.",
+    "reading": "Jeffrey uses invariance within the evidence and certainty of it. The library contrasts an equal conditional split with a concentrated posterior certain of the same news.",
+    "target": "Does making the evidence certain suffice to determine the conditional posterior?",
+    "rival": "Preserving the conditional proportions fixes the posterior. An uncertain report instead allows both answer cells to retain mass.",
+    "transfer": "To retain the counterexample, preserve at least two distinguishable points inside the evidence with room to reallocate mass. Collapsing the evidence to one atom can erase it.",
+    "limit": "At zero prior price this update relation admits no posterior. Conditioning on a null event by some other rule falls outside that failure of existence.",
+    "proofs": [
+      "PhilLib.Credence.update_iff",
+      "PhilLib.Credence.update_strict",
+      "PhilLib.Credence.dogmatic_conflict"
+    ],
+    "related": [
+      "uncertain-answer",
+      "dutch",
+      "agreement"
+    ]
+  },
+  {
+    "id": "hidden-question",
+    "role": "local",
+    "source": "van-fraassen-1980",
+    "access": "passage",
+    "locator": "Ch. 3, §§2–3, pp. 44–46, Newton and Leibniz*.",
+    "reading": "The two views can agree on the appearances while differing over absolute motion. The laboratory represents the gap with a hidden Boolean question and distinguishes an unmeasured observable.",
+    "target": "Must a theory fitting the current data be empirically adequate or true?",
+    "rival": "Belief in adequacy permits suspension about hidden structure. A theorist requiring literal truth also fixes the unobservable answers.",
+    "transfer": "Keep the actual answers and the boundary between observed, observable and hidden questions. Moving to networks up to renaming changes agreement itself.",
+    "limit": "With arbitrary Boolean theories, adequacy implies truth uniformly exactly when every question is observable. A restricted theory class may already determine a hidden answer.",
+    "proofs": [
+      "PhilLib.Science.Adequacy.recovery_iff",
+      "PhilLib.Science.Adequacy.truth_strict",
+      "PhilLib.Science.Adequacy.data_strict",
+      "PhilLib.Science.Adequacy.withholding"
+    ],
+    "related": [
+      "observable-network",
+      "abductive-choice",
+      "factual-ignorance"
+    ]
+  },
+  {
+    "id": "failed-package",
+    "role": "reconstruction",
+    "source": "popper-1959",
+    "access": "passage",
+    "locator": "English ed., ch. I, §6, pp. 19–20.",
+    "reading": "Popper contrasts verification and falsification of universals and discusses auxiliary adjustments. The library tests a specified deductive package with a designated failed prediction.",
+    "target": "Does a failed prediction refute the focal hypothesis by itself?",
+    "rival": "One may keep the hypothesis while withdrawing an auxiliary. A failed prediction can also coexist with an intact auxiliary and a false hypothesis.",
+    "transfer": "The two failures agree in observed verdict and disagree about the theory. Recording the truth of the auxiliary can distinguish those two cases.",
+    "limit": "Truth of the auxiliaries actually needed for the derivation suffices. An essentiality witness at another point need not diagnose the actual fault.",
+    "proofs": [
+      "PhilLib.Falsification.disjunction",
+      "PhilLib.Falsification.isolate",
+      "PhilLib.Falsification.test_trilemma",
+      "PhilLib.Falsification.essential_false"
+    ],
+    "related": [
+      "confounding",
+      "pole-orientation"
+    ]
+  },
+  {
+    "id": "pole-orientation",
+    "role": "reconstruction",
+    "source": "woodward-2022",
+    "access": "passage",
+    "locator": "pp. 8–9, the flagpole and condition (M).",
+    "reading": "At fixed angle, height and shadow permit opposite calculations. Woodward contrasts interventions in the two directions. PhilLib condenses the geometry into Boolean dependence.",
+    "target": "Does a sound law-based deduction by itself orient explanation?",
+    "rival": "Demand manipulability in the proposed direction. Alternatively withhold lawhood, in which case even the deductive test can fail.",
+    "transfer": "Direct and common-cause models supply identical observations with different response verdicts. Their use as a pole model assumes fixed angle and a particular intervention interpretation.",
+    "limit": "In this pair, granting lawhood makes the directed test coincide with a response difference. Dropping lawhood removes that guarantee. The reverse calculation alone establishes no reverse cause.",
+    "proofs": [
+      "PhilLib.Explanation.pole_iff",
+      "PhilLib.Explanation.direction_strict",
+      "PhilLib.Explanation.records",
+      "PhilLib.Explanation.intervention_iff"
+    ],
+    "related": [
+      "confounding",
+      "failed-package"
+    ],
+    "copy": "https://ojs.ehu.eus/index.php/THEORIA/article/download/21921/20158/87791"
+  },
+  {
+    "id": "abductive-choice",
+    "role": "local",
+    "source": "harman-1965",
+    "access": "passage",
+    "locator": "pp. 88–89, relative assessment of rival explanations.",
+    "reading": "Harman considers rejecting competitors in favor of the best explanation. The two candidates here fit every observable but give contrary hidden answers. Their scores are supplied independently.",
+    "target": "Does unique victory above an absolute merit floor guarantee truth?",
+    "rival": "One may treat victory as defeasible warrant and require separate justification for the link between explanatory merit and truth.",
+    "transfer": "The lab witness can be reused whenever the candidate language distinguishes the hidden answer and the scoring rule can favor the wrong candidate. Additional data can remove that freedom.",
+    "limit": "No natural-number threshold suffices on this unbounded scale. Assign the false candidate a score one higher than the threshold and the other zero.",
+    "proofs": [
+      "PhilLib.Abduction.both_fit",
+      "PhilLib.Abduction.contest_iff",
+      "PhilLib.Abduction.threshold_strict",
+      "PhilLib.Abduction.bad_winner"
+    ],
+    "related": [
+      "hidden-question",
+      "pooled-rivals"
+    ]
+  },
+  {
+    "id": "stratified-response",
+    "role": "local",
+    "source": "westreich-cole-2010",
+    "access": "passage",
+    "locator": "pp. 674–676, positivity definition and Table 1, sections A and B, with the discussion of age grouping.",
+    "reading": "Westreich and Cole require exposure variation within relevant strata. Grouping ages by decades restores observed support in Table 1 at the risk of residual confounding. The library asks about one treatment and deterministic responses constant within the chosen cells.",
+    "target": "Is global presence of a treatment enough to determine all responses at that treatment?",
+    "rival": "A homogeneous response surface can make global coverage sufficient. A stratified surface can vary at the missing cell alone.",
+    "transfer": "The hidden cell must remain distinct after relabeling strata. Preserving all observed records still leaves its Boolean response free. A singleton outcome collapses the distinction.",
+    "limit": "With unrestricted Boolean surfaces the exact test is a representative for the target in each occupied stratum. This is a support condition, with no statistical estimation claim.",
+    "proofs": [
+      "PhilLib.Science.Graph.overlap_iff",
+      "PhilLib.Science.Graph.overlap_strict",
+      "PhilLib.Science.Graph.overlap_sufficient"
+    ],
+    "related": [
+      "confounding",
+      "mediated-response"
+    ],
+    "copy": "https://www.researchgate.net/profile/Daniel-Westreich/publication/41413638_Invited_Commentary_Positivity_in_Practice/links/541f62100cf203f155c24e5a/Invited-Commentary-Positivity-in-Practice.pdf"
+  },
+  {
+    "id": "singleton-domain",
+    "role": "local",
+    "source": "frege-1884",
+    "access": "passage",
+    "locator": "Grundlagen §§76–78, immediate succession and the qualification after (5).",
+    "reading": "Frege defines succession by deleting an object and distinguishes uniqueness from existence. A singleton domain in PhilLib can realize zero and one but has no room to go further.",
+    "target": "Does the deletion definition alone give a successor to every represented number?",
+    "rival": "Frege’s further existence argument uses resources beyond this arbitrary fixed carrier. Adding a spare object permits extension.",
+    "transfer": "The obstruction survives when every representative exhausts the domain. Under domain enlargement, a transported representative may have an unused point.",
+    "limit": "A single unused point in any representative is necessary and sufficient for a successor in this quotient model. Exhaustion by just one representative cannot establish failure.",
+    "proofs": [
+      "PhilLib.FregeStep.singleton_step",
+      "PhilLib.FregeStep.room_iff",
+      "PhilLib.FregeStep.saturated"
+    ],
+    "related": [
+      "arithmetic-transport",
+      "law-v"
+    ]
+  },
+  {
+    "id": "arithmetic-transport",
+    "role": "boundary",
+    "source": "dedekind-1888",
+    "access": "passage",
+    "locator": "English translation, §§132–134, similarity of simply infinite systems.",
+    "reading": "Dedekind constructs correspondence of positions by iteration from a base. Lean uses external natural indices and a full generation hypothesis.",
+    "target": "Must corresponding numerical positions be identical objects?",
+    "rival": "Two tagged realizations can disagree on literal object identity. A structural comparison tests preservation of base and successor.",
+    "transfer": "Transport and its inverse carry every separating witness for predicates pulled along them. Predicates read independently on the two carriers require agreement on corresponding terms.",
+    "limit": "Full generation is used for the inverse on every element. Agreement on all finite iterates alone leaves elements outside their range uncontrolled.",
+    "proofs": [
+      "PhilLib.Positions.terms",
+      "PhilLib.Positions.inverse",
+      "PhilLib.Positions.categorical",
+      "PhilLib.Positions.invariant_iff",
+      "PhilLib.Positions.codes_strict"
+    ],
+    "related": [
+      "singleton-domain",
+      "merging"
+    ]
+  },
+  {
+    "id": "signed-tokens",
+    "role": "local",
+    "source": "hilbert-1926",
+    "access": "passage",
+    "locator": "English translation, p. 199, consistency test following the axiom groups.",
+    "reading": "Hilbert asks whether a contradiction can end a derivation. The signed alphabet, copy rule and clash rule used here are a separate toy calculus.",
+    "target": "Does syntactic consistency under one rule set guarantee satisfiability under a fixed semantics?",
+    "rival": "Copying opposite signs produces no bottom token. Adding the clash rule can derive bottom from the same premises.",
+    "transfer": "Transport of derivations requires preserving the active rules. Even without changing the alphabet or the valuation clauses, deleting clash can destroy completeness for bottom.",
+    "limit": "Copying plus clash already refutes the contradictory pair. Explosion concerns what follows from bottom and plays no role in this particular refutation.",
+    "proofs": [
+      "PhilLib.FormalGame.play_iff",
+      "PhilLib.FormalGame.rules_strict",
+      "PhilLib.FormalGame.explosion_iff"
+    ],
+    "related": [
+      "detach",
+      "mixed-designation"
+    ]
+  },
+  {
+    "id": "abstract-access",
+    "role": "reconstruction",
+    "source": "benacerraf-1973",
+    "access": "transcript",
+    "locator": "p. 671, causal condition on knowledge of sentence truth, immediately before the truffle example.",
+    "reading": "Benacerraf requires an appropriate causal connection in knowing sentence truth. PhilLib strengthens the test to contact with an object known de re and places isolation in the model structure.",
+    "target": "Can an isolated abstract object be known under a direct-contact requirement?",
+    "rival": "A causal relation to proof inscriptions or to evidence could matter without causal contact with each abstract referent.",
+    "transfer": "The obstruction transfers only if the alternative knowledge relation still entails contact with the same isolated object. A change from object to sentence knowledge needs a bridge.",
+    "limit": "One known isolated object suffices. Global independence from minds and universal abstractness do no work in this local contradiction.",
+    "proofs": [
+      "PhilLib.MathAccess.obstruction",
+      "PhilLib.MathAccess.access_trilemma",
+      "PhilLib.MathAccess.contact_conflict"
+    ],
+    "related": [
+      "causal-chain",
+      "singleton-domain"
+    ],
+    "copy": "https://thatmarcusfamily.org/philosophy/Course_Websites/Readings/Benacerraf%20-%20Mathematical%20Truth.pdf"
+  },
+  {
+    "id": "squaring",
+    "role": "local",
+    "source": "anscombe-1963",
+    "access": "passage",
+    "locator": "§3, p. 201, roulette utility properties (i)–(iii).",
+    "reading": "Anscombe and Aumann use a numerical expectation scale for lotteries. In PhilLib a sure three beats equal tickets for zero and five until prize utilities are squared.",
+    "target": "Does preserving the order of sure prizes preserve every lottery ranking?",
+    "rival": "A positive affine change respects the normalized averages. Squaring is increasing on the nonnegative prizes but changes their relative spacing.",
+    "transfer": "Positive integral affine changes of the squared scale retain this reversal. Applying a monotone function only to the final expected score preserves the old ranking.",
+    "limit": "The two-ticket comparison suffices to defeat ordinal invariance. The affine theorem proves sufficiency on this scale and supplies no uniqueness theorem.",
+    "proofs": [
+      "PhilLib.Decision.certain_iff",
+      "PhilLib.Decision.affine_iff",
+      "PhilLib.Decision.square_reversal"
+    ],
+    "related": [
+      "benchmark",
+      "ellsberg"
+    ]
+  },
+  {
+    "id": "benchmark",
+    "role": "boundary",
+    "source": "anscombe-1963",
+    "access": "passage",
+    "locator": "§§3–4, pp. 201–203, horse lotteries and unit vectors.",
+    "reading": "The original connects preferences over kinds of lotteries to subjective weights. Here state scores and benchmark utilities are inputs, and one-state bets test their compatibility.",
+    "target": "What pins down the weights in a supplied additive score representation?",
+    "rival": "Ordinal preferences alone allow a change of units. A fixed cardinal score permits pointwise recovery using benchmark bets.",
+    "transfer": "Preserve the zero prize, the positive unit, the state enumeration and the ability to select one state at a time. Grouped bets may identify only totals on groups.",
+    "limit": "Two representations of the same table on the fixed scale have identical weights. This does not recover cardinal scores from rankings alone.",
+    "proofs": [
+      "PhilLib.Decision.isolate",
+      "PhilLib.Decision.pointwise",
+      "PhilLib.Decision.unique_weights",
+      "PhilLib.Decision.representation"
+    ],
+    "related": [
+      "squaring",
+      "ellsberg"
+    ]
+  },
+  {
+    "id": "ellsberg",
+    "role": "published",
+    "source": "ellsberg-1961",
+    "access": "passage",
+    "locator": "pp. 653–654, the ninety-ball urn and acts I–IV.",
+    "reading": "Thirty balls are red. The black and yellow numbers sum to sixty. The observed pattern favors red over black, then black-or-yellow over red-or-yellow. Lower expectation is one reconstruction of these preferences.",
+    "target": "Can both strict preferences respect cancellation of a common consequence on yellow?",
+    "rival": "A precise prior satisfies cancellation. A set of compositions with worst-case evaluation can generate the reversal, without identifying the agent’s actual reasoning.",
+    "transfer": "The three-ticket endpoints and a ninety-ball family agree on this pair of choices exactly when admitted black counts fall on both sides of thirty. Other rankings need a fresh comparison.",
+    "limit": "Counts 29 and 31 already suffice. A family confined to counts at most 30 fails. For the conflict only asymmetry on the second pair and the indicated cancellation instance are needed.",
+    "proofs": [
+      "PhilLib.Decision.Urn.pattern_iff",
+      "PhilLib.Decision.Urn.bag_score",
+      "PhilLib.Decision.Urn.ambiguity",
+      "PhilLib.Decision.Urn.sure_conflict",
+      "PhilLib.Decision.risk_iff"
+    ],
+    "related": [
+      "benchmark",
+      "squaring"
+    ]
+  },
+  {
+    "id": "arrowsplit",
+    "role": "boundary",
+    "source": "list-polak-2010",
+    "access": "passage",
+    "locator": "§3, Lemma 1 and Lemma 3, Table 3, PDF pp. 7–9, 13.",
+    "reading": "List and Polak contract an almost decisive group. PhilLib splits a covering roll and permits social indifference before deriving projection on strict individual ballots.",
+    "target": "Can every candidate for dictatorship fail to project the social ordering under the Arrow conditions?",
+    "rival": "One might restrict the profile domain or allow individual ties. Those changes affect the profiles and the last step from winning to exact projection.",
+    "transfer": "A failure of projection for each voter refutes the full package only on a domain supplying the split profiles and the spare alternative. Transferring to voting requires an induced social order.",
+    "limit": "The finite roll supports contraction. The earlier spread step uses the spare alternative without that roll. The library does not assert that all infinite cases behave alike.",
+    "proofs": [
+      "PhilLib.SocialChoice.ArrowRule.divide",
+      "PhilLib.SocialChoice.ArrowRule.spread",
+      "PhilLib.SocialChoice.arrow",
+      "PhilLib.SocialChoice.arrow_conflict"
+    ],
+    "related": [
+      "promotion-vote",
+      "condorcet",
+      "sen"
+    ]
+  },
+  {
+    "id": "promotion-vote",
+    "role": "boundary",
+    "source": "gibbard-1973",
+    "access": "passage",
+    "locator": "§3, pp. 594–601, voting schemes, corollary and promoted pairs.",
+    "reading": "The voting result counts attainable outcomes. The direct mechanism here uses strict reports and builds pairwise social rankings by promotion.",
+    "target": "Does failure of top choice by one fixed voter imply a profitable misreport?",
+    "rival": "A binary veto is strategy-proof. Applying the unrestricted theorem to a large ballot menu can obscure that only two options ever win.",
+    "transfer": "Use the actual range and a background order extending reports from it. Under these conditions the induced ordering can enter the Arrow argument. No bare identification of choice functions with social orders suffices.",
+    "limit": "The range comparison needs three distinct attainable alternatives and a finite roll. Failure of the range-top condition then suffices to refute strategy-proofness.",
+    "proofs": [
+      "PhilLib.SocialChoice.reduction",
+      "PhilLib.SocialChoice.gibbard",
+      "PhilLib.SocialChoice.range_iff",
+      "PhilLib.SocialChoice.arrow"
+    ],
+    "related": [
+      "arrowsplit",
+      "veto"
+    ]
+  },
+  {
+    "id": "veto",
+    "role": "local",
+    "source": "gibbard-1973",
+    "access": "passage",
+    "locator": "pp. 594–595, outcome set and lower bound of three in the corollary.",
+    "reading": "The published theorem leaves two outcomes outside its range. PhilLib supplies a rule choosing true whenever either voter ranks it first.",
+    "target": "Can a binary onto rule be strategy-proof without selecting one fixed voter’s top?",
+    "rival": "Unanimity and the ability of either voter to block false do not make either voter a dictator. Adding a third attainable alternative changes the theorem.",
+    "transfer": "The rule can be relabeled by exchanging the names of the outcomes and the protected option together. Adding never-selected alternatives leaves the attainable set binary.",
+    "limit": "No triple of distinct Boolean alternatives exists. The explicit two-voter witness supplies both attainability and strategy-proofness beyond the mere failure of a hypothesis.",
+    "proofs": [
+      "PhilLib.SocialChoice.binary_exception",
+      "PhilLib.SocialChoice.veto_strategy",
+      "PhilLib.SocialChoice.range_iff"
+    ],
+    "related": [
+      "promotion-vote",
+      "arrowsplit"
+    ]
+  },
+  {
+    "id": "observable-network",
+    "role": "local",
+    "source": "van-fraassen-1980",
+    "access": "passage",
+    "locator": "The Scientific Image, ch. 3, pp. 43–46, appearances and embedding.",
+    "reading": "Van Fraassen distinguishes fitting appearances from literal truth. The library restricts the correspondence to permutations of a two-vertex network and hides a loop.",
+    "target": "Does literal adequacy coincide with empirical fit after a change of names?",
+    "rival": "A structural reading permits a single consistent relabeling. A loopless model can fit observable edges while failing full structural fit.",
+    "transfer": "Swapping the vertices aligns the reversed singleton. Closing its theory under the admissible permutations would give literal fit as well. Different renamings for separate observations would weaken the test.",
+    "limit": "A missing relabeled assignment allows the strict witness. Closure under all permitted renamings suffices for collapse. Permutations of a fixed domain do not model arbitrary embeddings.",
+    "proofs": [
+      "PhilLib.Science.StructureFit.closed_iff",
+      "PhilLib.Science.StructureFit.reversed_fails",
+      "PhilLib.Science.StructureFit.empirical_strict",
+      "PhilLib.Science.StructureFit.incomparable"
+    ],
+    "related": [
+      "hidden-question",
+      "arithmetic-transport"
+    ]
+  },
+  {
+    "id": "transferred-shoe",
+    "role": "reconstruction",
+    "source": "nicod-1924",
+    "access": "passage",
+    "locator": "English excerpt, p. 218, PDF p. 9, elementary relations of a fact to a law.",
+    "reading": "Nicod proposes the presence of the consequent in an antecedent case as favorable. Hempel’s equivalence argument motivates a further support relation. The rule closure is a library construction.",
+    "target": "Can a noninstance be directly irrelevant and still give support after reformulation?",
+    "rival": "Keep direct and transferred support separate. Requiring transferred judgments to count as direct reinstates the contradiction.",
+    "transfer": "Retain the actual noninstance and an available equivalent presentation making it positive. For a white shoe contraposition suffices. General material satisfaction uses richer reformulations.",
+    "limit": "Returning only the white-shoe verdict already contradicts its direct irrelevance, provided positive instances enter the wider rule and that rule respects contraposition.",
+    "proofs": [
+      "PhilLib.Nicod.transfer_iff",
+      "PhilLib.Nicod.shoe_strict",
+      "PhilLib.Nicod.two_rules",
+      "PhilLib.Nicod.feedback_conflict"
+    ],
+    "related": [
+      "ravens"
+    ],
+    "copy": "https://fitelson.org/confirmation/nicod.pdf"
+  },
+  {
+    "id": "unbalanced-newcomb",
+    "role": "local",
+    "source": "nozick-1969",
+    "access": "passage",
+    "locator": "pp. 134–135, possible causal routes from the decision to the contents.",
+    "reading": "Nozick considers how the predictor operates. The unequal sample sizes and mechanism that responds to intervention are library modifications.",
+    "target": "Do observed payoffs settle either the conditional ranking or the intervention ranking without further assumptions?",
+    "rival": "Divide by row sizes for the conditional comparison. To assess causal choice, specify how each unit responds off the observed path.",
+    "transfer": "Balancing by replication preserves conditional means. Equal observed rows across two mechanisms permit different responses off policy, as in the direct and common-cause pair.",
+    "limit": "Invariance of contents for each background and consistency recover the sealed payoff. The responsive mechanism changes that premise and leaves the original sealed scenario.",
+    "proofs": [
+      "PhilLib.ConditionalChoice.normalization",
+      "PhilLib.ConditionalChoice.raw_reversal",
+      "PhilLib.ConditionalChoice.mechanism_reversal"
+    ],
+    "related": [
+      "newcomb",
+      "confounding"
+    ]
+  },
+  {
+    "id": "mediated-response",
+    "role": "reconstruction",
+    "source": "pearl-2009",
+    "access": "passage",
+    "locator": "§5.1, pp. 133–134, controlled intervention and (47).",
+    "reading": "Pearl compares nested potential responses and then averages. PhilLib asks for a contrast at some unit and retains that unit’s own baseline mediator value.",
+    "target": "Does the total response reveal a natural direct effect?",
+    "rival": "A pure mediator can transmit the entire effect. Direct and indirect contributions can also cancel. A controlled contrast may require an unreachable setting.",
+    "transfer": "Two systems can share the entire reduced response and differ in natural direct response. Transporting the latter requires retaining responses under the selected fixed mediator values.",
+    "limit": "A stable mediator at every unit suffices to identify the natural and total tests. The existential contrasts do not determine a population average.",
+    "proofs": [
+      "PhilLib.Science.Mediation.independent",
+      "PhilLib.Science.Mediation.stable_iff",
+      "PhilLib.Science.Mediation.controlled_strict"
+    ],
+    "related": [
+      "confounding",
+      "stratified-response"
+    ]
+  },
+  {
+    "id": "uncertain-answer",
+    "role": "reconstruction",
+    "source": "jeffrey-2004",
+    "access": "passage",
+    "locator": "Chapter 3, §§3.1–3.2, pp. 52–54, invariance and probability kinematics.",
+    "reading": "Jeffrey distinguishes certain evidence from an uncertain shift in belief over answers. The library uses two cells and a coherent price representation.",
+    "target": "Does a posterior preserving within-answer proportions have to be a sharp update?",
+    "rival": "Soft updating leaves the new answer mass open. Sharp learning demands certainty of one answer.",
+    "transfer": "Preserve both conditional proportions and the new cell probabilities when translating a mixture. Preserving only the support of each cell loses the ratios.",
+    "limit": "With both old cells positive and both books coherent, a mixture is a sharp update exactly when the news becomes certain. At zero mass the canceled denominator needs a new treatment.",
+    "proofs": [
+      "PhilLib.Credence.mixture_iff",
+      "PhilLib.Credence.sharp_iff",
+      "PhilLib.Credence.sharp_strict"
+    ],
+    "related": [
+      "updating",
+      "dutch",
+      "sleeping-beauty"
+    ]
+  },
+  {
+    "id": "uniform-order",
+    "role": "local",
+    "source": "schlenker-2010",
+    "access": "passage",
+    "locator": "§4.1, pp. 388–389, symmetric readings and example (13).",
+    "reading": "Schlenker discusses later material licensing earlier presuppositions. The two-world witness in PhilLib compares the quantifier order over contexts and two orders of conjunction.",
+    "target": "If every world admits an order, must one order suit the entire context?",
+    "rival": "An adaptive order may vary with the world. A uniform test uses the same order throughout. Neither amounts to a general pragmatic account of accommodation.",
+    "transfer": "Keep both a forward-only and a backward-only requirement to export the conflict to another context. A singleton restriction can lose it even though each local test survives.",
+    "limit": "Two incompatible order requirements suffice. With one world symmetric success supplies a uniform order for this pair. Arbitrary permutations of nested expressions are outside the result.",
+    "proofs": [
+      "PhilLib.Language.ProjectionOrders.adaptive",
+      "PhilLib.Language.ProjectionOrders.uniform_iff",
+      "PhilLib.Language.ProjectionOrders.singleton",
+      "PhilLib.Language.ProjectionOrders.uniform_strict"
+    ],
+    "related": [
+      "filtering",
+      "quantifier-order"
+    ]
+  }
+]

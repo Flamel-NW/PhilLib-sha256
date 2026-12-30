@@ -1,0 +1,1944 @@
+[
+  {
+    "key": "PhilLib.IPC.interior_atom",
+    "source": "almeida-2024",
+    "locator": "Definition 4.10 and Example 4.11, PDF p. 25, the GMT selector.",
+    "assessment": "The selector identifies the open elements of the modal algebra. The forcing lemma reconstructs the translation relationally and stability extends the box calculation to translated formulas. Recovering an already persistent atomic assignment is a separate round trip.",
+    "results": [
+      {
+        "name": "PhilLib.IPC.interior_atom",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.goedel_truth",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.IPC.stable",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.negative_identity",
+    "source": "assadian-2024",
+    "locator": "Section II, PDF pp. 5–7, the taxonomy of empty terms and self-identity.",
+    "assessment": "Empty self-identity has the three verdicts of the taxonomy. The biconditionals generalize the test to any term with an outer value, using a separate existence predicate and representing determinacy by absence of a gap.",
+    "results": [
+      {
+        "name": "PhilLib.FO.Free.negative_identity",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FO.Free.neutral_identity",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FO.Free.empty_name",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Uptake.command_iff",
+    "source": "austin-uptake",
+    "locator": "Lecture IX, p. 116, PDF p. 26, uptake and effects.",
+    "assessment": "Hearing the words and even obtaining the intended outcome can leave the force misunderstood. The example reconstructs the uptake distinction with a finite list of hearings. Its command criterion and invariant content follow from that list.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Uptake.command_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Uptake.content",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Uptake.misunderstanding",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Uptake.coordinates",
+    "source": "austin-uptake",
+    "locator": "Lecture IX, p. 116, understanding meaning and force.",
+    "assessment": "Understanding both content and force motivates the coordinate split. The product test and the characterization of universal recognition by certainty plus a live correct option use PhilLib’s representation of uncertainty. A singleton of incorrect hearings would fail.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Uptake.coordinates",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Uptake.certain_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.BoundedMap.local_iff",
+    "source": "bacon-2022",
+    "locator": "Manuscript p. 9, Definition 5 and the paragraph immediately following it.",
+    "assessment": "Definition 5 is followed by preservation in both directions for modal combinations of agreeing sentences. The local induction uses the atomic instance of this statement. The global biconditional adds coverage of the target.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.BoundedMap.local_iff",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Modal.BoundedMap.global_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Quantified.barcan_iff",
+    "source": "barcan-1946",
+    "locator": "p. 2, axiom schema 11, the existential possibility version with strict implication.",
+    "assessment": "Schema 11 motivates the direction of the Barcan formula after classical dualization. All three domain characterizations depend on variable domains and unrestricted predicate tests, including application to absent objects. Constancy across edges imposes no agreement across disconnected components.",
+    "results": [
+      {
+        "name": "PhilLib.Quantified.barcan_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Quantified.converse_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Quantified.both_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.alternates",
+    "source": "belnap-1982",
+    "locator": "Indexed article scan, pp. 104–105 on the arbitrary initial extension and successor rule, p. 110 under Truth-tellers and Liars.",
+    "assessment": "Belnap explicitly describes retention of the starting value under constant bootstrapping. The alternation, nonsettling and two stability tests use finite successor stages, avoiding any commitment about later limit policies.",
+    "results": [
+      {
+        "name": "PhilLib.Language.RevisionTruth.alternates",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.unstable",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.retains",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.teller",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.MinimalConflict.not_implies",
+    "source": "bendik-meel-2021",
+    "locator": "PDF p. 4, Definitions 1–2 and the monotonicity observation immediately following.",
+    "assessment": "The proper-subfamily criterion extends the single-deletion argument to indexed constraints under a fixed background. Non-entailment and forced failure at the deleted index follow from a deletion witness and joint impossibility.",
+    "results": [
+      {
+        "name": "PhilLib.Comparison.MinimalConflict.not_implies",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Comparison.MinimalConflict.realizable_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Comparison.MinimalConflict.removalWitness",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.t_iff",
+    "source": "benzmuller-2015",
+    "locator": "Section 3.1, Theorems A1–A5, PDF p. 4.",
+    "assessment": "A1, A3, A2, A4 and A5 match the five Lean results in order. T is called M there. Both presentations vary propositions over all predicates on worlds and test validity everywhere.",
+    "results": [
+      {
+        "name": "PhilLib.Frame.t_iff",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Frame.d_iff",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Frame.b_iff",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Frame.four_iff",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Frame.five_iff",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.s5_s4",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.2.4, 3.3.21 and 3.3.24, B4, C21-C and C24-C, PDF pp. 5 and 11–12.",
+    "assessment": "Both strict frame comparisons and the two-point counterframes occur in the verification. The translation uses the equivalence of the S5 conditions and reads D45 as KD45.",
+    "results": [
+      {
+        "name": "PhilLib.Interactions.s5_s4",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Interactions.s5_kd45",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.k_kd",
+    "source": "benzmuller-2015",
+    "locator": "Section 3.3, especially 3.3.8, 3.3.21 and 3.3.24 on D, S5, D45 and S4.",
+    "assessment": "Proper frame inclusions guide the five extensions of derivability. Lean embeds proofs and uses invalid instances for nonderivability. The four-region S4 and KD45 comparison needs additional formulas accepted by both and rejected by both.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.k_kd",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.kd_kt",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.kt_s4",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.systems_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.s4_s5",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.kd45_s5",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.possible_iff",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.1.1–3.1.5, axioms M, B, D, 4 and 5.",
+    "assessment": "The existential reading of possibility unfolds an abbreviation. The schema and letter arguments transfer the relational correspondences to syntax by interpreting formulas as truth sets and letting one atom range over arbitrary sets.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.possible_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.instance_sound",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.atom_correspondence",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.valid_T_iff",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.1.1 and 3.3.8, M and seriality over unrestricted K.",
+    "assessment": "The letter version of M tests arbitrary valuations at a reflexivity failure. Excluding derivability in this particular calculus uses soundness at the isolated point.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.valid_T_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.not_provable_T",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.necessitate",
+    "source": "benzmuller-2015",
+    "locator": "Section 2, lifted connectives and validity on PDF pp. 2–3.",
+    "assessment": "Lifted modalities and validity supply the truth clauses. The five results are elementary deductions in PhilLib from universal and existential access, including vacuous boxes at dead ends. The citation does not assign priority for these laws.",
+    "results": [
+      {
+        "name": "PhilLib.necessitate",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.box_mp",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.box_mono",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.box_and",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.diamond_dual",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.fde_strict_intersection",
+    "source": "blomet-egre-2024",
+    "locator": "§3, p. 1678, failures of set-theoretic union and intersection as comparisons with ST.",
+    "assessment": "The work compares mixed standards to unions and intersections. These strict bounds change the endpoints to FDE and classical validity. One valuation admits both a gap and a glut, while separating the upper bound requires failure in each uniform logic.",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.fde_strict_intersection",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.union_strict_classical",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.identity",
+    "source": "blomet-egre-2024",
+    "locator": "§2, Definitions 2.3–2.5, Strong Kleene valuations and LP and K3 validity.",
+    "assessment": "K3 and LP motivate the opposite failures and the comparisons to classical validity, here restricted to one conclusion. The four-region claim also checks identity and common failure. The FDE extensions use the additional four-valued support space.",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.identity",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.k3_lp_independent",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.fde_strict_k3",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.fde_strict_lp",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.k3_strict_classical",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.lp_strict_classical",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MixedStandards.st_iff",
+    "source": "blomet-egre-2024",
+    "locator": "Definitions 2.6–2.8 and §3, p. 1678, mixed validity and the union comparison.",
+    "assessment": "The ST and TS tests transfer to a fragment with a single conclusion and no constants. Classical extension supplies the ST direction, uniform-gap induction supplies a local tool for TS, and a sequent witnesses failure of the union.",
+    "results": [
+      {
+        "name": "PhilLib.MixedStandards.st_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MixedStandards.all_gap",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MixedStandards.ts_empty",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MixedStandards.union_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MixedStandards.strict_iff",
+    "source": "blomet-egre-2024",
+    "locator": "Definitions 2.3–2.5 on matrix satisfaction.",
+    "assessment": "The uniform standards recover K3 and LP in distinct encodings. Connecting the tolerant test to LP requires an involution and structural induction commuting it with the operations. The encoding lemmas are local.",
+    "results": [
+      {
+        "name": "PhilLib.MixedStandards.strict_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MixedStandards.twice",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MixedStandards.dual_eval",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MixedStandards.tolerant_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.InferentialRole.role_iff",
+    "source": "brandom-2000",
+    "locator": "Chapter 1, Section V, PDF p. 63, material inferences.",
+    "assessment": "Material inference motivates the role comparison. Mutual licensing suffices because the unary practice is reflexive and transitive. Transfers between roles and truth conditions require soundness or completeness.",
+    "results": [
+      {
+        "name": "PhilLib.Language.InferentialRole.role_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.InferentialRole.sound_transfer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.InferentialRole.complete_transfer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.InferentialRole.semantic_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.MaterialInference.monotone",
+    "source": "brandom-2000",
+    "locator": "Chapter 1, Section V, PDF p. 63, and pp. 86–87 (PDF pp. 98–99) on nonmonotonicity.",
+    "assessment": "Representation by closed sets uses premise inclusion and cut to force monotonicity. This restriction rules out the defeated material inferences discussed by Brandom. Neither closure nor completeness is attributed to him.",
+    "results": [
+      {
+        "name": "PhilLib.Language.MaterialInference.monotone",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.MaterialInference.close",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.MaterialInference.representation",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.report_stage",
+    "source": "campbell-moore-2019",
+    "locator": "Section 4.1, repository PDF p. 6, Tarski jump and the example of iterating truth over 0 = 0.",
+    "assessment": "The tower above a true equation inspires the names indexed by natural numbers. The support construction starts with gaps, the revision calculation starts with falsity, and the lack of a uniform finite stage uses an unbounded tower. No transfinite conclusion follows.",
+    "results": [
+      {
+        "name": "PhilLib.Language.RevisionTruth.report_stage",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.report_revision",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.RevisionTruth.pointwise_only",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.TruthConditions.classical_eval",
+    "source": "davidson-1967",
+    "locator": "Truth and Meaning, pp. 308–309, recursive truth definition and the meaning of compounds.",
+    "assessment": "Recursive truth theory motivates compositional clauses. Classical agreement on total consistent inputs and uniqueness of the evaluator follow by induction on the chosen syntax. They leave empirical adequacy open.",
+    "results": [
+      {
+        "name": "PhilLib.Language.TruthConditions.classical_eval",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.TruthConditions.recursive_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.TruthConditions.fit_iff",
+    "source": "davidson-1967",
+    "locator": "PDF pp. 9–11, empirical testing of a truth theory and radical translation.",
+    "assessment": "Testing an interpretation against evidence motivates the corpus. The equivalences require complete responses at sampled worlds and the ability to fill in unobserved valuations. They do not establish unique radical translation.",
+    "results": [
+      {
+        "name": "PhilLib.Language.TruthConditions.fit_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.TruthConditions.interpretable_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.LTL.prior_eventually",
+    "source": "degiacomo-vardi-2013",
+    "locator": "Section 2, PDF p. 2, finite-trace semantics of next and until.",
+    "assessment": "Inclusive eventuality follows the finite-trace convention. Splitting off the present and factoring strict futurity through next depend on the discrete horizon. The comparison to Prior is local.",
+    "results": [
+      {
+        "name": "PhilLib.LTL.prior_eventually",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.strict_future",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.LTL.trace_ext",
+    "source": "degiacomo-vardi-2013",
+    "locator": "Section 2, PDF p. 2, finite next, its dual and the last position.",
+    "assessment": "Next duality reconstructs the end convention under classical negation. Insensitivity to the unused stream, agreement away from endpoints, the shape of an endless natural horizon and strictness with a transition depend on the library interface.",
+    "results": [
+      {
+        "name": "PhilLib.LTL.trace_ext",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.next_dual",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.LTL.next_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.no_end_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.next_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.LTL.until_step",
+    "source": "degiacomo-vardi-2013",
+    "locator": "Section 2, PDF p. 2, finite witness clause for until.",
+    "assessment": "Splitting the indexed witness into present and later cases derives recursion from the published clause. Leastness by distance, the last-point verdict and the weak-until comparison are further deductions on shared horizons.",
+    "results": [
+      {
+        "name": "PhilLib.LTL.until_step",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.LTL.until_least",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.last_until",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.LTL.until_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.consistent",
+    "source": "fine-1975",
+    "locator": "P. 265, introduction and §3 on truth over complete precisifications.",
+    "assessment": "Unanimity over complete precisifications supplies the borderline test, rendered as opposing witnesses. No gluts requires an inhabited family. With no indices both universal claims hold, so neither a gap nor disagreement occurs.",
+    "results": [
+      {
+        "name": "PhilLib.Vagueness.consistent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Vagueness.borderline_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.kleene_implies_super",
+    "source": "fraassen-1966",
+    "locator": "Definition 10 and discussion of tautologies, PDF pp. 8–9, also the discussion of bivalence and excluded middle on p. 14 of the PDF.",
+    "assessment": "Truth by unanimity preserves classical excluded middle even for an unsettled sentence. The support comparison, its exact disagreement test and strictness depend on the separate compositional interpretation of disjunction.",
+    "results": [
+      {
+        "name": "PhilLib.Vagueness.kleene_implies_super",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Vagueness.super_em",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Vagueness.disagreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Vagueness.disjunction_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.substitutable",
+    "source": "frege-1892",
+    "locator": "Original p. 27, evening and morning star example, in the Kölbel translation.",
+    "assessment": "Substitution for predicates already defined on objects follows by equality. The recognition example borrows Frege’s co-referring names and adds an asymmetric response. Failure to factor through reference concerns that test.",
+    "results": [
+      {
+        "name": "PhilLib.Language.substitutable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Venus.recognition_not_extensional",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Implicature.relevance_strict",
+    "source": "grice-1975",
+    "locator": "Logic and Conversation, p. 57, explicit and contextual cancellation.",
+    "assessment": "Explicitly continuing with the universal adapts cancellation to a quantified example. The strict comparison uses an alternative set that may contain no stronger live competitor. No general account of relevance is assumed.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Implicature.relevance_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.explicit_cancellation",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.explosion_of_noGlut",
+    "source": "hazen-pelletier-2019",
+    "locator": "Sections 3–4 and PDF p. 15, the separating inference for FDE and M.",
+    "assessment": "The designated and undesignated middle values explain the opposing failures. Lean separates sufficient restrictions on atomic valuations from countervaluations on specified letters, holding the other values admitted as required by each regime.",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.explosion_of_noGlut",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.excludedMiddle_of_noGap",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.glut_refutes_explosion",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.gap_refutes_excludedMiddle",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.noGlut_eval",
+    "source": "hazen-pelletier-2019",
+    "locator": "Sections 3–4, especially the four values and designated set on PDF p. 6.",
+    "assessment": "Closure of the K3 and LP fragments is reconstructed as preservation of coordinate restrictions under the connectives. Passage from more to fewer admissible valuations is independent of the particular matrix.",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.noGlut_eval",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.noGap_eval",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.restrict_values",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MixedStandards.closed",
+    "source": "hazen-pelletier-2019",
+    "locator": "PDF pp. 10–11, designation argument above Table 3 and the conditional table.",
+    "assessment": "Table 3 returns the consequent on designated inputs and true-only otherwise. The text explicitly verifies detachment. The compatibility witness uses the paraconsistent restriction, while closure with unrestricted first input, the outer deduction equivalence and the strict comparison are library tests.",
+    "results": [
+      {
+        "name": "PhilLib.MixedStandards.closed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MixedStandards.deduction",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MixedStandards.detaches",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.MixedStandards.nonexplosive",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.MixedStandards.detachable_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Truth.k3_iff",
+    "source": "hazen-pelletier-2019",
+    "locator": "PDF pp. 4–6 in the linked version, the liar and its strengthened form, Section 3 on K3 and LP, and Section 4 on FDE.",
+    "assessment": "The middle values fixed by negation reconstruct the gap and glut responses to the simple liar. PhilLib separately supplies both witnesses of realizability for the classical conflict and classifies solvability over just four logics. A strengthened liar needs another operator.",
+    "results": [
+      {
+        "name": "PhilLib.Truth.k3_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Truth.lp_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Truth.classical_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Truth.solvable_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.eval_subst",
+    "source": "hodges-2005",
+    "locator": "Indexed manuscript, §1, pp. 3–5, clause (3), Remark 1 and Proposition 2. Page numbers refer to the manuscript.",
+    "assessment": "The interchangeability test adapts the Fregean cover to one sort of marked occurrence. The valuation lemma is structural. With only positive support observed, negation recovers the other coordinate and distinguishes a false atom from a gappy one.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Projection.eval_subst",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Projection.substitution_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Projection.positive_insufficient",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.eval_propositional",
+    "source": "jerabek-2009",
+    "locator": "January manuscript, p. 5, language and normal modal rule systems.",
+    "assessment": "The language and rules motivate the calculus. Truth preservation of its propositional skeleton, soundness under extra globally valid axioms and internal regularity are consequences of the embedding. There is no transfer of admissibility or completeness here.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.eval_propositional",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.sound",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.regularity",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.local_to_global",
+    "source": "jerabek-2009",
+    "locator": "January 2009 manuscript, p. 5, MP and Nec and the distinction between local and global consequence.",
+    "assessment": "Necessitating an assumption adapts the global use of the rule. The consequence inclusion and soundness proof relate semantic and derivation levels. Failure at a point comes from a separate valuation with an accessible counterexample.",
+    "results": [
+      {
+        "name": "PhilLib.Modal.local_to_global",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.sound_global",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Modal.global_nec",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Modal.local_nec_fails",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.collapse_iff",
+    "source": "jongh-2004",
+    "locator": "ILLC Festschrift version, Section 2, p. 2, Lin axiom 4, the Q density axiom and the definition of F by duality.",
+    "assessment": "Dualizing the two box laws gives future collapse and expansion. Necessity of each structural condition uses arbitrary predicate tests. These equivalences drop global linearity and apply even at points with no future.",
+    "results": [
+      {
+        "name": "PhilLib.Tense.collapse_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Tense.expansion_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.lin_iff",
+    "source": "jongh-2004",
+    "locator": "ILLC Festschrift version, Section 2, p. 2, Lin schemata 5(a) and 5(b).",
+    "assessment": "The two linearity schemata transfer to converse-directed relations on cones. The independence theorem then ranges over strict partial orders, allowing splits and merges excluded in linear time.",
+    "results": [
+      {
+        "name": "PhilLib.Tense.lin_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Tense.cone_past",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Tense.linearities",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.actuality_agreement",
+    "source": "kaplan-1989",
+    "locator": "PDF pp. 19 and 23, context of use and the example involving actually writing now.",
+    "assessment": "Fixing actuality at use yields the first agreement and motivates the contingent example. The implication from every circumstance to the designated one follows by specialization. Contingency in the witness does not settle necessity in every interpretation.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Character.actuality_agreement",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Character.everywhere_atUse",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Character.contingent_atUse",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Character.speaker_constant",
+    "source": "kaplan-1989",
+    "locator": "Principles 1–2, p. 492 and §IV, pp. 494–497, especially the modified sense of rigidity.",
+    "assessment": "Dependence on the speaker motivates the constant-function test. Direct reference implying rigidity in the fixed-designation sense is explicit. Every context supplies a bearer here, without a separate existence test.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Character.speaker_constant",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Character.direct_rigid",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Determines.refl",
+    "source": "kim-1993",
+    "locator": "Section II, Weak Supervenience, PDF pp. 5–6 in the book reprint.",
+    "assessment": "The base agreement requirement motivates a kernel-inclusion relation on functions. Identity, transitivity and preservation by postcomposition follow from equality on a shared domain and leave cross-world comparisons unspecified.",
+    "results": [
+      {
+        "name": "PhilLib.Determines.refl",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.trans",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Determines.post",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Defeasible.row",
+    "source": "klm-1990",
+    "locator": "Rules (4) and (5), Cut and Cautious Monotonicity.",
+    "assessment": "Cut and cautious monotonicity become opposite inclusions of selected sets because every set is expressible. Equating row acceptance with a conditional and characterizing unrestricted input monotonicity are independent comparisons in this representation.",
+    "results": [
+      {
+        "name": "PhilLib.Defeasible.row",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Defeasible.monotone_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Defeasible.cumulative_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Defeasible.smooth_regular",
+    "source": "klm-1990",
+    "locator": "Definitions 7 and 16 and Lemma 7, PDF p. 18, soundness for cumulative models.",
+    "assessment": "The smoothness argument finds minimal competitors, which suffices for nonempty choices and prevents new minima after accepted restrictions. The proof isolates the cut inclusion before recombining the two directions as equality of choices.",
+    "results": [
+      {
+        "name": "PhilLib.Defeasible.smooth_regular",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Defeasible.minimal_cut",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Defeasible.smooth_cumulative",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FO.all_iff",
+    "source": "kracht-2001",
+    "locator": "Section 2, discussion immediately after Definition 2.2, linked PDF p. 6.",
+    "assessment": "Restricting quantification by existence becomes an explicit range predicate in a single model. Reading the universal via absence of a counterexample uses classical logic. No counterpart map or modal step enters.",
+    "results": [
+      {
+        "name": "PhilLib.FO.all_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.weak_iff",
+    "source": "krahmer-1998",
+    "locator": "Chapter 4, §§4.2.2–4.2.3, Definitions 6 and 8, and the conjunction clauses of Facts 9 and 10 on PDF p. 109.",
+    "assessment": "The tables are translated to tests for being defined, eliminating the separate truth and falsity clauses. Reversing the order of a gap and a false conjunct supplies two failures, while two truths and two gaps complete the independence claim.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Projection.weak_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Projection.middle_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Projection.order_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.s4_iff",
+    "source": "kripke-1963",
+    "locator": "§2, p. 68, normal model structures for S4 and S5.",
+    "assessment": "The frame classes motivate collecting the two correspondence tests for each system. The S5 converse uses symmetry derived from reflexivity and Euclideanness. Lean does not require a designated point, and validity can be vacuous on an empty type.",
+    "results": [
+      {
+        "name": "PhilLib.Frame.s4_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Frame.s5_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.FixedPointTruth.grounded_iff",
+    "source": "kripke-1975",
+    "locator": "Pages 704–706, minimal fixed point and definition of groundedness.",
+    "assessment": "The least-point account explains the gap of a self-denying name. Equivalence with finite discovery needs a separate continuity proof for the finitary fragment. It does not follow from groundedness in a language admitting quantified truth.",
+    "results": [
+      {
+        "name": "PhilLib.Language.FixedPointTruth.grounded_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.liar_gap",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.FixedPointTruth.jump_mono",
+    "source": "kripke-1975",
+    "locator": "Pp. 703–706, extension, fixed points, minimality and groundedness.",
+    "assessment": "Growth under the jump and the least fixed point construction are reconstructed on support pairs with a countable chain. Consistency along the stages and at the union is proved separately because the ambient order also admits gluts. The minimality test ranges over transparent assignments.",
+    "results": [
+      {
+        "name": "PhilLib.Language.FixedPointTruth.jump_mono",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.grows",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.consistent_stage",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.consistent_least",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.transparent_least",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.FixedPointTruth.least_refines",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Description.dicto_iff",
+    "source": "kripke-1980",
+    "locator": "Preface, p. 11, distinction between rigidity and a convention assigning wide scope to names.",
+    "assessment": "The preface distinguishes wide scope from rigidity. PhilLib unpacks two evaluations, then quantifies over every predicate including the local-bearer test. Its independence result varies those predicates while keeping one changing bearer. This does not establish a convention governing ordinary names.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Description.dicto_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Description.re_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Description.scope_iff_rigid",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Description.scope_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.PartialDesignation.guarded_iff",
+    "source": "kripke-1980",
+    "locator": "Lecture I, pp. 48–49 and note 25 on p. 62.",
+    "assessment": "Once both scopes exempt undefined worlds in the same way, only jointly defined pairs matter. The biconditional depends on matching guards and unrestricted test predicates. Rigidity alone does not select this guard policy.",
+    "results": [
+      {
+        "name": "PhilLib.Language.PartialDesignation.guarded_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.PartialDesignation.required_iff",
+    "source": "kripke-1980",
+    "locator": "Lecture I, pp. 48–49, possible nonexistence of Nixon.",
+    "assessment": "The possible absence of a bearer motivates the disappearing-object witness. The exact extra persistence condition arises from a particular asymmetry between the scope tests, where a narrow evaluation requires designation.",
+    "results": [
+      {
+        "name": "PhilLib.Language.PartialDesignation.required_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.PartialDesignation.disappearance",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.descriptive_agreement",
+    "source": "kripke-1980",
+    "locator": "Lecture II, pp. 81–82 on Feynman, pp. 83–84 on Gödel and Schmidt and pp. 96–97 on transmission.",
+    "assessment": "The mistaken relay adapts the Gödel–Schmidt pattern of positive misidentification, which is stronger than merely lacking a unique description. The general agreement and conflict tests use rooted chains or separate satisfiability premises. PhilLib stipulates accepted links and a single identifying condition.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Transmission.descriptive_agreement",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Transmission.descriptive_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Transmission.mistaken_borrower",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Transmission.propagation",
+    "source": "kripke-1980",
+    "locator": "Lecture II, pp. 96–97, initial baptism and the intention to preserve reference.",
+    "assessment": "The transmission sketch becomes induction from baptisms through finite chains. The step assumes that every accepted link preserves its object. It does not infer that preservation from a speaker’s intention alone.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Transmission.propagation",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.necessary_identity",
+    "source": "kripke-1980",
+    "locator": "Preface, pp. 3–4, necessary identity for co-referring rigid designators.",
+    "assessment": "The conditional necessity thesis for co-referring rigid terms is explicit. Total functions into a fixed domain implement the test. The Boolean countermodel illustrates what can happen without rigidity, independently of whether ordinary names are rigid.",
+    "results": [
+      {
+        "name": "PhilLib.Language.necessary_identity",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Language.contingent_coreference",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Defeasible.compatible_iff",
+    "source": "lehmann-magidor-1992",
+    "locator": "§3.4, rule (12), and Definition 14 and Lemma 15, PDF pp. 17 and 19–20.",
+    "assessment": "Lemma 15 motivates the ranked case, here a single natural-valued row with sets as inputs. The surviving-world test, the characterization under success and the cautious consequence isolate individual selection properties without assuming a full preferential system.",
+    "results": [
+      {
+        "name": "PhilLib.Defeasible.compatible_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Defeasible.rational_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Defeasible.ranked_rational",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Defeasible.rational_cautious",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.cem_iff_atMostOne",
+    "source": "lewis-1973",
+    "locator": "p. 58, set-selection semantics and its dependence on the limit assumption.",
+    "assessment": "Set selection motivates testing excluded middle. Arbitrary singleton tests distinguish two selected points, while an empty selection validates both disjuncts. The equivalence with exact uniqueness uses a separate existence assumption.",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.cem_iff_atMostOne",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.cem_iff_unique",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.defeats",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 424–425, the seven-foot example and Analysis 3.",
+    "assessment": "The threshold characterization reconstructs the comparative analysis on a total preorder. The minima consequence follows locally by excluding minimal counterexamples and can hold vacuously without any minimum.",
+    "results": [
+      {
+        "name": "PhilLib.Closeness.defeats",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Closeness.to_minima",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.limit_iff",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 424–425, the seven-foot example and Analysis 3, and p. 428 on the smallest antecedent-permitting sphere.",
+    "assessment": "The source compares the analyses under attainment. Lean adds a converse test using the false consequent for one antecedent, including the impossible case. Its corollary uses well-ordering of natural ranks.",
+    "results": [
+      {
+        "name": "PhilLib.Closeness.limit_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Closeness.ranked",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.no_ties",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 421–425, ties in the musical example and rejection of the limit assumption.",
+    "assessment": "The limit discussion allows strictly improving alternatives. The tie-free sequence and the alternating test inside every qualifying sphere are the library’s own construction. Absence of ties alone leaves attainment open.",
+    "results": [
+      {
+        "name": "PhilLib.Closeness.no_ties",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Closeness.alternating",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.ThreeWorlds.selected",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 421–423, the Verdi and Bizet tie, and Section 3, Fallacies, strengthening.",
+    "assessment": "One distance table supplies a pair of minima. Their use to defeat excluded middle and the change of selection under strengthening reconstruct two failures discussed separately in the source.",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.ThreeWorlds.selected",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.ThreeWorlds.not_cem",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Counterfactual.ThreeWorlds.strengthening_fails",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.closest_nonempty",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 420–424, Analyses 1 and 2, ties and the limit assumption.",
+    "assessment": "Natural ranks guarantee attainment for nonempty inputs. Arbitrary antecedents isolate a tied pair and a singleton consequent distinguishes its members. The resulting equivalence needs both language richness and attainment.",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.closest_nonempty",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.cem_all_iff_noTies",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Quantified.symmetric_equivalence",
+    "source": "lyon-2023",
+    "locator": "Version 3, PDF pp. 3–4, frame semantics and Table 1, rows B, CBF and BF.",
+    "assessment": "The table supplies the mapping from schemata to domain conditions. Reversing edges under symmetry and realizing all four cases on directed frames with inhabited domains are further comparisons in PhilLib.",
+    "results": [
+      {
+        "name": "PhilLib.Quantified.symmetric_equivalence",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Quantified.barcan_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.belief_felicity",
+    "source": "marsili-2018",
+    "locator": "Author manuscript, §1, PDF pp. 1–2, KR, TR, BR and the entailments stated directly below the four candidate rules.",
+    "assessment": "The author explicitly draws both consequences of the knowledge requirement. Identifying assertion felicity with one sincerity condition and deriving the exact relevant-world coverage criterion for the converse depend on PhilLib’s speaker model.",
+    "results": [
+      {
+        "name": "PhilLib.Language.SpeechActs.belief_felicity",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.SpeechActs.knowledge_implies",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Language.SpeechActs.norms_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CK.prop_eval",
+    "source": "olivetti-2004",
+    "locator": "Section 2, pp. 4–5, selection-function semantics and rules RCEA and RCK.",
+    "assessment": "The soundness argument adapts RCEA and RCK to a curried list of premises. Classical evaluation and the chain lemma are implementation steps. The three short derivations use zero, one and two arguments of this particular rule.",
+    "results": [
+      {
+        "name": "PhilLib.CK.prop_eval",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CK.chain_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CK.sound",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.CK.necessitate",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CK.consequent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CK.distribution",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FO.Free.consistent_atom",
+    "source": "pavlovic-2021",
+    "locator": "PDF pp. 1–2, treatments of nondenoting names and the caveat concerning neutral logic.",
+    "assessment": "The distinction between positive and negative atoms motivates the policies. Consistency, restricted classical evaluation and agreement on full ranges are proved for the chosen total outer interpretation and support operations. The cited treatment brackets the neutral system.",
+    "results": [
+      {
+        "name": "PhilLib.FO.Free.consistent_atom",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FO.Free.consistent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FO.Free.positive_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FO.Free.total_agreement",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.local_detach",
+    "source": "priest-2006",
+    "locator": "Second edition, Section 6.1, PDF p. 106, with the reference to Section 5.2, Fact 3.",
+    "assessment": "Priest’s material-implication counterexample motivates checking whether excluding just a glut at the antecedent restores the local step. The equivalences, classification of nonexplosive regimes and two realizability witnesses use the library’s four policies. They need not extend to other implications.",
+    "results": [
+      {
+        "name": "PhilLib.ManyValued.local_detach",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.ManyValued.detaches_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.syllogism_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.paraconsistent_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.ManyValued.detachment_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Externalism.twins_variation",
+    "source": "putnam-1973",
+    "locator": "Meaning and Reference, pp. 700–702, assumptions (1) and (2) and the 1750 pair in Are Meanings in the Head?",
+    "assessment": "Putnam challenges the combination of determination by narrow state and extension fixed by meaning. Lean splits the inference into a bridge, three pairwise witnesses and a binary conflict under a common background. It fixes one criterion for comparing extensions across uses.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Externalism.twins_variation",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Externalism.twin_trilemma",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Externalism.twin_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Relevance.normal_iff",
+    "source": "restall-1993",
+    "locator": "P. 484 on diagonal access and §6.1, PDF pp. 25–26, system B and A9.",
+    "assessment": "The diagonal and involution reconstruct the normal-point implication test and double negation. Identity and detachment follow by specialization. The contraposition equivalence also transports the failure test through the star map.",
+    "results": [
+      {
+        "name": "PhilLib.Relevance.normal_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Relevance.identity",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Relevance.detach",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Relevance.double_neg",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Relevance.contraposition",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Relevance.twin_pattern",
+    "source": "standefer-2026",
+    "locator": "Section 3, Definition 3.1 and the paragraph before Definition 3.2, PDF pp. 3–4.",
+    "assessment": "Standefer derives variable sharing for B from inheritance by sublogics of R. PhilLib reconstructs it directly on pointed simplified frames with nested implications, using Restall’s diagonal and involution. The two-site induction and the strictness witness are separate steps. A language with truth constants could defeat the unqualified test.",
+    "results": [
+      {
+        "name": "PhilLib.Relevance.twin_pattern",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Relevance.variable_sharing",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Relevance.sharing_strict",
+        "origin": "local"
+      }
+    ],
+    "supplement": "restall-1993"
+  },
+  {
+    "key": "PhilLib.IPC.prelinearity_iff",
+    "source": "robles-2021",
+    "locator": "pp. 325 and 333–334, the two-formula case of the cyclic schema. For the KC axiom see Jankov (1968), §1, p. 997, indexed excerpt.",
+    "supplement": "jankov-1968",
+    "assessment": "Robles and Méndez supply the cyclic schema, and Jankov supplies the separate weak law. The equivalences with comparability and directedness and the two implications are semantic derivations over arbitrary preorders in this library.",
+    "results": [
+      {
+        "name": "PhilLib.IPC.prelinearity_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.weak_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.em_linear",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.IPC.linear_weak",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Time.future_em_equivalent_intersection",
+    "source": "rumberg-2023",
+    "locator": "Section 3.2.1, Peirceanism, Future clause, PDF p. 9 in the Aarhus copy.",
+    "assessment": "The published future clause determines the order of path and moment quantifiers. Characterizing the disjunction by pairwise intersection requires a language rich enough to test membership of a chosen path. It does not require a node shared by every path.",
+    "results": [
+      {
+        "name": "PhilLib.Time.future_em_equivalent_intersection",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.no_rival_iff",
+    "source": "russell-1905",
+    "locator": "pp. 481–482, the uniqueness clause of the quantified analysis. The binder encoding is local.",
+    "assessment": "The uniqueness rewrite is a binder lemma. The positive and narrow-negative readings implement the quantified analysis by keeping the outer candidate accessible inside the no-rival test.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Monadic.no_rival_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Monadic.positive_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Monadic.narrow_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Monadic.scope_iff",
+    "source": "russell-1905",
+    "locator": "p. 490, primary and secondary occurrences in the present king example.",
+    "assessment": "The example motivates strictness, with Lean adding a common realization and a precise signature for the separating model. Exact agreement under unique satisfaction is a further criterion obtained by varying descriptions.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Monadic.scope_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Monadic.narrow_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.the_iff",
+    "source": "russell-1905",
+    "locator": "pp. 481–482, the father of Charles II, and p. 490, the negated king of France example.",
+    "assessment": "The text states the empty king verdict with its two occurrences. Reduction at a unique bearer and the disjunction splitting wide negation reconstruct the general argument with predicates over an arbitrary type.",
+    "results": [
+      {
+        "name": "PhilLib.Language.the_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.scope_negation",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.empty_description",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Implicature.competitors",
+    "source": "sauerland-2004",
+    "locator": "Pages 383–384, condition (43) and the ordering of primary and secondary inferences.",
+    "assessment": "Primary and secondary inferences motivate the unresolved state and the inconsistent attempt to exclude both symmetric alternatives. Stronger competitors, the strictness witness and the separate models for all three pairs rely on the chosen state space.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Implicature.competitors",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.uncertainty",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.strong_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.symmetry_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Implicature.fewer_alternatives",
+    "source": "sauerland-2004",
+    "locator": "Page 383, formulas (42)–(43), primary and secondary implicatures.",
+    "assessment": "The singleton reading instantiates primary exclusion. Adding alternatives, the implication between strong and weak belief tests, the settled-opinion equivalences and the actuality criterion concern a fixed state. The published secondary test asks about consistency with the whole primary layer.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Implicature.fewer_alternatives",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.singleton_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.strong_weak",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.opinionated_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.quantity_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Implicature.factive_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SecondaryImplicature.blocked",
+    "source": "sauerland-2004",
+    "locator": "Pages 383–384, condition (43) and the ordering of implicatures.",
+    "assessment": "The consistency check is applied separately to each symmetric candidate. Requiring every world of a nonempty state to satisfy the assertion yields blocking and the witness that some primary exclusions cannot be strengthened.",
+    "results": [
+      {
+        "name": "PhilLib.Language.SecondaryImplicature.blocked",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.SecondaryImplicature.candidate_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SecondaryImplicature.choice",
+    "source": "sauerland-2004",
+    "locator": "Page 383, conditions (42) and (43).",
+    "assessment": "Testing an individual candidate against all primary inferences reconstructs condition (43) as a world-existence criterion. The bridge to the earlier choice predicate and the loss of an enrichment when rivals are added are separate deductions.",
+    "results": [
+      {
+        "name": "PhilLib.Language.SecondaryImplicature.choice",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.SecondaryImplicature.consistency_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.SecondaryImplicature.singleton",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Projection.projection_iff",
+    "source": "schlenker-2010",
+    "locator": "PDF pp. 6–7, left-to-right processing and computation of the second conjunct’s local context.",
+    "assessment": "Restricting the second conjunct by the first is iterated through an ordered syntax. The equivalence with definedness at every live world depends on using the corresponding partial evaluator throughout and permitting no accommodation.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Projection.projection_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.ProjectionOrders.preserves",
+    "source": "schlenker-2010",
+    "locator": "PDF pp. 6–7, local context of the second conjunct.",
+    "assessment": "Left-to-right update motivates one side of the comparison. Preservation of determinate answers under symmetric evaluation and sufficiency of the original licensing test follow from a separate induction that tracks negative as well as positive support.",
+    "results": [
+      {
+        "name": "PhilLib.Language.ProjectionOrders.preserves",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.ProjectionOrders.license",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.command_iff",
+    "source": "searle-1976",
+    "locator": "Dimension (5), the example of a general and a private and the discussion of preparatory conditions.",
+    "assessment": "The role of status motivates adding a Boolean authority test to requests. Strictness, failure of content to settle force and independence from compliance follow from freely combining these fields, without a sociological law about authority.",
+    "results": [
+      {
+        "name": "PhilLib.Language.SpeechActs.command_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.SpeechActs.command_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.SpeechActs.content_insufficient",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.SpeechActs.directive_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.promise_iff",
+    "source": "searle-1976",
+    "locator": "Dimension (3), expressed psychological state, and the discussion of commissives.",
+    "assessment": "Distinct sincerity attitudes motivate the vocabulary. Agreement on every content is a test for equality of two selected sets. The four promise cases vary intentions separately from outcomes while retaining the capacity to act.",
+    "results": [
+      {
+        "name": "PhilLib.Language.SpeechActs.promise_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.SpeechActs.promise_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.IPC.persistence",
+    "source": "sorbi-2015",
+    "locator": "Section 2, PDF p. 2, persistent valuations and the clauses for implication and negation.",
+    "assessment": "Hereditary forcing and the implication clause yield persistence and the extension test for double negation on preorders. Turning absence of persistent refutation into a witness uses classical metalogic. The double negation of excluded middle is a further application.",
+    "results": [
+      {
+        "name": "PhilLib.IPC.persistence",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.IPC.dense_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.IPC.double_em",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.universal_implies_ranked",
+    "source": "stalnaker-1968",
+    "locator": "p. 104, discussion of selection condition (3) for true antecedents.",
+    "assessment": "The true-antecedent condition motivates locating the evaluation world among selected worlds for detachment. Separating membership from sole selection, comparing with universal implication and recovering flat ranks use unrestricted predicates and allow ties.",
+    "results": [
+      {
+        "name": "PhilLib.Counterfactual.universal_implies_ranked",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.modus_ponens_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Counterfactual.true_antecedent_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterfactual.universal_iff_flat",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Relevance.signed_truth",
+    "source": "standefer-2025",
+    "locator": "Author PDF pp. 5–6, first-degree fragment discussion and Definitions 9–10.",
+    "assessment": "Star verification motivates the comparison between first-degree validity and FDE. Simultaneous recovery of both support signs and construction of a two-site valuation supply the bridge to the library encoding. This treats only an implication at the outside.",
+    "results": [
+      {
+        "name": "PhilLib.Relevance.signed_truth",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Relevance.realizes",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Relevance.first_degree",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.defined_iff",
+    "source": "strawson-1950",
+    "locator": "p. 330, the assessment of an utterance about the king of France.",
+    "assessment": "A failed reference motivates the gap rather than predicate falsity. The implementation extends that response to multiple bearers and compares it with wide negation. Exact definedness and agreement rely on context-free uniqueness in a fixed domain.",
+    "results": [
+      {
+        "name": "PhilLib.Language.defined_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.negation_agreement",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.gap",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Tarski.copy_truth",
+    "source": "tarski-1944",
+    "locator": "§§4 and 9–11, form (T), two languages and recursive satisfaction.",
+    "assessment": "The canonical disquotation instance realizes the stated T condition. Invariance of lower sentences and the test of equality with a chosen recursive extension use typed copying. Clause adequacy reconstructs the recursive method. Atomic-only failure needs an extra witness.",
+    "results": [
+      {
+        "name": "PhilLib.Language.Tarski.copy_truth",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Tarski.adequate_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Language.Tarski.disquote",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Language.Tarski.clauses_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Language.Tarski.atomic_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Truth.fixed_iff",
+    "source": "tarski-1944",
+    "locator": "Sections 7–8, the antinomy of the liar and semantic closure.",
+    "assessment": "The classical liar motivates the incompatible triple. The two-coordinate equation and its two possible solutions are library calculations. The trilemma also requires pairwise models, including nonclassical gaps and gluts.",
+    "results": [
+      {
+        "name": "PhilLib.Truth.fixed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Truth.solutions",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Truth.liar_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.fitch_collapse",
+    "source": "tennant-2001",
+    "locator": "PDF p. 2, unrestricted knowability and its Cartesian restriction.",
+    "assessment": "Using one reflexive relation for both operators turns a question about the admissibility of knowable truths into a special frame comparison. The resulting equivalence with modal collapse does not follow from the Cartesian restriction alone.",
+    "results": [
+      {
+        "name": "PhilLib.Interactions.fitch_collapse",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.RestrictedFitch.unrestricted",
+    "source": "tennant-2001",
+    "locator": "PDF p. 2, the unrestricted and Cartesian principles.",
+    "assessment": "Substituting the full vocabulary and testing closure under forming a Moore proposition are deductions about sets of admissible predicates. The closure condition suffices for collapse under the stated epistemic laws. It does not define Tennant’s syntactic consistency test.",
+    "results": [
+      {
+        "name": "PhilLib.RestrictedFitch.unrestricted",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.RestrictedFitch.closure",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Time.determinacy_equivalent_collapse",
+    "source": "thomason-2007",
+    "locator": "Definition 2.1 and Definition 2.2, clause 1, PDF pp. 2–3.",
+    "assessment": "The calculation assumes a covering family of maximal future chains. The two determinacy tests compare path quantifiers, maximality supplies coverage in a linear cone and singleton predicates expose branching. These characterizations depend on the chosen predicate language.",
+    "results": [
+      {
+        "name": "PhilLib.Time.determinacy_equivalent_collapse",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.determinacy_equivalent_agreement",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.all_nodes_of_linear",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.linear_equivalent_determinate",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.linear_equivalent_shared",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Time.possible_iff",
+    "source": "thomason-2007",
+    "locator": "March 2007 manuscript, Definition 2.2, clauses 4–5, PDF p. 3.",
+    "assessment": "The future and historical clauses motivate the two-history test for unsettledness and classical disjunction along one path. The remaining implications use coverage, a shared witness or a nonempty index. A path-dependent future event need have no common witness.",
+    "results": [
+      {
+        "name": "PhilLib.Time.possible_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.shared_implies_inevitable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.inevitable_implies_possible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Time.unsettled_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Time.history_excluded_middle",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Tense.converse_iff",
+    "source": "wolter-1998",
+    "locator": "Section 6, page 15, S4.t and the definition of a tense frame.",
+    "assessment": "The two interaction principles motivate recovering converse access. Soundness reconstructs a weaker tense fragment on arbitrary relations. Duality, the truth assignment at an instant and the last-point failure are separate calculations without seriality.",
+    "results": [
+      {
+        "name": "PhilLib.Tense.converse_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Tense.sometime_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tense.skeleton",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Tense.sound",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Tense.end_counterexample",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.boundary",
+    "source": "wright-1975",
+    "locator": "Page 332 on a heap boundary and PDF pp. 10–14 on tolerance of small changes.",
+    "assessment": "The heap argument becomes failure of a local step somewhere between two fixed endpoints, without monotonicity or a unique boundary. Varying the cut between precisifications then shows why existence at each index need not supply a uniform witness.",
+    "results": [
+      {
+        "name": "PhilLib.Vagueness.boundary",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Vagueness.no_uniform_boundary",
+        "origin": "local"
+      }
+    ]
+  }
+]

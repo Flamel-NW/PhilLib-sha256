@@ -1,0 +1,458 @@
+{
+  "atomism": {
+    "result": "PhilLib.Mereology.gunk_iff_no_atom",
+    "basis": "primary",
+    "work": "Theodore Sider, 1993, Van Inwagen and the Possibility of Gunk",
+    "url": "https://www.tedsider.org/papers/gunk.pdf",
+    "locator": "Manuscript p. 2, definition of atomless gunk and the example of points.",
+    "finding": "Sider defines gunk by the absence of atomic parts. The equivalence translates this local condition into a further proper part for each part, including the whole under reflexive parthood.",
+    "rival": "Infinite divisibility along one chosen sequence allows an atom elsewhere. That weaker criterion loses the equivalence.",
+    "action": "retain"
+  },
+  "but-for": {
+    "result": "PhilLib.Causation.butFor_equivalent_intervention",
+    "basis": "primary",
+    "work": "Joseph Y. Halpern, 2015, A Modification of the Halpern-Pearl Definition of Causality",
+    "url": "https://arxiv.org/pdf/1505.00162",
+    "locator": "Section 2, AC1 and the introduction of the but-for test before AC2(a).",
+    "finding": "The positive candidate and effect must occur. Removing the candidate while fixing the actual second input is precisely the indexed intervention on this two-input table.",
+    "rival": "A second input downstream of the candidate would have to be recomputed for an ordinary intervention. Holding it fixed can suppress a mediated effect.",
+    "action": "retain"
+  },
+  "contingency": {
+    "result": "PhilLib.Causation.Examples.butFor_strict_contingent",
+    "basis": "primary",
+    "work": "Joseph Y. Halpern, 2015, A Modification of the Halpern-Pearl Definition of Causality",
+    "url": "https://arxiv.org/pdf/1505.00162",
+    "locator": "Section 2, AC2(a), AC2(b), AC2(am) and minimality AC3.",
+    "finding": "An exposed contrast can survive overdetermination. The old criterion permitted nonactual background settings and did not distinguish singleton dependence from participation in a minimal conjunction.",
+    "rival": "Under actual-value fixing, the redundant disjunction has a joint cause. With three settings a separate disabling value can destroy minimality even while another setting exposes a difference.",
+    "action": "revise",
+    "repair": "PhilLib.CauseMembership.three_strict"
+  },
+  "grounding": {
+    "result": "PhilLib.Grounding.descent",
+    "basis": "primary",
+    "work": "Jonathan Schaffer, 2009, On What Grounds What",
+    "url": "https://philosophersannual.org/29articles/schafferonwhat.pdf",
+    "locator": "P. 376, partial relative grounding and the path condition.",
+    "finding": "The passage adds a starting point for every path to strict ordering. The older implication recovers a fundamental ground under well-foundedness but leaves the strength of the path condition unsettled.",
+    "rival": "Some foundationalists require only a direct or indirect base for every derivative fact. A common base beneath an infinite ladder satisfies that weaker condition.",
+    "action": "revise",
+    "repair": "PhilLib.Grounding.founded_strict"
+  },
+  "indiscernibles": {
+    "result": "PhilLib.Identity.Spheres.invariant_conflict",
+    "basis": "primary",
+    "work": "Max Black, 1952, The Identity of Indiscernibles",
+    "url": "https://rintintin.colorado.edu/~vancecd/phil375/Black.pdf",
+    "locator": "Dialogue, two iron spheres in an otherwise empty universe, linked reprint PDF p. 2.",
+    "finding": "Black proposes symmetrical objects matching in qualitative and relational respects. The proof restricts unary tests to invariants of the exchange of the two objects and derives a conflict with separation.",
+    "rival": "Adding names or thisness predicates distinguishes the spheres. An irreflexive binary relation can also weakly discern them without a distinguishing invariant unary property.",
+    "action": "qualify"
+  },
+  "mereology": {
+    "result": "PhilLib.Mereology.recover_iff",
+    "basis": "primary",
+    "work": "A. J. Cotnoir, 2013, Strange Parts: The Metaphysics of Non-Classical Mereologies",
+    "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/7378/StrangePartsSubmit.pdf?isAllowed=y&sequence=1",
+    "locator": "Manuscript pp. 5–6, strong and weak supplementation.",
+    "finding": "Strong supplementation requires a disjoint remainder whenever inclusion fails. With a partial order, overlap neighborhoods therefore recover inclusion in both directions.",
+    "rival": "Weak supplementation requires a remainder only for a proper part. That condition alone need not separate the overlap neighborhoods of incomparable objects.",
+    "action": "retain"
+  },
+  "continuity": {
+    "result": "PhilLib.PersonalIdentity.direct_iff_transitive",
+    "basis": "primary",
+    "work": "Derek Parfit, 1984, Reasons and Persons",
+    "url": "https://eclass.uoa.gr/modules/document/file.php/PHS688/Metaphysics_Bibliography/Parfit%20Reasons%20and%20Persons.pdf",
+    "locator": "Part Three, chapter 10, §78, pp. 205–207.",
+    "finding": "Parfit distinguishes direct connections from chains of strong connectedness. The library takes positive finite paths through an input relation. Extensionally the paths add nothing precisely when that relation is transitive.",
+    "rival": "A direct memory link need not meet the threshold of strong connectedness. Requiring enough connections and the right causal history can remove paths admitted by a bare memory graph.",
+    "action": "qualify"
+  },
+  "nonbranching": {
+    "result": "PhilLib.PersonalIdentity.uniqueness_iff_no_fission",
+    "basis": "primary",
+    "work": "Derek Parfit, 1984, Reasons and Persons",
+    "url": "https://eclass.uoa.gr/modules/document/file.php/PHS688/Metaphysics_Bibliography/Parfit%20Reasons%20and%20Persons.pdf",
+    "locator": "Part Three, chapter 10, §78, p. 207, clauses (2)–(4).",
+    "finding": "The criterion combines continuity, appropriate cause and absence of branching. This result isolates uniqueness of a successor at the target date on a forward relation.",
+    "rival": "A global nonbranching rule can reject a pair when its path split at another date. A backward uniqueness test also excludes mergers that pass this forward rule.",
+    "action": "qualify"
+  },
+  "universals": {
+    "result": "PhilLib.Qualities.shared_iff",
+    "basis": "primary",
+    "work": "Donald C. Williams, 1953, On the Elements of Being I",
+    "url": "https://warwick.ac.uk/fac/soc/philosophy/intranets/undergraduate/modules/ph251/2014-15/williams_elements_of_being.pdf",
+    "locator": "Linked PDF p. 8, concurrent and precisely similar tropes.",
+    "finding": "Williams builds a universal from a class or sum of resembling tropes. Numerical sharing of a quality matches having a common exact kind only under the library’s uniqueness condition on representatives.",
+    "rival": "In a trope ontology several exactly similar instances may coexist. The class can be shared while its representatives remain numerically distinct.",
+    "action": "qualify"
+  },
+  "nominalism": {
+    "result": "PhilLib.Nominalism.common_strict",
+    "basis": "primary",
+    "work": "Gonzalo Rodriguez-Pereyra, 1999, Resemblance Nominalism and the Imperfect Community",
+    "url": "https://philpapers.org/archive/RODRNA-10.pdf",
+    "locator": "Section 1.2, classification of communities and Table 2.",
+    "finding": "The three-member pattern in Table 2 has pairwise overlaps and lacks a property common to all. The comparison verifies strictness for this interpretation of resemblance.",
+    "rival": "Higher-order resemblance constraints can exclude the triangle. The witness therefore challenges the simple pairwise test alone.",
+    "action": "retain"
+  },
+  "tropes": {
+    "result": "PhilLib.Qualities.particular_implies",
+    "basis": "primary",
+    "work": "Donald C. Williams, 1953, On the Elements of Being I",
+    "url": "https://warwick.ac.uk/fac/soc/philosophy/intranets/undergraduate/modules/ph251/2014-15/williams_elements_of_being.pdf",
+    "locator": "Linked PDF pp. 4–6, particular cases of a color and the characterization of tropes.",
+    "finding": "The text motivates numerical distinctness of exactly similar occurrences. Here each token is assumed to have at most one bearer. With at least one token per bearer, equal token inventories then identify the bearer.",
+    "rival": "Allowing a trope to be shared by overlapping or coincident objects removes the unique-owner step. Two bearers could then have the same nonempty inventory.",
+    "action": "qualify"
+  },
+  "bundle": {
+    "result": "PhilLib.Qualities.pii_strict",
+    "basis": "primary",
+    "work": "Donald C. Williams, 1953, On the Elements of Being I",
+    "url": "https://warwick.ac.uk/fac/soc/philosophy/intranets/undergraduate/modules/ph251/2014-15/williams_elements_of_being.pdf",
+    "locator": "Linked PDF p. 8, the set or sum of concurrent tropes and the class of precisely similar tropes.",
+    "finding": "The contrast between concurrency and similarity motivates two identity tests. A pair of nonempty token bundles can differ despite agreeing in all exact resemblance classes.",
+    "rival": "A bundle made of universals identified by exact kind would use the quotient inventory itself. With that base, the two tests coincide. The library leaves compresence primitive.",
+    "action": "qualify"
+  },
+  "substance": {
+    "result": "PhilLib.Substance.sortal_strict",
+    "basis": "primary",
+    "work": "David Wiggins, 1967, Identity and Spatio-Temporal Continuity",
+    "url": "https://www.informationphilosopher.com/solutions/philosophers/wiggins/identity.pdf",
+    "locator": "Opening discussion, pp. 1–2, sortal predicates and covering concepts.",
+    "finding": "Wiggins singles out a concept answering the question of sameness. Quantifying over every applicable sortal is a stronger library test when phase predicates can change.",
+    "rival": "Restricting to substance sortals that persist throughout a career can exclude the phase-sort counterexample. The conditions for kind membership then do substantive work.",
+    "action": "qualify"
+  },
+  "constitution": {
+    "result": "PhilLib.Constitution.modal_strict",
+    "basis": "primary",
+    "work": "Allan Gibbard, 1975, Contingent Identity",
+    "url": "https://metaphysicist.com/problems/constitution/Gibbard_Identity.pdf",
+    "locator": "Linked PDF p. 6, Goliath and Lumpl, formula (3).",
+    "finding": "The case motivates a contrast between actual co-history and divergent modal careers. The theorem compares equality of stage data in a shared domain and leaves the semantics of contingent identity open.",
+    "rival": "A counterpart account may let two descriptions pick out distinct representatives elsewhere while preserving actual identity. Rigid cross-world tracking of one object blocks that move.",
+    "action": "qualify"
+  },
+  "dependence": {
+    "result": "PhilLib.Dependence.fixed_strict",
+    "basis": "primary",
+    "work": "Kathrin Koslicki, 2018, Form, Matter, Substance",
+    "url": "https://libra.unine.ch/bitstreams/1180d32a-065d-4745-bcf9-1fd936292685/download",
+    "locator": "Chapter 5, Ontological Dependence, §§5.2.2.1–5.2.2.2, ND1 and ND2.",
+    "finding": "Koslicki argues that necessary coexistence can be too coarse to capture explanatory priority and distinguishes requiring one object from requiring an instance of a role. The theorem proves strictness for modal existence with fixed eligibility and a possible subject. It supplies no direction of explanation.",
+    "rival": "A role occupied by the same bearer whenever the subject exists forces a uniform witness. Generic dependence can then recover the fixed-bearer test.",
+    "action": "qualify"
+  },
+  "essentialism": {
+    "result": "PhilLib.Essence.singleton_trilemma",
+    "basis": "primary",
+    "work": "Kit Fine, 1994, Essence and Modality",
+    "url": "https://www.researchgate.net/publication/259861636_Essence_and_Modality_The_Second_Philosophical_Perspectives_Lecture",
+    "locator": "Pp. 4–5, the counterexample involving Socrates and his singleton.",
+    "finding": "Fine challenges necessity as sufficient for essence. The conflict takes inessential membership as a judgment, fixes essential containment and soundness, and makes singleton availability explicit.",
+    "rival": "Denying singleton availability at some Socrates-world stops the necessity inference. Accepting essential membership rejects a different premise while keeping the modal analysis.",
+    "action": "qualify"
+  },
+  "actualism": {
+    "result": "PhilLib.Inventory.all_iff",
+    "basis": "primary",
+    "work": "Alvin Plantinga, 1976, Actualism and Possible Worlds",
+    "url": "https://www.andrewmbailey.com/ap/Actualism_Possible_Worlds.pdf",
+    "locator": "P. 143, definition of actualism following Adams.",
+    "finding": "Plantinga rules out nonexistent objects throughout possibility. Here the test compares the range of quantification with occurrence at one chosen index using all predicates. One local test leaves modal force open.",
+    "rival": "An actualist can quantify over actual proxies for nonactual occupants. Occurrence then needs a representation map and local domain equality need not be the correct test.",
+    "action": "qualify"
+  },
+  "possibilism": {
+    "result": "PhilLib.Inventory.broad_strict",
+    "basis": "primary",
+    "work": "Bernard Linsky and Edward N. Zalta, 1994, In Defense of the Simplest Quantified Modal Logic",
+    "url": "https://mally.stanford.edu/papers/simple-qml.pdf",
+    "locator": "Linked text pp. 8–9, discussion of two kinds of possibilism and the thesis of actualism.",
+    "finding": "The authors separate existential import from commitment to the nonactual. The theorem compares two strengths of nonlocal range, conditional on novelty, while leaving existential import fixed.",
+    "rival": "Reinterpreting a constant outer domain as actual objects that are contingently nonconcrete breaks the inference from a broad range to possibilist ontology.",
+    "action": "qualify"
+  },
+  "realism-worlds": {
+    "result": "PhilLib.Worlds.worldbound",
+    "basis": "primary",
+    "work": "David Lewis, 1968, Counterpart Theory and Quantified Modal Logic",
+    "url": "https://andrewmbailey.com/dkl/Counterpart_Quantified.pdf",
+    "locator": "Pp. 114–115, postulate P2, ensuing explanation and note on things in more than one world.",
+    "finding": "Lewis imposes unique world membership for inhabitants. The theorem derives that constraint from connectedness, closure and extensionality of represented worlds. These extra assumptions do not follow from P2 alone.",
+    "rival": "An overlapping-world account can keep different worlds sharing inhabitants by dropping isolation across worlds. A shared inhabitant then need not identify its worlds.",
+    "action": "qualify"
+  },
+  "counterparts": {
+    "result": "PhilLib.Counterpart.multiple",
+    "basis": "primary",
+    "work": "David Lewis, 1968, Counterpart Theory and Quantified Modal Logic",
+    "url": "https://andrewmbailey.com/dkl/Counterpart_Quantified.pdf",
+    "locator": "P. 116, example of twin counterparts in W4.",
+    "finding": "Lewis allows a pair of twins each qualifying as the counterpart of a single individual in another world. The Lean witness checks this against the represented home-world restrictions.",
+    "rival": "Imposing a unique best similarity match would exclude the twins unless a tie-breaker picked one. Separate possibility claims at that target could then be conjoined.",
+    "action": "retain"
+  },
+  "endurantism": {
+    "result": "PhilLib.Persistence.all_parts_unsliced",
+    "basis": "primary",
+    "work": "Katherine Hawley, 2001, How Things Persist",
+    "url": "https://personal.lse.ac.uk/robert49/teaching/ph103/pdf/Hawley_HowThingsPersist.pdf",
+    "locator": "Chapter 1, §1.3, discussion of change, endurance and whole presence.",
+    "finding": "Hawley presents whole presence as a problem for theories of change. PhilLib uses a strong version requiring every fixed atemporal part at each occupied time. This precludes an instantaneous slice of a persisting subject.",
+    "rival": "With time-relative parthood a whole can gain or lose parts. All current parts could be present without satisfying the theorem’s fixed-inventory premise.",
+    "action": "qualify"
+  },
+  "perdurantism": {
+    "result": "PhilLib.Persistence.sliced_iff",
+    "basis": "primary",
+    "work": "Theodore Sider, 1997, Four-Dimensionalism",
+    "url": "https://tedsider.org/papers/4d.pdf",
+    "locator": "Author PDF pp. 9–10, atemporal definition of an instantaneous temporal part.",
+    "finding": "The slice predicate uses atemporal parthood, confinement and overlap with every then-present part. Recovering full slicing from fusion requires the extra hypothesis of a confined part at each occupied time.",
+    "rival": "An interval-only perdurantism with no instantaneous parts can fail the extra hypothesis. A fusion claim about extended intervals would need a different proof.",
+    "action": "qualify"
+  },
+  "presentism": {
+    "result": "PhilLib.TemporalOntology.present_eternal",
+    "basis": "primary",
+    "work": "Ned Markosian, 2004, A Defense of Presentism",
+    "url": "https://markosian.net/wp-content/uploads/2015/12/defpres.pdf",
+    "locator": "Author PDF pp. 1–2, the unrestricted inventory formulation.",
+    "finding": "Counting only present objects is incompatible with counting all temporal occupants on the stipulated turnover history. Existence is represented by the inventory, separately from location.",
+    "rival": "If no individual ever enters or leaves the temporal population the two policies can yield the same ranges. A dispute about privileged time might persist even then.",
+    "action": "retain"
+  },
+  "eternalism": {
+    "result": "PhilLib.TemporalOntology.constant_iff",
+    "basis": "primary",
+    "work": "Giuseppe Spolaore and Giuliano Torrengo, 2021, The Moving Spotlight(s)",
+    "url": "https://air.unimi.it/retrieve/dfa8b9a0-df7f-748b-e053-3a05fe0a3a96/Academia_Moving_Spotlights%20copia.pdf",
+    "locator": "Linked preprint PDF p. 5, definition labeled Eternalism.",
+    "finding": "Past, current and future occupants all figure in the unrestricted inventory. Against a presentist background, this holds exactly when local populations are constant. The comparison isolates ontology.",
+    "rival": "Adding an objectively privileged shifting present can leave all those ranges intact. Constancy of the inventory cannot select between moving spotlight and a B-theory.",
+    "action": "qualify"
+  },
+  "laws": {
+    "result": "PhilLib.Laws.tie_strict",
+    "basis": "primary",
+    "work": "David Lewis, 1994, Humean Supervenience Debugged",
+    "url": "https://joelvelasco.net/teaching/3865/lewis%2094%20-%20humean%20supervenience%20debugged.pdf",
+    "locator": "Pp. 478–479, true deductive systems, simplicity, strength and competing optima.",
+    "finding": "Lewis compares true systems for informativeness and simplicity. The theorem assumes supplied rankings and a tie, comparing laws common to all optima with membership in one optimum. It does not derive the rankings.",
+    "rival": "A unique optimum eliminates that counterexample. A best-system account of chance would also need to score fit and permit probabilistic laws.",
+    "action": "qualify"
+  },
+  "individual": {
+    "result": "PhilLib.Machine.functional_strong",
+    "basis": "primary",
+    "work": "Mark Moyer, 2008, Weak and Global Supervenience Are Strong",
+    "url": "https://www.uvm.edu/~mmmoyer/papers/WSG.pdf",
+    "locator": "Manuscript p. 3, weak and strong definitions and the contrast between local and common functions.",
+    "finding": "A common function of the physical state guarantees cross-world determination. In the original theorem the fixed labeling already supplies that function, independently of the functional-role premise.",
+    "rival": "Allowing separate labelings makes overlap agreement essential. Within-world role determination can now hold while strong supervenience fails.",
+    "action": "revise",
+    "repair": "PhilLib.Supervenience.match_iff"
+  },
+  "global": {
+    "result": "PhilLib.Supervenience.Profile.invariant_strict_shared",
+    "basis": "primary",
+    "work": "Oron Shagrir, 2002, Global Supervenience, Coincident Entities and Anti-Individualism",
+    "url": "https://openscholar.huji.ac.il/sites/default/files/oronshagrir/files/global_supervenience_coincident_entities_and_anti-individualism.pdf",
+    "locator": "Sections 2–3, especially author PDF p. 20 on preservation of every base isomorphism.",
+    "finding": "The strong condition preserves the mental profile along every physical matching. A joint matching only has to exist for the intermediate condition. The strict example uses unary profiles and a fixed finite population.",
+    "rival": "When the base structure admits a unique matching between any matched worlds, the existential and universal requirements coincide. Allowing richer relational structure can enforce this uniqueness.",
+    "action": "retain"
+  },
+  "dualism": {
+    "result": "PhilLib.MindBody.token_conflict",
+    "basis": "primary",
+    "work": "René Descartes, 1641, Meditations on First Philosophy",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
+    "locator": "Sixth Meditation, paragraph on clear conceptions of thinking self and extended body, Bennett version PDF p. 30.",
+    "finding": "The text argues for distinctness and possible separation of mind and body. The model assumes a nonmaterial subject alongside a material individual, contradicting the thesis that all mental subjects are material.",
+    "rival": "Dualism about properties can place experience in a material subject. It therefore avoids the bearer-level contradiction. The proof does not reconstruct the argument from conceivability.",
+    "action": "qualify"
+  },
+  "physicalism": {
+    "result": "PhilLib.MindBody.realized_token",
+    "basis": "primary",
+    "work": "Jaegwon Kim, 1989, The Myth of Nonreductive Materialism",
+    "url": "https://www.sfu.ca/~jillmc/Kim1989.pdf",
+    "locator": "Pp. 38–39, nomological sufficiency and realization relative to a species.",
+    "finding": "Kim proposes nomological sufficiency of a realizing physical state within the relevant organism type. The library tests actual co-instantiation and sufficiency over a supplied inventory. Its conclusion that mental subjects are material relies on the extra requirement that realizer and mental property have the same bearer.",
+    "rival": "A distributed realizer could consist of material parts of the subject. Without a further principle transferring materiality from parts to the whole, the same-bearer proof would fail.",
+    "action": "qualify"
+  },
+  "type-identity": {
+    "result": "PhilLib.MindBody.identity_strict",
+    "basis": "primary",
+    "work": "J. J. C. Smart, 1959, Sensations and Brain Processes",
+    "url": "https://zoo.cs.yale.edu/classes/cs471/13s/13s-papers/smart-sensations-brain.pdf",
+    "locator": "Remarks on identity, linked PDF p. 6, comparison with lightning and electric discharge.",
+    "finding": "Smart distinguishes strict identity from a looser association. Here literal inclusion of instantiated mental properties in the physical inventory entails the local sufficiency test. Distinct coextensive properties witness the converse failure.",
+    "rival": "A token theorist could identify particular sensation events with brain events without identifying their types. The type-inclusion condition then need not hold.",
+    "action": "qualify"
+  },
+  "functionalism": {
+    "result": "PhilLib.Machine.many",
+    "basis": "primary",
+    "work": "Hilary Putnam, 1967, Psychological Predicates, reprinted as The Nature of Mental States",
+    "url": "https://home.csulb.edu/~cwallis/382/readings/482/putnam.nature.mental.states.pdf",
+    "locator": "Linked reprint PDF pp. 4–6, functional organization and species-independent realization.",
+    "finding": "Putnam allows different implementations of a functional organization. In the deterministic reconstruction two physical kinds with the same role must share a mental label if role fixes that label.",
+    "rival": "At a coarser physical classification the two kinds might collapse. A probabilistic machine could also distinguish roles that the chosen deterministic input-output tests merge.",
+    "action": "qualify"
+  },
+  "eliminativism": {
+    "result": "PhilLib.FolkTheory.failure_strict",
+    "basis": "primary",
+    "work": "Paul M. Churchland, 1981, Eliminative Materialism and the Propositional Attitudes",
+    "url": "https://web.ics.purdue.edu/~drkelly/ChurchlandEliminativeMaterialismPropAttitudes1981.pdf",
+    "locator": "P. 72, comparison between reduction and displacement of folk psychology.",
+    "finding": "Churchland discusses replacement of a failing theory. PhilLib tests exact realizability of an entire descriptive theory. Failure prevents unique reference, but mere multiplicity can also prevent it.",
+    "rival": "A partial or approximate reference account can retain terms even when the entire theory has no exact realization. Failure of the modeled test would then be insufficient for elimination.",
+    "action": "qualify"
+  },
+  "property-dualism": {
+    "result": "PhilLib.MindBody.dual_realization",
+    "basis": "primary",
+    "work": "David J. Chalmers, 1995, Facing Up to the Problem of Consciousness",
+    "url": "https://web.ics.purdue.edu/~drkelly/ChalmersHardProblem1995.pdf",
+    "locator": "Section on nonreductive explanation, linked PDF pp. 10–11, fundamental experience and additional principles.",
+    "finding": "Fundamental experience motivates separating property status from correlations. The witness satisfies classification as nonphysical together with local extensional sufficiency of a physical property. It establishes no reductive explanation.",
+    "rival": "Requiring realization across every metaphysically possible physical duplicate can force failure in a zombie scenario. The local sufficiency test places no such demand.",
+    "action": "qualify"
+  },
+  "mental-causation": {
+    "result": "PhilLib.Exclusion.exclusion_trilemma",
+    "basis": "primary",
+    "work": "Jaegwon Kim, 1989, The Myth of Nonreductive Materialism",
+    "url": "https://www.sfu.ca/~jillmc/Kim1989.pdf",
+    "locator": "Pp. 43–45, causal closure and the suggestion of two independently sufficient causes.",
+    "finding": "Kim considers overdetermination as a possible response to closure. The old trilemma forbids every second sufficient cause without representing the disputed exception.",
+    "rival": "Allow exceptions for distinct independently sufficient causes. Compatibility with a distinct mental cause then turns on whether any two distinct causes receive reciprocal permission.",
+    "action": "revise",
+    "repair": "PhilLib.Exclusion.exception_iff"
+  },
+  "hume": {
+    "result": "PhilLib.Abstraction.strict_criteria",
+    "basis": "primary",
+    "work": "Gottlob Frege, 1884, Die Grundlagen der Arithmetik",
+    "url": "https://www.gutenberg.org/files/48312/48312-h/48312-h.htm",
+    "locator": "Sections 63 and 72–73, one-to-one correspondence and equality of numbers.",
+    "finding": "The text warrants equal numbers for equinumerous concepts. The proof separates coextension from equinumerosity by singleton predicates of two different individuals. It uses a distinct type for numbers.",
+    "rival": "With at most one individual the separating singleton example disappears and the two criteria agree extensionally. Single-sorted abstraction raises an additional existence question.",
+    "action": "retain"
+  },
+  "extensions": {
+    "result": "PhilLib.Abstraction.criterion_conflict",
+    "basis": "primary",
+    "work": "Gottlob Frege, 1893, Grundgesetze der Arithmetik, Band I",
+    "url": "https://www.korpora.org/Frege/PDF/gga1_o_corr.pdf",
+    "locator": "Sections 9–10, especially p. 16, identification of value-ranges in the modernized transcription.",
+    "finding": "Frege identifies value-ranges by pointwise agreement. The conflict compares coextension, the predicate specialization of this test, with equinumerosity as rival definitions of a single identity relation over a domain with two individuals.",
+    "rival": "Separate abstraction operators allow both criteria in different codomains. An inconsistency of unrestricted single-sorted extension formation requires the separate diagonal argument.",
+    "action": "qualify"
+  },
+  "logicism": {
+    "result": "PhilLib.FregeStep.one_iff",
+    "basis": "primary",
+    "work": "Gottlob Frege, 1884, Die Grundlagen der Arithmetik",
+    "url": "https://www.gutenberg.org/files/48312/48312-h/48312-h.htm",
+    "locator": "Sections 76–77, immediate succession by deletion and the successor of zero.",
+    "finding": "Deletion of one instance from a concept defines predecessor. The proof shows that zero is immediately followed exactly by the number of any singleton. The fixed domain must supply an individual.",
+    "rival": "A one-element domain already runs out of fresh individuals after one. Infinitely many successors require additional domain resources or a single-sorted construction.",
+    "action": "retain"
+  },
+  "formalism": {
+    "result": "PhilLib.FormalGame.explosion_iff",
+    "basis": "primary",
+    "work": "David Hilbert, 1926, On the Infinite",
+    "url": "https://lawrencecpaulson.github.io/papers/on-the-infinite.pdf",
+    "locator": "English translation p. 199, consistency test after group V of the axioms.",
+    "finding": "Hilbert tests whether a proof can terminate in a designated contradiction. This theorem identifies avoidance of one token with nontriviality exactly under explosion. It gives a metatheoretic characterization without supplying Hilbert’s finitist consistency proof.",
+    "rival": "A game without explosion may generate an absurdity token and still leave other tokens underivable. For a finitist program, a separate constraint on the consistency proof matters.",
+    "action": "qualify"
+  },
+  "intuitionism": {
+    "result": "PhilLib.Witnesses.branch_strict",
+    "basis": "primary",
+    "work": "Saul A. Kripke, 1965, Semantical Analysis of Intuitionistic Logic I",
+    "url": "https://www.princeton.edu/~hhalvors/restricted/kripke_intuitionism.pdf",
+    "locator": "Pp. 95–96, quantificational model and clauses (e)–(f).",
+    "finding": "Existential truth at a node requires a local instance. Using a constant domain, the fork has an irrefutable existential at the root with no single irrefutable candidate. The witness is an application of the semantic clauses.",
+    "rival": "If each branch reaches a common extension, the specific incompatible terminal branches of the example are disallowed. Varying domains would also require tracking when a candidate becomes available.",
+    "action": "qualify"
+  },
+  "structuralism": {
+    "result": "PhilLib.Positions.categorical",
+    "basis": "primary",
+    "work": "Richard Dedekind, 1888, The Nature and Meaning of Numbers",
+    "url": "https://sgslogic.net/t20/courses/math140/dedekind-book.pdf",
+    "locator": "Sections 71, 80 and 132, simply infinite systems, induction and similarity.",
+    "finding": "Induction as full generation permits a unique base- and successor-preserving transport between presentations. The companion inverse theorem supplies the isomorphism. Iteration counts use external natural numbers with zero as the base index.",
+    "rival": "First-order induction schemata allow nonstandard models. The argument that every point has an external finite coordinate need not hold there.",
+    "action": "retain"
+  },
+  "platonism": {
+    "result": "PhilLib.MathAccess.access_trilemma",
+    "basis": "primary",
+    "work": "Paul Benacerraf, 1973, Mathematical Truth",
+    "url": "https://thatmarcusfamily.org/philosophy/Course_Websites/Readings/Benacerraf%20-%20Mathematical%20Truth.pdf",
+    "locator": "P. 671, causal connection to the referents of a mathematical statement.",
+    "finding": "The causal requirement concerns knowing a sentence and its referents. PhilLib had isolated a de re analogue with stipulated isolation of abstract objects. It left the separate issue of explaining reliable acceptance unrepresented.",
+    "rival": "An explanatory demand can concern a community’s success without requiring direct causal access to each object. The revised trilemma isolates the further premise that platonism precludes such an explanation.",
+    "action": "revise",
+    "repair": "PhilLib.MathAccess.explanatory_trilemma"
+  },
+  "ontological": {
+    "result": "PhilLib.Ontological.necessary_iff_euclidean",
+    "basis": "primary",
+    "work": "Alvin Plantinga, 1974, The Nature of Necessity",
+    "url": "https://discere.pusc.it/pluginfile.php/84744/mod_folder/content/0/Plantinga_Nature%20of%20Necessity.pdf",
+    "locator": "Chapter X, §7, A Victorious Modal Version, premises (34)–(36).",
+    "finding": "The argument assumes possible exemplification of maximal greatness and relates greatness to excellence in every world. The theorem isolates the propositional move from possible necessity to necessity across all valuations. A Euclidean frame suffices and is necessary for this unrestricted schema.",
+    "rival": "Restricting admissible propositions to those expressing stable essential properties can validate a particular instance on a weaker frame. The theorem supplies neither an individual witness nor the possibility premise.",
+    "action": "qualify"
+  },
+  "cosmological": {
+    "result": "PhilLib.Cosmological.existence",
+    "basis": "primary",
+    "work": "Thomas Aquinas, c. 1265–1268, Summa Theologiae, First Part",
+    "url": "https://www.newadvent.org/summa/1002.htm",
+    "locator": "Question 2, article 3, second and third ways, especially the regress of causes of necessity.",
+    "finding": "Aquinas distinguishes contingency, necessity and the source of necessity. The proof combines a supplied explanatory rule with well-foundedness and nonemptiness to get a noncontingent root. It omits the temporal argument and the identification of a deity.",
+    "rival": "A series can be temporally beginningless while admitting a simultaneous sustaining explanation. Replacing explanatory priority by an earlier date introduces a distinct stronger premise.",
+    "action": "qualify"
+  },
+  "teleological": {
+    "result": "PhilLib.Design.prior_matters",
+    "basis": "primary",
+    "work": "Elliott Sober, 2004, The Design Argument",
+    "url": "https://www.ifac.univ-nantes.fr/IMG/pdf/Sober_The_Design_Argument.pdf",
+    "locator": "Chapter 6, pp. 119–120, likelihood and posterior comparisons using Bayes’s theorem.",
+    "finding": "A higher probability of the observation given design does not fix the posterior without the priors. A finite count model beats every particular rival by likelihood while leaving design short of a majority.",
+    "rival": "Treating the test as relative evidential support alone preserves the positive verdict. Changing the prior weights can instead overturn the posterior ranking.",
+    "action": "qualify"
+  },
+  "evil": {
+    "result": "PhilLib.Evil.gratuitous_conflict",
+    "basis": "primary",
+    "work": "William L. Rowe, 1979, The Problem of Evil and Some Varieties of Atheism",
+    "url": "https://rintintin.colorado.edu/~vancecd/phil201/Rowe.pdf",
+    "locator": "Pp. 335–336, note 1 and argument premises 1–2.",
+    "finding": "Rowe gives an evidential argument and specifies conditions on loss of a greater good and permission of an equally bad or worse evil. A primitive reason flag hid the dependence of preventability on the available plans.",
+    "rival": "If one plan avoids loss and a different plan avoids further harm, neither need avoid both. The new model shows that the action-level gratuitousness premise itself supplies preventability, changing which premises are necessary.",
+    "action": "revise",
+    "repair": "PhilLib.Prevention.knowledge_good"
+  }
+}

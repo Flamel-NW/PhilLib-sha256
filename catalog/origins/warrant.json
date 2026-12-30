@@ -1,0 +1,1217 @@
+[
+  {
+    "key": "PhilLib.Abduction.both_fit",
+    "context": {
+      "source": "harman-1965",
+      "locator": "P. 89, account of comparative explanation and the detective example (indexed scan)."
+    },
+    "passage": "Harman motivates inferring the truth of a hypothesis by how well it explains the evidence relative to competing accounts.",
+    "results": [
+      {
+        "name": "PhilLib.Abduction.both_fit",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abduction.contest_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abduction.threshold_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abduction.bad_winner",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Agreement.Example.mutual_disagreement",
+    "source": "aumann-1976",
+    "passage": "Aumann shows that common knowledge of the posteriors and a common prior force agreement, and gives a failure with only mutual knowledge.",
+    "results": [
+      {
+        "name": "PhilLib.Agreement.Example.mutual_disagreement",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Agreement.Example.common_stronger",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Agreement.Example.different_priors",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Armchair.fixes_iff",
+    "context": {
+      "source": "mckinsey-1991",
+      "locator": "Pp. 13 and 15, contrast between (2a) and (2b)."
+    },
+    "passage": "McKinsey distinguishes metaphysical entailment from a conceptual route to an environmental conclusion available by reflection.",
+    "results": [
+      {
+        "name": "PhilLib.Armchair.fixes_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Armchair.box_link",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Armchair.selective_case",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Armchair.two_closed",
+    "source": "mckinsey-1991",
+    "passage": "The proposed contradiction relies on deducing an environmental fact from premises knowable a priori.",
+    "results": [
+      {
+        "name": "PhilLib.Armchair.two_closed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Armchair.withheld",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Armchair.four_way",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.BeliefRevision.monotone_iff_flat",
+    "results": [
+      {
+        "name": "PhilLib.BeliefRevision.monotone_iff_flat",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.decisive_iff_no_ties",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.BeliefRevision.monotonicity_decisiveness_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CausalKnowledge.from_fact",
+    "source": "goldman-1967",
+    "passage": "Goldman allows a common cause of fact and belief as well as the fact producing belief. He separately requires an appropriate connection.",
+    "results": [
+      {
+        "name": "PhilLib.CausalKnowledge.from_fact",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.appropriate_bare",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.all_eligible",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.root_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CausalKnowledge.Path.append",
+    "results": [
+      {
+        "name": "PhilLib.CausalKnowledge.Path.append",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.Path.map",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.Path.invariant",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.connected_mono",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CausalKnowledge.relay",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Coherence.deletion_iff",
+    "source": "rescher-1973",
+    "passage": "Rescher explains derivability from the remainder as preservation of inferential content upon deleting any claim. Consistency and interlinkage are further requirements.",
+    "results": [
+      {
+        "name": "PhilLib.Coherence.deletion_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Coherence.single_suffices",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.ConditionalChoice.mechanism_reversal",
+    "context": {
+      "source": "nozick-1969",
+      "locator": "Pp. 134–135, causal alternatives in the return to the predictor example."
+    },
+    "passage": "Nozick distinguishes a choice that causes the outcome from prediction using a prior state independently of the eventual decision.",
+    "results": [
+      {
+        "name": "PhilLib.ConditionalChoice.mechanism_reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.complement",
+    "source": "jeffrey-2004",
+    "passage": "Jeffrey obtains the complement identity and order preservation under logical implication from finite additivity with normalized probabilities in the unit interval.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.complement",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Credence.bounded",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.zero",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.monotone",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.joint_mass",
+    "source": "aumann-1976",
+    "passage": "Each agent conditions the common prior on the information cell containing the actual state.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.joint_mass",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.posterior_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.mass_union",
+    "context": {
+      "source": "kemeny-1955",
+      "locator": "§6, p. 270, equation (16) and the discussion of weights."
+    },
+    "passage": "A disjunction of state descriptions receives the sum of their masses. The masses are nonnegative and sum to one, with strict fairness imposing positivity.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.mass_union",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.coherent_weighted",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.coherent_prior",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.successive",
+    "context": {
+      "source": "jeffrey-2004",
+      "locator": "§1.4, pp. 12–13, quotient rule, and §3.4, pp. 57–58, updating twice."
+    },
+    "passage": "Jeffrey distinguishes modes of updating when asking whether order matters. Replacing probabilities on a partition can make the second assignment decisive.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.successive",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.order_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.total_add",
+    "source": "kemeny-1955",
+    "passage": "The expected profit vanishes under the probability conditions. Normalization ensures a positive-weight outcome, and strict fairness draws on positivity at each possible outcome.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.total_add",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.total_const",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.total_ticket",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.total_mono",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.total_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.fair_tickets",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Credence.balanced",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Credence.some_positive",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.update_strict",
+    "source": "jeffrey-2004",
+    "passage": "Jeffrey uses the card examples to show why acquiring certainty about a datum leaves open how probabilities within that datum change.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.update_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Credence.dogmatic_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.weak_iff",
+    "source": "kemeny-1955",
+    "passage": "Kemeny distinguishes guaranteed gain from possible gain without risk of loss. Strict fairness requires positive weights on all possible state descriptions.",
+    "results": [
+      {
+        "name": "PhilLib.Credence.weak_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Credence.weak_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.affine_total",
+    "context": {
+      "source": "anscombe-1963",
+      "locator": "§3, p. 201, properties (ii)–(iii) of roulette lotteries and normalization."
+    },
+    "passage": "Utility of a simple roulette lottery averages prize utilities by the given chances. The resulting numerical order represents preference.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.affine_total",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.affine_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.square_reversal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.isolate",
+    "source": "anscombe-1963",
+    "passage": "Anscombe and Aumann use bets paying the high benchmark at just one outcome to recover a unique normalized vector of subjective probabilities.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.isolate",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.pointwise",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.unique_weights",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.representation",
+    "context": {
+      "source": "anscombe-1963",
+      "locator": "Pp. 201–203, Assumptions 1–2 and theorem for horse lotteries."
+    },
+    "passage": "The theorem represents the utility of a horse lottery by a probability-weighted sum of its roulette utilities.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.representation",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.scale_sum",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.ranking_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.risk_iff",
+    "context": {
+      "source": "ellsberg-1961",
+      "locator": "Pp. 648–649, common third-column consequences and the Sure-thing Principle."
+    },
+    "passage": "Ellsberg formulates preservation of a preference when the same consequence is changed in the common column of two alternatives.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.risk_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.exchange_sum",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Decision.precise_sure",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Decision.Urn.sure_conflict",
+    "source": "ellsberg-1961",
+    "passage": "The preferences for I over II and IV over III violate the Sure-thing Principle because the bets change together only in the yellow column.",
+    "results": [
+      {
+        "name": "PhilLib.Decision.Urn.sure_conflict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Decision.Urn.extension",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.independent_of_split",
+    "context": {
+      "source": "halpern-samet-segev-2009",
+      "locator": "Authors’ manuscript pp. 6, 10–11 and 19, L1–L2, Theorem 4.4 and Proposition A.2."
+    },
+    "passage": "Halpern, Samet and Segev link knowledge and belief by Kp → Bp and Bp → KBp, and obtain a unique S5 expansion of a KD45 model with these links.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.independent_of_split",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.split_of_incomparable",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.independence_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.minimal_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.BeliefScope.reversed_conflict",
+    "source": "wisniewski-2025",
+    "passage": "Wiśniewski distinguishes Bp → KBp from Bp → BKp. The latter, together with the perfect believer principle, yields collapse. His derivation in note 10 uses KB1, consistency of belief and negative introspection of knowledge.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.BeliefScope.reversed_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.biased_kd45",
+    "context": {
+      "source": "halpern-samet-segev-2009",
+      "locator": "Authors’ manuscript pp. 6, 10–11 and 19, L1–L2, Theorem 4.4 and Proposition A.2."
+    },
+    "passage": "The expansion result permits combining KD45 belief with S5 knowledge, knowledge implying belief and knowledge of one’s beliefs.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.biased_kd45",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.knows_beliefs_without_converse",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.s4_kd45_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FitchScope.bits_strict",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.FitchScope.bits_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.knowable_iff_omniscient",
+    "source": "fitch-1963",
+    "passage": "An agent missing a truth thereby faces some truth that the agent cannot know. The argument substitutes the conjunction of the original truth and its being unknown.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.knowable_iff_omniscient",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Epistemology.knowable_iff_identity",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.relevant_iff_covered",
+    "source": "gettier-1963",
+    "passage": "Gettier gives a disjunction supported by a false belief in Ford ownership and true through the other disjunct, denying that Smith knows it.",
+    "results": [
+      {
+        "name": "PhilLib.Epistemology.relevant_iff_covered",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Epistemology.ford_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.based_iff",
+    "source": "feldman-1985",
+    "passage": "Feldman and Conee distinguish having adequate evidence from holding a belief on such a basis. WF also checks the effect of more inclusive evidence.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.based_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.basing_separates",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.external_verdict",
+    "context": {
+      "source": "williamson-1997",
+      "locator": "P. 722, Henry V and note 11."
+    },
+    "passage": "Williamson argues that E = K allows evidence to vary without internal physical variation. Note 11 expressly allows supervenience on mental states when knowledge itself is mental.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.external_verdict",
+        "origin": "local"
+      }
+    ],
+    "related": [
+      "PhilLib.Evidence.enrichment_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.mentalism_iff",
+    "context": {
+      "source": "conee-2001",
+      "locator": "P. 2, formulation (M) and its consequence for mental duplicates."
+    },
+    "passage": "Conee and Feldman require sameness of mental states to fix which attitudes are justified.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.mentalism_iff",
+        "origin": "local"
+      }
+    ],
+    "related": [
+      "PhilLib.Evidence.base_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.pair_twins",
+    "context": {
+      "source": "williamson-1997",
+      "locator": "P. 722 and note 11 on internal physical duplicates, and p. 732 on the truth of propositional evidence."
+    },
+    "passage": "Knowledge as evidence has a factivity consequence. The externalist argument distinguishes physical internality from supervenience on mental states understood to include knowledge.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.pair_twins",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.independent_bounds",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.twin_obstruction",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.evidence_trilemma",
+        "origin": "local"
+      }
+    ],
+    "related": [
+      "PhilLib.Evidence.base_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.standard_iff",
+    "context": {
+      "source": "feldman-1985",
+      "locator": "P. 15, EJ and the qualification immediately following it."
+    },
+    "passage": "Feldman and Conee formulate epistemic justification by fit to the evidence a subject has at a time.",
+    "results": [
+      {
+        "name": "PhilLib.Evidence.standard_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evidence.transfer_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Explanation.pole_iff",
+    "source": "woodward-2022",
+    "passage": "Woodward contrasts deriving the shadow length from the height and elevation with the inverse derivation. The two derivations differ in explanatory status.",
+    "results": [
+      {
+        "name": "PhilLib.Explanation.pole_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Explanation.direction_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Explanation.law_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Explanation.records",
+    "source": "woodward-2022",
+    "passage": "Under a one-way causal hypothesis Woodward distinguishes interventions changing the effect from interventions on the effect that leave the cause alone.",
+    "results": [
+      {
+        "name": "PhilLib.Explanation.records",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Explanation.direction_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Explanation.intervention_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.augmentation_strict",
+    "source": "gettier-1963",
+    "passage": "The hiring example turns a justified but false premise into a justified conclusion that happens to be true, without providing knowledge.",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.augmentation_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.independent_checks",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.clean_iff",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.clean_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.factive_support",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Job.relevant_iff",
+    "context": {
+      "source": "gettier-1963",
+      "locator": "Pp. 121–122, Case I, ten coins and the person who gets the job."
+    },
+    "passage": "Gettier fixes the actual winner as Smith and the coin count at ten while Smith takes the evidence to favor Jones.",
+    "results": [
+      {
+        "name": "PhilLib.FalseLemmas.Job.relevant_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FalseLemmas.Job.open_alternatives",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Falsification.counterinstance",
+    "source": "popper-1959",
+    "passage": "A conflicting singular statement can contradict a universal. Popper separates that logical point from a methodological decision to accept a reproducible falsification.",
+    "results": [
+      {
+        "name": "PhilLib.Falsification.counterinstance",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Falsification.exhaustiveness",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Falsification.essential_false",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identification.refinement_equivalent_knowledge",
+    "context": {
+      "source": "aumann-1976",
+      "locator": "Pp. 1236–1237, information partitions and individual knowledge following the proposition."
+    },
+    "passage": "An agent knows an event at a state when the information cell there lies within the event.",
+    "results": [
+      {
+        "name": "PhilLib.Identification.refinement_equivalent_knowledge",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identification.known_with_extra",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.InferenceReliability.supported_strict",
+    "context": {
+      "source": "goldman-1979",
+      "locator": "Linked scan, PDF pp. 8–9, conditional reliability and clauses (6A)–(6B)."
+    },
+    "passage": "For belief-dependent processing Goldman combines reliability conditional on true inputs with justification of the actual input beliefs.",
+    "results": [
+      {
+        "name": "PhilLib.InferenceReliability.supported_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.InferenceReliability.perfect_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.recommendation_conflict",
+    "source": "nozick-1969",
+    "passage": "Nozick contrasts the favorable prediction associated with taking one box with the guaranteed bonus from taking both after the prediction.",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.recommendation_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.standard_reversal",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Newcomb.two_box_implication",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Newcomb.reversal_iff",
+    "context": {
+      "source": "nozick-1969",
+      "locator": "P. 140, conditional expected utilities at prediction accuracy 0.6."
+    },
+    "passage": "Nozick considers lowering accuracy while comparing expected utilities of the monetary outcomes conditional on each act.",
+    "results": [
+      {
+        "name": "PhilLib.Newcomb.reversal_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.agreement_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.symmetric_cutoff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Newcomb.agreement_without_signal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Nicod.strict",
+    "source": "hempel-1945",
+    "passage": "A nonblack nonraven confirms the contrapositive, hence the raven hypothesis by equivalence. Restating the hypothesis with a universal antecedent extends this argument to all nonravens.",
+    "results": [
+      {
+        "name": "PhilLib.Nicod.strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nicod.shoe_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Nicod.two_rules",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Nicod.feedback_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.dynamic_static_iff",
+    "context": {
+      "source": "ditmarsch-hoek-iliev",
+      "locator": "§6.2, Definition 6 and following examples, p. 14."
+    },
+    "passage": "Learning that a truth holds requires an announcement after which it is known true. Learning whether it holds also permits coming to know its negation, as in the Moore example.",
+    "results": [
+      {
+        "name": "PhilLib.PublicAnnouncement.dynamic_static_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.compatibility_iff_raises",
+    "context": {
+      "source": "hawthorne-2010",
+      "locator": "Pp. 1–2, full likelihood ratios and odds equation."
+    },
+    "passage": "The evidential effect of a nonblack nonraven depends both on what a nonblack object turns out to be and on the chance of encountering a nonblack object in the first place.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.compatibility_iff_raises",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.nonraising_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.contraposition_trilemma",
+    "source": "hempel-1945",
+    "passage": "Positive instances and equivalent reformulation give support first from objects with neither property, then from every nonraven.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.contraposition_trilemma",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.contraposition_trilemma_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.trilemma_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.hempel_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.extend_weak",
+    "source": "hempel-1945",
+    "passage": "With an unrestricted antecedent the equivalent raven law receives support from each nonraven and each black raven. A nonblack raven disconfirms it.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.Scope.extend_weak",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.weak_profiles",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.full_profiles",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.realizable_cells",
+    "source": "hawthorne-2010",
+    "passage": "Updating the prior odds uses the likelihood of the entire observation under the hypothesis relative to its likelihood under the rival.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.Scope.realizable_cells",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.row_totals",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.supports_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.white_raven_excluded",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.weak_fit_iff",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.Scope.weak_fit_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.full_fit_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.full_fit_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.weak_fit_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.weak_independent",
+    "context": {
+      "source": "hawthorne-2010",
+      "locator": "P. 2, paragraph immediately after the posterior odds calculation."
+    },
+    "passage": "Treating the appearance of a raven alone as evidentially neutral is an optional special case of the likelihood analysis.",
+    "results": [
+      {
+        "name": "PhilLib.Ravens.Scope.weak_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ravens.Scope.full_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.chain_of_extension",
+    "results": [
+      {
+        "name": "PhilLib.Regress.chain_of_extension",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Regress.chain_of_no_basics",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Regress.infinite_of_nonrepetition",
+    "source": "klein-1999",
+    "passage": "Together the two principles require an available, unending and nonrepeating ancestry of reasons for a justified belief.",
+    "results": [
+      {
+        "name": "PhilLib.Regress.infinite_of_nonrepetition",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Regress.infinite_no_basics",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Regress.regress_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Reliability.all_cutoffs_iff",
+    "context": {
+      "source": "madison-2021",
+      "locator": "Pp. 200–201, discussion of intrinsic duplicates and process reliability."
+    },
+    "passage": "The same belief-forming process can differ in reliability across the environments of intrinsically alike subjects.",
+    "results": [
+      {
+        "name": "PhilLib.Reliability.all_cutoffs_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Reliability.conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Adequacy.recovery_iff",
+    "source": "van-fraassen-1980",
+    "passage": "One model must accommodate all observable phenomena, even those never observed. Different absolute velocities leave the appearances alike, so empirical adequacy can leave the truth of the theory open.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Adequacy.recovery_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Adequacy.truth_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Science.Adequacy.data_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Graph.edges_independent",
+    "context": {
+      "source": "pearl-2009",
+      "locator": "§3.2.1, pp. 108–109, Definition 2 and its verbal explanation."
+    },
+    "passage": "Identifiability requires agreement on the query across admissible models that agree on the observed distribution.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Graph.edges_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Graph.unobserved_edge",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Graph.overlap_sufficient",
+    "context": {
+      "source": "westreich-cole-2010",
+      "locator": "P. 674, abstract, opening definition of positivity."
+    },
+    "passage": "For binary exposure, positivity calls for representation of both exposure levels within every combination of observed confounders present in the population.",
+    "results": [
+      {
+        "name": "PhilLib.Science.Graph.overlap_sufficient",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Graph.overlap_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.Graph.overlap_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.identified",
+    "results": [
+      {
+        "name": "PhilLib.Science.identified",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.missing_coverage",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Science.StructureFit.reversed_fit",
+    "context": {
+      "source": "van-fraassen-1980",
+      "locator": "Ch. 3, §2, pp. 44–45, motions and appearances."
+    },
+    "passage": "Empirical adequacy for Newton requires a model with motions isomorphic to all actual appearances.",
+    "results": [
+      {
+        "name": "PhilLib.Science.StructureFit.reversed_fit",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.StructureFit.reversed_fails",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Science.StructureFit.empirical_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Skepticism.fixed_closed",
+    "source": "cohen-2005",
+    "passage": "Cohen varies the standard for a knowledge ascription across ordinary and skeptical contexts while retaining the conditional from knowing the ordinary claim to knowing the skeptical alternative is false in each context.",
+    "results": [
+      {
+        "name": "PhilLib.Skepticism.fixed_closed",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Skepticism.attributed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Skepticism.preservation_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Skepticism.invariance_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Skepticism.transfer_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Skepticism.expansion_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.along_exchange",
+    "context": {
+      "source": "lackey-2006-words",
+      "locator": "§1, manuscript pp. 2–3, TEP-N and TEP-S."
+    },
+    "passage": "Lackey separates the requirement that a knowledgeable recipient have a knowledgeable source from the proposed sufficiency of source knowledge, testimonial uptake and lack of undefeated defeaters. She challenges both requirements.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.along_exchange",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.clauses_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.upstream",
+    "context": {
+      "source": "lackey-2006-words",
+      "locator": "§1, manuscript pp. 2–3, TEP-N, TEP-S and chain analogy."
+    },
+    "passage": "The two transmission proposals concern the epistemic status of a speaker and a recipient who believes on the basis of the report. The sufficiency proposal adds a condition about defeaters.",
+    "results": [
+      {
+        "name": "PhilLib.Testimony.upstream",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Testimony.chain_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Virtue.adroit_accurate",
+    "context": {
+      "source": "sosa-apt",
+      "locator": "P. 1, items 1–2, the AAA distinctions."
+    },
+    "passage": "Sosa distinguishes truth, manifestation of epistemic competence and truth attributable to that competence.",
+    "results": [
+      {
+        "name": "PhilLib.Virtue.adroit_accurate",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Virtue.credit_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Virtue.normal_nearby",
+    "context": {
+      "source": "sosa-apt",
+      "locator": "P. 1, items 4–5, basis-relative safety."
+    },
+    "passage": "Sosa considers how easily a belief could have been false and refines the safety requirement by holding its basis fixed.",
+    "results": [
+      {
+        "name": "PhilLib.Virtue.normal_nearby",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Virtue.antiluck_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Virtue.residual_iff",
+        "origin": "local"
+      }
+    ]
+  }
+]

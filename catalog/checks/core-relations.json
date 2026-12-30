@@ -1,0 +1,133 @@
+[
+  {
+    "key": "PhilLib.Language.extensional_iff",
+    "basis": "primary",
+    "source": "frege-1892",
+    "locator": "Kölbel translation, PDF pp. 3 and 7, the two stars and identity of thought.",
+    "scope": "The Venus test adapts this to a recognition verdict on guises, without implementing a semantics of thought. Factorization through an object predicate is a general construction on any denotation map. On objects outside the image it can assign false.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.extensional_iff",
+      "PhilLib.Language.guise_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.sorites",
+    "basis": "primary",
+    "source": "fine-1975",
+    "locator": "§4, p. 285, the second objection and the million-hair inference.",
+    "scope": "The trilemma adapts the inference to every positive finite length and adds witnesses satisfying each pair of demands. Minimality follows in PhilLib by treating the entire forward tolerance condition as one commitment alongside the two endpoint claims.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Vagueness.sorites",
+      "PhilLib.Vagueness.sorites_minimal"
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.uniform_strict",
+    "basis": "primary",
+    "source": "fine-1975",
+    "locator": "§4, pp. 285–286, reply to the sorites objection and the shifting witness.",
+    "scope": "The distinction becomes a strict implication between two orders of quantification. A common cut works in each reading. Two readings with transitions at zero and one separate the converse, and identical readings witness compatibility. The construction represents variation in specifications without modeling ignorance.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Vagueness.uniform_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.single_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "The extra existence conjunct is indispensable for arbitrary selections. Universal testing of consequents detects any two different selected points, yet admits an empty selection. The strict comparison uses this empty case and a singleton at the evaluation point. Neither comparison assumes success.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Counterfactual.single_iff",
+      "PhilLib.Counterfactual.single_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.local_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "Lean uses semantic consequence on a two-point world type. The local consequence set of the atom is a proper subset of the global one. A successor falsifying the atom refutes the locally inferred box, while the premise itself witnesses a common consequence.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.local_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.fresh_iff",
+    "basis": "primary",
+    "source": "mossakowski-kutz-2011",
+    "locator": "Definitions 14–15 and Proposition 16, PDF pp. 10–11.",
+    "scope": "The fresh atom has an arbitrary value. Assigning it the empty truth set witnesses expansion. The equivalence is a fixed-carrier application with exactly the translated premises, restating fresh_conservative in the comparison index.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Modal.fresh_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.image_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "Quantifying pointwise preservation over the domain identifies validity on the image. To get a strict loss one needs a formula that actually fails elsewhere. A second isolated point with a different atom supplies it. Failure of surjectivity alone would not suffice.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.image_iff",
+      "PhilLib.Modal.strict_of_missed",
+      "PhilLib.Modal.missing_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.descent",
+    "basis": "primary",
+    "source": "rabin-rabern-2016",
+    "locator": "Definitions 7–8 and 12–13, Theorems 4–5, April 2015 draft, pp. 6–10.",
+    "scope": "Descent models the resulting implication on a transitive relation by well-founded induction. PhilLib does not construct a lower bound for every chain. Its reverse natural order separates strict order from well-foundedness and refutes the sufficiency of asymmetry for the existence of a base.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Grounding.descent",
+      "PhilLib.Grounding.order_strict",
+      "PhilLib.Grounding.no_base"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.recover_iff",
+    "basis": "primary",
+    "source": "blumson-2021",
+    "locator": "Archive of Formal Proofs, §5, strong-supplementation and part-overlap-eq, outline p. 8, and §6 on closure.",
+    "scope": "The forward direction of recover_iff reproduces the part-overlap test. Lean also recovers supplementation in the reverse direction. On two isolated atoms every collection has at most one fusion while the pair has none. The strict comparison uses the equality order only.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Mereology.recover_iff",
+      "PhilLib.Mereology.fusion_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.standard_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "A function on encountered evidence sets exists precisely when the verdict is constant on equal evidence sets. Universal transfer to mentalism restates the determination criterion from Evidence.mentalism_iff. Neither equivalence supplies a substantive standard of fit.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evidence.standard_iff",
+      "PhilLib.Evidence.transfer_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Evidence.based_iff",
+    "basis": "primary",
+    "source": "feldman-1985",
+    "locator": "P. 24, Alfred and the clauses of WF.",
+    "scope": "The basing predicate compresses those checks into a free input. Varying that input while holding evidence and belief fixed models the failure of well-foundedness. The equivalence tests all fit standards, including a constant permissive one, to isolate supervenience of the joint holding and basing condition.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Evidence.based_iff",
+      "PhilLib.Evidence.basing_separates"
+    ]
+  }
+]

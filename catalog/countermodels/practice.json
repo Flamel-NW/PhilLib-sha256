@@ -1,0 +1,654 @@
+[
+  {
+    "id": "chisholm",
+    "role": "reconstruction",
+    "source": "ddl-hol",
+    "access": "passage",
+    "locator": "§5, PDF p. 13 and Figure 2, PDF p. 17.",
+    "reading": "The cited HOL treatment restates Chisholm’s neighbor puzzle. The ranked witness here is a separate selection semantics.",
+    "target": "Can one set of ideal successors support the primary duty, the duty to notify conditional on going, and silence after actual failure?",
+    "rival": "Select the best outcomes separately for going and for staying. Both conditions have instances in the four-world witness.",
+    "transfer": "The monadic failure transports to any point with one ideal successor shared by the obligations. Replacing this by distinct condition-relative choices breaks the inference.",
+    "limit": "Global seriality is stronger than needed. At a point with no successor, failure to go suffices for the four monadic formulas.",
+    "proofs": [
+      "PhilLib.Deontic.no_ideal",
+      "PhilLib.Deontic.Chisholm.dyadic_consistent"
+    ],
+    "related": [
+      "t",
+      "ck"
+    ],
+    "also": [
+      {
+        "source": "chisholm-1963",
+        "access": "quotation",
+        "locator": "pp. 34–35 as quoted by Pietro Pasotti (2015), PDF p. 7.",
+        "copy": "https://eprints.illc.uva.nl/id/document/2240#page=7",
+        "reading": "The helping conditional falls inside the obligation operator. Actual failure to help triggers an obligation to withhold notice. The original four statements were checked through this quotation. The remainder of the original article was unavailable."
+      }
+    ]
+  },
+  {
+    "id": "addition",
+    "role": "reconstruction",
+    "source": "parfit-1984",
+    "access": "passage",
+    "locator": "Part IV, ch. 17, §131, pp. 387–388.",
+    "reading": "Parfit contrasts very high quality of life with lives barely worth living in a much larger population. Level one is a numerical surrogate.",
+    "target": "Does maximizing total welfare preserve the ordering by living standard across uniformly populated outcomes?",
+    "rival": "Ranking by mean ignores the number of people at any fixed welfare level. A critical-level charge changes the contribution of adding a person.",
+    "transfer": "Transfer the reversal to a menu only if it contains both alternatives and the two welfare rules rank the alternatives as here. A pairwise win alone does not give a menu maximum.",
+    "limit": "With n lives at high and m at one, total strictly favors the larger group precisely when n times high is less than m. At equality the total ranking ties.",
+    "proofs": [
+      "PhilLib.Population.uniform_reversal",
+      "PhilLib.Population.average_uniform",
+      "PhilLib.Population.critical_addition"
+    ],
+    "related": [
+      "addition-menu"
+    ]
+  },
+  {
+    "id": "sen",
+    "role": "published",
+    "source": "sen-1970",
+    "access": "transcript",
+    "locator": "§III, p. 155, the book profile and choices over (x, z), (y, z) and (x, y).",
+    "reading": "With x for Prude reading, y for Lewd reading and z for neither, the individual rankings are z above x above y and x above y above z. Personal authority yields z over x and y over z. Unanimity gives x over y. Cross-profile independence is a separate library test.",
+    "target": "Can one strict social order respect those protected comparisons and unanimity on this profile?",
+    "rival": "Changing the admitted profiles can restore a viable choice. Requiring independence across profiles also constrains how local completions fit together.",
+    "transfer": "The three required comparisons are exactly the majority edges of the Condorcet example. Edge inclusion transfers the obstruction without carrying the number of voters or the origin of authority.",
+    "limit": "Each pair of commitments admits an order. Even without transitivity, preserving all three edges leaves no unbeaten option in the three-element menu.",
+    "proofs": [
+      "PhilLib.SocialChoice.Sen.same_constraints",
+      "PhilLib.SocialChoice.Sen.liberal_paradox",
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_feasibility"
+    ],
+    "related": [
+      "condorcet",
+      "liberty-schedule"
+    ]
+  },
+  {
+    "id": "condorcet",
+    "role": "published",
+    "source": "arrow-1950",
+    "access": "passage",
+    "locator": "Opening voting paradox, pp. 328–329.",
+    "reading": "Arrow illustrates the familiar majority cycle with three voters and three alternatives. The witness uses renamed alternatives.",
+    "target": "Do strict individual rankings guarantee a transitive majority ordering or a winner?",
+    "rival": "Agreement between two of the three voters on all pairs fixes their shared order as the majority relation.",
+    "transfer": "Any target relation containing the three victories inherits the cycle. The contradiction requires preservation of these victories plus transitivity and irreflexivity on their images.",
+    "limit": "Completeness of the target is unnecessary. The failure of a winner on the whole menu additionally uses that there is no fourth unbeaten candidate.",
+    "proofs": [
+      "PhilLib.SocialChoice.Condorcet.cycle",
+      "PhilLib.SocialChoice.Condorcet.no_winner",
+      "PhilLib.SocialChoice.Condorcet.no_strict_extension"
+    ],
+    "related": [
+      "sen",
+      "arrowsplit"
+    ]
+  },
+  {
+    "id": "mental-kinds",
+    "role": "local",
+    "source": "kim-1989",
+    "access": "transcript",
+    "locator": "pp. 38–39, nomological sufficiency and the stronger species-specific biconditional laws.",
+    "reading": "Kim distinguishes nomological sufficiency from a biconditional relative to a structure. The inventory tests extensional sufficiency among its subjects and separates kind identity from co-instantiation.",
+    "target": "Must a realized mental kind itself belong to the physical inventory?",
+    "rival": "A token criterion requires material bearers only. An identity criterion requires each instantiated mental kind itself to be physical.",
+    "transfer": "Preserve physical profile inclusion and within-inventory sufficiency to transport a mental instance. Strong modal supervenience requires the same constraint across the relevant worlds.",
+    "limit": "A single co-instantiated pair of differently classified kinds suffices to defeat identity. Mere materiality permits physical duplicates with different mental profiles.",
+    "proofs": [
+      "PhilLib.MindBody.identity_strict",
+      "PhilLib.MindBody.coincident",
+      "PhilLib.MindBody.realized_strict"
+    ],
+    "related": [
+      "latch",
+      "exclusion-causes"
+    ]
+  },
+  {
+    "id": "latch",
+    "role": "local",
+    "source": "putnam-1967",
+    "access": "transcript",
+    "locator": "Reprint §§II–III, pp. 75–77, automata, descriptions and the numbered hypothesis about pain.",
+    "reading": "Putnam allows probabilistic machines and questions a common physical type across organisms. PhilLib uses a deterministic two-bit latch as a small implementation.",
+    "target": "Must every role-determined labeling distinguish distinct physical state types?",
+    "rival": "Reading the substrate bit as mentally significant splits the fibers of the role. The output behavior alone leaves this interpretation open.",
+    "transfer": "An implementation that commutes with transitions and outputs preserves every finite trace for equal roles. This cannot by itself transport a verdict of understanding to the Chinese room.",
+    "limit": "Two different states with a common role already rule out exact partition agreement for any role-determined label. Removing the substrate bit eliminates this witness.",
+    "proofs": [
+      "PhilLib.Machine.trace_role",
+      "PhilLib.Machine.latch_conflict",
+      "PhilLib.Machine.latch_strict"
+    ],
+    "related": [
+      "mental-kinds",
+      "chinese-room",
+      "exclusion-causes"
+    ]
+  },
+  {
+    "id": "exclusion-causes",
+    "role": "reconstruction",
+    "source": "kim-1989",
+    "access": "transcript",
+    "locator": "pp. 43–45, time-indexed physical closure and the proposed overdetermination of limb movement.",
+    "reading": "Kim considers competing sufficient causes of one physical outcome. PhilLib tests a particularly strict exclusion principle at a fixed grain of individuation.",
+    "target": "Can a distinct nonphysical mental cause be sufficient when a sufficient physical cause exists and distinct sufficient causes are excluded?",
+    "rival": "One sufficient cause may bear both classifications. Alternatively allow joint contributions that are individually insufficient.",
+    "transfer": "The contradiction carries to a second episode only if sufficiency, physical status and distinctness are preserved for the competing causes. Shared machine roles cannot supply causal sufficiency.",
+    "limit": "Only one physical witness and exclusion against the proposed mental cause are needed. Allowing distinct sufficient causes restores compatibility.",
+    "proofs": [
+      "PhilLib.Exclusion.exclusion_trilemma",
+      "PhilLib.Exclusion.efficacy_compatible",
+      "PhilLib.Exclusion.uniform_strict"
+    ],
+    "related": [
+      "mental-kinds",
+      "latch",
+      "joint-production"
+    ]
+  },
+  {
+    "id": "contingent-chain",
+    "role": "local",
+    "source": "leibniz-1714",
+    "access": "passage",
+    "locator": "Monadology §§32, 36–38, Robert Latta translation revised by Donald Rutherford.",
+    "reading": "Leibniz asks for a sufficient reason even for the whole contingent series. PhilLib instead tests a local predecessor condition, with separate well-foundedness.",
+    "target": "Does explaining each contingent item force a noncontingent terminus or a unique source?",
+    "rival": "An endless chain meets the local condition. A simultaneous network admits roots without strict temporal priority.",
+    "transfer": "To carry a root explanation to a distant item one must compose links or assume transitivity. Pulling back a natural-number date that strictly decreases toward predecessors rules out regress. A defense chain in the regress case must be oriented toward the supported item before this test applies.",
+    "limit": "One root plus the local principle already excludes universal contingency. Well-foundedness and nonemptiness ensure a root but leave uniqueness open.",
+    "proofs": [
+      "PhilLib.Cosmological.psr_iff",
+      "PhilLib.Cosmological.regress_trilemma",
+      "PhilLib.Cosmological.two_roots"
+    ],
+    "related": [
+      "regress"
+    ]
+  },
+  {
+    "id": "pooled-rivals",
+    "role": "local",
+    "source": "sober-2004",
+    "access": "transcript",
+    "locator": "Chapter 6, pp. 118–120, (LP), the vertebrate eye example and likelihood versus probability.",
+    "reading": "Sober contrasts likelihoods under hypotheses and separates this from posterior ranking. The two-rival pool and numerical counts are library choices.",
+    "target": "Does a likelihood advantage over the combined alternatives imply an advantage over each rival?",
+    "rival": "Compare the strongest rival directly, or use a posterior threshold sensitive to prior mass.",
+    "transfer": "For a finite disjoint mixture with additive positive counts, beating each component transports to the pool. An aggregate result can conceal a stronger component.",
+    "limit": "A single competitor leaves no gap. With two, varying the weight of the weaker one can change the aggregate verdict without changing either individual rate.",
+    "proofs": [
+      "PhilLib.Design.rivals_strict",
+      "PhilLib.Design.mixtures",
+      "PhilLib.Design.balanced_iff"
+    ],
+    "related": [
+      "permission-and-evidence"
+    ]
+  },
+  {
+    "id": "permission-and-evidence",
+    "role": "reconstruction",
+    "source": "rowe-1979",
+    "access": "passage",
+    "locator": "Pp. 335–336, especially numbered premises 1–2 on p. 336.",
+    "reading": "Rowe asks whether some intense suffering was preventable without losing a greater good or permitting equivalent or greater evil. PhilLib compresses these qualifications into a reason predicate.",
+    "target": "Does the occurrence of suffering alone defeat the stipulated knowledge, power and goodness conditions?",
+    "rival": "A sufficient reason can permit suffering. A separate evidential comparison asks whether suffering lowers support for the hypothesis.",
+    "transfer": "A logical conflict needs a known, preventable, unjustified occurrence. A likelihood decrease transports no contradiction without additional zero-support conditions.",
+    "limit": "Knowledge and power are required only at the offending instance. The four-way deletion witnesses hold occurrence fixed and range over the stipulated clauses.",
+    "proofs": [
+      "PhilLib.Evil.minimal",
+      "PhilLib.Evil.obstacle",
+      "PhilLib.Evil.majority_compatible"
+    ],
+    "related": [
+      "pooled-rivals"
+    ]
+  },
+  {
+    "id": "uniform-code",
+    "role": "local",
+    "source": "hooker-fletcher-2008",
+    "access": "transcript",
+    "locator": "pp. 344–345, the 90 percent rule by group and the costs of internalization.",
+    "reading": "Hooker and Fletcher vary acceptance rates in assessing codes. The two-context uniformity constraint is a distinct library simplification.",
+    "target": "Must the optimal feasible code prescribe an act optimal for each situation on its own?",
+    "rival": "Independent replacement allows each recommendation to respond to local payoffs. Uniformity can instead make the gain elsewhere outweigh the local sacrifice.",
+    "transfer": "Additive scores permit transfer to the first situation if just the first recommendation of the winning code can be freely replaced. A coupled code space can block that step.",
+    "limit": "Global closure under both replacements is stronger than required for a single local conclusion. Even one feasible improving replacement defeats optimality.",
+    "proofs": [
+      "PhilLib.Consequences.uniform_conflict",
+      "PhilLib.Consequences.separable"
+    ],
+    "related": [
+      "addition-menu",
+      "loan-in-need"
+    ]
+  },
+  {
+    "id": "addition-menu",
+    "role": "local",
+    "source": "parfit-1984",
+    "access": "passage",
+    "locator": "Chapter 17, §§130–131, pp. 386–388, uniform populations A and B.",
+    "reading": "Parfit compares changes in size and living standards. PhilLib builds a binary choice from one added life with the old aggregate preserved.",
+    "target": "Does a total-welfare maximizing choice also maximize average welfare?",
+    "rival": "Fix population size and the ordering by average becomes the ordering by total. On a larger menu a third outcome may dominate both original options.",
+    "transfer": "From one positive addition below the earlier mean, total and average reverse their strict rankings. A two-act menu turns this reversal into incompatible maxima.",
+    "limit": "At the mean the addition ties on average. Positive welfare by itself does not guarantee a reversal.",
+    "proofs": [
+      "PhilLib.Consequences.welfare_conflict",
+      "PhilLib.Consequences.fixed",
+      "PhilLib.Consequences.total_iff"
+    ],
+    "related": [
+      "addition",
+      "distributed-burdens"
+    ]
+  },
+  {
+    "id": "distributed-burdens",
+    "role": "local",
+    "source": "scanlon-1998",
+    "access": "passage",
+    "locator": "Chapter 5, pp. 235–236, Jones in the transmitter room during the World Cup.",
+    "reading": "Scanlon argues that increasing the audience does not warrant delaying rescue in this example, while allowing aggregation elsewhere. The peak rule idealizes this contrast with two numerical complaints per option.",
+    "target": "Does summing burdens select the same option as minimizing the largest individual burden?",
+    "rival": "A fixed reference value turns minimizing summed losses into maximizing welfare. Separate objections can favor spreading the burden.",
+    "transfer": "The peak comparison transfers to the matching condition when each proposal attains its maximum complaint. The welfare translation also requires a common bound to avoid truncated subtraction.",
+    "limit": "A burden k concentrated on one person and two equal burdens m give this reversal precisely when m is below k and k below twice m.",
+    "proofs": [
+      "PhilLib.Complaints.reversal",
+      "PhilLib.Complaints.minimax",
+      "PhilLib.Complaints.utility_conflict"
+    ],
+    "related": [
+      "addition-menu",
+      "priority-gates"
+    ],
+    "copy": "https://www.scribd.com/document/127602229/Scanlon-1998-What-We-Owe-to-Each-Other"
+  },
+  {
+    "id": "loan-in-need",
+    "role": "reconstruction",
+    "source": "kant-1785",
+    "access": "passage",
+    "locator": "Groundwork II, Ak. 4:422, second example, Bennett adaptation PDF pp. 12–13.",
+    "reading": "A deceptive promise depends on a practice of trust undermined by universal adoption. PhilLib adds an explicit rule that any nonadopter sustains trust.",
+    "target": "Can the false promise remain effective as a general policy under its own triggering condition?",
+    "rival": "A private score can reward deception. Changing the score changes the conflict with maximization while leaving universal viability intact.",
+    "transfer": "A model preserving the need predicate and existence of a nonadopter preserves the viability calculation. A trust threshold depending on how many comply requires a new test.",
+    "limit": "With no needy person the universal test holds vacuously. One needy and one exempt person suffice for viability under the toy trust rule.",
+    "proofs": [
+      "PhilLib.UniversalLaw.trust_iff",
+      "PhilLib.UniversalLaw.deception",
+      "PhilLib.UniversalLaw.welfare_conflict"
+    ],
+    "related": [
+      "uniform-code"
+    ]
+  },
+  {
+    "id": "unseen-motives",
+    "role": "local",
+    "source": "aristotle-en",
+    "access": "passage",
+    "locator": "Nicomachean Ethics II.4, 1105a, Ross translation.",
+    "reading": "Aristotle distinguishes doing the appropriate deed from acting with knowledge, choice for its own sake and stable character. The profiles represent stability by agreement throughout a chosen range.",
+    "target": "Does observed conformity determine virtue when the motive is unobserved?",
+    "rival": "Two agents can perform identically even when one acts solely for gain. Motivation-rich observations provide a stronger test.",
+    "transfer": "Preserving the observable profile alone cannot carry a disposition verdict. A surjective sampling of circumstances with all three coordinates retained can do so.",
+    "limit": "An unobserved circumstance can support a counterexample even if all observed actions are fully motivated. This requires freedom to vary responses there.",
+    "proofs": [
+      "PhilLib.Character.motive_strict",
+      "PhilLib.Character.coverage",
+      "PhilLib.Character.episode_independent"
+    ],
+    "related": [
+      "illuminating",
+      "deviant-guidance"
+    ]
+  },
+  {
+    "id": "illuminating",
+    "role": "reconstruction",
+    "source": "davidson-1963",
+    "access": "passage",
+    "locator": "Actions, Reasons, and Causes, §I, reprint pp. 4–5, PDF pp. 7–8.",
+    "reading": "Davidson’s agent unknowingly alerts a prowler while turning on a light. The library deliberately adds foresight of the signal. The adopted means and the end remain fixed.",
+    "target": "Does intention under one description make all anticipated effects intentional?",
+    "rival": "A prediction-based reading includes the signal. A plan-based reading starts from illumination and includes flipping as a means.",
+    "transfer": "Changing foresight alone preserves the closure of ends under adopted means. It changes which witness can separate foresight from intention.",
+    "limit": "Restoring the unanticipated alert removes it from the foreseen set. The example then cannot use that alert to refute the sufficiency of foresight.",
+    "proofs": [
+      "PhilLib.Intention.aim_strict",
+      "PhilLib.Intention.foresight_strict",
+      "PhilLib.Intention.closure"
+    ],
+    "related": [
+      "mistaken-mediation",
+      "deviant-guidance"
+    ]
+  },
+  {
+    "id": "mistaken-mediation",
+    "role": "local",
+    "source": "quinn-1989",
+    "access": "passage",
+    "locator": "Pp. 343–344, especially the contrast between direct and indirect harmful agency.",
+    "reading": "Quinn considers deliberate involvement of the victim. The library varies adoption of a harm and its actual causal mediation. Its predicate Direct denotes absence of mediation, a different classification from Quinn’s direct agency.",
+    "target": "Does excluding intended harm already rule out actual production of the good through the harm?",
+    "rival": "A planning test can permit an unintended harmful intermediary. A causal test can disqualify it even when the plan is mistaken.",
+    "transfer": "The causal veto becomes redundant when all mediating harms are adopted means. A shared event description without this bridge cannot transfer the result.",
+    "limit": "On the binary route model the four-clause verdict requires absence of adoption, absence of mediation and proportionality. Initial eligibility is fixed.",
+    "proofs": [
+      "PhilLib.DoubleEffect.independent",
+      "PhilLib.DoubleEffect.routes_side",
+      "PhilLib.DoubleEffect.mediation_iff"
+    ],
+    "related": [
+      "illuminating",
+      "deviant-guidance"
+    ]
+  },
+  {
+    "id": "deviant-guidance",
+    "role": "reconstruction",
+    "source": "davidson-1963",
+    "access": "passage",
+    "locator": "Freedom to Act, reprint pp. 78–79, climber example on PDF p. 43.",
+    "reading": "The climber’s wish and belief unnerve him and thereby loosen his hold. The explicit guidance predicate represents the feature missing from this causal history.",
+    "target": "Must a causally effective apparent reason guide the action?",
+    "rival": "A motivating explanation requires guidance. A normative explanation also asks whether a consideration actually favors the act.",
+    "transfer": "Equating causal and motivating readings requires guidance on every taken, causally effective reason. Transporting to intended descriptions additionally requires covering ends and respecting adopted means.",
+    "limit": "A single unguided influence blocks the equivalence. The overlooked normative reason is a separate library variation.",
+    "proofs": [
+      "PhilLib.Reasons.causal_strict",
+      "PhilLib.Reasons.nondeviance",
+      "PhilLib.Reasons.plan_iff"
+    ],
+    "related": [
+      "illuminating",
+      "joint-production"
+    ]
+  },
+  {
+    "id": "joint-production",
+    "role": "local",
+    "source": "chisholm-1964",
+    "access": "transcript",
+    "locator": "Human Freedom and the Self, the staff and stone, the brain event and the distinction between immanent and transeunt causation.",
+    "reading": "Chisholm traces the event sequence to an event caused by the agent alone. A target with two immediate producers in different categories tests the effect of relaxing that exclusion.",
+    "target": "Can an agent and an earlier event directly contribute to the same target?",
+    "rival": "One may require only a historical agent source. A relay through an event can supply that weaker connection without direct agent production.",
+    "transfer": "The exclusion pattern carries from sufficient causes only when the relevant production edges themselves represent sufficient causes and the competing sources remain distinct.",
+    "limit": "Prohibiting mixed immediate parents is enough. Full uniqueness within either producer category is unnecessary.",
+    "proofs": [
+      "PhilLib.Initiation.exclusion",
+      "PhilLib.Initiation.direct_strict",
+      "PhilLib.Initiation.independent"
+    ],
+    "related": [
+      "exclusion-causes",
+      "deviant-guidance"
+    ]
+  },
+  {
+    "id": "branch-readout",
+    "role": "local",
+    "source": "frankfurt-1969",
+    "access": "transcript",
+    "locator": "Frankfurt (1969), pp. 835–836, Jones and Black, including the actual course on p. 836.",
+    "reading": "Black would intervene to secure the act. Jones acts on his own in the actual course. The library projects histories onto a final action and separately compares the richer futures.",
+    "target": "Does inability to change the final action imply determinism of the entire continuation?",
+    "rival": "The controller may force agreement about the final action despite differences in inclination or intervention. A finer readout can expose those differences.",
+    "transfer": "The branch embedding preserves the action-based alternative exactly. Recovering determination of the future requires distinguishing different futures within each common past and law.",
+    "limit": "Two branches and a constant action suffice for failure of the converse. Responsibility requires further attribution premises.",
+    "proofs": [
+      "PhilLib.Histories.controller",
+      "PhilLib.Histories.fine_iff",
+      "PhilLib.Histories.deterministic_strict"
+    ],
+    "related": [
+      "frankfurt"
+    ],
+    "copy": "https://www.finophd.eu/wp-content/uploads/2018/01/Frankfurt-Alternate_Possib_JP-1969.pdf"
+  },
+  {
+    "id": "stance-dependent",
+    "role": "local",
+    "source": "mackie-1977",
+    "access": "passage",
+    "locator": "Ethics, ch. 1, on the claim to objectivity and the error theory, PDF p. 11.",
+    "reading": "Mackie treats a claim to objective prescriptivity as part of ordinary moral meaning. The library isolates bivalent assessment, positive success and invariance as different predicates.",
+    "target": "Does one successful positive judgment under the actual standard guarantee stance independence?",
+    "rival": "A varying report may be cognitive and successful at one stance while having only false positive predications at another. A missing truth value calls for yet another treatment.",
+    "transfer": "A stance change that preserves the verdict function preserves success. Transferring error also requires the cognitive conditions. Invariance by itself cannot capture objective prescriptivity.",
+    "limit": "Two stances and one predication suffice for this gap. With a single stance invariance is automatic.",
+    "proofs": [
+      "PhilLib.MoralClaims.robust_strict",
+      "PhilLib.MoralClaims.invariant_iff",
+      "PhilLib.MoralClaims.error_iff"
+    ],
+    "related": [
+      "norm-embedding",
+      "norm-correlation"
+    ]
+  },
+  {
+    "id": "norm-embedding",
+    "role": "reconstruction",
+    "source": "geach-1965",
+    "access": "passage",
+    "locator": "Pp. 463–464, the younger brother and the cat, PDF pp. 16–17.",
+    "reading": "Geach asks how the evaluative predicate can recur in an assertion and in an unasserted antecedent. The library uses valuations pairing factual and normative coordinates.",
+    "target": "Can a reading explain detachment while leaving the antecedent of the conditional unasserted?",
+    "rival": "Stable content supports detachment. Encoding absence of assertoric force by a false antecedent can destroy it.",
+    "transfer": "When arbitrary conclusions are available, detachment requires the standalone content to entail the embedded reading. Equality is sufficient but stronger than this one-direction test.",
+    "limit": "An always true embedded reading permits detachment even when standalone content is stricter. This does not establish semantic adequacy for other embeddings.",
+    "proofs": [
+      "PhilLib.NormEmbedding.detach",
+      "PhilLib.NormEmbedding.shift_iff",
+      "PhilLib.NormEmbedding.force_failure"
+    ],
+    "related": [
+      "norm-correlation",
+      "stance-dependent"
+    ]
+  },
+  {
+    "id": "norm-correlation",
+    "role": "local",
+    "source": "gibbard-2003",
+    "access": "passage",
+    "locator": "Chapter 3, pp. 44–46 and 56–58, Holmes and combinations of facts and plans.",
+    "reading": "Gibbard’s Holmes example excludes a combination of factual belief and practical decision. PhilLib replaces complete plans with Boolean standards. The correlated state in which a normative update settles a factual question and its projection test are local constructions.",
+    "target": "Must acceptance of a possible normative condition preserve the factual possibilities?",
+    "rival": "If the state is a product, one admissible standard works for every factual profile. Correlation can make the update informative about a fact.",
+    "transfer": "Projection commutes with this restriction precisely when every live factual profile retains some compatible standard. Merely preserving the set of standards loses the correlations.",
+    "limit": "One live factual profile whose entire fiber rejects the norm witnesses failure. Full product structure is sufficient and can be weakened to fiberwise survival.",
+    "proofs": [
+      "PhilLib.NormEmbedding.factual_iff",
+      "PhilLib.NormEmbedding.rectangular",
+      "PhilLib.NormEmbedding.correlation"
+    ],
+    "related": [
+      "norm-embedding",
+      "filtering"
+    ]
+  },
+  {
+    "id": "liberty-schedule",
+    "role": "local",
+    "source": "rawls-1985",
+    "access": "passage",
+    "locator": "Pp. 227–228, basic liberties and their priority.",
+    "reading": "Rawls requires an adequate scheme of equal liberties compatible with a similar scheme for others. PhilLib represents the basic minimum by membership in a fixed set.",
+    "target": "Does identical treatment already guarantee an adequate schedule or control over a particular social comparison?",
+    "rival": "An equally empty schedule fails the minimum. Decisiveness in the Sen profile is a separate relational commitment.",
+    "transfer": "One citizen’s coverage transfers to all under equality of schedules. Moving from a schedule to Sen’s voting conditions additionally requires a bridge to the protected comparisons.",
+    "limit": "One required liberty and one citizen suffice for the deprivation example. With no required liberties equality suffices.",
+    "proofs": [
+      "PhilLib.Civic.equal_strict",
+      "PhilLib.Civic.decisive_independent",
+      "PhilLib.Civic.both_rights_conflict"
+    ],
+    "related": [
+      "sen",
+      "priority-gates"
+    ]
+  },
+  {
+    "id": "priority-gates",
+    "role": "local",
+    "source": "rawls-1985",
+    "access": "passage",
+    "locator": "Pp. 227–228, two principles and the priority of the first.",
+    "reading": "The text gives a liberty guarantee and conditions concerning fair opportunity and the least advantaged. The numerical pair of goods and binary priority gates simplify this structure.",
+    "target": "Does selecting a scheme by the protected minimum force equal shares or maximize totals?",
+    "rival": "An unequal scheme can improve both positions. Sum maximization can prefer another allocation. Changing the currency can also change equality judgments.",
+    "transfer": "The restricted maximum characterization needs a jointly eligible option. A peak-complaint rule would match floor maximization only after relating each complaint to a shortfall against a common reference.",
+    "limit": "A singleton menu failing opportunity has a winner that is ineligible. Eligibility cannot be inferred from being unbeaten when no eligible option is feasible.",
+    "proofs": [
+      "PhilLib.Fairness.feasible_iff",
+      "PhilLib.Fairness.equality_conflict",
+      "PhilLib.Fairness.total_reversal"
+    ],
+    "related": [
+      "liberty-schedule",
+      "distributed-burdens"
+    ]
+  },
+  {
+    "id": "chain-of-title",
+    "role": "local",
+    "source": "nozick-1974",
+    "access": "passage",
+    "locator": "Ch. 7, §I, p. 151, clauses 1–3, and the ensuing discussion of past injustice.",
+    "reading": "Nozick requires a just acquisition and authorized transfers from entitled holders in the justice-preserving history. The library models one holding and omits rectification.",
+    "target": "Can two histories ending with the same holder always be assigned the same title status?",
+    "rival": "A final-state test or a check of local permissions overlooks a defective origin. A rectification rule could create an independent basis for a later claim.",
+    "transfer": "Preserving only the recipient erases the counterexample. To carry the positive judgment, retain legitimacy of origin, continuity of grantors and authorization of each transaction. Like the art archive this needs a starting point, but a later transfer must track the actual grantor at every step.",
+    "limit": "Even an arbitrary sequence of licensed steps cannot cure a false origin under the inductive rules. This conclusion relies on the absence of independent title creation.",
+    "proofs": [
+      "PhilLib.Title.path_iff",
+      "PhilLib.Title.no_cure",
+      "PhilLib.Title.endpoint_conflict"
+    ],
+    "related": [
+      "art-lineage"
+    ]
+  },
+  {
+    "id": "unjust-rule",
+    "role": "reconstruction",
+    "source": "hart-1958",
+    "access": "passage",
+    "locator": "Part I, PDF p. 8, constitutional restraints and explicit legal provisions.",
+    "reading": "Hart allows moral constraints to acquire legal effect through legal provisions. The model distinguishes a recognition criterion from a separate moral authority filter.",
+    "target": "Does a grave defect automatically remove a sourced enactment from the recognized system?",
+    "rival": "A source test can retain membership while withholding presumptive authority. An incorporating convention can instead disqualify the rule at recognition.",
+    "transfer": "Filtering at the two stages agrees exactly when qualification coincides with absence of grave defect on sourced norms. Agreement elsewhere is unnecessary.",
+    "limit": "A single sourced failure defeats extensional agreement with pedigree alone. Strict implication also requires at least one qualifying norm.",
+    "proofs": [
+      "PhilLib.Recognition.incorporation_iff",
+      "PhilLib.Recognition.pedigree_strict",
+      "PhilLib.Recognition.agreement_iff"
+    ],
+    "related": [
+      "collateral-reason",
+      "contested-reading"
+    ]
+  },
+  {
+    "id": "contested-reading",
+    "role": "local",
+    "source": "appeals-1889",
+    "access": "passage",
+    "locator": "Riggs v. Palmer, 115 N.Y. 506, Earl at 509–511 and Gray dissenting at 516–520.",
+    "reading": "The majority appeals to purpose and legislative intention against literal allowance of inheritance by the killer. Gray objects to judicial interference. The disjoint purpose and intent sets in Lean are a constructed variation.",
+    "target": "When may two methods give opposite determinate answers to the same issue?",
+    "rival": "One may narrow textual possibilities by purpose, or use a different attributed-intent constraint. A shared candidate blocks opposite secure conclusions.",
+    "transfer": "A map preserving a common admissible reading into both target supports carries the obstruction. Disjoint supports yield a separating issue only when that issue is expressible.",
+    "limit": "Nonempty supports prevent vacuous security. Disjointness is necessary for opposed answers on one issue but does not by itself fix that issue’s content.",
+    "proofs": [
+      "PhilLib.Statute.overlap_iff",
+      "PhilLib.Statute.purpose_intent",
+      "PhilLib.Statute.scope_iff"
+    ],
+    "related": [
+      "unjust-rule"
+    ]
+  },
+  {
+    "id": "art-lineage",
+    "role": "local",
+    "source": "levinson-1979",
+    "access": "transcript",
+    "locator": "p. 236, definition (I), concerning appropriate proprietary right and intended regard.",
+    "reading": "Levinson includes appropriate proprietary right and a sustained intention concerning historically correct ways of regarding art. PhilLib stipulates seeds and two flags for later candidates. It does not derive entitlement or intention from a historical connection.",
+    "target": "Does tracing a historical link force institutional conferral, or conversely?",
+    "rival": "An institutional rule can recognize a candidate without the required historical intention. The historical rule can accept an intended continuation lacking status conferral.",
+    "transfer": "The historical recurrence determines a unique extension given strict chronology. Institutional membership matches it if the institutional verdict obeys the same seed and predecessor equation.",
+    "limit": "For each later candidate equality of the two flags suffices and is necessary. Independence in this archive requires access to all four flag pairs.",
+    "proofs": [
+      "PhilLib.Art.independent",
+      "PhilLib.Art.agreement_iff",
+      "PhilLib.Art.conferred",
+      "PhilLib.Art.precedent"
+    ],
+    "related": [
+      "critical-category"
+    ]
+  },
+  {
+    "id": "critical-category",
+    "role": "reconstruction",
+    "source": "walton-1970",
+    "access": "passage",
+    "locator": "Categories of Art, §§II–III, Guernica and imagined guernicas, PDF p. 15.",
+    "reading": "Walton varies the category under which a surface is perceived. The library permits different category inputs at fixed form and tests their capacity to sustain different verdicts.",
+    "target": "Must equal form force equal assessment when classification can affect perception?",
+    "rival": "A purely formal rule factors through form alone. A contextual rule can use both form and category but need not make every category difference aesthetically significant.",
+    "transfer": "If category is already determined by form, a contextual verdict factors through form. If categories vary independently, a separating verdict can simply report the category.",
+    "limit": "A fixed-form disagreement requires different categories for a contextual rule. The converse for one specified verdict fails when that verdict is constant.",
+    "proofs": [
+      "PhilLib.Taste.formal_context",
+      "PhilLib.Taste.category_iff",
+      "PhilLib.Taste.contextual_strict"
+    ],
+    "related": [
+      "art-lineage"
+    ]
+  },
+  {
+    "id": "collateral-reason",
+    "role": "reconstruction",
+    "source": "aquinas-law",
+    "access": "passage",
+    "locator": "Summa Theologiae I–II, q. 96, a. 4, response and reply to objection 3.",
+    "reading": "Aquinas distinguishes laws unjust relative to human good, where avoiding disturbance can matter, from provisions opposed to divine good. PhilLib abstracts a separate reason and a decisive prohibition.",
+    "target": "Does lack of authority of a directive remove every practical reason to comply?",
+    "rival": "An independent conclusive demand can require the same act even if the directive lacks authority. A decisive prohibition can block either route.",
+    "transfer": "Transferring a defect verdict from recognition to action requires tracking collateral reasons and bars. Agreement about the enactment alone leaves the practical comparison open.",
+    "limit": "With the grave defect fixed, both an independent demand and absence of a bar are required. With that demand fixed only the bar controls the verdict.",
+    "proofs": [
+      "PhilLib.Recognition.collateral_iff",
+      "PhilLib.Recognition.practical_independent",
+      "PhilLib.Recognition.unjust_iff"
+    ],
+    "related": [
+      "unjust-rule"
+    ]
+  }
+]

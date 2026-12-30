@@ -1,0 +1,492 @@
+[
+  {
+    "key": "PhilLib.SocialChoice.Weak.restrict_rule",
+    "basis": "primary",
+    "source": "arrow-1950",
+    "locator": "Opening ordering assumptions and the discussion of Condition 3, PDF p. 11.",
+    "scope": "At least three options, a background order and a finite voter list are required. Strict unanimity is the Pareto condition used here.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Weak.restrict_rule",
+      "PhilLib.SocialChoice.Weak.insert",
+      "PhilLib.SocialChoice.Weak.dictatorship"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Weak.projection",
+    "basis": "primary",
+    "source": "arrow-1950",
+    "locator": "Condition 5 and the discussion of indifference, PDF p. 12.",
+    "scope": "Lean checks exact projection and constructs a priority tie resolution to separate copying from decisive authority. Its impossibility certificate uses strict unanimity, unrestricted weak reports and two-sided pair independence. The postulates are a variant, so only the conflict is attributed as a reconstruction.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.SocialChoice.Weak.projection",
+      "PhilLib.SocialChoice.Weak.projection_strict",
+      "PhilLib.SocialChoice.Weak.conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.constant_cost",
+    "basis": "primary",
+    "source": "hooker-fletcher-2008",
+    "locator": "Indexed text, p. 345, internalization costs and the rate of acceptance.",
+    "scope": "Teaching costs are deterministic inputs. The rate and consequences of acceptance are not modeled.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Consequences.constant_cost",
+      "PhilLib.Consequences.net_separable"
+    ]
+  },
+  {
+    "key": "PhilLib.Consequences.cost_frontier",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "Only contingent answers incur the flat charge here. A benefit of two sets the frontier. The old optimum survives in an expanded choice set at two, whereas three makes the optimal sets disjoint. No fee or compliance estimate comes from the article.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Consequences.cost_frontier",
+      "PhilLib.Consequences.teaching_tie",
+      "PhilLib.Consequences.teaching_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.control_iff",
+    "basis": "primary",
+    "source": "berkel-lyon-oic",
+    "locator": "Section 2, p. 4, principles 1–3 (OiLP, OiAP and OiA).",
+    "scope": "This is a one-step semantics with all predicates available. The proof does not establish the STIT frame conditions of the paper.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Deontic.control_iff",
+      "PhilLib.Deontic.control_possible",
+      "PhilLib.Deontic.control_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.control_recovery",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "In the one-step reconstruction the global tests agree for every ideal assignment exactly if global seriality entails singleton control of every reachable point. Without seriality both tests fail somewhere. Control also entails the weaker ability premise used in the monadic impossibility argument.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Deontic.control_recovery",
+      "PhilLib.Deontic.control_chisholm"
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.aligned_or_swap",
+    "basis": "primary",
+    "source": "atkinson-1970",
+    "locator": "p. 247 and Figure 1, principle of transfers and fixed-mean comparisons.",
+    "scope": "The distributional treatment motivates the anonymous test. The two named-person requirements and their separation are reconstructed here.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Distribution.aligned_or_swap",
+      "PhilLib.Distribution.anonymous_transfer",
+      "PhilLib.Distribution.crossing_strict",
+      "PhilLib.Distribution.transfer_conflict_without_crossing"
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.keeps",
+    "basis": "primary",
+    "source": "bratman-1990",
+    "locator": "Chapter 2, pp. 18–19, Monterey example and hierarchical planning, indexed text.",
+    "scope": "Only elaborations preserving adopted means and goals are admitted. General reconsideration can revoke an earlier commitment.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Intention.keeps",
+      "PhilLib.Intention.commitment_iff",
+      "PhilLib.Intention.settled_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.train_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "Each completion specifies its own train. A ticket is common to every completion without being an adopted step, while a given train is available in only one. These two strict comparisons rely on the stipulated set of completions and on preserving the earlier commitments.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Intention.train_iff",
+      "PhilLib.Intention.ticket_strict",
+      "PhilLib.Intention.train_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.DoubleEffect.common",
+    "basis": "primary",
+    "source": "quinn-1989",
+    "locator": "pp. 343–344, direct and indirect harmful agency, especially note 16.",
+    "scope": "Quinn separates using the involvement from using the injury. The duplicate-episode example and the four logical possibilities for the mediation test are consequences of this reconstruction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.DoubleEffect.common",
+      "PhilLib.DoubleEffect.unique_involvement",
+      "PhilLib.DoubleEffect.episodes_iff",
+      "PhilLib.DoubleEffect.common_strict",
+      "PhilLib.DoubleEffect.agency_independent",
+      "PhilLib.DoubleEffect.permitted_direct"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Mediation.reduced_iff",
+    "basis": "primary",
+    "source": "pearl-2009",
+    "locator": "Pages 133–134, setting a mediator and the natural direct effect in equation (47).",
+    "scope": "The system models the nested responses before taking expectations. The stability equivalence is a library deduction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.Mediation.reduced_iff",
+      "PhilLib.Science.Mediation.natural_controlled",
+      "PhilLib.Science.Mediation.stable_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.Mediation.independent",
+    "basis": "primary",
+    "source": "pearl-2009",
+    "locator": "Pages 133–134, controlled and natural direct effects.",
+    "scope": "Pearl supplies the two ways of fixing the mediator. The four response surfaces and off-range contrast are independent tests.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.Mediation.independent",
+      "PhilLib.Science.Mediation.controlled_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.upstream_strict",
+    "basis": "primary",
+    "source": "carter-nickel-2014",
+    "locator": "Section 2, manuscript p. 4, the response attributed to Faulkner and condition TEP-N*.",
+    "scope": "The authors discuss earlier sources. Reachability and the absence of a return route are separate requirements here. The cyclic counterexample tests a limitation of the formal model.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Testimony.upstream_strict",
+      "PhilLib.Testimony.single_iff",
+      "PhilLib.Testimony.prior_upstream",
+      "PhilLib.Testimony.acyclic_iff",
+      "PhilLib.Testimony.prior_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Testimony.sharing_strict",
+    "basis": "primary",
+    "source": "owens-2017",
+    "locator": "Normativity and Control, chapter 10, author’s uncorrected proof p. 228, theorem T and note 20.",
+    "scope": "Owens distinguishes justification by a proof from the grounds for acquiring the transmitted belief. Retaining every speaker ground and sharing just one are two additional tests of identity. Neither measures the justificatory force of a proof.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Testimony.sharing_strict",
+      "PhilLib.Testimony.retention",
+      "PhilLib.Testimony.sole_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.mixture_iff",
+    "basis": "primary",
+    "source": "jeffrey-2004",
+    "locator": "Chapter 3, §3.2, p. 54, the two-answer formula and invariance.",
+    "scope": "Jeffrey derives the mixture. Intersecting each event with either cell proves the converse in this finite-price implementation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Credence.mixture_iff",
+      "PhilLib.Credence.stable_ratios"
+    ]
+  },
+  {
+    "key": "PhilLib.Credence.sharp_strict",
+    "basis": "primary",
+    "source": "jeffrey-2004",
+    "locator": "Chapter 3, §§3.1–3.2, pp. 51–54, certainty and invariance.",
+    "scope": "The special case and the countermodel compare two explicit mathematical update criteria.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Credence.sharp_strict",
+      "PhilLib.Credence.sharp_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.RestrictedFitch.unrestricted",
+    "basis": "primary",
+    "source": "tennant-2001",
+    "locator": "PDF p. 2, the unrestricted and Cartesian principles.",
+    "scope": "Tennant motivates restricting admissible truths. The new closure test concerns sets of propositions, independent of his test for consistency.",
+    "action": "retain",
+    "members": [
+      "PhilLib.RestrictedFitch.unrestricted",
+      "PhilLib.RestrictedFitch.closure"
+    ]
+  },
+  {
+    "key": "PhilLib.RestrictedFitch.complement",
+    "basis": "internal",
+    "source": null,
+    "locator": "Compare states with equal first coordinates, then inspect access at both observation levels.",
+    "scope": "PhilLib instead holds the fact fixed while varying observation status. Negation in both directions and conjunction preserve this invariance. The S5 relation concerns indistinguishability of the resulting observations. None of these tests defines Cartesianity.",
+    "action": "retain",
+    "members": [
+      "PhilLib.RestrictedFitch.complement",
+      "PhilLib.RestrictedFitch.conjunction",
+      "PhilLib.RestrictedFitch.equivalence"
+    ]
+  },
+  {
+    "key": "PhilLib.RestrictedFitch.learnable",
+    "basis": "internal",
+    "source": null,
+    "locator": "Compare the unobserved positive state with its observed counterpart.",
+    "scope": "PhilLib supplies observed copies of factual states under universal possibility. Ignorance at the unobserved state coexists with factual learnability. A Moore conjunction distinguishes observation status, defeating closure and witnessing strictness with S5 knowledge. This four-state model is a separate construction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.RestrictedFitch.learnable",
+      "PhilLib.RestrictedFitch.unknown",
+      "PhilLib.RestrictedFitch.not_closed",
+      "PhilLib.RestrictedFitch.restricted_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SecondaryImplicature.choice",
+    "basis": "primary",
+    "source": "sauerland-2004",
+    "locator": "Page 383, conditions (42) and (43).",
+    "scope": "The prior choice test is recovered after selecting the relevant strict strengthenings. The consistency test searches across possible states.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.SecondaryImplicature.choice",
+      "PhilLib.Language.SecondaryImplicature.consistency_iff",
+      "PhilLib.Language.SecondaryImplicature.singleton"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SecondaryImplicature.blocked",
+    "basis": "primary",
+    "source": "sauerland-2004",
+    "locator": "Pages 383–384, condition (43) and the ordering of implicatures.",
+    "scope": "The pair is a library application of the hierarchy to the existing existential example.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.SecondaryImplicature.blocked",
+      "PhilLib.Language.SecondaryImplicature.candidate_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.SecondaryImplicature.separately",
+    "basis": "internal",
+    "source": null,
+    "locator": "Exclude each of three points separately, then demand a nonempty state outside all three.",
+    "scope": "With three singleton alternatives and a tautological assertion, excluding any one leaves two worlds that preserve the primary layer. Excluding all three leaves no world and hence no admissible state. The example tests simultaneous adoption, which the individual consistency condition does not guarantee.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.SecondaryImplicature.separately",
+      "PhilLib.Language.SecondaryImplicature.jointly_impossible"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.ProjectionOrders.preserves",
+    "basis": "primary",
+    "source": "schlenker-2010",
+    "locator": "PDF pp. 6–7, local context of the second conjunct.",
+    "scope": "The source motivates the original left-to-right restriction. The inductive comparison uses a second, symmetric valuation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.ProjectionOrders.preserves",
+      "PhilLib.Language.ProjectionOrders.license"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.ProjectionOrders.adaptive",
+    "basis": "internal",
+    "source": null,
+    "locator": "Compare the quantifiers over worlds and orders and restrict to a singleton context.",
+    "scope": "The library quantifies over two presentation orders for a pair of atoms. Strong definedness permits an order per world. A common order requires one of the two directional tests throughout the context. A singleton eliminates that quantifier difference. These are distinct formal alternatives to a full local-context calculation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.ProjectionOrders.adaptive",
+      "PhilLib.Language.ProjectionOrders.uniform_iff",
+      "PhilLib.Language.ProjectionOrders.singleton"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.ProjectionOrders.uniform_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "ProjectionOrders.adaptive, uniform_iff and preserves, with Projection.order_independent.",
+    "scope": "Combining the two one-sided witnesses in a single two-world context defeats any common order despite success at each world. Separately, gap followed by falsity gains negative support under strong evaluation. Negation transfers this gain to positive support. Neither test concerns a general reordering of nested formulas.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.ProjectionOrders.uniform_strict",
+      "PhilLib.Language.ProjectionOrders.negated_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.BinaryParts.order",
+    "basis": "internal",
+    "source": null,
+    "locator": "Use the first bit after the common address to separate siblings.",
+    "scope": "PhilLib constructs a reverse prefix order. Comparable addresses have a shared descendant, each node has two disjoint refinements, and taking an opposite branch provides supplementation. The children fuse to the parent by the overlap test. This particular model and its restricted fusion result are local.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.BinaryParts.order",
+      "PhilLib.Mereology.BinaryParts.overlap_iff",
+      "PhilLib.Mereology.BinaryParts.child",
+      "PhilLib.Mereology.BinaryParts.atomless",
+      "PhilLib.Mereology.BinaryParts.separated",
+      "PhilLib.Mereology.BinaryParts.supplemented",
+      "PhilLib.Mereology.BinaryParts.split"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.BinaryParts.supplemented_conflict",
+    "basis": "primary",
+    "source": "sider-gunk-1993",
+    "locator": "Author manuscript p. 2, the gunk world and the absence of atomic parts.",
+    "scope": "Strong supplementation and the two orders are added by the library.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.BinaryParts.supplemented_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.laws_realize",
+    "basis": "primary",
+    "source": "kim-1989",
+    "locator": "Pp. 37–38, the disjunction proposal and the distinction between predicates and properties.",
+    "scope": "Kim considers the proposal and sets it aside. The equivalence is conditional on closure of the inventory of physical properties.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MindBody.laws_realize",
+      "PhilLib.MindBody.disjunctive_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.single_iff",
+    "basis": "primary",
+    "source": "kim-1989",
+    "locator": "Pp. 38–39, psychophysical laws relative to a biological or physical structure type.",
+    "scope": "The library compares partitions on a fixed stock of admissible occurrences.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MindBody.single_iff",
+      "PhilLib.MindBody.refine_laws",
+      "PhilLib.MindBody.local_token"
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.split_realized",
+    "basis": "primary",
+    "source": "kim-1989",
+    "locator": "P. 38, contrast between sufficient physical states and species-specific biconditionals.",
+    "scope": "The model uses a fixed vocabulary lacking a disjunctive physical kind.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MindBody.split_realized",
+      "PhilLib.MindBody.no_uniform",
+      "PhilLib.MindBody.law_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.local_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "Compare the physical duplicates after separating their structure labels.",
+    "scope": "PhilLib allows the partition to distinguish rows identical on all represented physical properties. The strictness witness exploits that freedom. A substantive account of physical structure would need to justify making this distinction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MindBody.local_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.FolkTheory.joint_iff",
+    "basis": "primary",
+    "source": "lewis-terms-1970",
+    "locator": "Pp. 432–433, multiple realizations and denotationlessness.",
+    "scope": "The pointwise policy is a distinct rival to the whole-tuple policy.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FolkTheory.joint_iff",
+      "PhilLib.FolkTheory.all_iff",
+      "PhilLib.FolkTheory.single_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.FolkTheory.partial_gap",
+    "basis": "primary",
+    "source": "lewis-terms-1970",
+    "locator": "P. 433, rejection of denotation in the case of multiple realizations.",
+    "scope": "The library supplies a two-component witness with one value fixed.",
+    "action": "retain",
+    "members": [
+      "PhilLib.FolkTheory.partial_gap",
+      "PhilLib.FolkTheory.joint_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.pooled_iff",
+    "basis": "primary",
+    "source": "draper-1989",
+    "locator": "Section I, pp. 333–334, claim C and the entailment from indifference to the denial of theism.",
+    "scope": "The second rival block and the neutrality premise are additional modeling choices.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evil.pooled_iff",
+      "PhilLib.Evil.both_against",
+      "PhilLib.Evil.neutral_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.contest_iff",
+    "basis": "primary",
+    "source": "draper-1989",
+    "locator": "Section I, pp. 333–334, comparative epistemic probabilities in claim C.",
+    "scope": "The library varies the residual block independently and tests the effect on the original complement test.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Evil.contest_iff",
+      "PhilLib.Evil.rival_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.TemporalOntology.proper_of_fresh",
+    "basis": "primary",
+    "source": "loss-2021",
+    "locator": "Stage setting, The growing-block theory, GB1 and GB2.",
+    "scope": "Loss formulates novelty and persistence separately. The counterexample at the limit tests the inference from pairwise proper inclusion over a single chronology. It does not assert that this chronology satisfies the other conditions of his account.",
+    "action": "retain",
+    "members": [
+      "PhilLib.TemporalOntology.proper_of_fresh",
+      "PhilLib.TemporalOntology.predecessor_iff",
+      "PhilLib.TemporalOntology.limit_separates",
+      "PhilLib.TemporalOntology.fresh_strict",
+      "PhilLib.TemporalOntology.fresh_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FitchScope.distribute",
+    "basis": "primary",
+    "source": "fitch-1963",
+    "locator": "Pp. 138–139, Theorems 4–5, linked scan transcription.",
+    "scope": "Fitch distinguishes one agent from all people at all dates. The exchange of quantifiers is a library consequence of extensional weakening and the availability of a strongest admitted truth.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.FitchScope.distribute",
+      "PhilLib.Epistemology.FitchScope.weaken",
+      "PhilLib.Epistemology.FitchScope.strongest_iff",
+      "PhilLib.Epistemology.FitchScope.full_iff",
+      "PhilLib.Epistemology.FitchScope.separate_fitch"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.FitchScope.bits_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "FitchScope.Bits, sensors and distribute.",
+    "scope": "A private gap for each observer need not yield one common gap. Each enabled observer sees a different coordinate, whereas disabling both leaves a common unknown. Restricting the witnesses to the two coordinate reports excludes their conjunction. This does not challenge the full-predicate equivalence.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Epistemology.FitchScope.bits_strict"
+    ]
+  }
+]

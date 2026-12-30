@@ -31,12 +31,14 @@ theorem equinumerous_equivalence : Equivalence (Equinumerous (D := D)) where
     · intro y
       exact (congrArg i (r (j y))).trans (b y)
 
+/-- The equivalence relation used to form the quotient of concepts by cardinality. -/
 def equinumerosity (D : Type) : Setoid (D → Prop) :=
   ⟨Equinumerous, equinumerous_equivalence⟩
 
 /-- Cardinalities realized within one fixed domain of individuals. -/
 abbrev Number (D : Type) := Quotient (equinumerosity D)
 
+/-- The equivalence class of a concept under equinumerosity. -/
 def number (F : D → Prop) : Number D := Quotient.mk _ F
 
 /-- Two number objects coincide exactly when their concepts are equinumerous. -/

@@ -1,0 +1,2346 @@
+{
+  "PhilLib.Action.Descriptions": {
+    "kind": "comparison",
+    "scope": "Fixed plans under varying awareness of the prowler.",
+    "reviewQuestion": "Which distinction is supplied by the example itself?",
+    "guide": "PracticeReview.md",
+    "sources": [
+      "davidson-1963"
+    ]
+  },
+  "PhilLib.Action.Histories": {
+    "scope": "Actions projected from continuations with fixed pasts and laws, and an attribution rule on branching histories.",
+    "reviewQuestion": "Which descriptions of the action vary across continuations with the same past and laws?",
+    "kind": "comparison",
+    "sources": [
+      "sep-determinism-causal",
+      "sep-freewill",
+      "frankfurt-1969",
+      "inwagen-1975",
+      "frankfurt-1969-2"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Action.Initiation": {
+    "scope": "A graph distinguishes direct agent production from event links, using nonempty causal paths.",
+    "reviewQuestion": "Is an exercise of agency itself an immediate cause, an upstream source, or both?",
+    "kind": "comparison",
+    "sources": [
+      "sep-incompatibilism-theories",
+      "chisholm-1964"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Action.Intention": {
+    "scope": "Descriptions of one completed act, its ends and adopted means, with foresight as an additional assessment.",
+    "reviewQuestion": "Which descriptions belong to the adopted plan and which merely pick out predicted effects?",
+    "kind": "comparison",
+    "sources": [
+      "sep-action",
+      "sep-intention",
+      "bratman-1990",
+      "davidson-1963"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Action.PartialPlans": {
+    "kind": "comparison",
+    "scope": "Prior intentions and persistent elaborations under further deliberation.",
+    "reviewQuestion": "When can a step shared by every completion still be outside what has been adopted?",
+    "guide": "PracticeDepth.md",
+    "sources": [
+      "bratman-1990"
+    ]
+  },
+  "PhilLib.Action.Reasons": {
+    "scope": "Normative support, uptake and nondeviant guidance for considerations associated with the same act.",
+    "reviewQuestion": "Does a causal influence count as a motive under every description of the action?",
+    "kind": "comparison",
+    "sources": [
+      "sep-reasons-just-vs-expl",
+      "sep-action",
+      "davidson-1963"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Aesthetics.Art": {
+    "scope": "An artworld candidacy test and an intentional relation to prior correct modes of regard in a dated archive.",
+    "reviewQuestion": "What starts the historical chain and what counts as acting for the artworld?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-art-definition",
+      "levinson-1979",
+      "dickie-what-is-art"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Aesthetics.Judgment": {
+    "scope": "Shared evaluative standards, divergent responses and the dependence of value on form and artistic category.",
+    "reviewQuestion": "Are judgments reports of response or assessments relative to an independent standard?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-aesthetic-concept",
+      "sep-aesthetic-judgment",
+      "walton-1970",
+      "hume-1757"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Aesthetics.Standing": {
+    "kind": "comparison",
+    "scope": "Rights in an art history and qualification for a panel of critics.",
+    "reviewQuestion": "Whose intentions and verdicts are admissible?",
+    "guide": "PracticeReview.md",
+    "sources": [
+      "levinson-1979",
+      "hume-1757"
+    ]
+  },
+  "PhilLib.Decision.Ambiguity": {
+    "kind": "comparison",
+    "scope": "Common-consequence cancellation and the lower expectation of a set of distributions.",
+    "reviewQuestion": "Can a single probability reproduce both strict preferences in the three-color urn?",
+    "guide": "Choice.md",
+    "sources": [
+      "sep-rivals-utility",
+      "sep-rationality-normative-utility",
+      "ellsberg-1961"
+    ]
+  },
+  "PhilLib.Decision.ConditionalChoice": {
+    "scope": "Compare act-conditional expected payoffs and intervention rankings with unequal act frequencies and alternative response mechanisms.",
+    "reviewQuestion": "Which comparisons are preserved by rescaling the two act rows, and which rely on the box staying sealed?",
+    "guide": "KnowledgeReview.md",
+    "sources": [
+      "nozick-1969",
+      "lewis-1981",
+      "sep-decision-causal"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Decision.Lottery": {
+    "kind": "comparison",
+    "scope": "Normalization, independence and affine changes of scale under objective risk.",
+    "reviewQuestion": "Does the ordering survive a change in the ticket count, common mixing or a rescaling of prizes?",
+    "guide": "Choice.md",
+    "sources": [
+      "sep-rationality-normative-utility",
+      "anscombe-1963"
+    ]
+  },
+  "PhilLib.Decision.Newcomb": {
+    "scope": "Two acts have equal positive mass in a finite payoff table. Evidential choice conditions on an act, while causal choice intervenes on it and keeps the opaque box fixed.",
+    "reviewQuestion": "Would unequal act probabilities, nonlinear utility or causal dependence of the box on the act change the threshold for disagreement?",
+    "guide": "Welfare.md",
+    "sources": [
+      "nozick-1969",
+      "sep-decision-causal",
+      "sep-rationality-normative-utility"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Decision.Subjective": {
+    "kind": "comparison",
+    "scope": "Finite additive act scores, normalized utility and recovery of state weights.",
+    "reviewQuestion": "What is identified if the input already supplies cardinal scores and all single-state bets?",
+    "guide": "Choice.md",
+    "sources": [
+      "sep-rationality-normative-utility",
+      "anscombe-1963"
+    ]
+  },
+  "PhilLib.Epistemology.Agreement": {
+    "scope": "Two agents condition a shared, strictly positive integer weighting of finitely many states on their respective partition cells. A closed event witnesses common knowledge of both exact posterior reports.",
+    "reviewQuestion": "Does the application justify full support and common knowledge of both reports, or only mutual knowledge at a particular depth?",
+    "guide": "Agreement.md",
+    "sources": [
+      "aumann-1976",
+      "sep-logic-epistemic"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Epistemology.Armchair": {
+    "scope": "A thought attribution and an environmental condition are both actual. The available propositions are factive. Closure and the availability of the conditional can be removed independently.",
+    "reviewQuestion": "Does a semantic dependence principle supply a conditional the subject can know from the armchair?",
+    "guide": "EpistemologyP2.md",
+    "sources": [
+      "sep-self-knowledge-externalism",
+      "sep-closure-epistemic",
+      "putnam-1973",
+      "mckinsey-1991"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Basing": {
+    "kind": "comparison",
+    "scope": "Propositional fit, suitable basing and mentalism.",
+    "reviewQuestion": "Which evidence profiles determine the verdict on a held belief?",
+    "guide": "CoreRelations.md",
+    "sources": [
+      "sep-evidence",
+      "feldman-1985"
+    ]
+  },
+  "PhilLib.Epistemology.BeliefRevision": {
+    "scope": "Live worlds represent a belief state. Levi and Harper act on arbitrary change operations, while ranked revision selects minimal worlds for one input against a fixed natural-number ranking.",
+    "reviewQuestion": "Does the intended belief set admit this representation, including the reversal between inclusion of live worlds and inclusion of accepted propositions?",
+    "guide": "BeliefChange.md",
+    "sources": [
+      "agm-1985",
+      "sep-logic-belief-revision"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Epistemology.BeliefScope": {
+    "scope": "Knowledge and belief range over two relations on the very same world type. KD45 belief is fixed while epistemic expansions vary. Modal schemas range over all predicates and explicit expression uses one finite belief formula for all valuations.",
+    "reviewQuestion": "Does the intended language allow access to worlds beyond the belief successors? Which direction of nested knowledge and belief is justified?",
+    "guide": "BeliefScope.md",
+    "sources": [
+      "halpern-samet-segev-2009",
+      "sep-logic-epistemic",
+      "sep-logic-modal",
+      "wisniewski-2025"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.CausalKnowledge": {
+    "scope": "Finite directed routes and common-cause forks connect fact and belief. Link eligibility, inferential reconstruction and warrant constrain the qualifying routes.",
+    "reviewQuestion": "Does the target fact cause the belief, do both share a cause, and which steps are appropriately reconstructed?",
+    "guide": "EpistemologyCompletion.md",
+    "sources": [
+      "goldman-1967"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Closure": {
+    "scope": "Each analysis classifies propositions at a fixed point. Modus ponens closure separates the two fixed-relation analyses from tracking on the four-world zoo carrier.",
+    "reviewQuestion": "Would a context-sensitive account change the relevant alternatives between the two premises and the conclusion of the closure test?",
+    "guide": "Interactions.md",
+    "sources": [
+      "dretske-1970",
+      "gettier-1963",
+      "sep-closure-epistemic",
+      "halpern-1991"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Coherence": {
+    "scope": "Joint satisfiability and collective deductive support in indexed families of propositions.",
+    "reviewQuestion": "What does coherence require beyond consistency, and can equally coherent systems disagree?",
+    "guide": "EpistemologyP2.md",
+    "sources": [
+      "sep-justep-coherence",
+      "rescher-1973",
+      "bonjour-1976"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Conditionalization": {
+    "scope": "Update changes a book on receiving exhaustive evidence with positive prior probability. Ratios are exact cross products.",
+    "reviewQuestion": "Which constraints distinguish learning by conditionalization from merely becoming certain of the evidence?",
+    "guide": "EpistemologyCompletion.md",
+    "sources": [
+      "sep-epistemology-bayesian",
+      "aumann-1976",
+      "jeffrey-2004"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Credence": {
+    "scope": "Nonnegative rational event prices are represented at a common positive scale. Coherence means normalization and disjoint additivity.",
+    "reviewQuestion": "Does the book have a probabilistic representation, and where are finiteness and positive support used?",
+    "guide": "EpistemologyCompletion.md",
+    "sources": [
+      "sep-epistemology-bayesian",
+      "aumann-1976",
+      "kemeny-1955",
+      "jeffrey-2004"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.DutchBook": {
+    "scope": "A price book admits purchases and sales of unit bets in finite packages. Net losses are tested pointwise by comparing natural-number receipts and obligations.",
+    "reviewQuestion": "Which losses count as a Dutch book, and is regularity also being assumed?",
+    "guide": "EpistemologyCompletion.md",
+    "sources": [
+      "sep-dutch-book",
+      "sep-epistemology-bayesian",
+      "jeffrey-2004",
+      "kemeny-1955"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Evidence": {
+    "scope": "Primitive factive knowledge and propositional total evidence across cases with an independently specified mental description.",
+    "reviewQuestion": "When does determination by evidence also secure determination by the mental state?",
+    "guide": "EpistemologyP2.md",
+    "sources": [
+      "sep-evidence",
+      "feldman-1985",
+      "williamson-1997",
+      "conee-2001"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.EvidenceBase": {
+    "kind": "comparison",
+    "scope": "Under E = K, a description determines evidence exactly when it determines knowledge. Appending knowledge to the description precludes a known truth failing in the matching case.",
+    "reviewQuestion": "Which known truths can vary while a description stays fixed?",
+    "guide": "DerivationCases.md",
+    "sources": [
+      "williamson-1997"
+    ]
+  },
+  "PhilLib.Epistemology.FalseLemmas": {
+    "scope": "Premise use, actual acceptance and relevance in both Gettier cases, with an independent cue test for Henry’s barn.",
+    "reviewQuestion": "Which premises are actually used, and which rivals must the subject rule out?",
+    "guide": "EpistemologyP2.md",
+    "sources": [
+      "gettier-1963",
+      "sep-knowledge-analysis",
+      "goldman-1976",
+      "goldman-1967"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.FitchScope": {
+    "kind": "comparison",
+    "guide": "KnowledgeDepth.md",
+    "scope": "A fixed history with several observers and dates. Change which true contents can witness ignorance.",
+    "reviewQuestion": "Does each person missing some truth imply that the same truth escapes all of them?",
+    "sources": [
+      "fitch-1963"
+    ]
+  },
+  "PhilLib.Epistemology.FrameScope": {
+    "scope": "S5 and KD45 are frame conditions on one common world type with all predicates available. A fixed-point accessibility relation supplies countermodels on every type with two distinct points.",
+    "reviewQuestion": "Do the intended models allow any nonfactive serial belief relation? Do they permit two distinct worlds?",
+    "guide": "Scope.md",
+    "sources": [
+      "halpern-samet-segev-2009",
+      "sep-logic-epistemic",
+      "sep-logic-modal"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Gettier": {
+    "scope": "Belief, evidential normality and relevance are separate relations. Case II uses three worlds to compare justified true belief with belief that holds throughout the relevant alternatives.",
+    "reviewQuestion": "What independent reason puts the world where both disjuncts fail among the relevant possibilities despite its exclusion by normal evidence?",
+    "guide": "Models.md",
+    "sources": [
+      "gettier-1963",
+      "sep-knowledge-analysis"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Epistemology.InferentialReliability": {
+    "scope": "Conditional reliability among true-input trials and justified actual premises, compared with pooled output frequencies.",
+    "reviewQuestion": "Does the input restriction remove the very errors driving the pooled verdict?",
+    "guide": "KnowledgeReview.md",
+    "sources": [
+      "goldman-1979",
+      "sep-reliabilism"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Jeffrey": {
+    "scope": "Compare learning one certain answer with revising the weights of two answers while retaining both conditional distributions.",
+    "reviewQuestion": "Which constraints survive when the evidence remains uncertain?",
+    "guide": "KnowledgeDepth.md",
+    "sources": [
+      "jeffrey-2004"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Knowledge": {
+    "scope": "Fitch’s argument ranges over all predicates of worlds with a factive, conjunction-eliminating knowledge operator and a separate possibility relation. The double-negation result precedes the classical step.",
+    "reviewQuestion": "Does the proposed knowability principle include the proposition that a particular truth holds but is unknown?",
+    "guide": "Models.md",
+    "sources": [
+      "fitch-1963",
+      "sep-fitch-paradox",
+      "sep-logic-epistemic",
+      "artemov-protopopescu-2016",
+      "halpern-1991"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Epistemology.KnowledgeBelief": {
+    "scope": "Knowledge and belief quantify over separate accessibility relations. Collapse uses S5 knowledge, serial belief and two interaction principles. Independence of S4 and KD45 uses two-world frames.",
+    "reviewQuestion": "Does the interaction principle ascribed to the agent require believing that one knows a belief, or knowing that one has it?",
+    "guide": "Interactions.md",
+    "sources": [
+      "halpern-samet-segev-2009",
+      "sep-logic-epistemic",
+      "sep-logic-modal"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Learning": {
+    "kind": "comparison",
+    "scope": "Learning a true content and settling its truth after a truthful restriction.",
+    "reviewQuestion": "Can a post-update verdict settle the previous truth of an announcement-sensitive sentence?",
+    "guide": "KnowledgeReview.md",
+    "sources": [
+      "ditmarsch-hoek-iliev",
+      "fitch-1963",
+      "sep-fitch-paradox"
+    ]
+  },
+  "PhilLib.Epistemology.MethodTracking": {
+    "scope": "Recompute closest worlds for continued use of the actual observation method. Compare with restricting nearby error checks to that method.",
+    "reviewQuestion": "Does an unused method remove a case from a fixed neighborhood or change the selected closest case?",
+    "guide": "KnowledgeReview.md",
+    "sources": [
+      "nozick-1981",
+      "sosa-apt"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.PublicAnnouncement": {
+    "scope": "Truthful announcement deletes edges incident on excluded worlds and retains the original carrier. The updated relation determines postconditions at surviving points, including Moore sentences.",
+    "reviewQuestion": "Can the intended sentence inspect discarded worlds on the unchanged carrier, unlike a formula evaluated solely on a restricted submodel?",
+    "guide": "BeliefChange.md",
+    "sources": [
+      "sep-dynamic-epistemic",
+      "sep-logic-epistemic",
+      "van-ditmarsch-hoek-kooi-2005",
+      "ditmarsch-2005"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Epistemology.Regress": {
+    "scope": "Nonempty networks of available reasons with terminal basic claims and potentially unbounded alternative defenses.",
+    "reviewQuestion": "Which exclusions force basic support, and how does availability of a finite route differ from termination of every route?",
+    "guide": "EpistemologyP2.md",
+    "sources": [
+      "sep-justep-foundational",
+      "sep-skepticism",
+      "bonjour-1978",
+      "klein-1999"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Reliability": {
+    "scope": "Finite non-inferential process samples, rational cutoffs and justification supervenience on fixed case spaces.",
+    "reviewQuestion": "How do process classification, threshold choice and internal duplicates affect justification?",
+    "guide": "EpistemologyP2.md",
+    "sources": [
+      "sep-reliabilism",
+      "sep-justep-intext",
+      "goldman-1979",
+      "conee-2001",
+      "madison-2021",
+      "cohen-1984"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Skepticism": {
+    "scope": "Context-sensitive additions to relevance with fixed belief and normal support, applied to the zoo case.",
+    "reviewQuestion": "Which changes of effective alternatives block mixed-context deduction while preserving closure at each context?",
+    "guide": "EpistemologyP2.md",
+    "sources": [
+      "sep-closure-epistemic",
+      "sep-skepticism",
+      "cohen-2005",
+      "dretske-1970"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Testimony": {
+    "scope": "Networks track knowledge and propositional justification on a single report content. Separate reason records track prior justification and the particular grounds conveyed.",
+    "reviewQuestion": "Is the issue speaker knowledge, actual inheritance of reasons, or what permits a hearer to accept the report?",
+    "guide": "EpistemologyCompletion.md",
+    "sources": [
+      "sep-testimony-episprob",
+      "sep-reliabilism",
+      "lackey-2017",
+      "owens-2017",
+      "lackey-2006-words"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Tracking": {
+    "scope": "A fixed observation method supplies a perceived world. Sensitivity and adherence use closest worlds. Safety quantifies over a chosen radius. The zoo includes a striped horse and a disguised mule.",
+    "reviewQuestion": "Can the similarity ordering, safety radius and fixed observation method be justified independently of the desired closure failure?",
+    "guide": "Models.md",
+    "sources": [
+      "dretske-1970",
+      "nozick-1981",
+      "sep-closure-epistemic",
+      "sosa-apt"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Epistemology.Transmission": {
+    "scope": "Vary the location of the required knower and the number of speaker grounds retained by the hearer.",
+    "reviewQuestion": "Can a knowledgeable earlier informant or just one shared ground suffice?",
+    "guide": "KnowledgeDepth.md",
+    "sources": [
+      "carter-nickel-2014",
+      "sep-testimony-episprob",
+      "owens-2017"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Epistemology.Virtue": {
+    "scope": "A fixed basis, a strong normal-case competence test and an explanatory graph distinguish success, ability and credit.",
+    "reviewQuestion": "Which verdicts depend on a normal environment, which on a modal radius, and which on explanatory credit?",
+    "guide": "EpistemologyCompletion.md",
+    "sources": [
+      "sosa-apt",
+      "sep-epistemology-virtue"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Ethics.Alternatives": {
+    "scope": "A binary decision varies under a fixed controller policy. Alternative possibilities concern final actions, and responsibility is an independent attribution rule.",
+    "reviewQuestion": "Should a different unexecuted decision count as a morally relevant alternative even when the controller ensures the same final action?",
+    "guide": "Interactions.md",
+    "sources": [
+      "frankfurt-1969",
+      "sep-incompatibilism-arguments",
+      "capes-swenson-2017"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Ethics.Character": {
+    "scope": "Profiles of outward conduct, understanding and motivation over a range of circumstances.",
+    "reviewQuestion": "How extensive is the tested range of circumstances, and can motives be observed?",
+    "kind": "comparison",
+    "sources": [
+      "aristotle-en",
+      "sep-ethics-virtue"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Ethics.CodeCost": {
+    "kind": "comparison",
+    "scope": "Two-context rules with a cost for teaching the code.",
+    "reviewQuestion": "Under what cost structures can recommendations still be optimized separately?",
+    "guide": "PracticeDepth.md",
+    "sources": [
+      "hooker-fletcher-2008"
+    ]
+  },
+  "PhilLib.Ethics.Complaints": {
+    "scope": "Individual objections to principles ordered by natural strength, with an explicit stronger-than-all defeat test.",
+    "reviewQuestion": "What makes a complaint relevant, and what happens when the strongest objections tie?",
+    "kind": "comparison",
+    "sources": [
+      "sep-contractualism",
+      "sep-consequentialism",
+      "bentham-1789",
+      "scanlon-1998"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Ethics.Consequences": {
+    "scope": "A fixed menu, deterministic consequences, equally weighted pairs of contexts and population-valued outcomes.",
+    "reviewQuestion": "Does the value assignment stay fixed across menus, and may a rule be amended in a single context?",
+    "kind": "comparison",
+    "sources": [
+      "sep-consequentialism",
+      "sep-consequentialism-rule",
+      "bentham-1789",
+      "hooker-fletcher-2008",
+      "portmore-2007",
+      "parfit-1984"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Ethics.Control": {
+    "kind": "comparison",
+    "scope": "Distinguish attainable outcomes from choices that secure the requirement.",
+    "reviewQuestion": "When does possibility at a feasible ideal point already imply control by the agent?",
+    "guide": "PracticeDepth.md",
+    "sources": [
+      "berkel-lyon-oic"
+    ]
+  },
+  "PhilLib.Ethics.Dilemmas": {
+    "scope": "One model relates ideal successors to feasible successors. A second uses arbitrary obligation predicates over feasible actions to compare ability, agglomeration and dilemmas on two actions.",
+    "reviewQuestion": "Is the obligation predicate that accepts even impossible actions admissible as a witness when the ability principle is dropped?",
+    "guide": "Interactions.md",
+    "sources": [
+      "sep-logic-deontic",
+      "sep-moral-dilemmas",
+      "berkel-lyon-oic",
+      "williams-1981"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Ethics.Distribution": {
+    "scope": "Two identified individuals receive nonnegative integer welfare levels on a common scale. Comparisons include Pareto, total welfare, maximin, leximin and diminishing marginal weights on bounded scales.",
+    "reviewQuestion": "Are interpersonal units sufficiently comparable to treat a unit transferred between individuals as the same amount for both?",
+    "guide": "Welfare.md",
+    "sources": [
+      "parfit-priority-2000",
+      "sep-justice-distributive",
+      "sep-prioritarianism",
+      "hammond-1998",
+      "atkinson-1970"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Ethics.DoubleEffect": {
+    "scope": "An eligible act with a good aim and a foreseen harm, assessed for proportionality and both planned and causal mediation.",
+    "reviewQuestion": "Which condition distinguishes a route adopted by the agent from a route through which the good was actually brought about?",
+    "kind": "comparison",
+    "sources": [
+      "aquinas-defense",
+      "sep-double-effect",
+      "quinn-1989"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Ethics.Involvement": {
+    "kind": "comparison",
+    "scope": "Victims can be involved more than once in the same action. Deliberate use and contribution to harm are indexed by episode.",
+    "reviewQuestion": "Does harm arise from the same involvement by which the agent seeks the benefit?",
+    "guide": "PracticeDepth.md",
+    "sources": [
+      "quinn-1989"
+    ]
+  },
+  "PhilLib.Ethics.LiberalParadox": {
+    "scope": "One two-person, three-alternative reading profile gives each person decisiveness on a specified pair. Strict social orders witness pairwise compatibility of unanimity and the two rights.",
+    "reviewQuestion": "Does control over the selected pair capture the intended individual liberty, especially when rankings depend on what the other person reads?",
+    "guide": "Welfare.md",
+    "sources": [
+      "sen-1970",
+      "sep-social-choice"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Ethics.Obligation": {
+    "scope": "Chisholm’s four statements are translated using a single ideal relation or a best-world selection for each condition. The dyadic interpretation has a four-world witness.",
+    "reviewQuestion": "Which obligations should remain in force after violation, and does conditionalizing on the violation preserve the intended scope of the duty?",
+    "guide": "Models.md",
+    "sources": [
+      "chisholm-1963",
+      "sep-logic-deontic",
+      "ddl-hol"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Ethics.Population": {
+    "scope": "Nonempty populations are represented by size and total nonnegative integer welfare. Total, average and critical-level rules can agree at fixed size and reverse rankings when size varies.",
+    "reviewQuestion": "Does the intended comparison depend on how welfare is distributed or on lives below zero, both omitted from the aggregate representation?",
+    "guide": "Welfare.md",
+    "sources": [
+      "parfit-1984",
+      "sep-repugnant-conclusion",
+      "duclos-2015"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Ethics.Reparation": {
+    "kind": "comparison",
+    "scope": "Optimal alternatives and conditional obligations after a violation.",
+    "reviewQuestion": "Which antecedents permit export of a conditional duty to the global ideal?",
+    "guide": "PracticeReview.md",
+    "sources": [
+      "chisholm-1963",
+      "ddl-hol"
+    ]
+  },
+  "PhilLib.Ethics.Rescue": {
+    "kind": "comparison",
+    "scope": "The role of numbers when the worst complaint ties.",
+    "reviewQuestion": "Can the bare complaint rule require saving the greater number?",
+    "guide": "PracticeReview.md",
+    "sources": [
+      "scanlon-1998"
+    ]
+  },
+  "PhilLib.Ethics.RightsScope": {
+    "scope": "Two strict individual orders on three book outcomes determine personal rights on two fixed pairs. Social outputs vary from asymmetric relations to strict rankings. Independence of irrelevant alternatives relates the verdicts across a chosen domain.",
+    "reviewQuestion": "Are comparisons on a versus b allowed to depend on preferences involving c? How should an absent strict social comparison be interpreted?",
+    "guide": "RightsScope.md",
+    "sources": [
+      "cina-endriss-2016",
+      "sen-1970",
+      "sep-social-choice",
+      "arrow-1950"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Ethics.SocialChoice": {
+    "scope": "Pairwise majority aggregates three strict preferences. A cyclic profile on three candidates has no Condorcet winner and admits no strict social ranking preserving each majority edge.",
+    "reviewQuestion": "Does the proposed voting institution require a strict social ranking, or could it tolerate a cycle and use a separate choice procedure?",
+    "guide": "Models.md",
+    "sources": [
+      "sep-social-choice",
+      "arrow-1950"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Ethics.Transfers": {
+    "kind": "comparison",
+    "scope": "Two-person transfers with and without switches in relative position.",
+    "reviewQuestion": "Does simultaneous relabeling suffice to disregard a reversal of ranks?",
+    "guide": "PracticeDepth.md",
+    "sources": [
+      "atkinson-1970"
+    ]
+  },
+  "PhilLib.Ethics.UniversalLaw": {
+    "scope": "One practical self-defeat test on maxims, adoption patterns and a trust-sensitive lending practice.",
+    "reviewQuestion": "What happens to the end of the maxim when all agents in its circumstances adopt it?",
+    "kind": "comparison",
+    "sources": [
+      "kant-1785",
+      "sep-kant-moral"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Foundations.Reflection": {
+    "kind": "comparison",
+    "scope": "Conservativity requires interpretation and a target counterexample for each failed consequence. If each source premise model is the unique counterexample to some sentence, this forces a lift of every premise model.",
+    "reviewQuestion": "What makes a reflected failure of entailment determine the model that must lift?",
+    "guide": "DerivationCases.md",
+    "sources": [
+      "mossakowski-kutz-2011"
+    ]
+  },
+  "PhilLib.Foundations.Semantics": {
+    "scope": "Theories are sentence predicates. The model type and satisfaction relation determine consequence. Soundness and completeness relate a chosen calculus to that semantics.",
+    "reviewQuestion": "Which objects count as models? Is a purported strict implication supported by a positive model as well as a counterexample?",
+    "guide": "Semantics.md",
+    "sources": [
+      "tarski-1936"
+    ],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Foundations.Translation": {
+    "scope": "A translation acts on sentences and takes target models back to source models. The satisfaction condition holds for each sentence. Additional target axioms are explicit.",
+    "reviewQuestion": "Can every countermodel in the source language actually be expanded to meet the target axioms?",
+    "guide": "Semantics.md",
+    "sources": [
+      "goguen-burstall-1992",
+      "mossakowski-kutz-2011"
+    ],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Language.Boundaries": {
+    "kind": "comparison",
+    "scope": "Referential substitution and finite tolerance tests.",
+    "reviewQuestion": "Can a single test or cut represent all of the underlying verdicts?",
+    "guide": "CoreRelations.md",
+    "sources": [
+      "frege-1892",
+      "sep-frege",
+      "sep-sorites-paradox",
+      "fine-1975"
+    ]
+  },
+  "PhilLib.Language.Character": {
+    "scope": "Two dimensions separate context of use from circumstance. Terms supply objects or uniquely satisfied descriptions. Sentences supply truth conditions in a fixed structure.",
+    "reviewQuestion": "Which claims about contextual truth require proper contexts or full coverage of circumstances, and which concern only term contributions?",
+    "guide": "LangRelations.md",
+    "sources": [
+      "sep-indexicals",
+      "sep-reference",
+      "sep-rigid-designators",
+      "kaplan-1989"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.DescriptionSyntax": {
+    "scope": "A deeply embedded monadic language with equality binds a new variable with Option. Closed descriptions are quantified formulas. Predicates range over a fixed, possibly empty domain.",
+    "reviewQuestion": "Which assumptions on the domain and the vocabulary are needed for negation to have two distinguishable scopes?",
+    "guide": "Semantics.md",
+    "sources": [
+      "russell-1905",
+      "goguen-burstall-1992"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Language.Descriptions": {
+    "scope": "Partial descriptions take unique existence as a presupposition. A separate modal comparison assumes a unique bearer at every world and tests both scopes against all world-indexed predicates.",
+    "reviewQuestion": "Will the comparison of de dicto and de re predication remain meaningful for an interpretation on which a description can fail to refer at some worlds?",
+    "guide": "Interactions.md",
+    "sources": [
+      "kripke-1980",
+      "sep-descriptions",
+      "sep-presupposition",
+      "sep-rigid-designators",
+      "strawson-1950"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.Externalism": {
+    "scope": "Profiles distinguish narrow psychological state, lexical meaning and extension of a term across uses. An optional environment variable and cross-use extension law have separate roles.",
+    "reviewQuestion": "Under what identity criteria for content and extension can a Twin Earth contrast establish environmental variation in meaning?",
+    "guide": "LangRelations.md",
+    "sources": [
+      "putnam-1973",
+      "sep-indexicals",
+      "chalmers-twins"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.FirstOrderBridge": {
+    "scope": "The monadic language embeds into a first-order signature extended by binary predicates. A separate sentence pair tests witness scope.",
+    "reviewQuestion": "Can old conclusions change in the larger language, and can a dependent witness be made uniform?",
+    "guide": "LogicP2.md",
+    "sources": [
+      "sep-logic-classical",
+      "sep-descriptions",
+      "goguen-burstall-1992",
+      "feferman-if"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.FixedPointTruth": {
+    "scope": "Names designate finite propositional sentences containing ground letters and truth ascriptions. The jump uses both positive and negative support with strong Kleene operations on consistent values.",
+    "reviewQuestion": "When does the union of finite stages suffice, and what changes with infinite quantification?",
+    "guide": "LanguageCompletion.md",
+    "sources": [
+      "kripke-1975",
+      "sep-liar-paradox"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.Implicature": {
+    "scope": "Competing utterances must strictly strengthen the literal assertion. A relevance policy and a norm for assertion constrain what the speaker may choose.",
+    "reviewQuestion": "What additional information licenses strong exclusion, cancellation or a change of assertion norm?",
+    "guide": "LanguageCompletion.md",
+    "sources": [
+      "grice-1975",
+      "sep-implicature",
+      "sep-assertion",
+      "sauerland-2004",
+      "marsili-2018"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.InferentialRole": {
+    "scope": "An inferential practice is a preorder of single-premise licenses. Its tests for sentence identity are compared with shared truth conditions.",
+    "reviewQuestion": "Which assumptions make a role-based identity test as discriminating as a truth-conditional one?",
+    "guide": "LanguageCompletion.md",
+    "sources": [
+      "sep-meaning",
+      "sep-davidson",
+      "brandom-2000",
+      "awodey-bauer-2024"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.MaterialInference": {
+    "scope": "Recover joint material licenses from closed sets of commitments and compare them with the information in the unary fragment.",
+    "reviewQuestion": "Can identical single-premise licenses hide a difference in what follows from combined commitments?",
+    "kind": "comparison",
+    "sources": [
+      "brandom-2000",
+      "sep-meaning"
+    ],
+    "guide": "MeaningReview.md"
+  },
+  "PhilLib.Language.PartialDesignation": {
+    "scope": "Separate identity, availability and accessibility in the modal scope test for partial designation.",
+    "reviewQuestion": "Does preserving identity where a term designates suffice for agreement between modal scopes?",
+    "kind": "comparison",
+    "sources": [
+      "kripke-1980",
+      "sep-indexicals"
+    ],
+    "guide": "MeaningReview.md"
+  },
+  "PhilLib.Language.Projection": {
+    "scope": "Three conjunctions on consistent partial truth values determine when gaps survive. The model compares definedness on ordered pairs and recovers unique existence for a definite description.",
+    "reviewQuestion": "Which conjunct can filter a presupposition failure, and when does a change of order alter definedness?",
+    "guide": "LangRelations.md",
+    "sources": [
+      "sep-presupposition",
+      "krahmer-1998",
+      "schlenker-2010"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.ProjectionOrders": {
+    "scope": "Compare sequential presupposition checks and symmetric strong evaluation throughout a context.",
+    "reviewQuestion": "Can one order of evaluation work throughout a context if each world permits some order?",
+    "kind": "comparison",
+    "sources": [
+      "schlenker-2010",
+      "sep-presupposition"
+    ],
+    "guide": "MeaningDepth.md"
+  },
+  "PhilLib.Language.ProjectionSyntax": {
+    "scope": "One formula category has atomic triggers, negation and ordered conjunction. Pointwise partial values are compared with local satisfaction of presuppositions in contexts of worlds.",
+    "reviewQuestion": "How far can a substitution test based on positive observations recover the value needed for composition, and when is the order of local updates observable?",
+    "guide": "LangRelations.md",
+    "sources": [
+      "sep-compositionality",
+      "sep-presupposition",
+      "hodges-2005",
+      "schlenker-2010"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.Reference": {
+    "scope": "Total reference functions share one fixed domain of objects. Distinct modes of presentation may co-refer. Definite descriptions require existence, uniqueness and predication.",
+    "reviewQuestion": "Does a difference in recognition capture the intended difference in cognitive value without a semantics for full attitude reports?",
+    "guide": "Models.md",
+    "sources": [
+      "frege-1892",
+      "kripke-1980",
+      "russell-1905",
+      "sep-descriptions",
+      "sep-frege",
+      "sep-rigid-designators"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Language.RevisionTruth": {
+    "scope": "Bivalent hypotheses undergo revision at natural-number stages on the same syntax as the partial jump. Different orders of the quantifiers over time and starting hypotheses define distinct tests.",
+    "reviewQuestion": "Which stability claims are uniform over starting hypotheses and which would require a policy at limit ordinals?",
+    "guide": "LanguageCompletion.md",
+    "sources": [
+      "sep-truth-revision",
+      "kripke-1975",
+      "belnap-1982",
+      "campbell-moore-2019"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.SecondaryImplicature": {
+    "scope": "Test each proposed strengthening against all primary inferences in a common nonempty information state.",
+    "reviewQuestion": "Does individual consistency guarantee that all strong exclusions can be believed together?",
+    "kind": "comparison",
+    "sources": [
+      "sauerland-2004",
+      "sep-implicature"
+    ],
+    "guide": "MeaningDepth.md"
+  },
+  "PhilLib.Language.SpeechActs": {
+    "scope": "Four forces combine with content. Content eligibility, preparation, sincerity and satisfaction are tested separately. Candidates for assertion norms are compared in a fixed knowledge model.",
+    "reviewQuestion": "Which of the selected conditions are constitutive, normative or merely conditions of eventual satisfaction?",
+    "guide": "LanguageCompletion.md",
+    "sources": [
+      "sep-speech-acts",
+      "sep-assertion",
+      "gettier-1963",
+      "searle-1976",
+      "marsili-2018"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.Support": {
+    "scope": "Positive and negative support encode partial truth and supervaluation alongside the liar equation. The disjunction test ranges over every pair of predicates on precisifications.",
+    "reviewQuestion": "Do the two support components retain the correlations between precisifications that a proposed compositional account needs?",
+    "guide": "Interactions.md",
+    "sources": [
+      "sep-liar-paradox",
+      "sep-presupposition",
+      "sep-sorites-paradox",
+      "fraassen-1966"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.Tarski": {
+    "scope": "Object formulas serve as names at a new level. Truth ascriptions in that metalanguage take names of object formulas only.",
+    "reviewQuestion": "Is the claim about semantic adequacy or about formal derivability in a coded metalanguage?",
+    "guide": "LanguageCompletion.md",
+    "sources": [
+      "tarski-1944",
+      "sep-tarski-truth",
+      "kripke-1975",
+      "sep-truth-revision"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.Transmission": {
+    "scope": "Uses of a name form a directed graph of proposed borrowing links and dubbings. Candidate assignments are total. The history, descriptions and semantic contributions are distinct inputs.",
+    "reviewQuestion": "Which conclusions depend on requiring each use to connect to a dubbing, and how are disputed reference-preserving intentions encoded?",
+    "guide": "LangRelations.md",
+    "sources": [
+      "sep-reference",
+      "kripke-1980"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.Truth": {
+    "scope": "The liar is a fixed point of support-swapping negation. The gap and glut classifications concern that equation and the four designated semantics of the library.",
+    "reviewQuestion": "Does the intended theory of truth supply the assumed fixed-point equation, including the required transparency and self-reference?",
+    "guide": "Interactions.md",
+    "sources": [
+      "sep-liar-paradox",
+      "sep-truth-values",
+      "tarski-1944",
+      "hazen-pelletier-2019"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Language.TruthConditions": {
+    "scope": "Classical truth conditions for negation, conjunction and disjunction follow from a lexicon. Sampled answer patterns constrain that interpretation.",
+    "reviewQuestion": "What evidence identifies an interpretation once the semantic clauses have been fixed?",
+    "guide": "LanguageCompletion.md",
+    "sources": [
+      "davidson-1967",
+      "sep-davidson",
+      "sep-compositionality"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Language.TruthSupport": {
+    "kind": "comparison",
+    "scope": "Consistent fixed points agree on grounded names. Grounding all names implies uniqueness of the consistent fixed point. The one-name liar defeats the reverse implication.",
+    "reviewQuestion": "Does a unique consistent fixed point have to decide every name?",
+    "guide": "DerivationCases.md",
+    "sources": [
+      "kripke-1975"
+    ]
+  },
+  "PhilLib.Language.Uptake": {
+    "scope": "Compare recognition of content and force with certainty, satisfaction and the existing conditions for performing a command.",
+    "reviewQuestion": "Can an addressee comply with an authoritative command while taking it for a request?",
+    "kind": "comparison",
+    "sources": [
+      "austin-uptake",
+      "sep-speech-acts"
+    ],
+    "guide": "MeaningReview.md"
+  },
+  "PhilLib.Language.Vagueness": {
+    "scope": "Supervaluation quantifies over classical precisifications. Compositional disjunction combines support values directly. A finite sorites sequence may have a different boundary at each precisification.",
+    "reviewQuestion": "What restrictions on admissible precisifications would make a single boundary step hold across all of them?",
+    "guide": "Interactions.md",
+    "sources": [
+      "fine-1975",
+      "sep-sorites-paradox",
+      "sep-truth-values",
+      "fraassen-1966",
+      "wright-1975"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Law.Interpretation": {
+    "scope": "Many admissible readings for one provision, with additional purpose and intent constraints.",
+    "reviewQuestion": "How are plausible readings selected, and when is a purpose imputed independently of actual intentions?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-legal-interpretation",
+      "appeals-1889"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Law.Validity": {
+    "scope": "Pedigree, incorporated moral tests, systemic membership and defeasible presumptions of obligation.",
+    "reviewQuestion": "Which moral tests are incorporated by officials, and which reasons constrain compliance separately?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-legal-positivism",
+      "sep-natural-law-theories",
+      "aquinas-law",
+      "hart-1958"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Background": {
+    "scope": "All compared positions are predicates on the same type. The background restricts both universal claims and the witnesses available for existential claims.",
+    "reviewQuestion": "Can the background rule out the antecedent or all countermodels to the converse?",
+    "guide": "Background.md",
+    "sources": [],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Logic.Basic": {
+    "scope": "Propositions are extensional predicates over an arbitrary carrier. A binary relation determines the worlds relevant to each necessity or possibility operator.",
+    "reviewQuestion": "Does the application distinguish propositions with identical truth conditions at every represented world?",
+    "guide": "Models.md",
+    "sources": [
+      "sep-logic-modal",
+      "benzmuller-2015"
+    ],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Logic.Comparison": {
+    "scope": "Positions are predicates on a common type of models. The witness requirements distinguish strict implication, incompatibility, independence and three-way conflict. Minimal unsatisfiability provides a related notion for finite clause sets.",
+    "reviewQuestion": "Are both positions interpreted on the same admissible models, and can their positive witnesses and countermodels survive a change of representation?",
+    "guide": "Interactions.md",
+    "sources": [
+      "bendik-meel-2021"
+    ],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Logic.ConditionalCalculus": {
+    "scope": "CK with propositional tautologies, modus ponens, RCEA and finite RCK uses extensional selections. The ID and MP extensions add entire schemata.",
+    "reviewQuestion": "Is a proposed rule valid under arbitrary selections or does it require success, centering or a ranking?",
+    "guide": "LogicCompletion.md",
+    "sources": [
+      "herzig-1996",
+      "sep-counterfactuals",
+      "olivetti-2004"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Conditionals": {
+    "scope": "One case fixes a point, an antecedent and a consequent. Tests use all worlds, the closest antecedent worlds by natural-number rank, or only the point. Strict separations use a particular three-world ranking.",
+    "reviewQuestion": "Would restricting strict implication to accessible worlds change the flatness characterization when some antecedent worlds are inaccessible?",
+    "guide": "Interactions.md",
+    "sources": [
+      "lewis-1973",
+      "sep-counterfactuals",
+      "stalnaker-1968",
+      "lewis-comparative-1973"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Counterfactual": {
+    "scope": "Selection sets can be empty, singletons or tied. Conditional excluded middle tests all consequents. Natural-number ranks ensure attainment for satisfiable antecedents.",
+    "reviewQuestion": "Is existence of a closest world independently justified before interpreting conditional excluded middle as a uniqueness claim?",
+    "guide": "Models.md",
+    "sources": [
+      "lewis-1973",
+      "sep-counterfactuals",
+      "sep-counterfactuals-debates",
+      "stalnaker-1968",
+      "lewis-comparative-1973"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Logic.Defeasible": {
+    "scope": "A row of a conditional selection determines defeasible consequence. Rules are compared on full sets of world predicates and connected to one-step revision.",
+    "reviewQuestion": "Which conclusions survive additional information, and when is the selection permitted to be empty?",
+    "guide": "LogicCompletion.md",
+    "sources": [
+      "klm-1990",
+      "lehmann-magidor-1992",
+      "sep-logic-belief-revision"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Determination": {
+    "scope": "Equality of base observations must imply equality of target observations. Factorization recovers the target on the image of the base, including cases with unobserved codomain values.",
+    "reviewQuestion": "Does a claim of determination here also require an effective recovery procedure, an explanatory relation or a causal mechanism?",
+    "guide": "Models.md",
+    "sources": [
+      "sep-causal-models",
+      "sep-supervenience",
+      "kim-1993"
+    ],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Logic.Disjunctive": {
+    "kind": "comparison",
+    "scope": "Among regular choices rational monotonicity implies that a conclusion accepted on a union is accepted on at least one disjunct. Even among cumulative regular choices on three points the converse fails.",
+    "reviewQuestion": "Does requiring cumulativity eliminate the separating model?",
+    "guide": "DerivationCases.md",
+    "sources": [
+      "lehmann-magidor-1992"
+    ]
+  },
+  "PhilLib.Logic.FirstOrder": {
+    "scope": "First-order terms and binders have arity-indexed symbols, total functions and equality. A quantifier range can be specified separately.",
+    "reviewQuestion": "Which variables survive a substitution under a quantifier, and must an object domain be inhabited?",
+    "guide": "LogicP2.md",
+    "sources": [
+      "sep-logic-classical",
+      "kracht-2001",
+      "from-2017"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Logic.Frames": {
+    "scope": "All predicates of worlds are available to test T, D, B, 4 and 5 against frame properties. S4 and S5 constrain the relation supplied to each result.",
+    "reviewQuestion": "Can the target language express the singleton or successor-set predicates used to recover a frame condition from schema validity?",
+    "guide": "Models.md",
+    "sources": [
+      "kripke-1963",
+      "sep-logic-modal",
+      "benzmuller-2015"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Logic.Free": {
+    "scope": "Terms take outer values. Positive, strict negative and strong Kleene neutral policies differ on atomic formulas when some argument lies outside the quantifier range.",
+    "reviewQuestion": "Does a term count as denoting, and which reading of predication and identity supports the inference?",
+    "guide": "LogicP2.md",
+    "sources": [
+      "sep-logic-free",
+      "sep-logic-classical",
+      "pavlovic-2021",
+      "assadian-2024"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Goedel": {
+    "scope": "Translate propositional forcing into S4 semantics on the same preorder. The modal side admits arbitrary valuations.",
+    "reviewQuestion": "Is a claim about truth at a point, semantic consequence, frame validity or derivability?",
+    "guide": "LogicP2.md",
+    "sources": [
+      "schurz-2021",
+      "sep-logic-intuitionistic",
+      "sep-logic-modal",
+      "almeida-2024",
+      "lavicka-2022"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Interactions": {
+    "scope": "Transfer theorems identify a ranking for revision and conditionals or a relation across modal readings. Strict comparisons with S5 use frames with two worlds.",
+    "reviewQuestion": "What justifies identifying the ordering of epistemic plausibility with counterfactual similarity in the proposed application?",
+    "guide": "Interactions.md",
+    "sources": [
+      "sep-counterfactuals",
+      "sep-fitch-paradox",
+      "sep-logic-belief-revision",
+      "sep-logic-deontic",
+      "sep-logic-modal",
+      "benzmuller-2015",
+      "tennant-2001"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Intuitionistic": {
+    "scope": "Persistent valuations on preorders interpret intuitionistic implication, negation and intermediate schemata. Counterframes use four stages.",
+    "reviewQuestion": "Does each condition constrain a whole frame, a cone above one stage or just one valuation?",
+    "guide": "LogicP2.md",
+    "sources": [
+      "sep-logic-intuitionistic",
+      "jankov-1968",
+      "sorbi-2015",
+      "robles-2021",
+      "lavicka-2022"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Limit": {
+    "scope": "Compare threshold and minimum readings of counterfactuals on a total preorder, including approaching sequences without a nearest antecedent world.",
+    "reviewQuestion": "Does a tie-free order suffice for conditional excluded middle without a limit assumption?",
+    "kind": "comparison",
+    "sources": [
+      "sep-counterfactuals",
+      "sep-counterfactuals-debates",
+      "lewis-comparative-1973"
+    ],
+    "guide": "MeaningReview.md"
+  },
+  "PhilLib.Logic.LinearTime": {
+    "scope": "The live positions of a trace form a nonempty initial segment of natural time. Strong next and inclusive until generate the temporal syntax.",
+    "reviewQuestion": "Does the interpretation quantify over the present position, and can it reach a terminal index?",
+    "guide": "LogicCompletion.md",
+    "sources": [
+      "sep-logic-temporal",
+      "degiacomo-vardi-2013"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.ManyValued": {
+    "scope": "Classical logic, K3, LP and FDE vary admissible atomic support pairs for negation, conjunction and disjunction. Single-conclusion consequence preserves positive support. Separations use two atoms.",
+    "reviewQuestion": "Would a conditional connective or a different standard of designated values change the inclusion relations between the four consequence relations?",
+    "guide": "BeliefChange.md",
+    "sources": [
+      "blomet-egre-2024",
+      "sep-liar-paradox",
+      "sep-logic-paraconsistent",
+      "sep-truth-values",
+      "hazen-pelletier-2019",
+      "moore-2021"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.MinimalConflict": {
+    "scope": "An indexed family of predicates on the background models is tested by deleting individual commitments. The family can be infinite.",
+    "reviewQuestion": "Which assumptions are fixed as background, and which may be removed independently? Inclusion minimality depends on that choice.",
+    "guide": "Background.md",
+    "sources": [
+      "bendik-meel-2021",
+      "gamba-2021"
+    ],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Logic.MixedStandards": {
+    "scope": "Vary the premise and conclusion standards on one Strong Kleene matrix and compare detachment under two choices of conditional.",
+    "reviewQuestion": "Which distinctions depend on the middle value, and which depend on how it is designated?",
+    "kind": "comparison",
+    "sources": [
+      "blomet-egre-2024",
+      "sep-logic-paraconsistent",
+      "hazen-pelletier-2019"
+    ],
+    "guide": "MeaningReview.md"
+  },
+  "PhilLib.Logic.ModalSystems": {
+    "scope": "Hilbert extensions use all substitution instances of the designated additional schemata. Frame tests and comparisons of actual derivations are distinguished.",
+    "reviewQuestion": "Which inclusions use a derivation, and which nonderivability claims depend on soundness?",
+    "guide": "LogicP2.md",
+    "sources": [
+      "sep-logic-modal",
+      "blackburn-2001",
+      "benzmuller-2015"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.ModalTranslation": {
+    "scope": "A unary modal language is interpreted at a point or throughout a model with a fixed world type. Additional Hilbert axioms are global. Vocabulary maps are simultaneous substitutions.",
+    "reviewQuestion": "Are extra formulas local hypotheses or globally valid axioms? Can the proposed translation distinguish every source valuation?",
+    "guide": "Semantics.md",
+    "sources": [
+      "blackburn-2001",
+      "sep-logic-modal",
+      "jerabek-2009",
+      "bacon-2022"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Paraconsistency": {
+    "scope": "Compare LP, FDE, K3 and classical support semantics on one syntax. Relate the one-premise FDE fragment to basic relevant implication.",
+    "reviewQuestion": "Is the connective interpreted materially, and is explosion being compared with a structural rule or with another sequent?",
+    "guide": "LogicCompletion.md",
+    "sources": [
+      "sep-logic-paraconsistent",
+      "sep-logic-relevance",
+      "berto-jago-2019",
+      "priest-2006",
+      "standefer-2025",
+      "moore-2021"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.ProofSystem": {
+    "scope": "A Hilbert calculus combines classical tautologies, K, extra axioms, modus ponens and necessitation. Soundness assumes global validity of the extra axioms under the given interpretation.",
+    "reviewQuestion": "Is a premise used under necessitation justified at every world or merely at the evaluation point?",
+    "guide": "Models.md",
+    "sources": [
+      "sep-logic-modal",
+      "jerabek-2009",
+      "benzmuller-2015"
+    ],
+    "kind": "infrastructure"
+  },
+  "PhilLib.Logic.Quantified": {
+    "scope": "Objects retain their identities across worlds. Existence restricts local quantifiers, while predicates range over the outer domain. Domain constancy is tested along accessible edges.",
+    "reviewQuestion": "Does the target account assign truth conditions to predications about an object absent at the world of evaluation?",
+    "guide": "Interactions.md",
+    "sources": [
+      "barcan-1946",
+      "schwarz-modal",
+      "sep-logic-modal",
+      "lyon-2023"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Logic.RankingAgreement": {
+    "kind": "comparison",
+    "scope": "Matching ties suffice for two equivalences between ranked conditionals and revision. With two distinct worlds and an injection into natural numbers, strict-conditional agreement conflicts with decisiveness under matching ties. Freeing the two rankings yields independence.",
+    "reviewQuestion": "How much agreement between similarity and plausibility suffices for the conflict?",
+    "guide": "DerivationCases.md",
+    "sources": [
+      "lewis-1973",
+      "agm-1985"
+    ]
+  },
+  "PhilLib.Logic.Relevance": {
+    "scope": "Simplified Routley–Meyer semantics for B on pointed frames with a diagonal at the designated point and an involutive star.",
+    "reviewQuestion": "Does a proposed inference require the designated point to be normal or fixed by star?",
+    "guide": "LogicCompletion.md",
+    "sources": [
+      "berto-jago-2019",
+      "sep-logic-relevance",
+      "restall-1993",
+      "standefer-2026"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.RestrictedFitch": {
+    "scope": "Compare factual and unrestricted knowability with distinct epistemic and possibility relations.",
+    "reviewQuestion": "Which closure condition reinstates the Fitch inference in a restricted vocabulary?",
+    "kind": "comparison",
+    "sources": [
+      "tennant-2001",
+      "sep-fitch-paradox"
+    ],
+    "guide": "MeaningDepth.md"
+  },
+  "PhilLib.Logic.SelectionMaps": {
+    "kind": "comparison",
+    "scope": "Selection size, global modal consequence and the image of a bounded map.",
+    "reviewQuestion": "Does an existence or coverage condition enter the converse implication?",
+    "guide": "CoreRelations.md",
+    "sources": [
+      "stalnaker-1968",
+      "sep-counterfactuals",
+      "blackburn-2001",
+      "sep-logic-modal",
+      "lewis-comparative-1973",
+      "mossakowski-kutz-2011",
+      "goranko-otto-2007",
+      "lavicka-2022"
+    ]
+  },
+  "PhilLib.Logic.TemporalApplications": {
+    "scope": "Two applications use separate temporal carriers for inventories at dates and truth revisions at finite stages.",
+    "reviewQuestion": "Is the relevant ordering connected, and does stabilization refer to a single run or all hypotheses?",
+    "guide": "LogicCompletion.md",
+    "sources": [
+      "sep-logic-temporal",
+      "sep-time",
+      "belnap-1982"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Tense": {
+    "scope": "Prior tense operators and a Hilbert calculus for Kt share one relation. Additional frame principles are isolated from the base calculus.",
+    "reviewQuestion": "Which temporal assumptions are required to move between the two directions of time?",
+    "guide": "LogicCompletion.md",
+    "sources": [
+      "sep-logic-temporal",
+      "wolter-1998",
+      "jongh-2004"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Logic.Time": {
+    "scope": "A future cone at one moment represents histories by indexed maximal chains covering its nodes. Modal comparisons quantify over these histories and arbitrary node events.",
+    "reviewQuestion": "Can omitted maximal histories change the interpretation of inevitability even when the represented histories cover every future node?",
+    "guide": "Time.md",
+    "sources": [
+      "sep-branching-time",
+      "sep-logic-temporal",
+      "rumberg-2023",
+      "thomason-2007"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaethics.Embedding": {
+    "scope": "Mixed factual and normative syntax with complete world-standard pairs and nonempty sets representing partial commitments.",
+    "reviewQuestion": "Can the content of a normative antecedent stay fixed when it occurs without assertoric force?",
+    "kind": "comparison",
+    "sources": [
+      "sep-moral-cognitivism",
+      "geach-1965",
+      "gibbard-2003"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Metaethics.Partial": {
+    "kind": "comparison",
+    "scope": "Positive predications with missing verdicts.",
+    "reviewQuestion": "Where is totality needed to get from failure to error?",
+    "guide": "PracticeReview.md",
+    "sources": [
+      "mackie-1977",
+      "sep-moral-cognitivism"
+    ]
+  },
+  "PhilLib.Metaethics.Realism": {
+    "scope": "Bivalent reports about positive moral predications at a fixed factual background, with possible variation in standards and practical force.",
+    "reviewQuestion": "Does the reading require cognitive expression, some true reports, and independence of standards?",
+    "kind": "comparison",
+    "sources": [
+      "sep-moral-realism",
+      "sep-moral-anti-realism",
+      "sep-moral-cognitivism",
+      "mackie-1977",
+      "railton-1986",
+      "ayer-language-truth-and"
+    ],
+    "guide": "Agency.md"
+  },
+  "PhilLib.Metaphysics.Actualism": {
+    "scope": "Local occurrence and the range of quantification are distinguished. All local occupants count and all counted objects occur at some index.",
+    "reviewQuestion": "Does the argument rely on just one nonlocal witness, an exhaustive domain of possible individuals or a metaphysical interpretation of the semantics?",
+    "guide": "MetaphysicsCompletion.md",
+    "sources": [
+      "sep-possibilism-actualism",
+      "linsky-1994"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Atomism": {
+    "scope": "Parthood is a partial order. Atoms have no proper parts. A model of nonempty regions of natural numbers distinguishes the existence of atomic parts from well-founded descent.",
+    "reviewQuestion": "Does the intended atomism require every descending chain to terminate, or only that each object have an atomic part somewhere below it?",
+    "guide": "Bridges.md",
+    "sources": [
+      "sep-fundamentality",
+      "sep-mereology",
+      "sider-gunk-1993",
+      "dixon-2020"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.BinaryParts": {
+    "scope": "A binary tree of regions with strong supplementation, atomlessness and the fusion of each sibling pair.",
+    "reviewQuestion": "Is atomlessness consistent with strong supplementation?",
+    "guide": "OntologyDepth.md",
+    "sources": [
+      "sider-gunk-1993",
+      "sep-mereology"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Causation": {
+    "scope": "Two independently settable binary inputs determine a binary outcome. But-for dependence, difference under a contingency and sufficiency concern the positive event. Only the other input varies as a contingency.",
+    "reviewQuestion": "Which nonactual settings of the other input count as permissible contingencies for the proposed causal judgment?",
+    "guide": "Bridges.md",
+    "sources": [
+      "halpern-2015",
+      "sep-causal-models",
+      "sep-causation-regularity"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.CauseMembership": {
+    "scope": "Minimal changes to two independently settable inputs with Boolean outcome and a possibly multivalued second input.",
+    "reviewQuestion": "Is the proposed event a singleton cause or a member of a minimal conjunction?",
+    "guide": "OntologyReview.md",
+    "sources": [
+      "halpern-2015"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Constitution": {
+    "scope": "A constitution relation, a pair of rigidly designated objects and optional material profiles separate present coincidence, agreement over time and agreement across worlds.",
+    "reviewQuestion": "Does the intended constitution criterion identify objects from their actual profiles, or allow modal and other grounds of distinction?",
+    "guide": "MetaphysP2.md",
+    "sources": [
+      "sep-material-constitution",
+      "gibbard-1975"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Counterpart": {
+    "scope": "One subject is evaluated using a relation to candidates inhabiting the target world. The identity comparison uses the same occurrence guard and the same atlas.",
+    "reviewQuestion": "What happens if more than one counterpart is eligible or if the subject itself is absent from the target world?",
+    "guide": "MetaphysicsCompletion.md",
+    "sources": [
+      "lewis-1968",
+      "sep-identity-transworld"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Dependence": {
+    "scope": "World-indexed existence on an outer domain supports rigid, generic and one-sided existential necessitation. Role eligibility may vary independently of existence.",
+    "reviewQuestion": "Does a role remain fixed across worlds, and must the dependent have a possible instance?",
+    "guide": "MetaphysP2.md",
+    "sources": [
+      "sep-dependence-ontological",
+      "koslicki-2018"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Essence": {
+    "scope": "Property labels carry extension profiles separately from primitive judgments of essence. Conditional and categorical modal tests differ at worlds lacking the subject.",
+    "reviewQuestion": "Which existence assumptions and judgments of essence enter the singleton objection independently?",
+    "guide": "MetaphysP2.md",
+    "sources": [
+      "fine-1994",
+      "sep-essential-accidental",
+      "plantinga-1976",
+      "zalta-2006"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.FissionScope": {
+    "scope": "Directed links between dated stages generate chains and undirected walks. Identity labels must separate contemporaries. Sufficiency and exact representation impose different requirements on the labels.",
+    "reviewQuestion": "Does the interpretation justify a single stage per person and date? Are missing intermediate stages genuine gaps or a consequence of the temporal resolution?",
+    "guide": "FissionScope.md",
+    "sources": [
+      "francescotti-2008",
+      "parfit-1984",
+      "sep-identity-ethics",
+      "sep-identity-personal"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.FoundationsAndParts": {
+    "kind": "comparison",
+    "scope": "Well-foundedness, overlap, and existence of fusions.",
+    "reviewQuestion": "Which existence assumptions are independent of structural uniqueness?",
+    "guide": "CoreRelations.md",
+    "sources": [
+      "sep-fundamentality",
+      "sep-grounding",
+      "sep-mereology",
+      "rabin-rabern-2016",
+      "blumson-2021"
+    ]
+  },
+  "PhilLib.Metaphysics.Grounding": {
+    "scope": "Binary partial grounding relates facts. Transitivity and well-foundedness are explicit premises for tracing a fact to a fundamental one. Reverse natural-number order witnesses infinite regress.",
+    "reviewQuestion": "Does a single fundamental partial ground supply what the philosophical claim requires, or does that claim require a complete grounding explanation?",
+    "guide": "Models.md",
+    "sources": [
+      "sep-fundamentality",
+      "sep-grounding",
+      "schaffer-2009"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Metaphysics.Identity": {
+    "scope": "Indiscernibility is relative to a family of unary tests. Families may include individual thisnesses or only predicates invariant under all automorphisms of a given binary relation.",
+    "reviewQuestion": "Should weak relational discernibility count when no admissible unary property separates the two objects?",
+    "guide": "Bridges.md",
+    "sources": [
+      "black-1952",
+      "sep-identity-indiscernible",
+      "sep-medieval-haecceity",
+      "blumson-2021"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Laws": {
+    "scope": "The language consists of universal predicate inclusions. A ranking compares true candidate systems. A relation of necessitation is given independently.",
+    "reviewQuestion": "What additional assumptions connect system membership or governing relations to actual regularities?",
+    "guide": "MetaphysicsCompletion.md",
+    "sources": [
+      "sep-laws-of-nature",
+      "lewis-1983",
+      "lewis-1994"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Mereology": {
+    "scope": "Parthood is reflexive, transitive and antisymmetric. Overlap means sharing a part. Strong supplementation supports recovery from overlap profiles and uniqueness of any existing fusion.",
+    "reviewQuestion": "Would the intended account allow a universal null part, which would make every pair overlap under the current definition?",
+    "guide": "Models.md",
+    "sources": [
+      "sep-mereology",
+      "smid-2021"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Metaphysics.Nominalism": {
+    "scope": "One family of classifications consists of extensions of supplied predicates. Another consists of maximal pairwise resemblance communities.",
+    "reviewQuestion": "Do the two constructions classify exactly the same collections of particulars? What if predicates are nested or resemblance arises in different respects?",
+    "guide": "MetaphysicsCompletion.md",
+    "sources": [
+      "sep-nominalism-metaphysics",
+      "rodriguez-pereyra-1999",
+      "rodriguez-pereyra-2002"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Persistence": {
+    "scope": "A persisting subject has atemporal parts with nonempty lifespans included in those of their wholes. Slices must cover the parts present at the specified instant.",
+    "reviewQuestion": "Does the reading allow a fixed inventory of atemporal parts, and which assumptions ensure that overlap fusion covers every instant?",
+    "guide": "MetaphysP2.md",
+    "sources": [
+      "sider-1997",
+      "sep-temporal-parts"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.PersonalIdentity": {
+    "scope": "Dated stages share an identity exactly when their person labels agree. Psychological continuity is a nonempty finite chain of directed connections. Separate examples test fission, fusion and delayed competition.",
+    "reviewQuestion": "Should one person be restricted to a single stage at each date, and what causal or psychological evidence licenses an edge between stages?",
+    "guide": "PersonalIdentity.md",
+    "sources": [
+      "parfit-1984",
+      "reid-1785",
+      "sep-identity-ethics",
+      "sep-identity-personal",
+      "francescotti-2008"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Metaphysics.Qualities": {
+    "scope": "A bearer-quality relation and an equivalence of exact resemblance support bundle tests before and after taking resemblance classes.",
+    "reviewQuestion": "Are qualities particular to one bearer, numerically common to many, or individuated more finely than exact resemblance?",
+    "guide": "MetaphysP2.md",
+    "sources": [
+      "sep-properties",
+      "sep-tropes",
+      "williams-1953"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.RootedDescent": {
+    "scope": "Access to fundamental grounds and the stronger exclusion of endless descent.",
+    "reviewQuestion": "Must every route down the relation reach a foundation?",
+    "guide": "OntologyReview.md",
+    "sources": [
+      "schaffer-2009",
+      "sep-grounding",
+      "rabin-rabern-2016"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.StageGrowth": {
+    "kind": "comparison",
+    "scope": "Stages along one history. Freshness, persistence and proper inclusion of the represented ranges are distinct demands.",
+    "reviewQuestion": "Is strict expansion over each prior stage enough to add an entity never present before?",
+    "guide": "OntologyDepth.md",
+    "sources": [
+      "loss-2021"
+    ]
+  },
+  "PhilLib.Metaphysics.Substance": {
+    "scope": "A history assigns a bearer and a date to each record. A same-kind criterion is tested separately from qualitative profiles.",
+    "reviewQuestion": "Which kinds must apply throughout the career, and can a qualitative change establish loss of the bearer?",
+    "guide": "MetaphysicsCompletion.md",
+    "sources": [
+      "sep-substance",
+      "wiggins-1967"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.TemporalOntology": {
+    "scope": "Only temporal individuals are represented. A time of location is distinguished from membership in the unrestricted inventory at a date.",
+    "reviewQuestion": "Which assumptions allow a tensed existential to be witnessed by something in the present inventory?",
+    "guide": "MetaphysicsCompletion.md",
+    "sources": [
+      "sep-time",
+      "loss-2021"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Metaphysics.Worlds": {
+    "scope": "Inhabited worlds are extensional by their individual members. A primitive tie and membership represent the connectedness and maximality conditions on concrete worlds.",
+    "reviewQuestion": "Does a statement concern membership in concrete worlds, the status of all inhabitants or a relation of modal accessibility?",
+    "guide": "MetaphysicsCompletion.md",
+    "sources": [
+      "sep-possible-worlds",
+      "lewis-1968",
+      "lewis-1986"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.CoCauses": {
+    "scope": "Permitting selected pairs of sufficient causes while preserving causal closure for a single effect.",
+    "reviewQuestion": "Which overdetermining causes count as permissible exceptions?",
+    "guide": "OntologyReview.md",
+    "sources": [
+      "sep-mental-causation",
+      "kim-1989"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.Elimination": {
+    "scope": "Compare failed descriptive theories, indeterminate reference and local identification with a successor vocabulary.",
+    "reviewQuestion": "Must disagreement among assignments destroy reference, or could a causal history select the intended referent?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-materialism-eliminative",
+      "lewis-terms-1970"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.Exclusion": {
+    "scope": "Sufficient causes of a single physical effect and one proposed sufficient kind across cases.",
+    "reviewQuestion": "Is causal exclusion imposed on independent competitors, on tokens, or across levels of description?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-mental-causation",
+      "sep-functionalism",
+      "putnam-1967",
+      "kim-1989"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.Global": {
+    "scope": "Worlds share individuals with unary physical and mental profiles. Global comparisons use fixed labels, every physical matching, one joint matching or separate matchings. Small Boolean models separate the tests.",
+    "reviewQuestion": "Would matching spatial or other relational structure rule out any of the profile-preserving permutations used by the countermodels?",
+    "guide": "Bridges.md",
+    "sources": [
+      "sep-supervenience",
+      "shagrir-2002"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.Identity": {
+    "scope": "Distinguish particular bearers, instantiated property kinds and sufficient physical realizers.",
+    "reviewQuestion": "Which kinds are legitimately physical, and over what range of bearers must a realizer suffice?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-dualism",
+      "sep-physicalism",
+      "sep-mind-identity",
+      "descartes-1641",
+      "kim-1989",
+      "chalmers-1995"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.JointReference": {
+    "scope": "Global assignment of reference compared to the values shared by all exact realizations of a theory.",
+    "reviewQuestion": "Can a term keep a denotation when another term has multiple admissible values?",
+    "guide": "OntologyDepth.md",
+    "sources": [
+      "lewis-terms-1970"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.RealizationLaws": {
+    "scope": "Compare class-relative sufficiency, an unqualified realizer and a structure-specific biconditional over admissible occurrences.",
+    "reviewQuestion": "Can different instances of the same mental property require different physical realizer kinds?",
+    "guide": "OntologyDepth.md",
+    "sources": [
+      "kim-1989"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.Roles": {
+    "scope": "Compare deterministic machine roles, mental classifications, physical state partitions and individual supervenience.",
+    "reviewQuestion": "What changes when physical states are classified more coarsely or functional equivalence is made behavioral?",
+    "guide": "Empirical.md",
+    "sources": [
+      "putnam-1967",
+      "sep-functionalism",
+      "sep-mind-identity",
+      "sep-supervenience",
+      "moyer-2008"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Mind.Supervenience": {
+    "scope": "Physical and mental profiles share a fixed domain of individuals. Weak supervenience compares duplicates within each world. Strong supervenience also compares duplicates drawn from different worlds.",
+    "reviewQuestion": "Does enriching a physical profile with information that singles out its world make the transition from weak to strong supervenience philosophically trivial?",
+    "guide": "Models.md",
+    "sources": [
+      "sep-supervenience",
+      "moyer-2008"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Mind.WorldLabels": {
+    "scope": "Local assignment functions, uniformity across worlds and dependence on machine roles.",
+    "reviewQuestion": "Do labeling functions agree on profiles occurring in more than one world?",
+    "guide": "OntologyReview.md",
+    "sources": [
+      "moyer-2008",
+      "shagrir-2002"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.PhilosophyOfMathematics.Abstraction": {
+    "scope": "All unary predicates count as concepts. Quotienting by equinumerosity yields a separate type of numbers. A diagonal construction excludes a same-domain encoding of every extension.",
+    "reviewQuestion": "Does the historical interpretation require numbers to belong to the very same domain as the individuals counted?",
+    "guide": "Models.md",
+    "sources": [
+      "frege-reader-1997",
+      "sep-frege-theorem",
+      "sep-russell-paradox",
+      "frege-1884"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.PhilosophyOfMathematics.Access": {
+    "scope": "Object realism, abstractness, mind independence and the causal access objection.",
+    "reviewQuestion": "Does the proposed necessary condition on knowledge apply to knowledge of a mathematical object?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-platonism-mathematics",
+      "piazza-2009",
+      "benacerraf-1973"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.PhilosophyOfMathematics.Calculus": {
+    "scope": "Derivability, consistency and truth for a formal production game with signed tokens.",
+    "reviewQuestion": "Which rules are required before absence of absurdity has semantic consequences?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-formalism-mathematics",
+      "hilbert-1926"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.PhilosophyOfMathematics.Positions": {
+    "scope": "Generated pointed successor systems, transport of positions and invariance of numerical valuations.",
+    "reviewQuestion": "Does a shared structural position require literal identity of its implementations?",
+    "guide": "Institutions.md",
+    "sources": [
+      "dedekind-1888",
+      "sep-structuralism-mathematics"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.PhilosophyOfMathematics.Practice": {
+    "scope": "A mathematical community’s accepted sentences, allowable exceptions and the possibility of explaining reliability.",
+    "reviewQuestion": "Does the explanatory demand presuppose causal contact with a mathematical object?",
+    "guide": "OntologyReview.md",
+    "sources": [
+      "sep-platonism-mathematics",
+      "baras-2016"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.PhilosophyOfMathematics.Predecessor": {
+    "scope": "The deletion definition of predecessor for numbers abstracted by equinumerosity over a fixed domain.",
+    "reviewQuestion": "Does the domain provide fresh representatives for every proposed successor?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-frege-theorem",
+      "frege-1884"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.PhilosophyOfMathematics.Principles": {
+    "scope": "Abstraction criteria govern equality of outputs on concepts. Comparisons distinguish two operators with separate codomains from rival criteria imposed on a single relation.",
+    "reviewQuestion": "Is there a reason to require one identity criterion for both numbers and extensions when each operator can have its own range?",
+    "guide": "Interactions.md",
+    "sources": [
+      "sep-frege-theorem",
+      "sep-russell-paradox",
+      "frege-1893",
+      "walsh-2014",
+      "walsh-ebels-duggan-2015"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.PhilosophyOfMathematics.Witnesses": {
+    "scope": "Constant-domain witnesses in intuitionistic forcing, delayed verification and branching information.",
+    "reviewQuestion": "Does a method produce a witness now or only refute impossibility of finding one?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-intuitionism",
+      "sep-logic-intuitionistic",
+      "kripke-1965"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Politics.Distribution": {
+    "scope": "Priority among institutional requirements and distributive comparisons over two representative positions.",
+    "reviewQuestion": "Are primary goods and welfare evaluated by the same metric?",
+    "guide": "Institutions.md",
+    "sources": [
+      "rawls-1985",
+      "sep-justice-distributive",
+      "sep-equality",
+      "sen-1979"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Politics.Entitlement": {
+    "scope": "One holding traced through acquisition and a finite chain of purported transfers.",
+    "reviewQuestion": "How should rectification affect a later recipient of goods with a defective history?",
+    "guide": "Institutions.md",
+    "sources": [
+      "nozick-1974",
+      "sep-libertarianism"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Politics.Liberties": {
+    "scope": "A common schedule of basic liberties and approval by holders of diverse public reasons, compared with individual decisiveness.",
+    "reviewQuestion": "What guarantees practical exercise of the listed liberties, and who may count as a reasonable citizen?",
+    "guide": "Institutions.md",
+    "sources": [
+      "sep-rawls",
+      "rawls-1985",
+      "sen-1970"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Politics.Rectification": {
+    "kind": "comparison",
+    "scope": "Disagreement among admissible counterfactual reconstructions of title.",
+    "reviewQuestion": "Would the same person hold title under every eligible just history?",
+    "guide": "PracticeReview.md",
+    "sources": [
+      "nozick-1974"
+    ]
+  },
+  "PhilLib.Religion.Cosmological": {
+    "scope": "A restricted principle of sufficient reason and well-founded explanation for existing things, with a separate time order.",
+    "reviewQuestion": "Is a conclusion about a noncontingent explanans supported by transitivity, by well-foundedness or by a temporal assumption?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-cosmological-argument",
+      "sep-grounding",
+      "leibniz-1714"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Religion.Design": {
+    "scope": "Likelihood comparisons for a design hypothesis and a disjoint family of rival explanations of an observed pattern.",
+    "reviewQuestion": "Is the comparator one rival, the full complement or a mixture whose weights are uncertain?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-teleological-arguments",
+      "sep-confirmation",
+      "sober-2004"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Religion.Evil": {
+    "scope": "Distinguish the conflict involving a gratuitous evil from an evidential challenge with positive joint support.",
+    "reviewQuestion": "Is the premise that an evil occurs, that its permission lacks sufficient reason, or that it is comparatively unlikely?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-evil",
+      "sep-confirmation",
+      "rowe-1979",
+      "draper-1989"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Religion.Indifference": {
+    "scope": "Separate the likelihood advantage of indifference over theism from the effect of the evidence on theism against its full complement.",
+    "reviewQuestion": "When is the comparison with one rival enough to establish disconfirmation?",
+    "guide": "OntologyDepth.md",
+    "sources": [
+      "draper-1989"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Religion.Ontological": {
+    "scope": "The modal argument treats existence as a proposition. Local and global stability are separate assumptions. Symmetry and right Euclideanness license distinct inferences from possible necessity.",
+    "reviewQuestion": "What extra account of individuals and their persistence would justify passing from a necessary existential proposition to the necessary existence of a particular individual?",
+    "guide": "Ontological.md",
+    "sources": [
+      "plantinga-necessity-1978",
+      "sep-logic-modal",
+      "sep-ontological-arguments",
+      "benzmuller-2015",
+      "inwagen-2009"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Religion.Prevention": {
+    "scope": "Possible interventions, greater goods foregone and evils at least as bad allowed instead.",
+    "reviewQuestion": "Must a single plan avoid both costs for prevention to be free?",
+    "guide": "OntologyReview.md",
+    "sources": [
+      "rowe-1979",
+      "sep-evil"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Abduction": {
+    "scope": "Compare live candidates for a given sample, a unique winner, a quality threshold and full truth.",
+    "reviewQuestion": "Would the winning explanation survive adding a rival or demanding absolute merit?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-abduction",
+      "sep-constructive-empiricism",
+      "harman-1965"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Adequacy": {
+    "scope": "Agreement of a complete model with actuality, all observable answers or a recorded sample, plus distinct belief requirements.",
+    "reviewQuestion": "Does adequacy require one model fitting all appearances, and does accepting a theory demand belief about hidden answers?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-constructive-empiricism",
+      "sep-scientific-realism",
+      "van-fraassen-1980",
+      "fraassen-the-scientific-image"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Confirmation": {
+    "scope": "Four exact counts represent a hypothesis, its complement and evidence in a finite equiprobable space. Positive totals ensure meaningful comparisons of prior, posterior and likelihoods.",
+    "reviewQuestion": "When a cell has zero count, does this mean the combination is impossible in the model or merely absent from an observed sample?",
+    "guide": "Interactions.md",
+    "sources": [
+      "sep-confirmation",
+      "fitelson-2007"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Explanation": {
+    "scope": "A one-law semantic test of deductive-nomological explanation and an intervention-sensitive refinement.",
+    "reviewQuestion": "Which conditions distinguish the roles of lawhood, testability and direction in a successful deduction?",
+    "guide": "Empirical.md",
+    "sources": [
+      "hempel-oppenheim-1948",
+      "sep-hempel",
+      "sep-causal-models",
+      "woodward-2022"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Falsification": {
+    "scope": "A deductive prediction from a theory and an arbitrary family of auxiliaries, and tests of universal laws.",
+    "reviewQuestion": "Which premises are held fixed when an observation conflicts with a prediction?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-popper",
+      "popper-1959"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Graphs": {
+    "scope": "Structural parents and intervention in a deterministic three-node graph, with exact stratified identification.",
+    "reviewQuestion": "Does the observational assignment cover the target treatment in each stratum, and which structural functions may vary?",
+    "guide": "Empirical.md",
+    "sources": [
+      "sep-causal-models",
+      "pearl-2009",
+      "westreich-cole-2010"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Identification": {
+    "scope": "Equality of observational records induces an S5 information partition. Knowledge of a target means constancy on each cell and can be tested by arbitrary predicates on target values.",
+    "reviewQuestion": "Can the proposed observer distinguish every pair of target values, and can the observer exclude precisely the states with different records?",
+    "guide": "Bridges.md",
+    "sources": [
+      "pearl-2009",
+      "sep-causal-models",
+      "sep-logic-epistemic",
+      "sep-supervenience",
+      "aumann-1976",
+      "moyer-2008"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Intervention": {
+    "scope": "Deterministic equations assign a treatment and response for each background state. An intervention fixes treatment. The identification result assumes homogeneous responses and coverage of the requested treatment.",
+    "reviewQuestion": "Are complete records indexed by background state available, and what justifies treating the response to a fixed treatment as identical across states?",
+    "guide": "Models.md",
+    "sources": [
+      "pearl-2009",
+      "sep-causal-models"
+    ],
+    "kind": "reconstruction"
+  },
+  "PhilLib.Science.Mediation": {
+    "scope": "Separate a direct intervention contrast from a total change after substituting a mediator equation.",
+    "reviewQuestion": "Which variables are held fixed, and at what values?",
+    "guide": "KnowledgeDepth.md",
+    "sources": [
+      "pearl-2009"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.NicodDirect": {
+    "scope": "Separate support directly supplied by a positive instance from support mediated by pointwise equivalent presentations.",
+    "reviewQuestion": "Which support relation is required to ignore noninstances?",
+    "guide": "KnowledgeReview.md",
+    "sources": [
+      "nicod-1924",
+      "hempel-1945"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.RavenScope": {
+    "scope": "One law on four observation types is tested against a common seven-cell frequency model. Agreement means matching every positive verdict. Selection conditions on the observed object being nonblack.",
+    "reviewQuestion": "Does classifying an object before sampling change the evidence event? When does a failure to confirm conceal a negative update?",
+    "guide": "RavenScope.md",
+    "sources": [
+      "fitelson-hawthorne-2010",
+      "hempel-1945",
+      "sep-confirmation",
+      "sep-hempel",
+      "hawthorne-2010",
+      "quiggin-2025"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.Ravens": {
+    "scope": "Positive support rules compare contraposition with full pointwise invariance on an observation type. A two-object model tests Bayesian agreement for one law and one white-shoe observation.",
+    "reviewQuestion": "Which redescriptions preserve evidential support, especially when two laws agree by accident on the chosen observations?",
+    "guide": "Ravens.md",
+    "sources": [
+      "fitelson-hawthorne-2010",
+      "hempel-1945",
+      "sep-confirmation",
+      "sep-hempel",
+      "hawthorne-2010"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Science.StructuralAdequacy": {
+    "scope": "Structural fit on observable and full domains using one common permutation of a binary relational model.",
+    "reviewQuestion": "Are names fixed across models or may a single bijection represent the appearances?",
+    "guide": "KnowledgeReview.md",
+    "sources": [
+      "van-fraassen-1980",
+      "worrall-1989"
+    ],
+    "kind": "comparison"
+  },
+  "PhilLib.Social.Arrow": {
+    "kind": "comparison",
+    "scope": "Finite electorates with unrestricted strict ballots and weak social orderings represented by their strict parts.",
+    "reviewQuestion": "Which steps need a spare alternative and which steps need a finite electorate?",
+    "guide": "Choice.md",
+    "sources": [
+      "sep-social-choice",
+      "arrow-1950",
+      "list-polak-2010"
+    ]
+  },
+  "PhilLib.Social.Domain": {
+    "kind": "comparison",
+    "scope": "Three strict ballots on a common axis and the information in weak comparisons.",
+    "reviewQuestion": "Does the comparison use the same domain of individual rankings on both sides?",
+    "guide": "PracticeReview.md",
+    "sources": [
+      "black-1948",
+      "arrow-1950"
+    ]
+  },
+  "PhilLib.Social.Range": {
+    "kind": "comparison",
+    "scope": "Attainable alternatives, incentives outside the range and a two-outcome exception.",
+    "reviewQuestion": "Which candidates have to be counted for the dictatorship conclusion?",
+    "guide": "Choice.md",
+    "sources": [
+      "gibbard-1973",
+      "sep-social-choice"
+    ]
+  },
+  "PhilLib.Social.Strategy": {
+    "kind": "comparison",
+    "scope": "Resolute choice on unrestricted strict profiles, with an explicit reduction from incentives to social comparisons.",
+    "reviewQuestion": "Why do the binary contest winners define an ordered and independent social preference?",
+    "guide": "Choice.md",
+    "sources": [
+      "gibbard-1973",
+      "sep-social-choice"
+    ]
+  },
+  "PhilLib.Social.WeakArrow": {
+    "kind": "comparison",
+    "scope": "A weak-order aggregation theorem with independence for the entire pair.",
+    "reviewQuestion": "Does decisiveness determine the social verdict when the deciding voter is indifferent?",
+    "guide": "PracticeDepth.md",
+    "sources": [
+      "arrow-1950"
+    ]
+  },
+  "PhilLib.Language.GodelSchmidt": {
+    "kind": "comparison",
+    "scope": "A naming chain with a teacher and a learner, separating discovery, public credit and a fresh naming.",
+    "reviewQuestion": "What changes if the final user does not intend to preserve the teacher’s reference?",
+    "guide": "CaseFidelity.md",
+    "sources": [
+      "kripke-1980"
+    ]
+  },
+  "PhilLib.Decision.SleepingBeauty": {
+    "kind": "comparison",
+    "scope": "Waking and Monday credences on three centered possibilities under two rival policies for a fair toss.",
+    "reviewQuestion": "Can both assignments of one half survive positive weight on Tuesday?",
+    "guide": "CaseFidelity.md",
+    "sources": [
+      "elga-2000",
+      "lewis-2001"
+    ]
+  },
+  "PhilLib.Mind.Mary": {
+    "kind": "comparison",
+    "scope": "Acquired abilities, prior facts and first-person events in an informational reading of the knowledge argument.",
+    "reviewQuestion": "Does Mary learn a fact that already obtained, and how is it classified?",
+    "guide": "CaseFidelity.md",
+    "sources": [
+      "jackson-1982",
+      "jackson-1986",
+      "lewis-experience-1988"
+    ]
+  },
+  "PhilLib.Mind.ChineseRoom": {
+    "kind": "comparison",
+    "scope": "Formal execution, two restaurant stories and the attribution of understanding to an operator or a whole system.",
+    "reviewQuestion": "What licenses transfer of understanding from a memorized system to its operator?",
+    "guide": "CaseFidelity.md",
+    "sources": [
+      "searle-1980"
+    ]
+  },
+  "PhilLib.Metaphysics.Theseus": {
+    "kind": "comparison",
+    "scope": "Finite sequences of plank replacements with optional reassembly and competing constraints on identity through time.",
+    "reviewQuestion": "Which continuity demands conflict when both final hulls coexist?",
+    "guide": "CaseFidelity.md",
+    "sources": [
+      "plutarch-theseus",
+      "hobbes-1655"
+    ]
+  },
+  "PhilLib.Foundations.WitnessTransfer": {
+    "kind": "infrastructure",
+    "scope": "Exact image conditions for retaining counterexamples and sufficient translations of observational failures.",
+    "reviewQuestion": "Which models must occur in the new presentation for the particular inference or conflict to survive?",
+    "guide": "WitnessTransfer.md",
+    "sources": []
+  },
+  "PhilLib.Foundations.Alignment": {
+    "kind": "infrastructure",
+    "scope": "Partial and many-to-one alignments of model classes, agreement on matched cases and exact representation.",
+    "reviewQuestion": "Which missing models or collapsed distinctions matter for the verdict being transferred?",
+    "guide": "Alignment.md",
+    "sources": []
+  },
+  "PhilLib.Epistemology.Standards": {
+    "kind": "comparison",
+    "scope": "When process assessments on belief tokens admit a total propositional verdict determined by evidence.",
+    "reviewQuestion": "Does disagreement arise between evidence duplicates or already inside a single case?",
+    "guide": "Alignment.md",
+    "sources": [
+      "feldman-1985",
+      "goldman-1979",
+      "williamson-1997"
+    ]
+  },
+  "PhilLib.Language.Designation": {
+    "kind": "comparison",
+    "scope": "Encoding counterpart quantification by partial singular terms, with optional stability and total designation.",
+    "reviewQuestion": "Do alternative bearers, gaps or displaced counterparts prevent one term from representing the modal verdict?",
+    "guide": "Alignment.md",
+    "sources": [
+      "lewis-1968",
+      "kripke-1980"
+    ]
+  },
+  "PhilLib.Social.Preferences": {
+    "kind": "comparison",
+    "scope": "Weak rankings, ordinal ballots, maximization and expected utility on lotteries with equally weighted tickets.",
+    "reviewQuestion": "Which recovery claims depend on completeness, on a shared score or on the number of possible prizes?",
+    "guide": "Alignment.md",
+    "sources": [
+      "arrow-1950",
+      "anscombe-1963",
+      "portmore-2007"
+    ]
+  },
+  "PhilLib.Language.BeliefContent": {
+    "kind": "comparison",
+    "scope": "Belief reports across nonempty speaker views, sets of scientific alternatives and observation at one presented world.",
+    "reviewQuestion": "Which distinctions disappear when the language is restricted to projected descriptions?",
+    "guide": "Alignment.md",
+    "sources": [
+      "grice-1975",
+      "sauerland-2004",
+      "nozick-1981",
+      "van-fraassen-1980"
+    ]
+  },
+  "PhilLib.Logic.SupportSemantics": {
+    "kind": "comparison",
+    "scope": "A uniform satisfaction interface for four support semantics on sequents and the two directions connecting negation to lack of support.",
+    "reviewQuestion": "Under which valuations can metalinguistic rejection replace object-language negation?",
+    "guide": "Alignment.md",
+    "sources": [
+      "hazen-pelletier-2019",
+      "blomet-egre-2024"
+    ]
+  },
+  "PhilLib.Logic.AtomScope": {
+    "kind": "comparison",
+    "scope": "The dependence of positive-support consequence on vocabulary size in the constant-free fragment.",
+    "reviewQuestion": "Which separations rely on the ability to express a second independent atom?",
+    "guide": "Alignment.md",
+    "sources": [
+      "hazen-pelletier-2019",
+      "blomet-egre-2024"
+    ]
+  },
+  "PhilLib.Decision.DaySignal": {
+    "kind": "comparison",
+    "scope": "Centered conditioning on noisy day reports and uncentered accounting for a schedule of purchased tickets.",
+    "reviewQuestion": "Which comparisons survive a positive likelihood of an erroneous announcement or a change in the number of accepted bets?",
+    "guide": "Alignment.md",
+    "sources": [
+      "elga-2000",
+      "lewis-2001"
+    ]
+  },
+  "PhilLib.Foundations.Regions": {
+    "kind": "infrastructure",
+    "scope": "Logical meaning of the four occupancy constraints behind binary comparisons, including exactness and cross-carrier transfer.",
+    "reviewQuestion": "Which existence and exclusion claims follow from a comparison alone, and how much of the original class must remain represented?",
+    "guide": "Alignment.md",
+    "sources": []
+  }
+}

@@ -10,9 +10,11 @@ All interaction principles here quantify over the full algebra of propositions.
 
 namespace PhilLib.Epistemology
 
+universe u
+
 open Comparison
 
-variable {W : Type}
+variable {W : Type u}
 
 /-- A serial, transitive and right Euclidean doxastic frame. -/
 structure KD45 (R : Relation W) : Prop where
@@ -20,27 +22,28 @@ structure KD45 (R : Relation W) : Prop where
   trans : Frame.Transitive R
   euclidean : Frame.Euclidean R
 
+/-- Each known proposition is believed. -/
 def KnowledgeImpliesBelief (K B : Relation W) := ∀ p, Entails (Box K p) (Box B p)
+/-- Believing a proposition entails believing that one knows it. -/
 def BelievesKnowledge (K B : Relation W) := ∀ p, Entails (Box B p) (Box B (Box K p))
+/-- Each belief is known to be held. -/
 def KnowsBeliefs (K B : Relation W) := ∀ p, Entails (Box B p) (Box K (Box B p))
 
 /-- Knowledge entails belief exactly when every doxastic alternative is epistemically possible. -/
 theorem knowledge_belief_iff (K B : Relation W) :
     KnowledgeImpliesBelief K B ↔ ∀ w v, B w v → K w v :=
-  ⟨fun h w v hv => h (K w) w (fun _ hx => hx) v hv,
-    fun h _ w hk v hv => hk v (h w v hv)⟩
+  ⟨fun h w => (box_transfer_iff K B w w).mp (fun p => h p w),
+   fun h p w => (box_transfer_iff K B w w).mpr (h w) p⟩
 
 /-- Believing that one knows every belief is equivalent to closure along B-then-K paths. -/
 theorem believes_knowledge_iff (K B : Relation W) :
     BelievesKnowledge K B ↔ ∀ w v u, B w v → K v u → B w u :=
-  ⟨fun h w v u hv hu => h (B w) w (fun _ hx => hx) v hv u hu,
-    fun h _ w hb v hv u hu => hb u (h w v u hv hu)⟩
+  box_chain_iff B B K
 
 /-- Knowing one's beliefs reverses the order of the two relations in the frame condition. -/
 theorem knows_beliefs_iff (K B : Relation W) :
     KnowsBeliefs K B ↔ ∀ w v u, K w v → B v u → B w u :=
-  ⟨fun h w v u hv hu => h (B w) w (fun _ hx => hx) v hv u hu,
-    fun h _ w hb v hv u hu => hb u (h w v u hv hu)⟩
+  box_chain_iff B K B
 
 /-- Negative introspection for knowledge, consistency of belief, and two bridges force
 knowledge and belief to coincide. The reverse direction uses positive introspection. -/

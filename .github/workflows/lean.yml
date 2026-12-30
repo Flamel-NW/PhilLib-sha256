@@ -8,16 +8,53 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: leanprover/lean-action@v1
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Check public files and reachable history before building
+        run: |
+          node scripts/CheckPrivacy.mjs --history --all
+          node scripts/CheckPrivacy.mjs --source
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
         with:
           auto-config: false
           build: true
           test: true
-      - name: Check proof and comparison indexes
+      - name: Verify the public API, model catalog and offline documents
         run: |
           lake env lean scripts/Index.lean
+          node scripts/BuildDocs.mjs --check
+          node scripts/CheckCatalog.mjs
+          node scripts/CheckTopics.mjs
+          node scripts/SyncCounts.mjs
+          node scripts/CheckPaths.mjs --source
           node scripts/CheckExplorer.mjs
-          git diff --exit-code -- docs/Theorems.md docs/Comparisons.md docs/Explorer.html
+          lake env node scripts/CheckUniverses.mjs
+          lake env node scripts/CheckFinder.mjs --imports
+          node scripts/CheckReviewPackets.mjs
+          node scripts/PrepareReview.mjs --check
+          node scripts/CheckDistribution.mjs
+          node scripts/CheckGraph.mjs
+          node scripts/CheckMatrix.mjs
+          node scripts/ResearchInventory.mjs
+          node scripts/CheckRavenPrior.mjs
+          node scripts/CheckRightsPrior.mjs
+          lake env node scripts/CheckExamples.mjs
+          git diff --exit-code -- docs
+          test -z "$(git ls-files --others --exclude-standard -- docs)"
+      - name: Check the optional archive tool with temporary fixtures
+        run: python3 -B scripts/TestArchive.py
+      - name: Build the independent workshop
+        working-directory: examples/Workshop
+        run: |
+          lake update
+          lake build
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+      - name: Replay the Lean kernel
+        run: lake env leanchecker PhilLib
+      - name: Build the contributor exercise from a separate source tree
+        run: node scripts/TryTopic.mjs --check

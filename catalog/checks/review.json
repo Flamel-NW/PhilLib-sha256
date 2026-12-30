@@ -1,0 +1,716 @@
+[
+  {
+    "key": "PhilLib.SocialChoice.peaks_protect",
+    "basis": "primary",
+    "source": "black-1948",
+    "locator": "pp. 29–30, single-peaked preferences and the majority ordering",
+    "scope": "The proof fixes three voters. On infinite agendas absence of valleys need not yield a best alternative.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.peaks_protect",
+      "PhilLib.SocialChoice.last_obstruction",
+      "PhilLib.SocialChoice.protected_order",
+      "PhilLib.SocialChoice.peaks_order"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Condorcet.order_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "Individual ballot laws hold even for the cyclic profile. PhilLib supplies a positive example as well as that failure of collective order and uses its three-voter domain result to exclude every common single-peaked axis for the cycle.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Condorcet.order_strict",
+      "PhilLib.SocialChoice.Condorcet.cycle_excluded"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.strict_iia_iff",
+    "basis": "primary",
+    "source": "arrow-1950",
+    "locator": "Condition 3, agreement of individual orderings on the available alternatives",
+    "scope": "The strict theorem quantifies over full profiles. The weak separation is a local test on one voter and one pair.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.strict_iia_iff",
+      "PhilLib.SocialChoice.weak_iia"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.detach_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Deontic.DetachAt and Best, using Counterfactual.closest.",
+    "scope": "The rank is shared between unconditional and restricted optima. Taking the consequent to be the condition itself forces every optimum to satisfy a true condition. This also suffices by restriction. Admitting the singleton of the actual point as a condition forces every global optimum to equal it. The result need not transfer to arbitrary dyadic obligations.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Deontic.detach_iff",
+      "PhilLib.Deontic.unrestricted_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.dyadic_tell",
+    "basis": "primary",
+    "source": "ddl-hol",
+    "locator": "Section 2 and the Chisholm formalization in Figure 2",
+    "scope": "The argument compares ranked and monadic reconstructions. The cited encoding supplies the problem and a different dyadic framework.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Deontic.dyadic_tell",
+      "PhilLib.Deontic.scope_separation",
+      "PhilLib.Deontic.reparation_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Intention.same_plan",
+    "basis": "primary",
+    "source": "davidson-1963",
+    "locator": "Section I, switch, light and prowler example, reprint pp. 4–5",
+    "scope": "The case with an expected alert is a variant. Means closure is a modeling choice.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Intention.same_plan",
+      "PhilLib.Intention.plan_iff",
+      "PhilLib.Intention.foresight_iff",
+      "PhilLib.Intention.alert_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Complaints.equal_peak",
+    "basis": "primary",
+    "source": "scanlon-1998",
+    "locator": "Chapter 5, rescue cases and the explicit departure from the Complaint Model",
+    "scope": "Two nonempty disjoint groups face equal losses. No ranking of unequal claims or aggregation of trivial benefits is licensed.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Complaints.equal_peak",
+      "PhilLib.Complaints.count_iff",
+      "PhilLib.Complaints.numbers_iff",
+      "PhilLib.Complaints.rescue_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.bivalence_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "PhilLib separates belief expression and truth aptitude from totality. Total verdicts at all stances recover its bivalent test. Given propositional content, total verdicts at actuality alone turn absence of success into systematic actual falsity. Without this last premise a missing verdict is the other possibility. The gap alternative belongs to this semantics.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MoralClaims.bivalence_iff",
+      "PhilLib.MoralClaims.actual_error_iff",
+      "PhilLib.MoralClaims.missing_verdict"
+    ]
+  },
+  {
+    "key": "PhilLib.MoralClaims.gap_strict",
+    "basis": "primary",
+    "source": "mackie-1977",
+    "locator": "Chapter 1, discussion of the claim to objectivity and error theory",
+    "scope": "The witnesses are possible semantic treatments of positive claims. No attribution of a gap theory to Mackie is intended.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MoralClaims.gap_strict",
+      "PhilLib.MoralClaims.global_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Art.forget",
+    "basis": "primary",
+    "source": "levinson-1979",
+    "locator": "Formulation (R), indexed passage on proprietary right and intended regard",
+    "scope": "Seed works and approved modes of regard are fixed. Proprietary standing is supplied independently.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Art.forget",
+      "PhilLib.Art.preservation_iff",
+      "PhilLib.Art.standing_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Taste.anchor_iff",
+    "basis": "primary",
+    "source": "hume-1757",
+    "locator": "Paragraph identifying true judges and their joint verdict",
+    "scope": "The qualification predicate is given. Hume’s criteria are not reduced to an index test.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Taste.anchor_iff",
+      "PhilLib.Taste.qualified_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Title.secure_implies_possible",
+    "basis": "primary",
+    "source": "nozick-1974",
+    "locator": "Chapter 7, section I, pp. 150–153, acquisition, transfer and rectification",
+    "scope": "The admissible histories are supplied. Nozick motivates the problem and leaves the detailed rectification principle open.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Title.secure_implies_possible",
+      "PhilLib.Title.agreement_iff_unique",
+      "PhilLib.Title.secure_strict",
+      "PhilLib.Title.resale_no_cure"
+    ]
+  },
+  {
+    "key": "PhilLib.InferenceReliability.all_true",
+    "basis": "primary",
+    "source": "goldman-1979",
+    "locator": "Discussion of conditional reliability and clauses (6A)–(6B).",
+    "scope": "Goldman distinguishes the two standards. The numerical comparison and four witnesses are library constructions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.InferenceReliability.all_true",
+      "PhilLib.InferenceReliability.pooled",
+      "PhilLib.InferenceReliability.conditional_iff",
+      "PhilLib.InferenceReliability.unconditional_iff",
+      "PhilLib.InferenceReliability.independent"
+    ]
+  },
+  {
+    "key": "PhilLib.InferenceReliability.supported_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "Use the batch models, conditional_iff and filtering at unit threshold.",
+    "scope": "The finite batch can pass both rate tests with unjustified actual inputs. This gives strictness for the modeled sufficient condition. At a perfect threshold, success on every trial transfers to the nonempty eligible sublist, but failure on false inputs can prevent the reverse.",
+    "action": "retain",
+    "members": [
+      "PhilLib.InferenceReliability.supported_strict",
+      "PhilLib.InferenceReliability.perfect_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MethodTracking.constant_iff",
+    "basis": "primary",
+    "source": "nozick-1981",
+    "locator": "Ways and Methods, method-indexed clauses (1)–(4).",
+    "scope": "The nearest-world implementation of the continued-use antecedent is stipulated. In the example the true side selects only actuality.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MethodTracking.constant_iff",
+      "PhilLib.MethodTracking.ordinary_iff",
+      "PhilLib.MethodTracking.through_iff",
+      "PhilLib.MethodTracking.independent"
+    ]
+  },
+  {
+    "key": "PhilLib.MethodTracking.safety",
+    "basis": "primary",
+    "source": "sosa-apt",
+    "locator": "Section 5 on basis-relative safety and sensitivity.",
+    "scope": "The basis restriction motivates the new test. The radius and the implication involving a nearby counterexample are internal choices.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MethodTracking.safety",
+      "PhilLib.MethodTracking.safeguard",
+      "PhilLib.MethodTracking.safety_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.StructureFit.fixed",
+    "basis": "primary",
+    "source": "van-fraassen-1980",
+    "locator": "Chapter 3, pp. 43–46, embedding and empirical substructures.",
+    "scope": "The same-size model is a special case of structural matching. Embeddings into larger systems need additional maps.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.StructureFit.fixed",
+      "PhilLib.Science.StructureFit.closed_iff",
+      "PhilLib.Science.StructureFit.observable"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.StructureFit.reversed_fit",
+    "basis": "internal",
+    "source": null,
+    "locator": "Use swap to witness transfer and the observed ordered pair (false,true) to refute literal adequacy.",
+    "scope": "PhilLib permits one domain-preserving permutation for all queries. Swapping vertices aligns even the hidden loop, while the ordered pair of distinct vertices defeats literal fit. The identity permutation supplies the forward implication. Strictness depends on a singleton theory that omits the relabeled assignment.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.StructureFit.reversed_fit",
+      "PhilLib.Science.StructureFit.reversed_fails",
+      "PhilLib.Science.StructureFit.empirical_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Science.StructureFit.loopless_fit",
+    "basis": "primary",
+    "source": "worrall-1989",
+    "locator": "Discussion of Fresnel and Maxwell, especially the continuity of mathematical relations.",
+    "scope": "The paper motivates selective structural commitment. Neither finite network is attributed to Worrall.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Science.StructureFit.loopless_fit",
+      "PhilLib.Science.StructureFit.loopless_fails",
+      "PhilLib.Science.StructureFit.incomparable",
+      "PhilLib.Science.StructureFit.structural_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Nicod.extensive",
+    "basis": "primary",
+    "source": "nicod-1924",
+    "locator": "Hypothesis Concerning the Two Elementary Relations of a Fact to a Law, Confirmation and Invalidation.",
+    "scope": "The formalization considers only positive judgments. Absence of support alone cannot distinguish invalidation from neutrality.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Nicod.extensive",
+      "PhilLib.Nicod.invariant",
+      "PhilLib.Nicod.least",
+      "PhilLib.Nicod.fixed_iff",
+      "PhilLib.Nicod.transfer_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Nicod.strict",
+    "basis": "primary",
+    "source": "hempel-1945",
+    "locator": "§5, p. 14, S1–S3.",
+    "scope": "The white shoe adapts the first transfer. Strict inclusion for arbitrary laws uses both a positive instance and a noninstance, with unrestricted equivalent reformulations. PhilLib separates direct and total support to witness consistency, then adds the reverse inclusion to force a conflict between individually satisfiable requirements.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Nicod.strict",
+      "PhilLib.Nicod.shoe_strict",
+      "PhilLib.Nicod.two_rules",
+      "PhilLib.Nicod.feedback_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.ConditionalChoice.mass",
+    "basis": "primary",
+    "source": "nozick-1969",
+    "locator": "The conditional expected-utility calculation after the Dominance Principle.",
+    "scope": "Conditional evaluation motivates the normalization. The replication proof and counts in unequal are library constructions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.ConditionalChoice.mass",
+      "PhilLib.ConditionalChoice.scaled",
+      "PhilLib.ConditionalChoice.normalization",
+      "PhilLib.ConditionalChoice.raw_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.ConditionalChoice.natural",
+    "basis": "primary",
+    "source": "lewis-1981",
+    "locator": "Discussion of the partition of dependency hypotheses.",
+    "scope": "The structural intervention calculation realizes a restricted causal comparison with one specified response policy.",
+    "action": "retain",
+    "members": [
+      "PhilLib.ConditionalChoice.natural",
+      "PhilLib.ConditionalChoice.dominance",
+      "PhilLib.ConditionalChoice.sealed_iff",
+      "PhilLib.ConditionalChoice.reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.ConditionalChoice.mechanism_reversal",
+    "basis": "internal",
+    "source": null,
+    "locator": "Compare sealed and responsive at unequal using the natural observation identity.",
+    "scope": "The responsive device changes the contents after intervention while agreeing with the sealed device on the observed rows. The preference reversal follows from the two supplied mechanisms and unequal row counts. The responsive case changes the causal question.",
+    "action": "retain",
+    "members": [
+      "PhilLib.ConditionalChoice.mechanism_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.defeats",
+    "basis": "primary",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 424–425, the seven-foot example and Analysis 3.",
+    "scope": "The proof uses totality to turn exclusion from the threshold into strict comparative closeness.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Closeness.defeats",
+      "PhilLib.Closeness.to_minima"
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.limit_iff",
+    "basis": "primary",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 424–425, the seven-foot example and Analysis 3, and p. 428 on the smallest antecedent-permitting sphere.",
+    "scope": "Lewis permits antecedent worlds to approach without a closest instance. Lean isolates attainment for one antecedent and proves it governs agreement on every consequent. Natural rankings instantiate an attained special case.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Closeness.limit_iff",
+      "PhilLib.Closeness.ranked"
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.no_minimum",
+    "basis": "primary",
+    "source": "lewis-comparative-1973",
+    "locator": "Pp. 424–425, the height example and Analysis 3.",
+    "scope": "Changing the height example to a sequence indexed by natural numbers gives no minimum and a strict comparison with a false consequent as separator. Eventual truth here means truth on a whole tail of that sequence, a discrete version of the threshold condition.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Closeness.no_minimum",
+      "PhilLib.Closeness.stricter",
+      "PhilLib.Closeness.eventual"
+    ]
+  },
+  {
+    "key": "PhilLib.Closeness.no_ties",
+    "basis": "primary",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 421–425, ties in the musical example and rejection of the limit assumption.",
+    "scope": "Lewis separates uniqueness from attainment. The alternating even and odd changes are a Lean example witnessing failure of conditional excluded middle without distance ties. That example is internal.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Closeness.no_ties",
+      "PhilLib.Closeness.alternating"
+    ]
+  },
+  {
+    "key": "PhilLib.MixedStandards.strict_iff",
+    "basis": "primary",
+    "source": "blomet-egre-2024",
+    "locator": "Definitions 2.3–2.5 on matrix satisfaction.",
+    "scope": "The paper uses one matrix. Dualization bridges the separate encodings already in PhilLib.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MixedStandards.strict_iff",
+      "PhilLib.MixedStandards.twice",
+      "PhilLib.MixedStandards.dual_eval",
+      "PhilLib.MixedStandards.tolerant_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.MixedStandards.st_iff",
+    "basis": "primary",
+    "source": "blomet-egre-2024",
+    "locator": "Definitions 2.6–2.8, mixed satisfaction and validity.",
+    "scope": "Positive and negative support persist when a consistent valuation is extended to a classical one.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MixedStandards.st_iff",
+      "PhilLib.MixedStandards.all_gap",
+      "PhilLib.MixedStandards.ts_empty",
+      "PhilLib.MixedStandards.union_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.MixedStandards.closed",
+    "basis": "primary",
+    "source": "hazen-pelletier-2019",
+    "locator": "PDF pp. 10–11, designation argument and Table 3.",
+    "scope": "Table 3 gives exactly the operation used by PhilLib. The explicit comparison with material detachment ranges across four regimes. The outermost operator does not extend the formula datatype.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MixedStandards.closed",
+      "PhilLib.MixedStandards.deduction",
+      "PhilLib.MixedStandards.detaches",
+      "PhilLib.MixedStandards.nonexplosive",
+      "PhilLib.MixedStandards.detachable_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.PartialDesignation.guarded_iff",
+    "basis": "primary",
+    "source": "kripke-1980",
+    "locator": "Lecture I, pp. 48–49 and note 25 on p. 62.",
+    "scope": "The primary discussion separates rigidity from necessary existence. Partial denotation and matching guards are modeling choices.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.PartialDesignation.guarded_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.PartialDesignation.required_iff",
+    "basis": "primary",
+    "source": "kripke-1980",
+    "locator": "Lecture I, pp. 48–49, possible nonexistence of Nixon.",
+    "scope": "The witness leaves one world undefined and shows that preserving identity need not preserve designation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.PartialDesignation.required_iff",
+      "PhilLib.Language.PartialDesignation.disappearance"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.PartialDesignation.total_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Embed each bearer with some and compare the universal and identity relations.",
+    "scope": "Lean first takes total designation and universal access, making stability the earlier scope comparison. With identity access every total function is stable, even the varying identity function on two worlds. This strictness test depends on changing the access relation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.PartialDesignation.total_iff",
+      "PhilLib.Language.PartialDesignation.local_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.MaterialInference.monotone",
+    "basis": "primary",
+    "source": "brandom-2000",
+    "locator": "Chapter 1, Section V, PDF p. 63, and pp. 86–87 (PDF pp. 98–99) on nonmonotonicity.",
+    "scope": "Brandom motivates content-sensitive inference and rejects monotonicity in general. Lean derives monotonicity from premise inclusion and generalized cut. The representation theorem covers only that restricted fragment.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.MaterialInference.monotone",
+      "PhilLib.Language.MaterialInference.close",
+      "PhilLib.Language.MaterialInference.representation"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.MaterialInference.recovers",
+    "basis": "internal",
+    "source": null,
+    "locator": "Compare the rule taking a and b together to c with the practice generated from its unary restriction.",
+    "scope": "The extraction here presupposes a monotone practice. Generating from unary licenses recovers them and gives a lower bound. The rule from a and b jointly to c has only identity licenses on singletons, so this bound is strict. The derivation does not cover defeasible practices.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.MaterialInference.recovers",
+      "PhilLib.Language.MaterialInference.lower",
+      "PhilLib.Language.MaterialInference.singles",
+      "PhilLib.Language.MaterialInference.jointly_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Uptake.coordinates",
+    "basis": "primary",
+    "source": "austin-uptake",
+    "locator": "Lecture IX, p. 116, understanding meaning and force.",
+    "scope": "Austin motivates the distinction. A set of live interpretations and universal recognition are a formal precisification.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Uptake.coordinates",
+      "PhilLib.Language.Uptake.certain_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Uptake.command_iff",
+    "basis": "primary",
+    "source": "austin-uptake",
+    "locator": "Lecture IX, p. 116, securing uptake.",
+    "scope": "The example separates obtaining a desired result from understanding force.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Uptake.command_iff",
+      "PhilLib.Language.Uptake.content",
+      "PhilLib.Language.Uptake.misunderstanding"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Uptake.independence",
+    "basis": "internal",
+    "source": null,
+    "locator": "Vary authority and recognized force independently in the directive family.",
+    "scope": "The constructed directive keeps content recognition fixed while varying authority and whether the hearer hears a command or a request. This gives all four verdict combinations and makes the combined test strictly stronger. The model tests intended performances and leaves the status of failed attempts open.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.Uptake.independence",
+      "PhilLib.Language.Uptake.uptake_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.ladder_strict",
+    "basis": "primary",
+    "source": "rabin-rabern-2016",
+    "locator": "Draft pp. 9–10, the point plurality P and the descending sequence of segments before Definition 10, then Theorem 3.",
+    "scope": "Zero and the positive ranks encode the two routes in a single binary order. The proof of strictness checks the transitive closure chosen here. The foundation and infinite regress proofs reconstruct the source’s contrasting verdicts without its geometry.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Grounding.ladder_strict",
+      "PhilLib.Grounding.ladder_founded",
+      "PhilLib.Grounding.ladder_regress"
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.founded_strict",
+    "basis": "primary",
+    "source": "schaffer-2009",
+    "locator": "Page 376, partial and relative grounding, and the starting point condition on paths.",
+    "scope": "The example is a library countermodel to the converse, with arrows oriented from grounds to consequences.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Grounding.founded_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.CauseMembership.part_iff",
+    "basis": "primary",
+    "source": "halpern-2015",
+    "locator": "Section 2, AC1, AC2(am) and AC3, with the distinction between cause and part of a cause.",
+    "scope": "The response table is a restricted interpretation of the clauses.",
+    "action": "retain",
+    "members": [
+      "PhilLib.CauseMembership.part_iff",
+      "PhilLib.CauseMembership.alone_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.CauseMembership.binary_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Exhaust the two possible settings of Z and then introduce a further disabling setting.",
+    "scope": "The library compares positive contrast with membership among two independently manipulable inputs. Exhaustion of Boolean backgrounds establishes the equivalence. With a third value, one setting exposes X while another lets Z defeat the outcome alone. This strictness depends on the extra intervention.",
+    "action": "retain",
+    "members": [
+      "PhilLib.CauseMembership.binary_iff",
+      "PhilLib.CauseMembership.three_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.classify_weak",
+    "basis": "primary",
+    "source": "moyer-2008",
+    "locator": "Manuscript page 3, definitions of weak and strong supervenience and the functional presentation.",
+    "scope": "The overlap test is the formal reconstruction.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Supervenience.classify_weak",
+      "PhilLib.Supervenience.match_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.collapse_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Use labels coding the world and a separate two-world witness.",
+    "scope": "PhilLib quantifies over every Boolean assignment. Coding the world into the verdict refutes transfer exactly when a profile recurs across distinct worlds. The strict comparison uses a shared first bit in two worlds. Such arbitrary verdicts need not be admissible under the restrictions motivating Moyer’s collapse.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Supervenience.collapse_iff",
+      "PhilLib.Supervenience.strong_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.variable_labels",
+    "basis": "internal",
+    "source": null,
+    "locator": "Machine.latch, Supervenience.classify and variable_labels.",
+    "scope": "Cross-world agreement implies local consistency by taking the same world twice. Flipping the label of each role at one world preserves local consistency but defeats the converse even with identical transitions. This tests world-indexed assignments and allows the role-to-label rule itself to vary.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Supervenience.variable_labels"
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.absolute_iff",
+    "basis": "primary",
+    "source": "kim-1989",
+    "locator": "Pp. 43–45, partial causes and the proposed independent sufficient causes.",
+    "scope": "Kim considers and criticizes overdetermination. Lean makes permitted exceptions a separate relation. The empty policy recovers absolute exclusion, and a physical cause alongside a sufficient nonphysical mental cause requires reciprocal permission.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Exclusion.absolute_iff",
+      "PhilLib.Exclusion.mixed_required"
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.exception_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Build a two-cause episode on any mutually permitted pair.",
+    "scope": "PhilLib supplies an ordered permission relation. The model can assign physical and mental classifications freely, so reciprocal permission for one distinct pair is necessary and sufficient for compatibility. The same pair separates defeasible and absolute exclusion. This does not establish that any real causes merit the exception.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Exclusion.exception_iff",
+      "PhilLib.Exclusion.permission_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Prevention.cost_iff",
+    "basis": "primary",
+    "source": "rowe-1979",
+    "locator": "Page 336, premises 1–2 and discussion of greater goods and equally bad evils.",
+    "scope": "Only the two specified costs enter the policy.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Prevention.cost_iff",
+      "PhilLib.Prevention.gratuitous_iff",
+      "PhilLib.Prevention.knowledge_good"
+    ]
+  },
+  {
+    "key": "PhilLib.Prevention.uniform_strict",
+    "basis": "internal",
+    "source": null,
+    "locator": "Use the two crossed plans and then restrict feasibility to at most one plan.",
+    "scope": "PhilLib distributes the disjunction over a menu of plans in two ways. A different cost on each of two available plans separates plan-relative from uniform justification. When at most one plan is feasible they agree, including the vacuous case. These quantifier comparisons are additional.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Prevention.uniform_strict",
+      "PhilLib.Prevention.unique_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.reliable_iff",
+    "basis": "primary",
+    "source": "baras-2016",
+    "locator": "Online edition, abstract and §1, pp. 1–2, the epistemic principle and the proposed response.",
+    "scope": "Baras argues that the correlation can be explained in principle. The objection discussed there treats unexplained correlation as a reason against realism. Lean strengthens this into an implication from justification to explainability and a rival premise denying any explanation. Its accepted-error class is stipulated.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.MathAccess.reliable_iff",
+      "PhilLib.MathAccess.undercut",
+      "PhilLib.MathAccess.explanatory_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.access_independent",
+    "basis": "internal",
+    "source": null,
+    "locator": "Keep the accepted pair and vary the two epistemic assessments.",
+    "scope": "The four cases change de re access and explanatory success independently while fixing ontology and judgments. This proves logical independence for unconstrained inputs. It supplies neither an explanation of reliability nor a counterexample to a specific explanatory proposal.",
+    "action": "retain",
+    "members": [
+      "PhilLib.MathAccess.access_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.success_learns",
+    "basis": "primary",
+    "source": "ditmarsch-hoek-iliev",
+    "locator": "Definition 6 and Theorem 1, PDF pp. 14 and 16.",
+    "scope": "The proof allows all factual predicates, including singleton restrictions. The paper works with a formula language. The updated verdict need not describe the initial situation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PublicAnnouncement.success_learns",
+      "PhilLib.PublicAnnouncement.settles",
+      "PhilLib.PublicAnnouncement.moore_learn_iff",
+      "PhilLib.PublicAnnouncement.whether_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.dynamic_static_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Derivation from the stated model and the cited Lean premises.",
+    "scope": "PhilLib quantifies over all relation-dependent sentences on reflexive epistemic frames and takes a reflexive static possibility relation. Moore sentences force the static collapse in one direction. Omniscience and the always-true announcement yield the other. This does not establish equivalence formula by formula.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PublicAnnouncement.dynamic_static_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.ignorance_implies_unknowable",
+    "basis": "primary",
+    "source": "fitch-1963",
+    "locator": "Pp. 138–139, Theorems 2 and 4 and the proof of Theorem 4. Linked scan transcription, checked against the numbered prose.",
+    "scope": "Fitch starts with a truth unknown to one agent and applies Theorem 2 to obtain a possibly different truth that this agent cannot know. The Lean direction from ignorance requires no frame condition. The converse and its exact uniform dependence on reflexivity are additional results using all predicates and operators including identity.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.ignorance_implies_unknowable",
+      "PhilLib.Epistemology.ignorance_iff_reflexive"
+    ]
+  },
+  {
+    "key": "PhilLib.Epistemology.ever_sound",
+    "basis": "primary",
+    "source": "fitch-1963",
+    "locator": "P. 139, Theorem 5 and its reference to the proof of Theorem 4. Linked scan transcription, checked against the numbered prose.",
+    "scope": "Fitch requires a single truth unknown to everyone across past, present and future. He refers back to the individual argument. Lean supplies the aggregation step by using a fixed content at each history, preserving the agent and date in conjunction elimination. The countermodel to the one-date reading is a further test.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Epistemology.ever_sound",
+      "PhilLib.Epistemology.fitch_histories",
+      "PhilLib.Epistemology.dated_strict"
+    ]
+  }
+]

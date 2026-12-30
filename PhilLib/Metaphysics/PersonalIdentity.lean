@@ -24,6 +24,7 @@ inductive Continuous (C : Relation S) : Relation S where
 def Forward (date : S → Nat) (C : Relation S) :=
   ∀ x y, C x y → date x < date y
 
+/-- Evaluate a relation on the two components of an ordered pair. -/
 def Pairs (R : Relation S) (xy : S × S) := R xy.1 xy.2
 
 /-- Concatenating finite chains establishes transitivity of psychological continuity. -/
@@ -133,10 +134,12 @@ namespace Split
 /-- One earlier stage and two simultaneous later stages. -/
 abbrev Stage := Option Bool
 
+/-- The initial stage precedes both continuers by one time step. -/
 def date : Stage → Nat
   | none => 0
   | some _ => 1
 
+/-- The initial stage connects to both continuers. -/
 def fork : Relation Stage := fun x y => x = none ∧ y ≠ none
 
 /-- Both later stages are directly connected to the original. -/
@@ -150,8 +153,11 @@ structure Case where
   forward : Forward date connection
   person : Stage → Stage
 
+/-- One person has at most one stage at any given date. -/
 def SingleStage (c : Case) := Single date c.person
+/-- Psychological continuity suffices for equality of person labels. -/
 def Sufficient (c : Case) := Preserves (Continuous c.connection) c.person
+/-- Some stage has distinct continuous successors at one date. -/
 def Branches (c : Case) := Fission date (Continuous c.connection)
 
 /-- The fork consists entirely of strictly forward edges. -/
@@ -197,6 +203,7 @@ def time : Stage → Nat
   | none => 1
   | some _ => 0
 
+/-- Two distinct predecessors have the same single successor. -/
 def merge : Relation Stage := fun x y => x ≠ none ∧ y = none
 
 /-- Two simultaneous predecessors with a single successor witness the failure
@@ -222,12 +229,14 @@ end Fusion
 
 namespace DelayedSplit
 
+/-- Four stages in the delayed branching example. -/
 inductive Stage where
   | original | middle | left | right
   deriving DecidableEq
 
 open Stage
 
+/-- The two rival continuers share the final date. -/
 def date : Stage → Nat
   | original => 0
   | middle => 1
@@ -241,6 +250,7 @@ def link : Relation Stage := fun x y =>
 theorem forward : Forward date link := by
   rintro _ _ (⟨rfl, rfl | rfl⟩ | ⟨rfl, rfl⟩) <;> decide
 
+/-- Continuity with uniqueness among continuers at the endpoint date. -/
 abbrev unique := UniqueAt date (Continuous link)
 
 /-- The original is uniquely continuous with the middle stage at date one.

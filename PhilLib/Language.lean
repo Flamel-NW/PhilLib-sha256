@@ -1,0 +1,31 @@
+import PhilLib.Language.BeliefContent
+import PhilLib.Language.Designation
+import PhilLib.Language.Boundaries
+import PhilLib.Language.Character
+import PhilLib.Language.DescriptionSyntax
+import PhilLib.Language.Descriptions
+import PhilLib.Language.Externalism
+import PhilLib.Language.FirstOrderBridge
+import PhilLib.Language.FixedPointTruth
+import PhilLib.Language.GodelSchmidt
+import PhilLib.Language.Implicature
+import PhilLib.Language.InferentialRole
+import PhilLib.Language.MaterialInference
+import PhilLib.Language.PartialDesignation
+import PhilLib.Language.Projection
+import PhilLib.Language.ProjectionOrders
+import PhilLib.Language.ProjectionSyntax
+import PhilLib.Language.Reference
+import PhilLib.Language.RevisionTruth
+import PhilLib.Language.SecondaryImplicature
+import PhilLib.Language.SpeechActs
+import PhilLib.Language.Support
+import PhilLib.Language.Tarski
+import PhilLib.Language.Transmission
+import PhilLib.Language.Truth
+import PhilLib.Language.TruthConditions
+import PhilLib.Language.TruthSupport
+import PhilLib.Language.Uptake
+import PhilLib.Language.Vagueness
+
+/-! Public imports for the language collection. -/

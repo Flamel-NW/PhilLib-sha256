@@ -139,4 +139,101 @@ theorem Trilemma.combine (h : Trilemma P Q R) : Conflict (fun m => P m ∧ Q m) 
   obtain ⟨m, _, hr⟩ := h.pr
   exact ⟨h.pq, ⟨m, hr⟩, fun ⟨n, ⟨p, q⟩, r⟩ => h.impossible n p q r⟩
 
+/-! ## Extensional descriptions and stronger readings -/
+
+/-- Replacing the two verdicts pointwise preserves existence of a joint model.
+No witness on a different carrier is supplied by this rule. -/
+theorem Compatible.congr {S : M → Prop} (p : Equivalent P R) (q : Equivalent Q S) :
+    Compatible P Q ↔ Compatible R S :=
+  exists_congr fun m => and_congr (p m) (q m)
+
+/-- A stronger reading specified by one extra clause is strict precisely if the
+base admits both a failure and a success of the extra clause. -/
+theorem Equivalent.strict_conj_iff (h : Equivalent R (fun m => P m ∧ Q m)) :
+    Strict R P ↔ Separates P Q ∧ Compatible P Q := by
+  constructor
+  · rintro ⟨_, ⟨m, p, n⟩, x, r⟩
+    exact ⟨⟨m, p, fun q => n ((h m).mpr ⟨p, q⟩)⟩, x, (h x).mp r⟩
+  · rintro ⟨⟨m, p, n⟩, x, a, b⟩
+    exact ⟨fun y r => ((h y).mp r).1,
+      ⟨m, p, fun r => n ((h m).mp r).2⟩, x, (h x).mpr ⟨a, b⟩⟩
+
+/-- A conjunction is equivalent to its first clause exactly if that clause
+already suffices for the second. Neither clause need have a model. -/
+theorem equivalent_and_iff :
+    Equivalent P (fun m => P m ∧ Q m) ↔ Implies P Q :=
+  ⟨fun h m p => ((h m).mp p).2, fun h m => ⟨fun p => ⟨p, h m p⟩, And.left⟩⟩
+
+/-- A pointwise redescription on each side preserves strictness, including
+the witness and the failure of the converse. -/
+theorem Strict.congr {S : M → Prop} (p : Equivalent P R) (q : Equivalent Q S) :
+    Strict P Q ↔ Strict R S := by
+  constructor
+  · rintro ⟨h, ⟨x, b, a⟩, y, w⟩
+    exact ⟨fun m r => (q m).mp (h m ((p m).mpr r)),
+      ⟨x, (q x).mp b, fun r => a ((p x).mpr r)⟩, y, (p y).mp w⟩
+  · rintro ⟨h, ⟨x, b, a⟩, y, w⟩
+    exact ⟨fun m r => (q m).mpr (h m ((p m).mp r)),
+      ⟨x, (q x).mpr b, fun r => a ((p x).mp r)⟩, y, (p y).mpr w⟩
+
+/-- A strict comparison supplies nonemptiness of the weaker reading too. -/
+theorem Strict.weaker (h : Strict P Q) : ∃ m, Q m :=
+  h.witness.imp h.forward
+
+/-- A separating instance of the first reading can also refute a stronger
+conclusion, or support a weaker premise. Both directions matter. -/
+theorem Separates.weaken {S : M → Prop} (h : Separates P Q)
+    (left : Implies P R) (right : Implies S Q) : Separates R S := by
+  obtain ⟨m, p, n⟩ := h
+  exact ⟨m, left m p, fun s => n (right m s)⟩
+
+/-! ## Conflicts with explicit feasibility -/
+
+/-- Incompatibility suffices for conflict once each position has its own model. -/
+theorem conflict_iff_of_instances (p : ∃ m, P m) (q : ∃ m, Q m) :
+    Conflict P Q ↔ ¬ Compatible P Q :=
+  ⟨Conflict.incompatible, fun no => ⟨p, q, no⟩⟩
+
+/-- A conflict has no preferred order of presentation. -/
+theorem Conflict.symm (h : Conflict P Q) : Conflict Q P :=
+  ⟨h.right, h.left, fun ⟨m, q, p⟩ => h.incompatible ⟨m, p, q⟩⟩
+
+/-- A conflict transfers along a common interpretation of the two new readings.
+Only joint models must map to joint models. Individual feasibility must be
+checked on the new carrier. No translation of either reading in isolation
+or coverage of all the old models follows from the joint condition. -/
+theorem Conflict.transfer {N : Type v} {U V : N → Prop} (h : Conflict P Q)
+    (f : N → M) (joint : ∀ n, U n → V n → P (f n) ∧ Q (f n))
+    (u : ∃ n, U n) (v : ∃ n, V n) : Conflict U V :=
+  ⟨u, v, fun ⟨n, a, b⟩ => h.incompatible ⟨f n, joint n a b⟩⟩
+
+/-- Two individually realizable conflicting readings both imply a weaker one.
+The first is then strictly stronger than that common consequence. -/
+theorem Conflict.strict_of_common (h : Conflict P Q) (p : Implies P R) (q : Implies Q R) :
+    Strict P R :=
+  ⟨p, h.incomparable.rightOnly.weaken q (fun _ => id), h.left⟩
+
+/-- With unrestricted verdict predicates, prescribing exactly Q conflicts with
+an otherwise possible constraint A precisely when Q fails A. -/
+theorem conflict_criterion_iff {A : (M → Prop) → Prop} (possible : ∃ v, A v) :
+    Conflict A (fun v => Equivalent v Q) ↔ ¬ A Q := by
+  rw [conflict_iff_of_instances possible ⟨Q, fun _ => Iff.rfl⟩]
+  exact ⟨fun no a => no ⟨Q, a, fun _ => Iff.rfl⟩,
+    fun no ⟨_, a, e⟩ => no (e.eq ▸ a)⟩
+
+/-! ## Universal tests on a domain -/
+
+/-- Universal tests on all predicates reverse domain inclusion. The converse
+uses P itself as a test, which a restricted object language may lack. -/
+theorem universal_iff_subset : Implies (Implies P) (Implies Q) ↔ Implies Q P :=
+  ⟨fun h => h P (fun _ => id), fun h _ k => h.trans k⟩
+
+/-- For nested domains a lost point gives a strict expansion of the universal
+verdicts. The always-true test supplies feasibility, even on empty domains. -/
+theorem strict_universal_iff (h : Implies Q P) :
+    Strict (Implies P) (Implies Q) ↔ Separates P Q := by
+  rw [← not_implies_iff, ← universal_iff_subset, not_implies_iff]
+  exact ⟨Strict.converseFails, fun s =>
+    ⟨universal_iff_subset.mpr h, s, fun _ => True, fun _ _ => trivial⟩⟩
+
 end PhilLib.Comparison

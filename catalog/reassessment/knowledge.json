@@ -1,0 +1,256 @@
+[
+  {
+    "key": "PhilLib.Decision.certain_iff",
+    "work": "A Definition of Subjective Probability",
+    "rival": "With unequal initial counts, appending one common list dilutes one option more. A comparison of lotteries would need explicit common mixing probabilities."
+  },
+  {
+    "key": "PhilLib.Decision.induced_iff",
+    "work": "A Definition of Subjective Probability",
+    "rival": "If taking an act changes the distribution over states, a single state list no longer computes both act-conditional expectations."
+  },
+  {
+    "key": "PhilLib.Decision.Urn.ambiguity",
+    "work": "Risk, Ambiguity, and the Savage Axioms",
+    "rival": "Fix a single probabilistic composition throughout. The common yellow payoff cancels, so both strict preferences cannot hold."
+  },
+  {
+    "key": "PhilLib.Science.Adequacy.domain",
+    "work": "The Scientific Image, chapter 3, To Save the Phenomena",
+    "rival": "Permit isomorphic representation of appearances. The same empirical structure can fit after a permutation even when a fixed-label question fails."
+  },
+  {
+    "key": "PhilLib.Science.Adequacy.belief_implication",
+    "work": "The Scientific Image, preface to the Greek edition",
+    "rival": "A realist can also believe full truth. Requiring suspension about every unobservable would add a commitment and rule out some profiles compatible with belief in adequacy."
+  },
+  {
+    "key": "PhilLib.Falsification.disjunction",
+    "work": "The Logic of Scientific Discovery",
+    "rival": "Treat the observation report itself as revisable. Rejecting its reliability permits retention of the theory and the auxiliary set."
+  },
+  {
+    "key": "PhilLib.Abduction.wins_best",
+    "work": "The Inference to the Best Explanation",
+    "rival": "If explanatory virtues are only partially ordered, one undefeated hypothesis need not beat every rival. New candidates might also change the scores of old ones."
+  },
+  {
+    "key": "PhilLib.Science.Graph.direct_iff",
+    "work": "Causal inference in statistics: An overview",
+    "rival": "Hold an intermediate variable fixed by intervention or fix it at its baseline value. Either can expose a direct response that disappears from total contrasts.",
+    "repair": "PhilLib.Science.Mediation.independent"
+  },
+  {
+    "key": "PhilLib.Epistemology.relevant_closed",
+    "work": "The Relationship Between Knowledge, Belief, and Certainty",
+    "rival": "A conclusion may introduce fresh relevant alternatives. Separate relations for the implication and conclusion would invalidate the shared-successor proof."
+  },
+  {
+    "key": "PhilLib.Epistemology.of_reflexive",
+    "work": "The Relationship Between Knowledge, Belief, and Certainty",
+    "rival": "A reflexive relation need not be transitive. A two-step path reaching a counterexample unseen from its start can defeat positive introspection."
+  },
+  {
+    "key": "PhilLib.Epistemology.moore_unknowable",
+    "work": "A Logical Analysis of Some Value Concepts",
+    "rival": "Restrict the domain of knowability to a class excluding the ignorance conjunction. Knowing each permitted truth somewhere need no longer rule out ignorance.",
+    "repair": "PhilLib.RestrictedFitch.restricted_strict",
+    "additional": "artemov-protopopescu-2016"
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+    "work": "Playing Cards with Hintikka",
+    "rival": "If admissible announcements cannot isolate a world, a serial nonreflexive relation can survive every permitted test."
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.reduction",
+    "work": "Playing Cards with Hintikka",
+    "rival": "An input inconsistent with the prior minima can select previously disfavored states under ranked revision. Mere deletion introduces no new successors."
+  },
+  {
+    "key": "PhilLib.PublicAnnouncement.moore_self_refuting",
+    "work": "Playing Cards with Hintikka",
+    "rival": "Read success as learning whether the earlier claim held. Learning the underlying fact can settle the question even while falsifying the announced ignorance."
+  },
+  {
+    "key": "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+    "work": "A Virtue Epistemology",
+    "rival": "Use a smaller neighborhood or exclude a changed method from the safety test. The horse can then cease to threaten the zebra belief."
+  },
+  {
+    "key": "PhilLib.Confirmation.raises_iff",
+    "work": "Likelihoodism, Bayesianism, and Relational Confirmation",
+    "rival": "A specific rival smaller than the complement can have a higher likelihood despite a rise in the focal hypothesis."
+  },
+  {
+    "key": "PhilLib.Confirmation.prediction_strict",
+    "work": "Likelihoodism, Bayesianism, and Relational Confirmation",
+    "rival": "Require logical entailment of the evidence. A cell of zero mass can contain a countermodel, so the table alone could no longer certify prediction."
+  },
+  {
+    "key": "PhilLib.Confirmation.complement_conflict",
+    "work": "Likelihoodism, Bayesianism, and Relational Confirmation",
+    "rival": "An absolute posterior threshold below one half permits both a hypothesis and its complement to clear it. This is a different sense of support."
+  },
+  {
+    "key": "PhilLib.Identification.observation_s5",
+    "work": "Agreeing to Disagree",
+    "rival": "If an agent cannot perform all logical tests or compute an arbitrary reconstruction, constancy on a cell need not yield usable knowledge."
+  },
+  {
+    "key": "PhilLib.Identification.strong_equivalent_known",
+    "work": "Weak and Global Supervenience Are Strong, manuscript",
+    "rival": "Use a global test invariant under bijections of individuals. Equal assignments at fixed labels examine fewer pairs and need not ensure invariance under a relabeling."
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.balance_iff",
+    "work": "An Even Better Solution to the Paradox of the Ravens",
+    "rival": "Let the hypothesis change the probability of drawing a raven. The extra likelihood factor may offset the color evidence and the two shoe probabilities need no longer balance."
+  },
+  {
+    "key": "PhilLib.Ravens.Scope.neutrality_strict",
+    "work": "Ravens, Shoes and the Structure of Confirmation",
+    "rival": "With colors assigned by drawing cards without replacement, one red card increases the chance of black on the other. Raven prevalence can stay fixed while the white shoe becomes favorable evidence."
+  },
+  {
+    "key": "PhilLib.Ravens.contraposition",
+    "work": "Studies in the Logic of Confirmation (I)",
+    "rival": "Demand invariance only under logically valid rewrites. Contraposition survives, but agreement accidental to this domain need not transfer support."
+  },
+  {
+    "key": "PhilLib.Ravens.pointwise_trilemma",
+    "work": "Studies in the Logic of Confirmation (I)",
+    "rival": "Separate direct confirmation from evidence transferred along equivalent formulations. A noninstance can lack direct support and still contribute to mediated confirmation."
+  },
+  {
+    "key": "PhilLib.Ravens.white_shoe_conflict",
+    "work": "Studies in the Logic of Confirmation (I)",
+    "rival": "With only contraposition transfer, a white shoe still confirms while a black one can be left unsupported."
+  },
+  {
+    "key": "PhilLib.Credence.decomposition",
+    "work": "Fair Bets and Inductive Probabilities",
+    "rival": "Make strict fairness part of the representation. A named possible world with zero price then violates regularity despite additive prices."
+  },
+  {
+    "key": "PhilLib.Credence.update_iff",
+    "work": "Subjective Probability: The Real Thing",
+    "rival": "Permit uncertain evidence with stable within-answer distributions. A posterior of four fifths instead of certainty can respect both distributions while violating ordinary conditioning.",
+    "repair": "PhilLib.Credence.sharp_strict"
+  },
+  {
+    "key": "PhilLib.Credence.certain_meet",
+    "work": "Subjective Probability: The Real Thing",
+    "rival": "Impose within-cell invariance on both cells while eliciting their new weights. The resulting mixture is equivalent to the two constraints for coherent posteriors and positive prior cell prices.",
+    "repair": "PhilLib.Credence.mixture_iff"
+  },
+  {
+    "key": "PhilLib.Credence.same_price",
+    "work": "Subjective Probability: The Real Thing",
+    "rival": "Separate bid and ask prices can block either direction of the arbitrage. The proof of a single price then lacks a guaranteed trade."
+  },
+  {
+    "key": "PhilLib.Credence.dutch_iff",
+    "work": "Fair Bets and Inductive Probabilities",
+    "rival": "A package losing in just one null state and breaking even elsewhere defeats strict fairness without contradicting coherent pricing."
+  },
+  {
+    "key": "PhilLib.Testimony.necessity_iff",
+    "work": "The Epistemology of Testimony and Religious Belief",
+    "rival": "Let some earlier knower on the same chain supply the required knowledge. The interrupted relay then satisfies the weaker source condition even though the last speaker does not know.",
+    "repair": "PhilLib.Testimony.upstream_strict"
+  },
+  {
+    "key": "PhilLib.Testimony.exchange_iff",
+    "work": "The Epistemology of Testimony and Religious Belief",
+    "rival": "Require the report to be reliable independently of the speaker’s knowledge. This screens out the eagle report but does not yet settle a listener’s indiscriminate trust."
+  },
+  {
+    "key": "PhilLib.Testimony.generated_iff",
+    "work": "Human Testimony",
+    "rival": "Track one shared proof while allowing other grounds to remain with the speaker. This permits sharing without total retention in the two-ground example. The tests agree for a sole speaker ground.",
+    "repair": "PhilLib.Testimony.sharing_strict"
+  },
+  {
+    "key": "PhilLib.Testimony.hybrid_independent",
+    "work": "The Epistemology of Testimony and Religious Belief",
+    "rival": "Treat positive reasons as grounds for believing this very statement reliable and assume those grounds guarantee reliability. The strong-reasons but unreliable witness is then excluded."
+  },
+  {
+    "key": "PhilLib.FalseLemmas.Barn.direct",
+    "work": "Discrimination and Perceptual Knowledge",
+    "rival": "Take the belief to rest on the false assumption that all nearby barn appearances are genuine. The augmented test now rejects it before the relevance question arises."
+  },
+  {
+    "key": "PhilLib.Reliability.lower_cutoff",
+    "work": "What Is Justified Belief?",
+    "rival": "A propensity measured across realistic counterfactual trials can fall below one even if every observed output was correct."
+  },
+  {
+    "key": "PhilLib.Reliability.divergence_iff",
+    "work": "Internalism Defended",
+    "rival": "If every mental difference is accessible, the induced partitions agree. If reflective availability itself is required, map invariance need not supply it."
+  },
+  {
+    "key": "PhilLib.Reliability.demon_conflict",
+    "work": "Reliabilists Should Still Fear the Demon",
+    "rival": "Score both counterparts in one privileged class of ordinary worlds. Their equal process types can receive the same verdict, dissolving the specific conflict with internal determination."
+  },
+  {
+    "key": "PhilLib.Regress.termination_iff",
+    "work": "Can Empirical Knowledge Have a Foundation?",
+    "rival": "Allow a basic belief to receive further optional corroboration. An infinite corroboration route may then coexist with a genuinely foundational ground."
+  },
+  {
+    "key": "PhilLib.Regress.circle_repeats",
+    "work": "Human Knowledge and the Infinite Regress of Reasons",
+    "rival": "An infinitist can allow a fresh infinite sequence of available reasons without demanding that anyone completes an infinite performance. The numerical successor model realizes this option."
+  },
+  {
+    "key": "PhilLib.Coherence.triple_coherent",
+    "work": "Fundamental Aspects of the Coherence Theory of Truth",
+    "rival": "Require that no nonempty proper subfamily already have the redundancy property. Two disjoint internally redundant triples can pass the Lean test while failing this additional condition."
+  },
+  {
+    "key": "PhilLib.Coherence.rival_systems",
+    "work": "The Coherence Theory of Empirical Knowledge",
+    "rival": "Rank systems by explanatory relationships or empirical input. Two deductively coherent systems need not then be tied."
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.admissible",
+    "work": "Contextualism Defended",
+    "rival": "An invariantist might keep the semantic standard fixed and vary only the appropriateness of assertion. The strict semantic inclusion would no longer represent that account."
+  },
+  {
+    "key": "PhilLib.Skepticism.Paddock.skeptical_argument",
+    "work": "Epistemic Operators",
+    "rival": "Require competent deduction and continued belief before closure applies. Knowledge of a valid implication alone would not certify that these conditions were met."
+  },
+  {
+    "key": "PhilLib.Evidence.fit_evidentialist",
+    "work": "Evidentialism",
+    "rival": "Justified belief in the doxastic sense may also require proper basing. Two agents with the same evidence can differ in how they formed their beliefs."
+  },
+  {
+    "key": "PhilLib.Evidence.identity_iff",
+    "work": "Knowledge as Evidence",
+    "rival": "Allow true evidence that is never known. Factivity of the evidence can then persist while the inclusion needed in this proof fails."
+  },
+  {
+    "key": "PhilLib.Armchair.reductio",
+    "work": "Anti-Individualism and Privileged Access",
+    "rival": "A merely metaphysical dependence between a thought and its environment may remain unknown from the armchair. Without the available link, deduction does not deliver empirical information."
+  },
+  {
+    "key": "PhilLib.Epistemology.ignorance_implies_unknowable",
+    "work": "A Logical Analysis of Some Value Concepts",
+    "rival": "For one fixed epistemic operator the reverse implication may hold on particular nonreflexive frames. The necessity argument uses freedom to choose the operator.",
+    "repair": "PhilLib.Epistemology.FitchScope.full_iff"
+  },
+  {
+    "key": "PhilLib.Epistemology.ever_sound",
+    "work": "A Logical Analysis of Some Value Concepts",
+    "rival": "Allow each observer a different missed truth. One common gap suffices for these separate gaps. Conversely the singleton history works with all predicates. With only the two coordinate reports, the observers can cover all admitted truths between them.",
+    "repair": "PhilLib.Epistemology.FitchScope.bits_strict"
+  }
+]

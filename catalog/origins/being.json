@@ -1,0 +1,1237 @@
+[
+  {
+    "key": "PhilLib.Abstraction.criterion_conflict",
+    "source": "walsh-2014",
+    "passage": "Walsh derives inconsistency of Basic Law V with unrestricted comprehension by constructing the diagonal concept.",
+    "results": [
+      {
+        "name": "PhilLib.Abstraction.criterion_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abstraction.same_domain_impossible",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.determines_iff",
+    "source": "walsh-ebels-duggan-2015",
+    "passage": "For two abstraction operators on the same concepts the natural bijection pairs their respective outputs, with equality of the first outputs equivalent to equality of the second.",
+    "results": [
+      {
+        "name": "PhilLib.Abstraction.determines_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Abstraction.same_criterion",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Abstraction.translate_numbers",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.Examples.butFor_strict_contingent",
+    "source": "halpern-2015",
+    "passage": "A singleton but-for cause satisfies all three HP definitions. With the disjunctive fire the original and updated tests allow a nonactual contingency and the modified test requires a joint cause.",
+    "results": [
+      {
+        "name": "PhilLib.Causation.Examples.butFor_strict_contingent",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Causation.Examples.butFor_sufficient_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Causation.Examples.contingent_sufficient_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.interventions_differ",
+    "results": [
+      {
+        "name": "PhilLib.Causation.interventions_differ",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Causation.monotone_contingent_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Causation.prevention",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.CauseMembership.binary_iff",
+    "context": {
+      "source": "halpern-2015",
+      "locator": "Definition 2.1, AC3 and the modified AC2, then Example 3.1."
+    },
+    "passage": "Minimality removes inessential members of a candidate cause. The modified test in the disjunctive fire retains the pair while each input is a part of it.",
+    "results": [
+      {
+        "name": "PhilLib.CauseMembership.binary_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.CauseMembership.three_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Constitution.historical_iff",
+    "results": [
+      {
+        "name": "PhilLib.Constitution.historical_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Constitution.scenario_at_issue",
+    "source": "gibbard-1975",
+    "passage": "Gibbard proposes contingent identity and describes a change that would leave the clay intact while destroying the statue.",
+    "results": [
+      {
+        "name": "PhilLib.Constitution.scenario_at_issue",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.scenario_criterion",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.gibbard",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Constitution.temporal_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.identity_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.modal_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Constitution.history_trilemma",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Cosmological.earlier_founded",
+    "context": {
+      "source": "leibniz-1714",
+      "locator": "Monadology §§36–39, especially the infinite sequence in §37."
+    },
+    "passage": "Leibniz seeks a sufficient reason beyond the series of contingent details even when the series is infinite.",
+    "results": [
+      {
+        "name": "PhilLib.Cosmological.earlier_founded",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Cosmological.temporal_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Cosmological.regress_trilemma",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Cosmological.two_roots",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Counterpart.possibility_strict",
+    "source": "lewis-1968",
+    "passage": "Lewis restricts each inhabitant to a single world and interprets de re modalities by counterparts in the relevant worlds.",
+    "results": [
+      {
+        "name": "PhilLib.Counterpart.possibility_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterpart.necessity_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Counterpart.must_box",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Dependence.fixed_iff",
+    "source": "koslicki-2018",
+    "passage": "Koslicki contrasts requiring one particular entity with needing some instance of a kind whenever the dependent exists.",
+    "results": [
+      {
+        "name": "PhilLib.Dependence.fixed_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Dependence.switching",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Dependence.fixed_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Design.evidence_iff",
+    "source": "sober-2004",
+    "passage": "Sober compares design with a rival by likelihood and explains that posterior rankings also depend on the prior weights.",
+    "results": [
+      {
+        "name": "PhilLib.Design.evidence_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Design.rivals_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Design.prior_matters",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Design.balanced_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.analysis_invariant",
+    "context": {
+      "source": "zalta-2006",
+      "locator": "Author’s preprint, introduction p. 1, definition (E)."
+    },
+    "passage": "Zalta formulates the traditional test for essentiality as necessary exemplification conditional on existence.",
+    "results": [
+      {
+        "name": "PhilLib.Essence.analysis_invariant",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Essence.analysis_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Essence.sound_separates",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Essence.empty_separates",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Essence.pair_setting",
+    "source": "zalta-2006",
+    "passage": "Zalta derives the reverse essential membership claim from essential containment, the modal criterion and modal set-theoretic assumptions, in discussing Fine’s objection.",
+    "results": [
+      {
+        "name": "PhilLib.Essence.pair_setting",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Essence.pair_analysis",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Essence.singleton_trilemma",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Evil.removal",
+    "context": {
+      "source": "rowe-1979",
+      "locator": "Page 336, argument from intense suffering, premises 1 and 2."
+    },
+    "passage": "Rowe combines preventable suffering without an offsetting reason with a prevention requirement for a wholly good and knowing being.",
+    "results": [
+      {
+        "name": "PhilLib.Evil.removal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Evil.minimal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.exception_iff",
+    "context": {
+      "source": "kim-1989",
+      "locator": "Discussion of physical closure and overdetermination, original pp. 43–45, indexed reprint p. 149."
+    },
+    "passage": "Kim considers partial causes and two independent sufficient causes as distinct responses to causal exclusion.",
+    "results": [
+      {
+        "name": "PhilLib.Exclusion.exception_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Exclusion.permission_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Exclusion.uniform_realizer",
+    "results": [
+      {
+        "name": "PhilLib.Exclusion.uniform_realizer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Exclusion.uniform_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FolkTheory.fixed_denotes",
+    "source": "lewis-terms-1970",
+    "passage": "Lewis considers withholding denotation both when a theory has no realization and when it has several.",
+    "results": [
+      {
+        "name": "PhilLib.FolkTheory.fixed_denotes",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FolkTheory.reduction_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FolkTheory.failure_strict",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FolkTheory.reduction_conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FormalGame.explosion_iff",
+    "results": [
+      {
+        "name": "PhilLib.FormalGame.explosion_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FormalGame.model_consistent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FormalGame.refutation_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FregeStep.extend_inverse",
+    "source": "frege-1884",
+    "passage": "Frege defines the immediate successor by removing one instance. He identifies one as the successor of zero and requires uniqueness in each direction of the successor relation.",
+    "results": [
+      {
+        "name": "PhilLib.FregeStep.extend_inverse",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FregeStep.restore",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FregeStep.functional",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.FregeStep.singleton_step",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.FregeStep.one_iff",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.FregeStep.room_iff",
+    "context": {
+      "source": "frege-1884",
+      "locator": "Grundlagen §78, caution after item 5, and §§79–83 on the existence argument."
+    },
+    "passage": "Frege explicitly separates uniqueness from existence and uses the initial segment ending with a given number in the argument for a further number.",
+    "results": [
+      {
+        "name": "PhilLib.FregeStep.room_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.FregeStep.saturated",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.descent",
+    "source": "rabin-rabern-2016",
+    "passage": "Rabin and Rabern connect the absence of infinite descent to lower bounds and then to a foundation of ungrounded facts.",
+    "results": [
+      {
+        "name": "PhilLib.Grounding.descent",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Grounding.order_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Grounding.no_base",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.ladder_strict",
+    "source": "rabin-rabern-2016",
+    "passage": "The authors give a fundamental ground shared by every member of an infinite descending chain. A lower bound can coexist with unending descent.",
+    "results": [
+      {
+        "name": "PhilLib.Grounding.ladder_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Grounding.ladder_founded",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Grounding.ladder_regress",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.invariant_pii_equivalent_rigidity",
+    "source": "blumson-2021",
+    "passage": "Blumson proves that the equality of all overlap profiles is equivalent to identity in extensional mereology.",
+    "results": [
+      {
+        "name": "PhilLib.Identity.invariant_pii_equivalent_rigidity",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.pii_overlap",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.Spheres.pii_strict_leibniz",
+    "source": "black-1952",
+    "passage": "Black’s dialogue tests the identity of indiscernibles with two exactly similar spheres in an otherwise empty universe.",
+    "results": [
+      {
+        "name": "PhilLib.Identity.Spheres.pii_strict_leibniz",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Identity.Spheres.invariant_conflict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Inventory.global_iff",
+    "source": "linsky-1994",
+    "passage": "Linsky and Zalta validate Barcan under a single quantifier domain across worlds.",
+    "results": [
+      {
+        "name": "PhilLib.Inventory.global_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Inventory.global_barcan",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Inventory.agreement_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Inventory.range_conflict",
+    "context": {
+      "source": "linsky-1994",
+      "locator": "PDF pp. 1–2 and 5, the actualist thesis and contingently nonconcrete objects."
+    },
+    "passage": "Linsky and Zalta defend an actualist interpretation of a constant quantifier domain by distinguishing existence from concreteness.",
+    "results": [
+      {
+        "name": "PhilLib.Inventory.range_conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Inventory.broad_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Laws.study_theorem",
+    "context": {
+      "source": "lewis-1994",
+      "locator": "Page 478, the balance of simplicity and strength and theoremhood in the best system."
+    },
+    "passage": "Lewis identifies lawlike regularities through derivability in the best true system.",
+    "results": [
+      {
+        "name": "PhilLib.Laws.study_theorem",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.study_law",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.tie_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.regular_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Laws.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Machine.functional_strong",
+    "source": "moyer-2008",
+    "passage": "Moyer distinguishes a common function from separate functions for each world. He questions whether the formal distinction persists under further constraints on properties.",
+    "results": [
+      {
+        "name": "PhilLib.Machine.functional_strong",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Machine.strong_strict",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MathAccess.access_independent",
+    "context": {
+      "source": "baras-2016",
+      "locator": "Page 1 of the linked article, abstract and statement of the Benacerraf–Field challenge."
+    },
+    "passage": "Baras asks for an explanation of the reliability of beliefs about mind-independent noncausal facts and defends the possibility of explaining it.",
+    "results": [
+      {
+        "name": "PhilLib.MathAccess.access_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.BinaryParts.order",
+    "context": {
+      "source": "sider-gunk-1993",
+      "locator": "Linked PDF p. 2, distinction between infinite divisibility and atomless gunk."
+    },
+    "passage": "Sider requires every part of a gunky object to have a proper part. A divisible segment with points as atomic parts illustrates why infinite divisibility alone is weaker.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.BinaryParts.order",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.BinaryParts.overlap_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.BinaryParts.child",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.BinaryParts.atomless",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.BinaryParts.separated",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.BinaryParts.supplemented",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Mereology.BinaryParts.split",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.recover_iff",
+    "source": "blumson-2021",
+    "passage": "Blumson derives the overlap test for parthood from strong supplementation and treats the existence of sums as an extra closure condition.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.recover_iff",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Mereology.fusion_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.Regions.descending",
+    "source": "dixon-2020",
+    "passage": "Dixon gives the nonterminating chain obtained by deleting the least natural number successively in an atomic inclusion model. He shows that the chain is even maximal.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.Regions.descending",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Mereology.Regions.not_wellFounded",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Mereology.Regions.wellFounded_strict_atomic",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.Regions.order",
+    "source": "dixon-2020",
+    "passage": "Dixon takes the nonempty subsets of the naturals under inclusion. The model is atomic, partially ordered and strongly supplemented.",
+    "results": [
+      {
+        "name": "PhilLib.Mereology.Regions.order",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Mereology.Regions.point_part",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Mereology.Regions.atomic",
+        "origin": "attested"
+      },
+      {
+        "name": "PhilLib.Mereology.Regions.supplementation",
+        "origin": "attested"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.local_strict",
+    "context": {
+      "source": "kim-1989",
+      "locator": "Original pp. 38–39, indexed chapter reprint p. 144, structure-relative laws."
+    },
+    "passage": "Kim distinguishes physical states sufficient for a mental state from biconditionals relative to species or physical structure.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.local_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.MindBody.transfer",
+    "context": {
+      "source": "kim-1989",
+      "locator": "Original pp. 38–39, indexed chapter reprint p. 144, sufficient physical realizers."
+    },
+    "passage": "Kim’s multiple realization discussion allows different physical states to suffice for a given mental state.",
+    "results": [
+      {
+        "name": "PhilLib.MindBody.transfer",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.realization_determines",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.duplicate_gap",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.MindBody.realized_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Nominalism.no_nesting",
+    "source": "rodriguez-pereyra-2002",
+    "passage": "Rodriguez-Pereyra distinguishes the failure of maximality for a property class properly contained in another from the issue of coextensive properties.",
+    "results": [
+      {
+        "name": "PhilLib.Nominalism.no_nesting",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Nominalism.companions",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Nominalism.singleton_agreement",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.actual_iff_symmetric",
+    "source": "benzmuller-2015",
+    "passage": "The authors verify the frame correspondences for B with symmetry and 5 with Euclideanness.",
+    "results": [
+      {
+        "name": "PhilLib.Ontological.actual_iff_symmetric",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ontological.necessary_iff_euclidean",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ontological.actual_iff_B",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ontological.necessary_iff_five",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Ontological.schemas_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.stable_forward",
+    "context": {
+      "source": "inwagen-2009",
+      "locator": "Page 219, the argument schema and the proof using symmetry and transitivity."
+    },
+    "passage": "Van Inwagen uses symmetry to return from a witness world to actuality, then transitivity to transfer necessity to worlds accessible from actuality.",
+    "results": [
+      {
+        "name": "PhilLib.Ontological.stable_forward",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.stable_reverse",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.forward_equivalent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Ontological.reverse_equivalent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Persistence.sliced_iff",
+    "context": {
+      "source": "sider-1997",
+      "locator": "Author PDF pp. 9–10, atemporal temporal locality and notes 18–20."
+    },
+    "passage": "Sider distinguishes an instantaneous part from a merely confined part and obtains temporal parts and fusion using temporal locality and background mereology.",
+    "results": [
+      {
+        "name": "PhilLib.Persistence.sliced_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Persistence.history_background",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Persistence.history_slice",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Persistence.incomplete_fusion",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Persistence.slicing_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.DelayedSplit.forward",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.DelayedSplit.forward",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.Split.forward",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.continuous_forward",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.DelayedSplit.local_failure",
+    "context": {
+      "source": "francescotti-2008",
+      "locator": "Pages 21–22, §1 on fission and the uniqueness response, indexed article text."
+    },
+    "passage": "Francescotti examines whether a nonbranching clause can make psychological continuity sufficient for personal identity while respecting transitivity.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.DelayedSplit.local_failure",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.DelayedSplit.unique_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.DelayedSplit.no_identity_representation",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.adjacent_forward",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.adjacent_forward",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.adjacent_local",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.reduce_walk",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.adjacent_exact",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.adjacent_fits",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Crossed.forward",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Crossed.forward",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Crossed.no_rivals",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Crossed.conflict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Crossed.strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Crossed.joint_iff",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Crossed.joint_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Crossed.minimal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Delayed.fits_unique",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Delayed.fits_unique",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Delayed.exact_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.fits_iff",
+    "context": {
+      "source": "parfit-1984",
+      "locator": "Pages 206–207, the Psychological Criterion and the relation between connectedness and continuity."
+    },
+    "passage": "Parfit describes continuity by chains of strong connections and distinguishes further requirements concerning the cause and absence of branching in an identity criterion.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.fits_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.exact_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.fits_continuous",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.conflict_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.fits_local",
+    "source": "parfit-1984",
+    "passage": "Parfit contrasts one-to-many division and many-to-one fusion with the one-to-one character of numerical identity.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.fits_local",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.TwoDates.independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.four_needed",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.four_needed",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.forward",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.no_rivals",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.conflict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Skipped.incomplete",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Skipped.incomplete",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Skipped.strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Walk.equal",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.Walk.equal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.component_preserves",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.PersonalIdentity.FissionScope.walk_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.Fusion.no_split_insufficient",
+    "source": "parfit-1984",
+    "passage": "Parfit argues that the one resulting person cannot be identical to both of the distinct people who fuse.",
+    "results": [
+      {
+        "name": "PhilLib.PersonalIdentity.Fusion.no_split_insufficient",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Prevention.uniform_strict",
+    "context": {
+      "source": "rowe-1979",
+      "locator": "Page 336, premises 1 and 2 on greater goods and other evils."
+    },
+    "passage": "Rowe gives two kinds of cost that can qualify the demand to prevent suffering.",
+    "results": [
+      {
+        "name": "PhilLib.Prevention.uniform_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Prevention.unique_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Qualities.replica_failure",
+    "context": {
+      "source": "williams-1953",
+      "locator": "Linked PDF p. 3, the lollipop comparison and partial similarity."
+    },
+    "passage": "Williams analyzes partial similarity of concrete things through complete similarity of certain parts.",
+    "results": [
+      {
+        "name": "PhilLib.Qualities.replica_failure",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Qualities.pii_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Qualities.sharing_trilemma",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Substance.careers_some",
+    "source": "wiggins-1967",
+    "passage": "Wiggins distinguishes concepts applying for the individual’s whole existence from those applying only during a phase.",
+    "results": [
+      {
+        "name": "PhilLib.Substance.careers_some",
+        "origin": "adapted"
+      },
+      {
+        "name": "PhilLib.Substance.careers_all",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Substance.sortal_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Substance.profile_iff",
+    "results": [
+      {
+        "name": "PhilLib.Substance.profile_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Substance.bundle_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Substance.qualities_independent",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.collapse_iff",
+    "context": {
+      "source": "moyer-2008",
+      "locator": "Introduction and §I, author PDF pp. 2–3."
+    },
+    "passage": "Moyer contrasts a function available separately at each world with a single cross-world function and investigates a collapse for a restricted class of properties.",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.collapse_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.strong_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.Profile.individual_strict_invariant",
+    "context": {
+      "source": "shagrir-2002",
+      "locator": "§§2–3, author PDF pp. 14–15 and 20, definitions and scenario (II)."
+    },
+    "passage": "Shagrir distinguishes one common isomorphism from preservation under every base isomorphism. For the latter even a permutation of twins within a single world must preserve their target properties.",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.Profile.individual_strict_invariant",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.Profile.invariant_strict_joint",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.Profile.individual_strict_joint",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.Profile.weak_global_independent",
+    "source": "shagrir-2002",
+    "passage": "Shagrir gives two worlds with one positive instance of each predicate apiece. The predicates coincide in one world and diverge in the other, so separate matches exist but no single match preserves both.",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.Profile.weak_global_independent",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.Profile.unmatched",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Supervenience.Profile.shifted",
+        "origin": "adapted"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.variable_labels",
+    "results": [
+      {
+        "name": "PhilLib.Supervenience.variable_labels",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.TemporalOntology.present_growing",
+    "context": {
+      "source": "loss-2021",
+      "locator": "Figure 2 and the preceding account of pictures of temporal passage."
+    },
+    "passage": "Loss compares stages showing only present entities, the entire block with a privileged present, or present and past entities in a growing block.",
+    "results": [
+      {
+        "name": "PhilLib.TemporalOntology.present_growing",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.growing_eternal",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.present_eternal",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.TemporalOntology.scope_iff",
+    "results": [
+      {
+        "name": "PhilLib.TemporalOntology.scope_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.growing_past",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.present_past",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.TemporalOntology.both_iff",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Witnesses.extract_iff",
+    "results": [
+      {
+        "name": "PhilLib.Witnesses.extract_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Witnesses.delay_strict",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Witnesses.branch_strict",
+        "origin": "local"
+      }
+    ]
+  },
+  {
+    "key": "PhilLib.Worlds.singles_iff",
+    "context": {
+      "source": "lewis-1986",
+      "locator": "§1.6 (Isolation), pp. 69–70, discussion of the unity relation."
+    },
+    "passage": "Lewis asks what unifies the parts of one world and explains why spatiotemporal ties make individuals worldmates, qualifying the proposal in terms of wholly distinct parts.",
+    "results": [
+      {
+        "name": "PhilLib.Worlds.singles_iff",
+        "origin": "local"
+      },
+      {
+        "name": "PhilLib.Worlds.access_independent",
+        "origin": "local"
+      }
+    ]
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "key": "PhilLib.MindBody.dual_failure",
+    "work": "Meditations on First Philosophy",
+    "rival": "Dualism of properties allows every thinking bearer to be material. The argument from a nonmaterial subject then has no starting witness."
+  },
+  {
+    "key": "PhilLib.MindBody.identity_realized",
+    "work": "The Myth of Nonreductive Materialism",
+    "rival": "Split the occurrences between two sufficient substrates. If the physical vocabulary contains no kind covering both, there may be no single law for the joint class.",
+    "repair": "PhilLib.MindBody.law_strict"
+  },
+  {
+    "key": "PhilLib.MindBody.dual_realization",
+    "work": "Facing Up to the Problem of Consciousness",
+    "rival": "A bridge must hold for admissible cases beyond the observed inventory on a nomological reading. Adding a physical duplicate lacking experience can destroy sufficiency."
+  },
+  {
+    "key": "PhilLib.FolkTheory.refers_iff",
+    "work": "How to Define Theoretical Terms",
+    "rival": "Require uniqueness of the whole tuple before assigning any component. Two realizations agreeing only on the first component separate the policies.",
+    "repair": "PhilLib.FolkTheory.joint_strict"
+  },
+  {
+    "key": "PhilLib.Exclusion.sufficient_physical",
+    "work": "The Myth of Nonreductive Materialism",
+    "rival": "If the mental factor contributes only partially, efficacy need not provide the second sufficient cause used in the conflict."
+  },
+  {
+    "key": "PhilLib.Cosmological.psr_iff",
+    "work": "Monadology",
+    "rival": "One external source can explain every member of an infinite series while other chains descend forever. This allows the source yet defeats well-foundedness."
+  },
+  {
+    "key": "PhilLib.Design.odds",
+    "work": "The Design Argument",
+    "rival": "Overlapping hypotheses would double-count shared cases under addition. A likelihood for their disjunction then requires the overlap distribution."
+  },
+  {
+    "key": "PhilLib.Evil.obstacle",
+    "work": "The Problem of Evil and Some Varieties of Atheism",
+    "rival": "Treat preventability as existence of one cost-free feasible plan. The existence of a gratuitous evil already supplies the power needed for that instance."
+  },
+  {
+    "key": "PhilLib.Evil.against_iff",
+    "work": "Pain and Pleasure: An Evidential Problem for Theists",
+    "rival": "Separate indifference from the remaining alternatives. The particular likelihood comparison and posterior decrease are independent unless the residual contribution is restricted.",
+    "repair": "PhilLib.Evil.rival_independent"
+  },
+  {
+    "key": "PhilLib.FregeStep.remove",
+    "work": "Die Grundlagen der Arithmetik",
+    "rival": "An infinite class may retain its cardinal after one removal. Reading predecessor as strictly smaller requires a restriction to finite classes."
+  },
+  {
+    "key": "PhilLib.Positions.invariant_iff",
+    "work": "The Nature and Meaning of Numbers",
+    "rival": "A first-order presentation may contain elements outside the externally finite iterates. Matching at every standard numeral would leave their values unconstrained."
+  },
+  {
+    "key": "PhilLib.Witnesses.none_iff",
+    "work": "Semantical Analysis of Intuitionistic Logic I",
+    "rival": "An instance available only later can make existence irrefutable without a candidate in the current domain. One must then track availability along with forcing."
+  },
+  {
+    "key": "PhilLib.FormalGame.play_sound",
+    "work": "On the Infinite",
+    "rival": "Copying alone can leave the contradiction token absent despite opposite signs. The equivalence needs enough rules to detect clashes."
+  },
+  {
+    "key": "PhilLib.MathAccess.sample_iff",
+    "work": "Platonism, and Mind-Independent Existence",
+    "rival": "If a knower must help constitute the object known, access to a mathematical object undermines independence and one combination vanishes."
+  },
+  {
+    "key": "PhilLib.MathAccess.obstruction",
+    "work": "Mathematical Truth",
+    "rival": "A requirement about the formation of true sentence beliefs could be met through proof or testimony without object-specific contact. The modeled causal premise would then need a further argument."
+  },
+  {
+    "key": "PhilLib.Mereology.proper_strict",
+    "work": "Van Inwagen and the Possibility of Gunk",
+    "rival": "An object may have an atomic part while an infinite sequence of other parts descends within it. Atomicity alone does not justify induction."
+  },
+  {
+    "key": "PhilLib.Mereology.gunk_iff_no_atom",
+    "work": "Van Inwagen and the Possibility of Gunk",
+    "rival": "A single infinite descent may coexist with indivisible parts elsewhere in the object. That weaker notion of divisibility fails to exclude atomic parts."
+  },
+  {
+    "key": "PhilLib.Mereology.discrete",
+    "work": "Van Inwagen and the Possibility of Gunk",
+    "rival": "Demand strong supplementation. Binary subdivisions replace the linear chain and permit disjoint parts while preserving atomlessness.",
+    "repair": "PhilLib.Mereology.BinaryParts.supplemented_conflict"
+  },
+  {
+    "key": "PhilLib.Grounding.asymmetry",
+    "work": "On What Grounds What",
+    "rival": "For immediate grounds alone, transitivity can fail. A foundation might lie several steps below the fact without being an immediate ground."
+  },
+  {
+    "key": "PhilLib.Grounding.regress_strict",
+    "work": "On What Grounds What",
+    "rival": "An infinitist may accept that precise pattern. A theorist demanding even one fundamental predecessor for each derivative fact must reject it."
+  },
+  {
+    "key": "PhilLib.Identity.leibniz",
+    "work": "The Identity of Indiscernibles",
+    "rival": "Restrict the predicates to invariants under a symmetry. Formerly distinct profiles can become equal, so separation need not survive deleting tests."
+  },
+  {
+    "key": "PhilLib.Identity.pii_of_thisnesses",
+    "work": "The Identity of Indiscernibles",
+    "rival": "Disallow predicates whose application presupposes reference to an individual. The enriched family may then be inadmissible, and qualitative identity remains open."
+  },
+  {
+    "key": "PhilLib.Mereology.weak_of_strong",
+    "work": "Extensionality for Fusions and Pluralities",
+    "rival": "Testing only selected overlaps can lose the disjoint supplement that witnesses noninclusion. The recovery argument needs the full stock of probes."
+  },
+  {
+    "key": "PhilLib.Mereology.extensionality",
+    "work": "Extensionality for Fusions and Pluralities",
+    "rival": "A definition by least upper bound would require an additional argument that the bound has precisely the expected overlaps. Antisymmetry alone already gives uniqueness for that other definition."
+  },
+  {
+    "key": "PhilLib.Supervenience.weak_of_strong",
+    "work": "Weak and Global Supervenience Are Strong",
+    "rival": "Closure under recombination or restrictions on permissible world labels may prohibit flipped assignments. The finite witness cannot decide Moyer’s broader modal argument."
+  },
+  {
+    "key": "PhilLib.Abstraction.extensional_model",
+    "work": "Grundgesetze der Arithmetik, Band I",
+    "rival": "Requiring extensions to be individuals of the very domain being classified blocks the identity operator used as the model. Unrestricted impredicative abstraction raises a further consistency problem."
+  },
+  {
+    "key": "PhilLib.Inventory.all_iff",
+    "work": "In Defense of the Simplest Quantified Modal Logic",
+    "rival": "If a nonlocal label denotes a contingently nonconcrete actual individual, novelty of occurrence alone no longer establishes the existence of a merely possible object."
+  },
+  {
+    "key": "PhilLib.TemporalOntology.growth",
+    "work": "Open Future, Supervaluationism and the Growing-Block Theory: A Stage-Theoretical Account",
+    "rival": "Strict growth of reality can consist in acquiring new times even if every time has exactly the same individuals. Monotone individual counts can miss such growth.",
+    "repair": "PhilLib.TemporalOntology.fresh_strict"
+  },
+  {
+    "key": "PhilLib.Worlds.worldbound",
+    "work": "On the Plurality of Worlds",
+    "rival": "Include arbitrary sums spanning distinct worlds. Such objects need not occur inside any single world, so the coverage argument for the tie can fail."
+  },
+  {
+    "key": "PhilLib.Worlds.actual_iff",
+    "work": "On the Plurality of Worlds",
+    "rival": "A context can restrict quantification to worldmates even if other worlds exist. The speaker-relative test then still works but the broad-range witness ceases to count."
+  },
+  {
+    "key": "PhilLib.Nominalism.maximal_iff",
+    "work": "Resemblance Nominalism and the Imperfect Community",
+    "rival": "Require higher-order resemblance as well. This can screen out some maximal pairwise classes, changing the condition required of predicates."
+  },
+  {
+    "key": "PhilLib.Substance.all_iff",
+    "work": "Identity and Spatio-Temporal Continuity",
+    "rival": "Admit only diachronically governing substance sortals. A phase change no longer gives a failure of that restricted universal test."
+  },
+  {
+    "key": "PhilLib.Laws.law_some",
+    "work": "New Work for a Theory of Universals",
+    "rival": "An unachieved supremum leaves no best system. Intersection and union then become vacuous in opposite ways, and the implication to actual regularity can fail."
+  },
+  {
+    "key": "PhilLib.Laws.inference_needed",
+    "work": "New Work for a Theory of Universals",
+    "rival": "Require the necessitation relation itself to entail the corresponding regularity. The witness becomes inadmissible even if the metaphysical explanation of the entailment remains disputed."
+  },
+  {
+    "key": "PhilLib.Laws.supervenes",
+    "work": "Humean Supervenience Debugged",
+    "rival": "Permit a scoring standard to vary independently of the distribution. The same regularities might then support different winning systems, removing the contradiction."
+  },
+  {
+    "key": "PhilLib.Dependence.rigid_self",
+    "work": "Form, Matter, Substance",
+    "rival": "Essence may privilege one member of a necessarily coexisting pair. An explanatory asymmetry can then coexist with modal covariance."
+  },
+  {
+    "key": "PhilLib.Dependence.singleton_iff",
+    "work": "Form, Matter, Substance",
+    "rival": "Insist on persistent eligibility for the requisite wherever the subject exists. Its presence now suffices for generic dependence even when other individuals can occupy the role."
+  },
+  {
+    "key": "PhilLib.Essence.categorical_implies",
+    "work": "Necessary and Essential Existence",
+    "rival": "Allow properties that can hold of absent subjects. Categorical possession then supplies no general guarantee of existence throughout the worlds."
+  },
+  {
+    "key": "PhilLib.Constitution.identity_at_issue",
+    "work": "Contingent Identity",
+    "rival": "Evaluate descriptions via different counterpart relations. One actual object can then have different counterparts in the crushing situation, invalidating the substitution step."
+  },
+  {
+    "key": "PhilLib.Qualities.instantiates_iff",
+    "work": "On the Elements of Being I",
+    "rival": "Similarity up to a tolerance can fail transitivity. Then a quotient by that relation is unavailable and shared classes no longer represent the intended comparison."
+  },
+  {
+    "key": "PhilLib.Qualities.shared_implies",
+    "work": "On the Elements of Being I",
+    "rival": "A universal can be repeatable without having two actual bearers. Replacing actual sharing by possible repeatability removes the direct conflict with here-and-now exclusivity."
+  },
+  {
+    "key": "PhilLib.Qualities.particular_implies",
+    "work": "On the Elements of Being I",
+    "rival": "Allow two bare bearers. They have identical empty inventories without sharing any token, so ownership alone no longer entails numerical bundle identity."
+  },
+  {
+    "key": "PhilLib.Persistence.all_parts_unsliced",
+    "work": "Four-Dimensionalism",
+    "rival": "If parthood is time-relative the relevant inventory can change. Presence of all current parts is compatible with different parts being confined to different times."
+  },
+  {
+    "key": "PhilLib.Exclusion.absolute_iff",
+    "work": "The Myth of Nonreductive Materialism",
+    "rival": "Permit exceptions only for independently established causal routes. A relation on bare cause labels alone then cannot certify that a given episode qualifies."
+  },
+  {
+    "key": "PhilLib.MathAccess.reliable_iff",
+    "work": "Our Reliability Is in Principle Explainable",
+    "rival": "Accept the possibility of an explanation as Baras proposes. Justification can coexist with platonism since the barrier premise fails. A merely defeasible demand also weakens the trilemma."
+  }
+]

@@ -15,13 +15,16 @@ open Comparison
 
 variable {W : Type}
 
+/-- An announcement-sensitive proposition evaluated relative to an accessibility relation. -/
 abbrev Sentence (W : Type) := Relation W → Intension W
 
 /-- Keep only edges between worlds satisfying the announced proposition. -/
 def restrict (R : Relation W) (p : Intension W) : Relation W :=
   fun w v => R w v ∧ p w ∧ p v
 
+/-- A sentence whose truth does not depend on the current accessibility relation. -/
 def fact (p : Intension W) : Sentence W := fun _ => p
+/-- Knowledge of a sentence evaluated using the current alternatives. -/
 def knows (P : Sentence W) : Sentence W := fun R => Box R (P R)
 
 /-- The box reading makes unavailable announcements vacuously true. -/
@@ -168,8 +171,11 @@ theorem knowability_iff_moore_success {M : Relation W} (hm : Frame.Reflexive M) 
 
 namespace TwoWorlds
 
+/-- The agent considers both coin outcomes possible everywhere. -/
 def indistinguishable : Relation Bool := fun _ _ => True
+/-- The coin shows heads in the true-labeled world. -/
 def heads : Intension Bool := fun v => v = true
+/-- The agent does not know that the coin shows heads. -/
 def ignorant : Sentence Bool := fun R v => ¬ Box R heads v
 
 /-- The observer cannot initially distinguish the two outcomes even on an S5 frame. -/

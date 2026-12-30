@@ -1,0 +1,555 @@
+[
+  {
+    "theorem": "PhilLib.Constitution.history_trilemma",
+    "analysis": "The historical criterion identifies the designated pair from actual agreement. The crushing difference then refutes identity. Neither the constitution link nor present co-location enters that argument.",
+    "test": "All three pairwise witnesses still qualify on the full case space. The lifted trilemma isolates the tension between actual-history individuation and unequal modal survival.",
+    "probes": [
+      "clay_hierarchy"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Constitution.identity_at_issue",
+    "analysis": "Universal constitution identity yields the designated equality by instantiation. Having the same nonempty material profile at the actual time adds no step.",
+    "test": "Any constitution link from the designated clay to the designated statue suffices, wherever it occurs. Retargeting the only link to the clay itself leaves present co-location intact while the names denote different objects.",
+    "probes": [
+      "clay_incidence",
+      "clay_wrong_pair"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Constitution.identity_strict",
+    "analysis": "Rigidity of the two designators makes numerical identity sufficient for equality of every recorded stage. The profile map may assign the same values to distinct objects.",
+    "test": "Remove both clauses of AtIssue. The implication and the original witnesses survive, including the coincident pair whose profiles never separate. This presupposes no extensionality law for profiles.",
+    "probes": [
+      "clay_hierarchy"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Constitution.modal_strict",
+    "analysis": "The actual world is an index of the family of histories. Universal agreement therefore entails actual agreement independently of constitution. Strictness uses a different world to separate the histories.",
+    "test": "On unrestricted two-world cases the crushing scenario still witnesses a failure of the converse. A single world would leave no alternative history for this argument.",
+    "probes": [
+      "clay_hierarchy"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Constitution.temporal_conflict",
+    "analysis": "One constitution link for this pair makes the universal identity principle incompatible with divergent lifetimes. The shared present profile motivates the puzzle but carries no inferential weight.",
+    "test": "Without the designated link a reflexive constitution instance, present co-location and different later lifetimes coexist. Retaining any link between the two designated objects rules out that model.",
+    "probes": [
+      "clay_incidence",
+      "clay_wrong_pair"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.agreement_iff",
+    "analysis": "Agreement of all possibility tests forces the candidate set of this subject to be exactly its singleton. Absence of distinct counterparts alone allows the empty set. Only the reverse implication draws on self-counterparthood.",
+    "test": "The unrestricted characterization separates the self-link from exclusion of other candidates. Worldbound membership and uniqueness at home are dispensable for this step. Coverage of candidates by worlds remains in the atlas.",
+    "probes": [
+      "counterpart_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.necessity_strict",
+    "analysis": "Self-counterparthood yields the implication to identity necessity. A candidate at a different world must be distinct by worldbound membership. That extra candidate gives a stronger universal test.",
+    "test": "For all property extensions the exact conditions are a self-link and a distinct candidate. The property of being the subject separates them without reference to world labels. A qualitatively restricted vocabulary requires separate investigation.",
+    "probes": [
+      "counterpart_extra",
+      "counterpart_needed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Counterpart.possibility_strict",
+    "analysis": "The self-link preserves every identity possibility. Different home worlds and worldbound membership supply a distinct candidate whose presence makes the converse fail.",
+    "test": "The singleton test for the extra candidate works on any covering atlas. Conversely strict expansion requires a self-link and at least one distinct candidate, even if their worlds overlap.",
+    "probes": [
+      "counterpart_extra",
+      "counterpart_needed"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Dependence.asymmetric_conflict",
+    "analysis": "Possible existence excludes vacuous necessity for the dependent. Co-variation already entails the reverse rigid requirement explicitly denied by asymmetric dependence.",
+    "test": "Dropping possibility preserves the full conflict and both witnesses. This incompatibility concerns existence patterns and says nothing about a direction of explanation.",
+    "probes": [
+      "asymmetric_unrestricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Dependence.fixed_iff",
+    "analysis": "Fixed membership implies a uniform witness directly. Recovering class membership from a uniform conditional requires a world where the antecedent holds or an independently inhabited class.",
+    "test": "The reverse implication holds exactly when the subject is possible or the class is inhabited. An impossible subject and an empty class let the subject witness the conditional vacuously.",
+    "probes": [
+      "uniform_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Dependence.fixed_strict",
+    "analysis": "A single eligible requisite supplies an eligible existent in every relevant world, regardless of whether the dependent is possible. Alternating bearers separate the two quantifier orders even with a possible subject.",
+    "test": "The full strict comparison survives on unrestricted occurrence assignments. The fixed class still excludes the dependent itself in this example.",
+    "probes": [
+      "fixed_unrestricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Dependence.generic_of_rigid",
+    "analysis": "The proof uses the named requisite at every world, although the definition of the generic role also admits the dependent. The comparison ranges over all existence assignments.",
+    "test": "The exact uniform condition is eligibility of the dependent or the requisite at each world. A domain containing just those two labels tests necessity. Barring self-fulfilment would change the test.",
+    "probes": [
+      "rigid_eligibility"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Essence.analysis_iff",
+    "analysis": "Analysis always implies invariance. In reverse, soundness supplies necessity for essential predicates. Population supplies a comparison predicate for each subject, though only subjects with some conditionally necessary predicate require one.",
+    "test": "Under invariance the restricted population condition together with soundness characterizes analysis. A populated singleton with a false essential predication refutes dropping soundness. An empty essential profile can defeat the reverse transfer even when sound.",
+    "probes": [
+      "essence_population",
+      "essence_soundness",
+      "essence_weakened"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Essence.categorical_strict",
+    "analysis": "Unconditional truth implies truth wherever the subject exists. Requiring predication to entail existence permits a reading in terms of necessary existence, but the implication itself needs no such bridge.",
+    "test": "Drop the bridge and retain the contingent subject as a counterexample to the converse. Both tests still have a positive instance on the two-world domain.",
+    "probes": [
+      "essence_weakened"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Essence.empty_separates",
+    "analysis": "The empty essential profile satisfies soundness vacuously. It is invariant, yet fails the analysis because one predicate holds wherever the subject exists.",
+    "test": "The separation survives removal of the soundness restriction. The exact population test locates the problem at a subject with a necessary predicate and no essential predicate.",
+    "probes": [
+      "essence_weakened",
+      "essence_population"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Essence.singleton_trilemma",
+    "analysis": "The contradiction uses the direction from co-presence to membership. Together with singleton availability it gives conditional necessity, which the analysis converts into an essential predication. The reverse reading of membership and the containment verdict play different roles.",
+    "test": "A two-object model retains soundness, possible essential containment, both containment directions and the converse membership implication. Deleting the co-presence-to-membership direction lets all three claims coexist. This tests the bridge outside ordinary singleton semantics.",
+    "probes": [
+      "singleton_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Essence.sound_separates",
+    "analysis": "A populated subject can have two necessarily coextensive labels with different verdicts. Soundness constrains essential labels individually and supplies no substitution principle.",
+    "test": "The same separation survives on the full model space. Its one essential label rules out explaining the failure by an empty profile.",
+    "probes": [
+      "essence_weakened"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Grounding.descent",
+    "analysis": "Induction gives a fundamental predecessor along a chain. The definition of Founded asks for a direct link, so the final step requires a way to shorten that chain.",
+    "test": "Composition is needed only for edges starting at a fundamental fact. On the successor graph of the naturals, descent terminates but the fact at two has no direct fundamental ground.",
+    "probes": [
+      "root_edges",
+      "direct_descent_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Grounding.founded_strict",
+    "analysis": "The forward proof uses transitivity alone in addition to well-foundedness. The infinite ladder has a fundamental ground at zero and also admits infinite descent along positive ranks.",
+    "test": "Dropping irreflexivity from the background preserves strictness. Removing all composition conditions can break the implication even on an irreflexive well-founded graph.",
+    "probes": [
+      "transitive_descent",
+      "direct_descent_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.agreement_iff",
+    "analysis": "Comprehensive quantification excludes varying occurrences only if every counted object is local. The reverse uses the built-in inclusion of occupants in the range.",
+    "test": "With no variation the two policies hold jointly. Counting everyone everywhere despite varying occurrences refutes the unrestricted forward implication.",
+    "probes": [
+      "range_variation",
+      "inventory_variants"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.broad_iff",
+    "analysis": "Any counted outsider occurs somewhere by the support field. The opposite direction needs a way to admit at least one nonlocal witness when one occurs elsewhere. Comprehensive admission is sufficient.",
+    "test": "A purely local inventory with a different occupant at each of two indices has novelty and no counted outsider. The counterexample preserves both intrinsic range bounds.",
+    "probes": [
+      "inventory_variants"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.broad_strict",
+    "analysis": "The possibility of a missing occupant supplies the witness for comprehensive admission to imply nonlocal admission. Strictness in reverse uses two absent occupants so that a range can admit only one.",
+    "test": "An everywhere occupied constant profile has a comprehensive local range and no nonlocal witness. The forward inference therefore fails without some novelty on comprehensive models.",
+    "probes": [
+      "inventory_variants"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Inventory.range_conflict",
+    "analysis": "Novelty is the obstruction to simultaneous local and comprehensive admission at a chosen index. Local-only and total inventories provide separate witnesses with the same occurrences.",
+    "test": "The two policies hold jointly exactly in the absence of novelty, for arbitrary domains. A constant nonempty assignment shows that deleting the background restores compatibility.",
+    "probes": [
+      "novel_exact",
+      "inventory_variants"
+    ],
+    "lemmas": [
+      "PhilLib.Inventory.joint_range_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.governance_conflict",
+    "analysis": "Equal actual distributions fix the verdict for one generalization through the fixed axioms and ranking. The incompatibility only needs this single verdict to be determined. The inference bridge keeps governance faithful to instances.",
+    "test": "Retain the bridge, the axioms and the instantiated facts but vary the ranking. The best-system verdict can now agree with governance as governance changes. Conversely determination of this verdict suffices for incompatibility without the bridge.",
+    "probes": [
+      "standards_vary",
+      "law_target_only"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Laws.independent",
+    "analysis": "Each of the four witnesses has the target regularity instantiated. The inference bridge prevents a governing verdict against its instances but does not align the governing relation with the ranking.",
+    "test": "All four combinations remain realizable after dropping the bridge. This is variation across studies with independent inputs, distinct from a study family constrained by fixed standards.",
+    "probes": [
+      "laws_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mereology.Regions.wellFounded_strict_atomic",
+    "analysis": "Well-founded descent to an atom needs an order on parts. The strong supplementation restriction also holds of the region model containing a point in every inhabited region and an infinite descending sequence of tails.",
+    "test": "Remove strong supplementation from the background. The discrete relation and region inclusion still supply the two witnesses, and the forward proof uses only the parthood assumptions.",
+    "probes": [
+      "regions_without_supplement"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mereology.atomism_conflict",
+    "analysis": "An atomic part of one object cannot itself have a proper part. The contradiction uses an object in the carrier and the definitions of atom and proper part, independently of the order laws.",
+    "test": "On the naturals the conflict survives dropping all order axioms. On an empty carrier the two universal commitments hold together, exposing the role of nonemptiness.",
+    "probes": [
+      "atomism_carrier"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Mereology.recover_iff",
+    "analysis": "Transitivity moves shared parts up the relation. Reflexivity turns a supplement into an object overlapping its whole. Antisymmetry is relevant to identity of wholes, a stronger question than recovery of the relation.",
+    "test": "Both directions of the characterization hold for every preorder, even when distinct objects are mutual parts. The reverse uses classical contradiction to obtain a disjoint supplement.",
+    "probes": [
+      "overlap_preorder"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nominalism.cluster_iff",
+    "analysis": "Exact representation gives a common predicate outright. In reverse, a predicate covering a maximal cluster may extend beyond it unless its extension is itself pairwise resembling.",
+    "test": "Under equality resemblance on two individuals with one universal predicate every cluster has a common predicate. Neither singleton cluster has a matching extension. This refutes the unrestricted converse.",
+    "probes": [
+      "unlinked_clusters"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nominalism.no_nesting",
+    "analysis": "Agreement supplies closure of the narrower extension and pairwise resemblance in the wider one. Given the stated inclusion, those two conditions force the opposite inclusion.",
+    "test": "Replace global agreement by the two local conditions. Closure applies to any member of the wider extension through its resemblance to every member of the narrower one.",
+    "probes": [
+      "nesting_local"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nominalism.pii_iff",
+    "analysis": "Equality of the two predicate families lets both identity tests use the same distinctions. Equality of the induced indiscernibility relations already suffices.",
+    "test": "Without a bridge, equality resemblance on two individuals distinguishes them by singleton clusters while a lone universal predicate fails to do so. The transfer proof uses only agreement on indiscernible pairs.",
+    "probes": [
+      "indiscernibility_transfer",
+      "unlinked_clusters"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Persistence.all_parts_unsliced",
+    "analysis": "The contradiction involves one confined part present at two distinct dates. The order axioms, universal realization and inclusion of lifespans are unnecessary for that step.",
+    "test": "Retain only two occupied dates. Conversely a one-date history of a single object satisfies the other background laws and whole presence, and the object is its own slice.",
+    "probes": [
+      "two_dates",
+      "one_date"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Persistence.persistence_conflict",
+    "analysis": "Complete slicing requires a slice at an occupied date. A single occurrence of the subject forces the contradiction with no slices. Two-date persistence and realization of every part each imply this weaker condition.",
+    "test": "The contradiction holds at any occupied date without order assumptions. Removing both sources of subject occurrence allows an absent subject with both verdicts, even with a partial order and other individuals present at every date.",
+    "probes": [
+      "occupied_once",
+      "empty_lifetime"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Persistence.sliced_fusion",
+    "analysis": "From a common part the forward direction needs one time at which that part and the subject coexist. Both directions compose part links to move overlaps to a larger object.",
+    "test": "Transitivity and a single shared date for each part with its subject suffice. Neither realization of outsiders nor full containment of their lifespans nor two dates enters this weaker proof.",
+    "probes": [
+      "weaker_fusion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Persistence.sliced_iff",
+    "analysis": "The forward fusion argument never selects an arbitrary local fragment. In reverse a confined fragment at each occupied date lets overlap locate a slice at that same date.",
+    "test": "The one-attachment history satisfies the entire persistence background and fusion yet lacks local parts at one occupied date. It refutes the converse on the larger class.",
+    "probes": [
+      "weaker_fusion",
+      "slice_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Persistence.slicing_strict",
+    "analysis": "Strictness uses an occupied date missed by the slice family while all overlaps remain represented. This depends on the weak order permitted in the background.",
+    "test": "The example explicitly fails local coverage. Restoring local coverage eliminates this counterexample and the indexed equivalence then blocks any such witness. The forward implication needs only co-presence and transitivity.",
+    "probes": [
+      "slice_gap",
+      "weaker_fusion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.Crossed.strict",
+    "analysis": "Consistency of labels rules out fission and merger along chains by equality alone. The crossed links respect time and force coeval endpoints equal along a walk even though no continuous rivals exist.",
+    "test": "Dropping the forward restriction preserves strictness. The crossed witness survives, so the problem persists even when all causal links respect the date order.",
+    "probes": [
+      "forward_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.Delayed.exact_strict",
+    "analysis": "Exact representation contains the sufficiency clauses outright. A local uniqueness rule can preserve labels along two successive links but reject the pair that equality then identifies.",
+    "test": "The strict comparison survives admitting arbitrary links. Its negative witness still uses forward links and the failure concerns an earlier-later pair, independent of the symmetry of equality.",
+    "probes": [
+      "forward_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.Skipped.incomplete",
+    "analysis": "In three distinct dates, one label can satisfy sufficiency. The two outgoing links force equality of their targets without a directed path from the first target to the second.",
+    "test": "This forward witness satisfies both local rivalry bans as well. Removing the forward restriction retains the witness to failure of exact representation.",
+    "probes": [
+      "gap_rivals",
+      "forward_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.Skipped.strict",
+    "analysis": "An exact account of continuity preserves each direct link. For the converse a fork can skip a date, leaving a forced identification without a forward continuity path.",
+    "test": "The same strict comparison holds on arbitrary relations on the three stages. The full strict date order remains a positive instance.",
+    "probes": [
+      "forward_free",
+      "gap_rivals"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.TwoDates.independent",
+    "analysis": "Two predecessors and two successors at consecutive dates suffice for the matching, fork, merger and complete diagram. Adjacency limits which arrows are allowed but requires no arrows to exist.",
+    "test": "All four witnesses transfer to the unrestricted class with these dates. They establish independence of the two bans without deciding adequacy for global identity.",
+    "probes": [
+      "two_dates_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.adjacent_exact",
+    "analysis": "Adjacency synchronizes rival targets and sources, making the local bans imply a partial injection. Reducing equality walks then only needs forward links to order surviving chains. Exactness implies both bans even without adjacency.",
+    "test": "Forward partial injections suffice for exact representation. On the small crossed diagram, forward links pass both local bans yet force distinct simultaneous stages equal.",
+    "probes": [
+      "injective_links",
+      "local_forward_only"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.adjacent_fits",
+    "analysis": "Sufficient labels entail the rivalry bans. Under adjacency these give exact representation, potentially using new labels. In reverse any exact labeling of chains already respects the direct links.",
+    "test": "On three distinct dates a forward fork admits sufficient labels while exact representation fails. Requiring a forward partial injection restores exactness without imposing consecutive dates.",
+    "probes": [
+      "gap_rivals",
+      "injective_links"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.FissionScope.adjacent_local",
+    "analysis": "To infer uniqueness from the two bans, potential rivals must be coeval and on the correct side of a shared endpoint. The reverse uses only injectivity and functionality.",
+    "test": "Forwardness and equality of dates for targets sharing a source and sources sharing a target suffice. The small crossed diagram has forward links and local nonbranching yet fails functionality.",
+    "probes": [
+      "rival_dates",
+      "local_forward_only"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.Fusion.no_split_insufficient",
+    "analysis": "Both earlier stages lead to the same successor. There is no fork, yet preserving the two links identifies different simultaneous predecessors.",
+    "test": "The same obstruction works on the full relation space. The example keeps forwardness and a genuine pair of coeval predecessors, so no reversed causal link explains the obstruction.",
+    "probes": [
+      "fusion_unrestricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PersonalIdentity.uniqueness_iff_no_fission",
+    "analysis": "Agreement with the uniqueness test rules out a split without any timing condition. The converse uses forwardness because the definition of fission counts only strictly later rivals.",
+    "test": "A universal relation on two simultaneous stages has no later split. Uniqueness at the target date nevertheless rejects its links, refuting the unrestricted converse.",
+    "probes": [
+      "simultaneous_fork"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.bundle_iff",
+    "analysis": "Identity by qualitative classes implies numerical bundle identity unconditionally. Recovering numerical possession from a class test uses uniqueness of each representative.",
+    "test": "The two replicas have nonempty distinct numerical bundles but share a single exact kind. This preserves bundle identity and defeats qualitative individuation without unique representatives.",
+    "probes": [
+      "resembling_replicas"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.particular_implies",
+    "analysis": "Given exclusive ownership of each quality, equal nonempty bundles identify their bearers by any one member. The argument has no such member for an empty bundle.",
+    "test": "Within particularized models the exact remaining requirement is at most one bare individual. This permits an empty bundle as long as it has no duplicate.",
+    "probes": [
+      "bare_limit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.pii_strict",
+    "analysis": "The class description forgets representative identities. Numerical agreement therefore guarantees class agreement whether or not every bearer has some quality.",
+    "test": "The strict comparison holds without excluding bare bearers. The replicated tropes still witness failure of the converse even when every bearer is endowed.",
+    "probes": [
+      "pii_free",
+      "resembling_replicas"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.shared_iff",
+    "analysis": "Sharing an individual quality supplies a common exact kind by reflexivity. The reverse identifies two representatives by the uniqueness requirement.",
+    "test": "Replicas realize a common kind with no shared individual quality. Exclusive ownership and a nonempty bundle per bearer both survive removal of uniqueness.",
+    "probes": [
+      "resembling_replicas"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.sharing_conflict",
+    "analysis": "Exclusive ownership contradicts the witnessed sharing of one quality by distinct bearers. A quality on every other bearer is irrelevant to this direct contradiction.",
+    "test": "Remove the prohibition on bare bearers. Both individual realizations and the incompatibility survive. Substituting qualitative resemblance for numerical sharing instead permits the replica model.",
+    "probes": [
+      "numerical_sharing",
+      "resembling_replicas"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Qualities.sharing_trilemma",
+    "analysis": "A common kind becomes numerical sharing under unique representation. That numerical sharing contradicts particularity. The nonempty bundle restriction is unnecessary in the contradiction and holds in each pairwise witness.",
+    "test": "Allow bare bearers and retain all three pairwise witnesses and the joint impossibility. With uniqueness removed, different owners of resembling tropes realize qualitative commonality.",
+    "probes": [
+      "numerical_sharing",
+      "resembling_replicas"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Substance.classification_iff",
+    "analysis": "Some successful criterion at each self-pair already supplies classification through the soundness field. In reverse, a classification must also come with a criterion that succeeds across the relevant career.",
+    "test": "A single classified stage with stable membership and no successful criterion refutes the unrestricted converse. The record type permits this because successful tests are required to be sound but need not be complete.",
+    "probes": [
+      "missing_reidentification"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Substance.qualities_independent",
+    "analysis": "The four profile assignments vary the ability to separate bearers and the ability to stay constant through a career. Neither the universal sortal rule nor the nonempty inventory condition ties these abilities together.",
+    "test": "Dropping both restrictions preserves all four combinations. The supplied career witnesses already satisfy both restrictions, so an absent quality or failed sortal never drives the result.",
+    "probes": [
+      "careers_free"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Substance.sortal_strict",
+    "analysis": "The universal requirement quantifies over applicable kinds and therefore needs classification to imply success of some criterion. A phase kind supplies the failure of the converse even in classified careers.",
+    "test": "On the same stage and kind types, admitting unclassified records permits every kind to be absent. The universal rule holds vacuously while the existential criterion fails.",
+    "probes": [
+      "classification_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.both_iff",
+    "analysis": "A comprehensive range permits both scope exchanges on any chronology. In reverse each ordered pair must be visible to one tense or be a single date unless the range already covers invisible occurrences.",
+    "test": "Uniform recovery of eternalism over all one-individual inventories characterizes connectedness exactly. Locate the individual only at a chosen date and count it precisely at dates comparable with that date.",
+    "probes": [
+      "chronology_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.constant_iff",
+    "analysis": "Locality converts the comprehensive range into a constant occurrence pattern. Without variation the built-in inventory bounds already give both policies.",
+    "test": "A total inventory on two changing occurrences is eternalist yet variable. The unrestricted characterization is the conjunction of both policies exactly when occurrence variation is absent.",
+    "probes": [
+      "range_variation",
+      "inventory_variants"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.growing_eternal",
+    "analysis": "A future-only individual witnesses failure of eternalism at the earlier date, where the growing range can draw on neither that occupant nor an earlier occurrence of it. Full turnover is stronger than required.",
+    "test": "On any growing assignment, eternalism holds exactly when each possible occupant occurs now or at some predecessor of every evaluation date. A constant inhabited assignment supports both policies after removing turnover.",
+    "probes": [
+      "future_entries",
+      "temporal_meeting"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.growth",
+    "analysis": "A counted item inherited from an earlier date stays counted if the composed edge exists or if the end date is its own original date. Transitivity enforces the first alternative uniformly.",
+    "test": "For one-individual inventories, uniform preservation of the expanding range is equivalent to closing two-step paths except returns to the initial date. The proof tests the history locating its sole occupant at the source.",
+    "probes": [
+      "growth_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.predecessor_iff",
+    "analysis": "Freshness implies pairwise proper growth with persistence on any chronology. The converse must turn a separate witness for each earlier date into one outside every earlier range.",
+    "test": "A greatest earlier range by inclusion suffices even when its date is not a greatest predecessor. At the natural-number limit all earlier inclusions are strict while the union already exhausts the final range.",
+    "probes": [
+      "range_predecessor",
+      "growth_limit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.present_eternal",
+    "analysis": "Locality and comprehensive admission conflict as soon as an occurrence varies across indices. The particular assignment with two dates and one exclusive occupant per date supplies more variation than needed.",
+    "test": "The exact joint condition is absence of variation. A constant inhabited inventory realizes both views along the same ordered pair of dates.",
+    "probes": [
+      "range_variation",
+      "temporal_meeting"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.present_growing",
+    "analysis": "One former occupant missing now suffices for the conflict. Growth still counts it and presentism requires it to be local. An arriving occupant plays no role.",
+    "test": "Within growing inventories presentism is equivalent to persistence of all occurrences along time edges. A constant populated inventory restores compatibility after dropping turnover.",
+    "probes": [
+      "past_losses",
+      "temporal_meeting"
+    ]
+  },
+  {
+    "theorem": "PhilLib.TemporalOntology.present_past",
+    "analysis": "Scope exchange supplies a counted witness. Presentism turns that counted witness into a local occurrence. The reverse direction only needs inclusion of local occurrences among counted objects.",
+    "test": "Accumulation on the two-date turnover profile licenses the past scope exchange while losing the earlier occupant from the later location. This refutes the inference to persistence without locality.",
+    "probes": [
+      "past_without_locality"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Worlds.actual_iff",
+    "analysis": "To identify a speaker’s worldmates with the inhabitants of one designated world, the proof obtains uniqueness of that speaker’s world from the stronger concrete atlas conditions.",
+    "test": "Exactly two local requirements suffice and are necessary. The speaker belongs to the designated world, and every world containing the speaker has its inhabitants included there. No conditions on ties are needed for this characterization.",
+    "probes": [
+      "actual_speaker"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Worlds.maximal_iff",
+    "analysis": "Isolation implies maximality by finding a world for each tied individual through coverage. The converse uses connectedness with maximality to force unique world membership by extensionality.",
+    "test": "With the equality tie, let one world contain only the first inhabitant and another contain both. Membership is maximal under the tie, yet the shared inhabitant is tied to itself across worlds and violates isolation.",
+    "probes": [
+      "overlapping_worlds"
+    ]
+  }
+]

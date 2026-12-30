@@ -69,10 +69,9 @@ theorem loses_disjunction {p : Intension W} (h : Borderline p) :
   obtain ⟨⟨u, hu⟩, ⟨v, hv⟩⟩ := h
   letI : Nonempty W := ⟨u⟩
   have eq := (negated_support p).mpr ((borderline_fixed p).mp ⟨⟨u, hu⟩, ⟨v, hv⟩⟩)
-  intro det
   have same : parts (p, fun w => ¬ p w) = parts (p, p) := congrArg (Prod.mk (support p)) eq
-  have both : SuperOr (p, p) := Eq.mp (det _ _ same) (super_em p)
-  exact (both v).elim hv hv
+  exact Determines.refute_verdict (x := (p, fun w => ¬ p w)) (y := (p, p))
+    same (super_em p) (fun both => (both v).elim hv hv)
 
 /-- A support-based truth function for supertruth of arbitrary disjunctions
 exists exactly when there is at most one precisification. -/

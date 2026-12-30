@@ -1,0 +1,952 @@
+[
+  {
+    "key": "PhilLib.Agency.frankfurt",
+    "basis": "primary",
+    "source": "frankfurt-1969",
+    "locator": "pp. 835–836, Black and Jones 4, as motivation for the standby case.",
+    "scope": "The controller acts on a proposed decision here. Frankfurt also considers control before a decision is made. The proof varies the policy across independence witnesses and keeps it fixed within each counterfactual test.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Agency.frankfurt",
+      "PhilLib.Agency.independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Agency.pap_conflict",
+    "basis": "primary",
+    "source": "frankfurt-1969",
+    "locator": "p. 829, statement of the principle of alternate possibilities, and pp. 835–836, test case.",
+    "scope": "ActualSuffices universally attributes responsibility to unblocked cases. It is a separate reconstruction premise. PAP alone admits an attribution that is false everywhere.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Agency.pap_conflict",
+      "PhilLib.Agency.joint_rule"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.ability_iff",
+    "basis": "primary",
+    "source": "berkel-lyon-oic",
+    "locator": "Section 2, p. 4, principles 1–3 (OiLP, OiAP and OiA).",
+    "scope": "A feasible ideal successor suffices for actualizability. Necessity uses a predicate naming the ideal set. Agentive ability instead requires a choice that guarantees fulfillment. Identifying the two relations or allowing only the current world imposes separate frame restrictions.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Deontic.ability_iff",
+      "PhilLib.Deontic.single_relation",
+      "PhilLib.Deontic.actual_only",
+      "PhilLib.Deontic.ability_strict",
+      "PhilLib.Deontic.chisholm_impossible"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.box_agglomerates",
+    "basis": "primary",
+    "source": "williams-1981",
+    "locator": "Ought and moral obligation, note 4 on agglomeration and exclusivity, indexed PDF p. 65.",
+    "scope": "Williams separates the contribution of agglomeration from the ability premise. Normal box obligations conjoin even at a dead end. A genuine pair of individually realizable yet incompatible requirements then needs a vacuous box and two distinct outcomes in this encoding.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Deontic.box_agglomerates",
+      "PhilLib.Deontic.box_dilemma_iff",
+      "PhilLib.Deontic.dilemma_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.pareto_total",
+    "basis": "primary",
+    "source": "hammond-1998",
+    "locator": "Chapter 22, discussion of Pareto and the lexicographic extension of maximin, PDF p. 13.",
+    "scope": "The formal results compare strict improvements of two welfare levels. Improving the minimum yields a leximin improvement. An improvement for just the better off can preserve the minimum, while improving the minimum can hurt the other person.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Distribution.pareto_total",
+      "PhilLib.Distribution.pareto_leximin",
+      "PhilLib.Distribution.maximin_leximin",
+      "PhilLib.Distribution.pareto_maximin_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.fixed_sum",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Distribution.fixed_sum and leximin_total_reversal.",
+    "scope": "For two people a fixed sum determines the remaining component once the minimum is fixed, removing any tie-breaking power. With variable totals, (4,4) beats (1,10) under leximin and loses by sum. The argument needs these domain restrictions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Distribution.fixed_sum",
+      "PhilLib.Distribution.leximin_total_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.leximin_transfer",
+    "basis": "primary",
+    "source": "atkinson-1970",
+    "locator": "p. 247 and Figure 1, principle of transfers and fixed-mean comparisons.",
+    "scope": "The text treats distributions anonymously. The earlier two-person predicate also covers a named recipient overtaking the donor whenever the minimum rises at fixed total. Its transfer conflict already uses a move to equality.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Distribution.leximin_transfer",
+      "PhilLib.Distribution.total_indifference",
+      "PhilLib.Distribution.transfer_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Distribution.diminishing_iff_transfers",
+    "basis": "primary",
+    "source": "parfit-priority-2000",
+    "locator": "p. 101, Priority View as motivation for giving extra weight to gains at lower welfare.",
+    "scope": "Strict score growth on 0 through n avoids truncated subtraction in the discrete increment argument. For n below two the universal transfer test is vacuous. The exact integer schedule and its two reversals are additional modeling choices.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Distribution.diminishing_iff_transfers",
+      "PhilLib.Distribution.priority_transfers",
+      "PhilLib.Distribution.priority_total_reversal",
+      "PhilLib.Distribution.priority_leximin_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.same_constraints",
+    "basis": "primary",
+    "source": "sen-1970",
+    "locator": "§III, p. 155, the book example.",
+    "scope": "The alternatives x, y, z correspond to a, b, c. Sen lists Prude first, whereas the Lean encoding lists Lewd first. The two protected comparisons and unanimity generate the same edges as an independently constructed majority relation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Sen.same_constraints",
+      "PhilLib.SocialChoice.Sen.liberal_paradox",
+      "PhilLib.SocialChoice.Sen.rights_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Deontic.no_ideal",
+    "basis": "primary",
+    "source": "ddl-hol",
+    "locator": "Section on applications, PDF p. 13 and Figure 2 on p. 17.",
+    "scope": "The paper encodes the four duties and facts using dyadic obligation. The Lean monadic contradiction needs seriality. The positive witness instead takes natural-ranked optima within conditions. This comparison concerns two translations of the scenario.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Deontic.no_ideal",
+      "PhilLib.Deontic.monadic_inconsistent",
+      "PhilLib.Deontic.Chisholm.dyadic_consistent"
+    ]
+  },
+  {
+    "key": "PhilLib.Population.fixed_average",
+    "basis": "primary",
+    "source": "duclos-2015",
+    "locator": "Section 2.2, critical-level generalized utilitarianism, linked PDF p. 18.",
+    "scope": "The common critical contribution cancels at equal sizes, and at zero the linear correction disappears. Agreement with the mean also needs a positive common headcount. The Lean welfare coordinate is a sum in natural units.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Population.fixed_average",
+      "PhilLib.Population.fixed_critical",
+      "PhilLib.Population.zero_critical"
+    ]
+  },
+  {
+    "key": "PhilLib.Population.total_addition",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Chapter 17, §130, impersonal average and total principles as motivation.",
+    "scope": "Extension adds a welfare amount to the old total. Verifying unchanged welfare for each pre-existing person would require individual records. The constant critical cutoff is an additional rule.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Population.total_addition",
+      "PhilLib.Population.average_addition",
+      "PhilLib.Population.average_decline",
+      "PhilLib.Population.critical_addition",
+      "PhilLib.Population.critical_decline"
+    ]
+  },
+  {
+    "key": "PhilLib.Population.larger_critical_total",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Part IV, chapter 17, §§130–131 on total and average principles.",
+    "scope": "The total and average tests can reverse when adding a life of positive welfare below the existing mean. The group also compares an extra critical-level rule, whose linear penalty is specified by the library and treated separately in the preceding source check.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Population.larger_critical_total",
+      "PhilLib.Population.mere_addition_reversal",
+      "PhilLib.Population.critical_total_reversal",
+      "PhilLib.Population.critical_average_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.Population.average_uniform",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Chapter 17, §131, p. 388, the Repugnant Conclusion.",
+    "scope": "Parfit describes very large populations at very high and barely positive levels of welfare. The Lean proof uses any positive initial size n, a level H above one, and Hn + 1 lives at level one. No philosophical judgment of what counts as barely positive is encoded.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Population.average_uniform",
+      "PhilLib.Population.uniform_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.Population.two_average",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.Population.ofTwo, two_average and critical_leximin_reversal.",
+    "scope": "Mapping allocations to their sum and size two makes average and total comparisons coincide. Subtracting the same two critical allowances on either side preserves the total preference for (1, 10) over (4, 4), opposite to leximin. The reversal reuses a distribution witness and concerns equal sizes only.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Population.two_average",
+      "PhilLib.Population.critical_leximin_reversal"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.least_relation",
+    "basis": "primary",
+    "source": "sen-1970",
+    "locator": "§II, pp. 153–154, conditions P and L*, and §III, p. 155, allocation of the protected pairs.",
+    "scope": "Demands requires only inclusion of directed edges. A relation can respect the demands and add opposing edges. Asymmetry is proved for the least relation, without extending it to every permissible output.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.least_relation",
+      "PhilLib.SocialChoice.Sen.RightsScope.required_asymmetric"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.ranking_viable",
+    "basis": "primary",
+    "source": "sen-1970",
+    "locator": "§II, pp. 152–153, Definitions 1–3 and the choice requirement.",
+    "scope": "An undominated menu member is a weakly best member if weak preference is defined by absence of a strict reverse edge. An arbitrary incomplete strict relation need not arise from a given weak ordering.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.ranking_viable",
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_asymmetric"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.viable_safe",
+    "basis": "primary",
+    "source": "sen-1970",
+    "locator": "§III, p. 155, impossibility at the stated book profile.",
+    "scope": "The witness uses Lewd’s a > b > c and Prude’s c > a > b. The converse construction for all safe profiles exploits the single unrestricted pair. This finite classification is an extension of the book example.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_safe",
+      "PhilLib.SocialChoice.Sen.RightsScope.table_ranking",
+      "PhilLib.SocialChoice.Sen.RightsScope.local_completion",
+      "PhilLib.SocialChoice.Sen.RightsScope.strict_feasibility",
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_feasibility",
+      "PhilLib.SocialChoice.Sen.RightsScope.book_unsafe"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+    "basis": "primary",
+    "source": "arrow-1950",
+    "locator": "Condition 3 and the explanation of independence for a pair, linked PDF p. 11.",
+    "scope": "The completion proof keeps the vote on each pair fixed across profiles in the chosen domain. Both the safety predicate and the two decisive rights are extra constraints. Strict reports permit one directional bit to encode the restriction to a pair.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+      "PhilLib.SocialChoice.Sen.RightsScope.same_votes_flip",
+      "PhilLib.SocialChoice.Sen.RightsScope.complete_iia",
+      "PhilLib.SocialChoice.Sen.RightsScope.complete_acceptable",
+      "PhilLib.SocialChoice.Sen.RightsScope.coherence_necessary",
+      "PhilLib.SocialChoice.Sen.RightsScope.strict_domains"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.required_viable",
+    "basis": "primary",
+    "source": "sen-1970",
+    "locator": "§IV, p. 156, discussion of weakening transitivity and omitting independence.",
+    "scope": "The rule returning required edges satisfies IIA independently of viability. Viability needs safety. The equivalence is between existence claims about possibly different rules. Asymmetry alone allows the three-cycle.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.required_viable",
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_domains",
+      "PhilLib.SocialChoice.Sen.RightsScope.unrestricted_rules",
+      "PhilLib.SocialChoice.Sen.RightsScope.strict_viable_domains",
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_asymmetric_domains"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.dissent_safe",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.SocialChoice.Sen.RightsScope.dissent, safety_not_coherent and independent_conditions.",
+    "scope": "PhilLib adds a cross-profile independence test. Opposite ballots block unanimity and hence give safe profiles. Two such profiles agree on the remaining pair but force opposite strict rankings through the third option, defeating a single independent rule. An unsafe singleton, the safe domain, a compatible subdomain and the full domain separate safety from coherence in all four directions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.dissent_safe",
+      "PhilLib.SocialChoice.Sen.RightsScope.safety_not_coherent",
+      "PhilLib.SocialChoice.Sen.RightsScope.strict_iia_conflict",
+      "PhilLib.SocialChoice.Sen.RightsScope.independent_conditions"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.trilemma_iff",
+    "basis": "primary",
+    "source": "sen-1970",
+    "locator": "§II, p. 154, Theorem II, and §IV, p. 156, explicit omission of independence from that result.",
+    "scope": "The proof fixes unanimity and restricts the domain before forming the trilemma. IIA is an added condition. Deleting both protected rights together gives one witness and proves nothing about deleting each right separately.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Sen.RightsScope.trilemma_iff",
+      "PhilLib.SocialChoice.Sen.RightsScope.safe_trilemma",
+      "PhilLib.SocialChoice.Sen.RightsScope.safe_minimal"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.StrictRanking.asym",
+    "basis": "primary",
+    "source": "arrow-1950",
+    "locator": "Opening example of the voting paradox, pp. 328–329.",
+    "scope": "Individual strict rankings can be represented by injective ranks. When voters one and three disagree in a three-voter comparison, voter two is pivotal. Pairwise asymmetry and unanimity require no permanent dictator.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.SocialChoice.StrictRanking.asym",
+      "PhilLib.SocialChoice.strictRanking_byRank",
+      "PhilLib.SocialChoice.majority_of_unanimous",
+      "PhilLib.SocialChoice.majority_iff_second",
+      "PhilLib.SocialChoice.majority_asym"
+    ]
+  },
+  {
+    "key": "PhilLib.SocialChoice.Condorcet.individual_orders",
+    "basis": "primary",
+    "source": "arrow-1950",
+    "locator": "Opening profile of three people and three alternatives, pp. 328–329.",
+    "scope": "The constructed ballots realize the majority triangle. Each option has a defeating opponent and no transitive strict extension can preserve all three edges. This refutes an unrestricted guarantee.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SocialChoice.Condorcet.individual_orders",
+      "PhilLib.SocialChoice.Condorcet.cycle",
+      "PhilLib.SocialChoice.Condorcet.not_transitive",
+      "PhilLib.SocialChoice.Condorcet.no_winner",
+      "PhilLib.SocialChoice.Condorcet.no_strict_extension"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.proper_strict",
+    "basis": "primary",
+    "source": "sider-gunk-1993",
+    "locator": "Author manuscript pp. 1–2, atom as an object with no proper part.",
+    "scope": "The definition licenses minimality under proper parthood. Lean adds a partial order and uses well-founded induction to locate an atom below each object. It applies a general descent argument without identifying parthood and grounding.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Mereology.proper_strict",
+      "PhilLib.Mereology.atom_iff_fundamental",
+      "PhilLib.Mereology.atomic_of_wellFounded"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.gunk_iff_no_atom",
+    "basis": "primary",
+    "source": "sider-gunk-1993",
+    "locator": "Manuscript p. 2, definition of atomless gunk and the example of points.",
+    "scope": "The absence of atomic parts exactly captures Sider’s local test. Lean quantifies over every part, including the whole under reflexivity. One such object negates universal atomism.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.gunk_iff_no_atom",
+      "PhilLib.Mereology.not_atomic_iff_gunk"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.discrete",
+    "basis": "primary",
+    "source": "sider-gunk-1993",
+    "locator": "Author manuscript p. 2, the possibility of a world consisting only of gunk.",
+    "scope": "Sider imagines a world without atoms. The original reverse natural order witnesses atomlessness but has no disjoint proper remainders, so cannot witness the comparison under supplementation.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Mereology.discrete",
+      "PhilLib.Mereology.atomless_order",
+      "PhilLib.Mereology.atomism_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.Regions.order",
+    "basis": "primary",
+    "source": "dixon-2020",
+    "locator": "Pages 1227–1228, definition and verification of M3, especially the singleton sets indexed by n.",
+    "scope": "The order, atomicity and supplementation statements belong to the published model. Lean makes explicit the singleton witness below each region and uses one such point outside a second region to prove disjointness. It does not need Dixon’s further verification of arbitrary fusion.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Mereology.Regions.order",
+      "PhilLib.Mereology.Regions.point_part",
+      "PhilLib.Mereology.Regions.atomic",
+      "PhilLib.Mereology.Regions.supplementation"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.Regions.descending",
+    "basis": "primary",
+    "source": "dixon-2020",
+    "locator": "Pages 1227–1228, model M3, Figure 4 and the sequence of successive tails.",
+    "scope": "The descending and non-well-founded conclusions occur for that very model in the paper. Lean uses the tails without proving maximality. Its strict comparison varies supplemented orders over one fixed region carrier, with equality as the well-founded witness.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Mereology.Regions.descending",
+      "PhilLib.Mereology.Regions.not_wellFounded",
+      "PhilLib.Mereology.Regions.wellFounded_strict_atomic"
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.butFor_equivalent_intervention",
+    "basis": "primary",
+    "source": "halpern-2015",
+    "locator": "§2, Definition 2.1 and the distinction between AC2(a) and AC2(am).",
+    "scope": "Contingent allows arbitrary alternate values of the other input. AC2(am) permits freezing variables at actual values. The code has no general structural-equation partition or separate AC3 minimality test.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Causation.butFor_equivalent_intervention",
+      "PhilLib.Causation.butFor_implies_contingent",
+      "PhilLib.Causation.sufficient_contingent_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.interventions_differ",
+    "basis": "internal",
+    "source": null,
+    "locator": "Causation.asModel, MonotoneX, interventions_differ and prevention.",
+    "scope": "Function inequality detects either orientation at some background. The proof uses actuality and monotonicity in X to recover a positive difference. The preventive table reverses that difference at one background and blocks the converse. No arbitrary structural causal model is covered.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Causation.interventions_differ",
+      "PhilLib.Causation.monotone_contingent_iff",
+      "PhilLib.Causation.prevention"
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.overdetermination_verdict",
+    "basis": "primary",
+    "source": "halpern-2015",
+    "locator": "§3, Example 3.1, lightning, a match and a forest fire, as context for the response functions.",
+    "scope": "The disjunction and conjunction encode two deterministic response tables with both inputs active. The direct-copy and ignored-input tables are additional controls. Overdetermination also requires failure when both inputs are off.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Causation.overdetermination_verdict",
+      "PhilLib.Causation.Examples.redundant_overdetermined",
+      "PhilLib.Causation.Examples.joint_verdict",
+      "PhilLib.Causation.Examples.direct_verdict",
+      "PhilLib.Causation.Examples.irrelevant_verdict"
+    ]
+  },
+  {
+    "key": "PhilLib.Causation.Examples.butFor_strict_contingent",
+    "basis": "primary",
+    "source": "halpern-2015",
+    "locator": "Proposition 2.2 and Example 3.1, arXiv PDF pp. 4–5.",
+    "scope": "The strict implication uses the actual background for the forward direction and disjunction for separation. The two independence results add response tables and quantify sufficiency over all backgrounds. A constantly positive outcome is needed for sufficiency without any positive difference.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Causation.Examples.butFor_strict_contingent",
+      "PhilLib.Causation.Examples.butFor_sufficient_independent",
+      "PhilLib.Causation.Examples.contingent_sufficient_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Walk.equal",
+    "basis": "internal",
+    "source": null,
+    "locator": "FissionScope.Walk.start, forth, back and component.",
+    "scope": "Every preserving labeling transports equality along each traversal, using symmetry on a reversed step. Taking all starting points of walks as a label itself preserves edges, and the zero-step walk recovers reachability from label equality. This construction does not turn the underlying psychological relation into a symmetric one.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.Walk.equal",
+      "PhilLib.PersonalIdentity.FissionScope.component_preserves",
+      "PhilLib.PersonalIdentity.FissionScope.walk_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.fits_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "PhilLib.PersonalIdentity.FissionScope.Coherent, Saturated, Fits and Exact.",
+    "scope": "PhilLib starts with admitted links and tests representation. Fit excludes distinct simultaneous stages in an undirected component. Exactness additionally requires saturation on strictly ordered dates. Directed chain closure preserves fit, and a walk joining distinct contemporaries exactly characterizes conflict. No psychological account of permissible causes follows.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.fits_iff",
+      "PhilLib.PersonalIdentity.FissionScope.exact_iff",
+      "PhilLib.PersonalIdentity.FissionScope.fits_continuous",
+      "PhilLib.PersonalIdentity.FissionScope.conflict_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.fits_local",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Page 262 on division and §100, pp. 298–299, on fusion.",
+    "scope": "Preservation plus uniqueness within a date reproduces the obstruction in each direction. The additional independence proof realizes all combinations using a matching, a fork, a merger and the complete graph between two pairs of stages. Its date pattern is fixed.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.fits_local",
+      "PhilLib.PersonalIdentity.FissionScope.TwoDates.independent"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.adjacent_forward",
+    "basis": "internal",
+    "source": null,
+    "locator": "FissionScope.Adjacent, Local, reduce_walk and adjacent_exact.",
+    "scope": "An advance of one date forces forwardness and puts direct rivals on the same date. Both bans then characterize a partial injection. Direction changes cancel in walks, so every forced forward pair has a directed chain. This proves exact representability of continuity from local consistency or mere fit, without requiring any stage to have a successor.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.adjacent_forward",
+      "PhilLib.PersonalIdentity.FissionScope.adjacent_local",
+      "PhilLib.PersonalIdentity.FissionScope.reduce_walk",
+      "PhilLib.PersonalIdentity.FissionScope.adjacent_exact",
+      "PhilLib.PersonalIdentity.FissionScope.adjacent_fits"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Crossed.forward",
+    "basis": "internal",
+    "source": null,
+    "locator": "FissionScope.Crossed.time, links, no_rivals and conflict.",
+    "scope": "In the five-stage graph, every edge increases time and there is no two-edge directed path. Consequently both local bans hold even for continuity. Traversing four equalities in either direction identifies the coeval endpoints. This produces a conflict and separates local bans from global fit. Skipped dates matter.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.forward",
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.no_rivals",
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.conflict",
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.strict"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Crossed.joint_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "FissionScope.Crossed.demand, joint_iff, minimal and Single.",
+    "scope": "The four adjacent equalities in walk order encode exactly preservation of the directed diagram, using symmetry of equality on reversed links. Cutting at the deleted edge gives a Boolean labeling that keeps distinct contemporaries apart. Minimality concerns this family under Single, not all inconsistent diagrams.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.joint_iff",
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.minimal"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Delayed.fits_unique",
+    "basis": "internal",
+    "source": null,
+    "locator": "FissionScope.Delayed.fits_unique and exact_strict with DelayedSplit.unique.",
+    "scope": "One label singles out the right rival and a second covers all retained links. The original and left stage must nevertheless agree by transitivity. This supplies a forward relation that fits but lacks exact representation, separating the two demands without any same-date collision.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.Delayed.fits_unique",
+      "PhilLib.PersonalIdentity.FissionScope.Delayed.exact_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.Skipped.incomplete",
+    "basis": "internal",
+    "source": null,
+    "locator": "FissionScope.Skipped.fork, incomplete and strict.",
+    "scope": "All three stages have different dates, so a common label is consistent. The two arrows from the first stage force agreement of the other two without a directed path between them. Exactness for continuity therefore exceeds fit on forward links. The full order realizes the stronger demand.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.Skipped.incomplete",
+      "PhilLib.PersonalIdentity.FissionScope.Skipped.strict"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.FissionScope.four_needed",
+    "basis": "internal",
+    "source": null,
+    "locator": "FissionScope.four_needed, SmallCrossed.time, links and conflict.",
+    "scope": "If two distinct coevals are connected, each needs a neighbor. A shared neighbor would violate a local ban, so four stages are required. The three forward arrows on the four-stage witness satisfy the bans even on chains yet force coeval equality. The bound concerns failure of fit rather than missing converse pairs.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.FissionScope.four_needed",
+      "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.forward",
+      "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.no_rivals",
+      "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.asymmetry",
+    "basis": "primary",
+    "source": "schaffer-2009",
+    "locator": "P. 376, partial relative grounding and the path condition.",
+    "scope": "Schaffer explicitly treats relative partial grounding as irreflexive and transitive and adds foundations. Lean derives asymmetry and, with well-foundedness, a fundamental predecessor for each derivative fact.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Grounding.asymmetry",
+      "PhilLib.Grounding.has_foundation"
+    ]
+  },
+  {
+    "key": "PhilLib.Grounding.regress_strict",
+    "basis": "primary",
+    "source": "schaffer-2009",
+    "locator": "P. 376, requirement of a starting point on every grounding path.",
+    "scope": "The reverse numerical order keeps Schaffer’s strict ordering while deliberately dropping his path condition. It has no fundamental item, and the successor of each number provides another predecessor.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Grounding.regress_strict",
+      "PhilLib.Grounding.regress_no_base",
+      "PhilLib.Grounding.regress_not_wellFounded"
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.leibniz",
+    "basis": "primary",
+    "source": "black-1952",
+    "locator": "Linked reprint pp. 1–2, opening exchange about identity predicates and which properties count.",
+    "scope": "Black’s speakers dispute the admissible tests for distinguishing individuals. For a selected family of unary tests, agreement is equality of profiles. The implication from identity is automatic, while its converse requires the profiles to separate objects.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identity.leibniz",
+      "PhilLib.Identity.profile_iff",
+      "PhilLib.Identity.pii_equivalent_determination",
+      "PhilLib.Identity.pii_mono"
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.pii_of_thisnesses",
+    "basis": "primary",
+    "source": "black-1952",
+    "locator": "Linked reprint p. 1, the first argument using the property of being identical with a.",
+    "scope": "Speaker A uses a property selecting a single individual, and B objects to its explanatory value. The Lean proof generalizes A’s move to any family containing all selectors and to enrichment by those selectors.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identity.pii_of_thisnesses",
+      "PhilLib.Identity.pii_all",
+      "PhilLib.Identity.pii_enriched"
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.invariant_pii_equivalent_rigidity",
+    "basis": "primary",
+    "source": "blumson-2021",
+    "locator": "Archive of Formal Proofs, §5, overlap-extensionality, outline pp. 8–9.",
+    "scope": "The overlap test specializes the identity-of-indiscernibles schema to the established overlap criterion, allowing the probing object as a parameter. The separate rigidity equivalence instead quantifies over all invariant predicates. Under rigidity every singleton test is admissible. Parameterized overlap probes need not be invariant.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Identity.invariant_pii_equivalent_rigidity",
+      "PhilLib.Identity.pii_overlap"
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.Spheres.exchange",
+    "basis": "primary",
+    "source": "black-1952",
+    "locator": "p. 156, speaker B’s symmetric two-sphere scenario.",
+    "scope": "Exchange preserves apart. The Boolean structure records symmetric irreflexive separation and admits no distinguished center. The use of all invariant unary tests and the separate test for weak discernment are further modeling decisions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Identity.Spheres.exchange",
+      "PhilLib.Identity.Spheres.weakly_discernible",
+      "PhilLib.Identity.Spheres.invariant_failure"
+    ]
+  },
+  {
+    "key": "PhilLib.Identity.Spheres.pii_strict_leibniz",
+    "basis": "primary",
+    "source": "black-1952",
+    "locator": "Linked reprint, PDF p. 2, speaker B’s proposed two-sphere universe.",
+    "scope": "Exchange invariance on Bool reconstructs the qualitative symmetry and conflicts with joint separation. PhilLib separately varies all predicate families to compare separation strictly with substitution of identicals. That comparison also allows an empty family, independently of the physical scenario.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Identity.Spheres.pii_strict_leibniz",
+      "PhilLib.Identity.Spheres.invariant_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.weak_of_strong",
+    "basis": "primary",
+    "source": "smid-2021",
+    "locator": "P. S4358, MD1–MD3 and MA1–MA4.",
+    "scope": "Smid’s formal setup combines overlap by common part, a partial order and strong supplementation. Lean derives weak supplementation and characterizes the strong axiom by inclusion of all overlap profiles. No fusion postulate is used.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.weak_of_strong",
+      "PhilLib.Mereology.strong_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Mereology.extensionality",
+    "basis": "primary",
+    "source": "smid-2021",
+    "locator": "Pp. S4358–S4359, MD4, MA4 and the discussion of extensionality.",
+    "scope": "MD4 gives the overlap test for fusion. With a partial order and strong supplementation, a fusion is unique if it exists. Lean withholds the existence axiom and supplies a chain violating even weak supplementation.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Mereology.extensionality",
+      "PhilLib.Mereology.fusion_unique",
+      "PhilLib.Mereology.order_alone_insufficient"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.continuous_transitive",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Chapter 10, §78, pp. 205–207, connectedness and continuity in the Psychological Criterion.",
+    "scope": "The inductive closure starts at one edge and extends on the right. Its equivalence to the edge relation needs exactly transitivity, independent of time, connection strength or cause.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PersonalIdentity.continuous_transitive",
+      "PhilLib.PersonalIdentity.direct_implies_continuous",
+      "PhilLib.PersonalIdentity.direct_iff_transitive"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.DelayedSplit.forward",
+    "basis": "internal",
+    "source": null,
+    "locator": "PersonalIdentity.Forward, Split.date, DelayedSplit.date and Continuous.extend.",
+    "scope": "The two date assignments independently orient the ordinary and delayed forks. Induction on a directed chain then propagates strict increase by transitivity of the natural order. Forwardness alone does not imply that a link goes to the very next date.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.DelayedSplit.forward",
+      "PhilLib.PersonalIdentity.Split.forward",
+      "PhilLib.PersonalIdentity.continuous_forward"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.memory_strict",
+    "basis": "primary",
+    "source": "reid-1785",
+    "locator": "Chapter 6, the brave officer example, as the pattern of a nontransitive direct link.",
+    "scope": "The successor graph on naturals realizes the three-stage pattern at 0, 1 and 2. The second theorem generalizes to arbitrary edges because label equality composes, even when the edges do not.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PersonalIdentity.memory_strict",
+      "PhilLib.PersonalIdentity.preserves_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.excludes_fission",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Chapter 12, p. 266, the nonbranching reply to Williams.",
+    "scope": "The forward hypothesis is used to turn a competing endpoint into a later split in uniqueness_iff_no_fission. Removing competitors excludes a split without that hypothesis. Single and Preserves together already exclude it.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PersonalIdentity.excludes_fission",
+      "PhilLib.PersonalIdentity.uniqueness_iff_no_fission",
+      "PhilLib.PersonalIdentity.unique_excludes_fission"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.Split.branches",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Chapter 12, §89, pp. 254–256, the division case.",
+    "scope": "The three-stage witness orients the links from the original to the successors. Each pair of constraints is realized by varying the forward relation or the label function. The trilemma concerns the whole space of such cases.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PersonalIdentity.Split.branches",
+      "PhilLib.PersonalIdentity.Split.fission_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.Fusion.no_split_insufficient",
+    "basis": "primary",
+    "source": "parfit-1984",
+    "locator": "Section 100, Partial Survival, pp. 298–299, fusion of two people.",
+    "scope": "The three-stage merger models the identity obstruction with one successor per predecessor. It explicitly falsifies sufficiency of a forward-only ban for a labeling injective within each date. No degree of psychological connectedness is modeled.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.PersonalIdentity.Fusion.no_split_insufficient"
+    ]
+  },
+  {
+    "key": "PhilLib.PersonalIdentity.DelayedSplit.local_failure",
+    "basis": "internal",
+    "source": null,
+    "locator": "DelayedSplit.link, DelayedSplit.local_failure and transitivity of label equality in no_identity_representation.",
+    "scope": "PhilLib checks uniqueness only among endpoints at a specified later date. A skipped link lets two accepted consecutive steps compose to a rejected pair. This proves strictness relative to continuity and defeats exact representation by transitive equality even for forward comparisons. The particular delayed graph is local.",
+    "action": "retain",
+    "members": [
+      "PhilLib.PersonalIdentity.DelayedSplit.local_failure",
+      "PhilLib.PersonalIdentity.DelayedSplit.unique_strict",
+      "PhilLib.PersonalIdentity.DelayedSplit.no_identity_representation"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.intermediate_of_isomorphic",
+    "basis": "primary",
+    "source": "shagrir-2002",
+    "locator": "Sections 1–3, weak, intermediate and strong global supervenience.",
+    "scope": "Isomorphic quantifies over every physical bijection, Intermediate needs one shared bijection and WeakGlobal allows different ones. Identity and within-world swaps yield the fixed-label and individual consequences.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Supervenience.intermediate_of_isomorphic",
+      "PhilLib.Supervenience.weakGlobal_of_intermediate",
+      "PhilLib.Supervenience.isomorphic_of_strong",
+      "PhilLib.Supervenience.global_of_isomorphic",
+      "PhilLib.Supervenience.weak_of_isomorphic"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.Profile.weak_global_independent",
+    "basis": "primary",
+    "source": "shagrir-2002",
+    "locator": "§1, scenario (III), author PDF pp. 5–6, and §2, p. 15.",
+    "scope": "The shifted witness relabels scenario (III) to hold the mental labels fixed while swapping the physical ones. Its comparison tests a different conjunction. The unmatched witness instead blocks any physical bijection across worlds despite a repeated value. Varying mental labels over a constant base realizes all four combinations of within-world and fixed-label agreement, independently of the separate-match test.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Supervenience.Profile.weak_global_independent",
+      "PhilLib.Supervenience.Profile.unmatched",
+      "PhilLib.Supervenience.Profile.shifted"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.Profile.individual_strict_invariant",
+    "basis": "internal",
+    "source": null,
+    "locator": "Profile.individual, Profile.invariant and Profile.joint with the unmatched and shifted countermodels.",
+    "scope": "On these unary Boolean profiles individual agreement covers every matched pair. Swaps and identity matches then yield within-world agreement and fixed-label agreement. Neither step reverses, by unmatched distributions and shifted labels respectively. Their composite is strict too. The conjunction in the last two comparisons is not Shagrir’s intermediate condition.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Supervenience.Profile.individual_strict_invariant",
+      "PhilLib.Supervenience.Profile.invariant_strict_joint",
+      "PhilLib.Supervenience.Profile.individual_strict_joint"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.Profile.invariant_strict_shared",
+    "basis": "primary",
+    "source": "shagrir-2002",
+    "locator": "Sections 1–3, the quantifiers on the isomorphisms for the three global theses.",
+    "scope": "The implication chain follows from projecting a common bijection and instantiating a universal condition. Strictness comes from PhilLib’s own two-world, two-individual examples over unary properties. No claim of strictness for every domain follows.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Supervenience.Profile.invariant_strict_shared",
+      "PhilLib.Supervenience.Profile.shared_strict_separate"
+    ]
+  },
+  {
+    "key": "PhilLib.Supervenience.weak_of_strong",
+    "basis": "primary",
+    "source": "moyer-2008",
+    "locator": "Manuscript p. 3, weak and strong definitions and the contrast between local and common functions.",
+    "scope": "Moyer contrasts one function per world with a common function. Lean compares arbitrary classifications. A base profile that determines the world suffices to pass from the former to the latter, and independent labels on shared profiles defeat the general converse.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Supervenience.weak_of_strong",
+      "PhilLib.Supervenience.strong_of_weak",
+      "PhilLib.Supervenience.weak_not_strong"
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.equinumerous_equivalence",
+    "basis": "primary",
+    "source": "frege-1884",
+    "locator": "Die Grundlagen der Arithmetik (1884), §§63, 68–75, especially §75 on the number zero.",
+    "scope": "Equinumerosity is implemented by bijections between predicate subtypes. The quotient supplies an identity criterion by construction, including tests on empty and singleton concepts. It supplies no general identification of numbers with objects in the starting domain.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Abstraction.equinumerous_equivalence",
+      "PhilLib.Abstraction.hume",
+      "PhilLib.Abstraction.singleton",
+      "PhilLib.Abstraction.zero_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.no_basicLawV",
+    "basis": "primary",
+    "source": "frege-reader-1997",
+    "locator": "Letter to Russell, 22 June 1902, discussion of Grundgesetze §20 and the failure of Law V.",
+    "scope": "The letter identifies the failed principle. The Lean proof applies the equality-to-coextension direction in a diagonal predicate. The exported impossibility statement quantifies over realizations of the full biconditional.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Abstraction.no_basicLawV"
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.determines_iff",
+    "basis": "primary",
+    "source": "walsh-ebels-duggan-2015",
+    "locator": "Section 3, equations (3.4)–(3.6) and Proposition 3.2.",
+    "scope": "Mutual determination is the equality test in (3.5). Lean additionally compares two different criteria by one-way refinement. Translating quotient numbers specializes the range map to equinumerosity and only claims injectivity into the chosen codomain. The equality equivalence allows distinct codomains here. It makes no claim of relative categoricity.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Abstraction.determines_iff",
+      "PhilLib.Abstraction.same_criterion",
+      "PhilLib.Abstraction.translate_numbers"
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.extensional_model",
+    "basis": "primary",
+    "source": "frege-1893",
+    "locator": "Sections 9–10, especially p. 16, identification of value-ranges in the modernized transcription.",
+    "scope": "Frege identifies value-ranges by pointwise agreement. Lean specializes to predicates and uses the predicates themselves as a typed extensional codomain. Its comparison with equinumerosity separates the converse using two singleton predicates.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Abstraction.extensional_model",
+      "PhilLib.Abstraction.coextension_refines",
+      "PhilLib.Abstraction.strict_criteria"
+    ]
+  },
+  {
+    "key": "PhilLib.Abstraction.criterion_conflict",
+    "basis": "primary",
+    "source": "walsh-2014",
+    "locator": "Proposition 4, preprint pp. 5–6, Russell construction.",
+    "scope": "Returning every concept’s extension to the original domain makes the diagonal available. The separate conflict is between two exact specifications of one relation. Two distinct individuals provide equinumerous singletons with different extensions. This does not prohibit two operators with different codomains.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Abstraction.criterion_conflict",
+      "PhilLib.Abstraction.same_domain_impossible"
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.actual_iff_symmetric",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.1.2 and 3.1.5, Isabelle theorems A2 and A5.",
+    "scope": "The two possible-necessity principles are dual presentations of those schemata. Lean recovers edges by quantifying over arbitrary propositions, then identifies validity with B and 5. The independence comparison adds four serial two-point frames. No result depends on one particular theological proposition.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ontological.actual_iff_symmetric",
+      "PhilLib.Ontological.necessary_iff_euclidean",
+      "PhilLib.Ontological.actual_iff_B",
+      "PhilLib.Ontological.necessary_iff_five",
+      "PhilLib.Ontological.schemas_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.local_of_stable",
+    "basis": "primary",
+    "source": "plantinga-necessity-1978",
+    "locator": "Chapter X, pp. 214–215, (34)–(39), the possibility premise and the move from greatness to excellence in all worlds.",
+    "scope": "The source motivates the forward pattern. StableAt checks the conditional at successors, so symmetry or right Euclideanness can transfer truth from a possible witness. The reverse necessity proof uses stability of the positive proposition. Reverse actuality uses global stability without a frame condition.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Ontological.local_of_stable",
+      "PhilLib.Ontological.possible_necessity",
+      "PhilLib.Ontological.forward_actual",
+      "PhilLib.Ontological.forward_necessary",
+      "PhilLib.Ontological.reverse_necessary",
+      "PhilLib.Ontological.reverse_actual"
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.stable_forward",
+    "basis": "internal",
+    "source": null,
+    "locator": "stable_forward and stable_reverse on worlds, forward_equivalent and reverse_equivalent on the subtype satisfying StableAt.",
+    "scope": "PhilLib abstracts from the individual witness to a stable proposition. On serial symmetric frames global stability suffices for both actuality equivalences. With a local stability premise and serial Euclidean access, both possibilities coincide with their necessities. The reverse case uses stability of the positive proposition. These four equivalences go beyond the cited inference.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Ontological.stable_forward",
+      "PhilLib.Ontological.stable_reverse",
+      "PhilLib.Ontological.forward_equivalent",
+      "PhilLib.Ontological.reverse_equivalent"
+    ]
+  },
+  {
+    "key": "PhilLib.Ontological.premises_conflict",
+    "basis": "primary",
+    "source": "plantinga-necessity-1978",
+    "locator": "Chapter X, pp. 218–219, (49)–(54), rival possibility arguments as motivation.",
+    "scope": "The formal Conflict ranges over the subtype of globally stable propositions. Constant valuations supply separate witnesses. The S4 countermodel also has global stability, whereas the Boolean universal-frame trilemma tests stability only at the selected point.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Ontological.premises_conflict",
+      "PhilLib.Ontological.s4_both_premises",
+      "PhilLib.Ontological.two_world_trilemma"
+    ]
+  }
+]

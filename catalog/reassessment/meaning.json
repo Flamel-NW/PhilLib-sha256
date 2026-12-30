@@ -1,0 +1,294 @@
+[
+  {
+    "key": "PhilLib.Modal.local_to_global",
+    "work": "Canonical Rules, January manuscript",
+    "rival": "If a premise is assumed only at the designated world, a successor may falsify it. Requiring its truth on the entire generated submodel removes this counterexample."
+  },
+  {
+    "key": "PhilLib.Modal.BoundedMap.local_iff",
+    "work": "The Logic of Logical Necessity, manuscript",
+    "rival": "A forward simulation alone can omit an accessible counterexample to necessity. Without coverage even a two-sided map gives no guarantee outside its image."
+  },
+  {
+    "key": "PhilLib.Truth.fixed_iff",
+    "work": "The Semantic Conception of Truth and the Foundations of Semantics",
+    "rival": "A hierarchy of typed truth predicates prevents the self-application. The equation then has no licensed sentence to which it applies."
+  },
+  {
+    "key": "PhilLib.Truth.k3_iff",
+    "work": "K3, Ł3, LP, RM3, A3, FDE, M: How to Make Many-Valued Logics Work for You",
+    "rival": "A strengthened liar can explicitly mention lack of truth value. Such a sentence need not have the same fixed-point equation, so solving the gap equation does not discharge the strengthened paradox."
+  },
+  {
+    "key": "PhilLib.Vagueness.kleene_implies_super",
+    "work": "Singular Terms, Truth-Value Gaps, and Free Logic",
+    "rival": "Enforce agreement on the relevant atoms across precisifications and the two rules coincide. The strict example needs genuinely divergent assignments."
+  },
+  {
+    "key": "PhilLib.Vagueness.boundary",
+    "work": "On the Coherence of Vague Predicates",
+    "rival": "Monotone assignments guarantee a unique first loss in each run. Synchronizing that loss across runs requires an additional common standard."
+  },
+  {
+    "key": "PhilLib.necessitate",
+    "work": "Systematic Verification of the Modal Logic Cube in Isabelle/HOL",
+    "rival": "An interpretation by arbitrary sets of neighborhoods can reject intersection closure, invalidating the converse direction of box over conjunction."
+  },
+  {
+    "key": "PhilLib.Counterfactual.closest_nonempty",
+    "work": "Counterfactuals and Comparative Possibility, online transcription",
+    "rival": "Restrict statements to propositions that cannot distinguish a tied pair and the conditional disjunction can still hold. Without minima even an untied order need not decide it."
+  },
+  {
+    "key": "PhilLib.Counterfactual.ThreeWorlds.selected",
+    "work": "Counterfactuals and Comparative Possibility, online transcription",
+    "rival": "Breaking the tie restores decision for every antecedent on that finite order but can still leave a new closest world after strengthening."
+  },
+  {
+    "key": "PhilLib.Determines.refl",
+    "work": "Concepts of Supervenience, reprinted in Supervenience and Mind",
+    "rival": "Within-world agreement allows the dependence function to vary from one world to the next. One joint profile over world-object pairs requires cross-world agreement too."
+  },
+  {
+    "key": "PhilLib.Frame.t_iff",
+    "work": "Systematic Verification of the Modal Logic Cube in Isabelle/HOL",
+    "rival": "Testing only a fixed valuation can miss a missing loop. For instance, a universally true letter satisfies its T instance everywhere."
+  },
+  {
+    "key": "PhilLib.Interactions.s5_s4",
+    "work": "Systematic Verification of the Modal Logic Cube in Isabelle/HOL",
+    "rival": "Restrict to one world and seriality forces the sole loop. KD45 and S4 then coincide with S5."
+  },
+  {
+    "key": "PhilLib.Interactions.fitch_collapse",
+    "work": "Is Every Truth Knowable? Reply to Williamson",
+    "rival": "A vocabulary that tracks facts but omits observation status can be closed under propositional operations without admitting a Moore conjunction. This illustrates a restriction distinct from Tennant’s consistency test.",
+    "repair": "PhilLib.RestrictedFitch.restricted_strict"
+  },
+  {
+    "key": "PhilLib.ManyValued.noGlut_eval",
+    "work": "K3, Ł3, LP, RM3, A3, FDE, M: How to Make Many-Valued Logics Work for You",
+    "rival": "A primitive glut constant would invalidate propagation of consistency from the letters. The same submatrix argument then needs a new closure check."
+  },
+  {
+    "key": "PhilLib.ManyValued.explosion_of_noGlut",
+    "work": "K3, Ł3, LP, RM3, A3, FDE, M: How to Make Many-Valued Logics Work for You",
+    "rival": "If contradictions can occur only when every letter is designated, a glut alone no longer provides a false conclusion for an explosion counterexample."
+  },
+  {
+    "key": "PhilLib.Modal.eval_propositional",
+    "work": "Canonical Rules, January manuscript",
+    "rival": "If added assumptions are true only at the current point, unrestricted necessitation breaks the soundness induction. Restricting necessitation to assumption-free proofs changes the calculus."
+  },
+  {
+    "key": "PhilLib.Modal.valid_T_iff",
+    "work": "Systematic Verification of the Modal Logic Cube in Isabelle/HOL",
+    "rival": "Imposing reflexivity from the outset validates every T instance. Imposing seriality alone still permits a loopless two-point cycle."
+  },
+  {
+    "key": "PhilLib.Quantified.symmetric_equivalence",
+    "work": "Nested Sequents for Quantified Modal Logics",
+    "rival": "A constant domain makes both directions valid even on asymmetric frames. The separation needs a genuine change in local quantifier ranges and cannot be inferred from asymmetry alone."
+  },
+  {
+    "key": "PhilLib.Time.future_em_equivalent_intersection",
+    "work": "What If, and When? Conditionals, Tense, and Branching Time",
+    "rival": "Evaluating Fp or ¬Fp along a given history, as in the history-relative setting of Section 3.2.2, requires no shared future node. F(¬p) and ¬Fp differ even on one path with changing truth."
+  },
+  {
+    "key": "PhilLib.Time.possible_iff",
+    "work": "Truth After the Fact in Indeterminist Tense Logic",
+    "rival": "A branching tree may have a later occurrence on every branch with distinct witnesses. Substituting a common event token for the path-relative eventuality loses that case."
+  },
+  {
+    "key": "PhilLib.Time.determinacy_equivalent_collapse",
+    "work": "Truth After the Fact in Indeterminist Tense Logic",
+    "rival": "Admit only events invariant under an exchange of branches and distinct histories may agree on every available test. Determinacy would no longer force linearity."
+  },
+  {
+    "key": "PhilLib.Relevance.normal_iff",
+    "work": "Simplified Semantics for Relevant Logics (and Some of Their Rivals)",
+    "rival": "A non-involutive star, as permitted before the extra B constraint, can break double negation. An arbitrary site need not validate base-point detachment."
+  },
+  {
+    "key": "PhilLib.Relevance.twin_pattern",
+    "work": "Relevant Deontic Logic Reconsidered",
+    "rival": "Admit an everywhere true constant as consequent and a valid implication may lack any shared propositional letter. Shared vocabulary would then need a qualified formulation.",
+    "additional": "restall-1993"
+  },
+  {
+    "key": "PhilLib.ManyValued.local_detach",
+    "work": "In Contradiction: A Study of the Transconsistent, second edition",
+    "rival": "A conditional that returns the consequent on a designated antecedent and truth otherwise detaches even in LP. Local consistency is then unnecessary."
+  },
+  {
+    "key": "PhilLib.Relevance.signed_truth",
+    "work": "Universal Necessity and Deep Classicality",
+    "rival": "With nested relevant implications, evaluation away from the designated point depends on a ternary relation. The two signs of each atom at a paired site no longer determine all formula values."
+  },
+  {
+    "key": "PhilLib.CK.prop_eval",
+    "work": "A Sequent Calculus and a Theorem Prover for Standard Conditional Logics",
+    "rival": "A syntax-sensitive selector might distinguish equivalent antecedents, preventing replacement by RCEA. Requiring pointwise replacement alone would not recover the same theorem."
+  },
+  {
+    "key": "PhilLib.Tense.converse_iff",
+    "work": "On Logics with Coimplication",
+    "rival": "A future seriality axiom excludes the final point. Conversely, dropping one interaction permits extra edges in one direction."
+  },
+  {
+    "key": "PhilLib.Tense.collapse_iff",
+    "work": "Completeness by Construction for Tense Logics of Linear Time",
+    "rival": "An irreflexive order requires a genuinely intermediate instant for density. Allowing loops can make expansion hold by taking an endpoint itself, even when there is no distinct point between the endpoints."
+  },
+  {
+    "key": "PhilLib.Tense.lin_iff",
+    "work": "Completeness by Construction for Tense Logics of Linear Time",
+    "rival": "A tree can fork into incomparable futures while each past remains linearly ordered. Allowing distinct branches to merge also permits the reversed separation. The past condition is already assumed in the library’s history cones."
+  },
+  {
+    "key": "PhilLib.LTL.prior_eventually",
+    "work": "Linear Temporal Logic and Linear Dynamic Logic on Finite Traces",
+    "rival": "Weak next is true at a terminal instant even when strict futurity is false. On dense orders there need not be a next step."
+  },
+  {
+    "key": "PhilLib.Language.TruthConditions.fit_iff",
+    "work": "Truth and Meaning",
+    "rival": "With only a sample of sentences at a world, several assignments to unobserved atoms may survive. Treating assent as fallible also changes exact fit."
+  },
+  {
+    "key": "PhilLib.Language.InferentialRole.role_iff",
+    "work": "Articulating Reasons",
+    "rival": "Two expressions can exchange all unary licenses and diverge in the presence of a second premise. A role defined over premise sets would detect the difference."
+  },
+  {
+    "key": "PhilLib.Language.FixedPointTruth.grounded_iff",
+    "work": "Outline of a Theory of Truth",
+    "rival": "Allow a quantifier over all stages of a progressing chain and a sentence may first settle beyond every finite stage. A larger fixed point can also settle otherwise ungrounded tellers."
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.alternates",
+    "work": "Gupta’s Rule of Revision Theory of Truth",
+    "rival": "A limit policy may reset an unstable liar. The successor equation continues to reverse its value without fixing the value at a limit from the initial hypothesis."
+  },
+  {
+    "key": "PhilLib.Language.RevisionTruth.report_stage",
+    "work": "Probability for the Revision Theory of Truth",
+    "rival": "An initially all-true hypothesis makes this entire chain true immediately. The all-false start witnesses failure of a common finite bound without making that failure necessary for every run."
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.command_iff",
+    "work": "A Classification of Illocutionary Acts, online transcription",
+    "rival": "Requiring uptake can disqualify a directive even when the addressee carries out its content. A hearer may take a command to be a request."
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.promise_iff",
+    "work": "A Classification of Illocutionary Acts, online transcription",
+    "rival": "A promise may create an obligation whatever the speaker intends. Testing the undertaking of an obligation instead of sincerity would remove the simple reduction to intention."
+  },
+  {
+    "key": "PhilLib.Language.SpeechActs.belief_felicity",
+    "work": "Truth and assertion: rules versus aims",
+    "rival": "Marsili distinguishes aiming at truth from requiring it as a constitutive rule. A false assertion could miss that aim while satisfying a nonfactive rule. A truth test alone would then fail to settle permissibility."
+  },
+  {
+    "key": "PhilLib.Language.Implicature.fewer_alternatives",
+    "work": "Scalar Implicatures in Complex Sentences",
+    "rival": "A speaker can remain uncertain while belief in the negation is consistent with every primary inference. Individual consistency therefore does not establish actual belief.",
+    "repair": "PhilLib.Language.SecondaryImplicature.consistency_iff"
+  },
+  {
+    "key": "PhilLib.Language.Implicature.competitors",
+    "work": "Scalar Implicatures in Complex Sentences",
+    "rival": "With symmetric competitors neither enrichment passes. With three exclusive alternatives each can pass individually although the three negations cannot be believed together.",
+    "repair": "PhilLib.Language.SecondaryImplicature.blocked"
+  },
+  {
+    "key": "PhilLib.FO.all_iff",
+    "work": "The Semantics of Modal Predicate Logic I. Counterpart-Frames",
+    "rival": "An empty range makes every universal vacuously true. A constructive reading of negated existence also need not yield the pointwise universal."
+  },
+  {
+    "key": "PhilLib.FO.Free.consistent_atom",
+    "work": "A More Unified Approach to Free Logics",
+    "rival": "With partial term evaluation a function application may be undefined even when every outer object exists. Full range alone would then be insufficient."
+  },
+  {
+    "key": "PhilLib.FO.Free.negative_identity",
+    "work": "Abstraction, Truth, and Free Logic, advance online edition",
+    "rival": "A different positive semantics may allow some empty atoms to be true without giving every term a denotation outside the range. The taxonomy alone does not fix an identity policy."
+  },
+  {
+    "key": "PhilLib.IPC.persistence",
+    "work": "Generalizations of the Weak Law of the Excluded Middle",
+    "rival": "Arbitrary point assignments break persistence at letters. A constructive metalogic would complicate the extraction of a later witness to justify density."
+  },
+  {
+    "key": "PhilLib.IPC.prelinearity_iff",
+    "work": "A Note on Gödel-Dummet Logic LC",
+    "rival": "On finite rooted partial orders directedness yields a largest point. An infinite ascending chain remains directed without such a point.",
+    "additional": "jankov-1968"
+  },
+  {
+    "key": "PhilLib.IPC.interior_atom",
+    "work": "Polyatomic Logics and Generalized Blok–Esakia Theory",
+    "rival": "Leaving letters unboxed allows truth to disappear at accessible extensions. Stability then fails already for an atom unless persistence is imposed separately."
+  },
+  {
+    "key": "PhilLib.Modal.possible_iff",
+    "work": "Systematic Verification of the Modal Logic Cube in Isabelle/HOL",
+    "rival": "A vocabulary without letters may fail to express the separating sets used in the converse. The theorem requests an actual letter."
+  },
+  {
+    "key": "PhilLib.Modal.k_kd",
+    "work": "Systematic Verification of the Modal Logic Cube in Isabelle/HOL",
+    "rival": "Comparing frame classes reverses theorem inclusion. Jointly satisfying the frame constraints remains possible even though neither theorem set includes the other."
+  },
+  {
+    "key": "PhilLib.Language.Character.speaker_constant",
+    "work": "Demonstratives",
+    "rival": "Contexts without an agent would require existence guards. A rigid descriptive content can preserve denotation without being an object contribution."
+  },
+  {
+    "key": "PhilLib.Language.Character.actuality_agreement",
+    "work": "Demonstratives",
+    "rival": "An operator that shifts context as well as circumstance can change which world counts as actual. Agreement at the original use need not survive that shift."
+  },
+  {
+    "key": "PhilLib.Language.Transmission.propagation",
+    "work": "Naming and Necessity, Lectures I–II",
+    "rival": "Deliberately adopting a familiar name for a new bearer creates a fresh source. Counting that move as a preserving link yields incorrect propagation."
+  },
+  {
+    "key": "PhilLib.Language.Transmission.descriptive_agreement",
+    "work": "Naming and Necessity, Lectures I–II",
+    "rival": "A deferential description may identify whoever the earlier speaker called by this name and agree with transmission even for a badly informed borrower."
+  },
+  {
+    "key": "PhilLib.Language.Projection.weak_iff",
+    "work": "Presupposition and Anaphora",
+    "rival": "An order selected for an entire information state cannot change with the world. Two worlds requiring opposite orders pass the pointwise symmetric test while defeating either uniform choice.",
+    "repair": "PhilLib.Language.ProjectionOrders.uniform_strict"
+  },
+  {
+    "key": "PhilLib.Language.Projection.eval_subst",
+    "work": "A Context Principle",
+    "rival": "Restrict the observable contexts to the unnegated hole. A false atom and a gappy atom then agree on positive support although their negative support differs. Without enough distinguishing contexts the cover can be coarser than semantic equality."
+  },
+  {
+    "key": "PhilLib.Language.Projection.projection_iff",
+    "work": "Presuppositions and Local Contexts",
+    "rival": "A false second input settles symmetric strong conjunction when the first is undefined. Negating this conjunction can turn a previously missing positive answer into truth.",
+    "repair": "PhilLib.Language.ProjectionOrders.negated_strict"
+  },
+  {
+    "key": "PhilLib.Closeness.limit_iff",
+    "work": "Counterfactuals and Comparative Possibility, online transcription",
+    "rival": "Testing only universally true consequents conceals unattained minima. Falsity supplies the decisive test for the converse."
+  },
+  {
+    "key": "PhilLib.Closeness.no_ties",
+    "work": "Counterfactuals and Comparative Possibility, online transcription",
+    "rival": "Requiring a minimum whenever the antecedent is realized restores decision on tie-free orders. A selector choosing an arbitrary nonminimum would change the truth clause instead."
+  }
+]

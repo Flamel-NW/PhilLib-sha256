@@ -1,0 +1,10 @@
+[
+  {
+    "module": "PhilLib.Foundations.WitnessTransfer",
+    "term": "PhilLib.Comparison.Hits",
+    "result": "PhilLib.Comparison.trilemma_iff_hits",
+    "risk": "domain",
+    "assumption": "Pullback evaluates each old commitment at the represented model. A jointly impossible triple remains impossible even on the empty domain.",
+    "probe": "Omit one pair witness and check whether the remaining incompatibility still qualifies as a trilemma."
+  }
+]

@@ -1,0 +1,484 @@
+[
+  {
+    "theorem": "PhilLib.Complaints.minimax",
+    "analysis": "A largest complainant at the chosen act bounds any reason to reject it. At a rival act the largest complaint turns a strict improvement of peaks into improvement against every individual. Ties need no unique complainant.",
+    "test": "If the selector misses the sole nonzero complaint, both selected burdens tie although the zero-burden alternative rejects the act. The selector is part of the numerical test.",
+    "probes": [
+      "missed_peak"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Complaints.utility_iff",
+    "analysis": "Subtracting each complaint from a common ceiling converts comparison of welfare sums into reversed comparison of burdens. The ceiling keeps natural subtraction exact in both directions.",
+    "test": "Clipping individual complaints at one gives equal welfare to two uniformly different burdens. The welfare maximizer can then fail to minimize total complaint.",
+    "probes": [
+      "clipped"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.constant_cost",
+    "analysis": "Only approved codes are compared. Equal implementation costs cancel on those comparisons. Variation on infeasible codes is harmless, and an empty feasible set makes both tests false everywhere.",
+    "test": "With equal gross scores and a fee for a mixed code, the mixed code is gross-optimal but loses to a cheaper uniform code. Cost variation can matter even on a full menu.",
+    "probes": [
+      "unequal_costs"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.fixed",
+    "analysis": "On positive populations equal sizes allow cancellation in comparing mean welfare. Ranking changes can otherwise affect the whole set of unbeaten acts.",
+    "test": "The two-act menu changes size from one to two and total welfare from ten to eleven. It separates the optima in both directions. This leaves open variable-size menus that happen to agree.",
+    "probes": [
+      "different_sizes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.net_separable",
+    "analysis": "Availability of each unilateral substitution allows cancellation of the unchanged score and cost in deriving each local optimum. Adding local inequalities gives the converse on any menu.",
+    "test": "Even zero costs leave the implication to local optimality false when only uniform codes are available. The improvement in the first coordinate cannot be made alone.",
+    "probes": [
+      "coupled"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.representation",
+    "analysis": "A permitted act calibrates the indicator valuation at one for the construction from extensionality. A representation implies extensionality even when no act is selected.",
+    "test": "On a singleton menu the empty permission set is extensional but every valuation has a maximizer. This illustrates the need for a witness in a uniform representation claim.",
+    "probes": [
+      "no_permission"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Consequences.separable",
+    "analysis": "Global optimality must be tested against unilateral changes to recover both unrestricted component maxima. The reverse sums the component bounds without requiring substitutions.",
+    "test": "With only equal components feasible, the optimum can sacrifice the first component. Keeping the same menu and adding zero costs shows the same issue for net optimality.",
+    "probes": [
+      "coupled"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Cosmological.existence",
+    "analysis": "The inhabited type supplies a starting existent. Well-founded induction yields a root. PSR excludes contingency there. Neither an earlier date nor uniqueness follows.",
+    "test": "In the empty domain PSR and well-foundedness hold vacuously while there is no root. Given a root instead, psr_iff already settles its noncontingency without induction.",
+    "probes": [
+      "empty_explanation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.Urn.sure_conflict",
+    "analysis": "Cancellation transports the first comparison to the yellow-prize pair. Only a ban on reversing that pair is used. Both original witnesses satisfy global asymmetry.",
+    "test": "Replace asymmetry by irreflexivity. Inequality of payouts on red satisfies cancellation and the Ellsberg pattern. Such a relation fails to be a strict preference.",
+    "probes": [
+      "urn_pair",
+      "urn_joint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.affine_iff",
+    "analysis": "Positive slope permits reflection of inequalities after translation cancels by cross multiplication. Both lotteries have positive ticket counts. A zero slope still preserves weak comparisons in the forward direction from the old scale.",
+    "test": "The sure outcomes zero and one are tied by a flat transformation. The transformed comparison no longer implies the original comparison.",
+    "probes": [
+      "flat_scale"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.independence",
+    "analysis": "Equal list lengths ensure a common pooling proportion. Appending the same list then adds equal totals under a common denominator and permits cancellation.",
+    "test": "One ticket paying one and two tickets paying one initially tie. Appending one losing ticket to each breaks the tie. The mixing weights changed, so this does not refute independence for fixed weights.",
+    "probes": [
+      "uneven_pool"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.ranking_iff",
+    "analysis": "The proof rewrites both weighted totals by a common score multiplier and uses positivity of that multiplier. The positive mass field of Represents is not used for the comparison itself.",
+    "test": "The proof works with any positive common multiplier and the score equations alone. This is an ordinal consequence, without a converse identifying the weights from the preorder.",
+    "probes": [
+      "scale_only"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.anonymous_transfer",
+    "analysis": "Pigou–Dalton implies the aligned restriction without anonymity. To remove a crossing in the other direction one can swap the proposed allocation, retaining its sum and minimum.",
+    "test": "Only the implication from acceptance of the swapped proposal back to the original on relevant improvements is needed. The public crossing_strict witness shows that no transfer back at all can fail.",
+    "probes": [
+      "directed_swap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Distribution.fixed_sum",
+    "analysis": "The maximin comparison always implies the leximin comparison. At equal totals a tie for the worst position forces a tie for the other position, blocking the extra leximin clause.",
+    "test": "For an ordered pair the exact condition is that a tie at the bottom preclude a strict gain at the top. It leaves pairs with distinct minima unrestricted.",
+    "probes": [
+      "tied_worst"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.agency_independent",
+    "analysis": "The side-effect restriction keeps the harmful outcome outside the plan while the causal route and strategic involvement are varied independently. It gives the witnesses a shared intentional background.",
+    "test": "Forgetting the restriction lifts all four witnesses to unrestricted involvements. The result there alone would not establish independence with intention fixed.",
+    "probes": [
+      "agency_unrestricted"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.mediation_iff",
+    "analysis": "Permission already contains eligibility, a side effect and proportionality. In the reverse direction mediation would make the harm an adopted means, contradicting its status as unintended.",
+    "test": "An eligible proportionate route through foreseen harm that is never adopted as a means passes the three tests but fails directness. Causal mediation alone cannot license attribution of intent.",
+    "probes": [
+      "injury"
+    ]
+  },
+  {
+    "theorem": "PhilLib.DoubleEffect.unique_involvement",
+    "analysis": "A strategic contributing episode supplies its own common victim. To infer direct agency from a common victim the contributing episode must be brought together with a strategic one.",
+    "test": "Only pairs with the relevant roles require identification. Global injectivity is stronger. The library’s common_strict example assigns two episodes involving one victim different roles.",
+    "probes": [
+      "local_victim"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evil.neutral_iff",
+    "analysis": "Pooling adds the residual block’s cross-product difference to the specific comparison. A zero difference preserves both signs. The block model retains positive mass.",
+    "test": "The contest family has both kinds of disagreement and an agreement with a nonneutral residual. Neutrality gives uniform cancellation but an individual comparison can survive reinforcement.",
+    "probes": [
+      "residual_variation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Exclusion.permission_strict",
+    "analysis": "Exclusive sufficiency vacuously satisfies every exception policy. Strictness needs a co-sufficient distinct pair. The rule quantifies over ordered pairs, so permission is required in both orders.",
+    "test": "Recover a mutually permitted pair from failure of exclusivity. Its existence exactly characterizes strictness independently of which individuals were designated.",
+    "probes": [
+      "exceptions"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.eligible_iff",
+    "analysis": "An eligible proposal beats each ineligible rival by priority of liberty or opportunity. Only against another eligible scheme does the minimum decide. A proposal lacking a prerequisite cannot invoke that priority generally.",
+    "test": "Compare a liberty-denying proposal with itself. The rival is ineligible but Beats is false. The minimum comparison cannot rescue the proposed equivalence.",
+    "probes": [
+      "ineligible"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Fairness.feasible_iff",
+    "analysis": "An eligible menu item eliminates any ineligible candidate from the unbeaten set. Once the chosen candidate is itself eligible it provides all the feasibility needed for the reverse.",
+    "test": "On a singleton ineligible menu the unique choice survives despite failing eligibility. The converse proof obtains its menu witness from the candidate and therefore needs no external feasibility assumption.",
+    "probes": [
+      "ineligible",
+      "choice_reverse"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.single_iff",
+    "analysis": "Joint uniqueness fixes each named component. The converse requires that agreement at the chosen component determine the entire realizing tuple. A singleton vocabulary ensures this for arbitrary theories.",
+    "test": "Require injectivity of evaluation at that name only among realizers. The partialTuple model in the library fixes one component while leaving another free when this condition fails.",
+    "probes": [
+      "anchored_tuple"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FolkTheory.uniqueness",
+    "analysis": "Universal component reference gives pointwise agreement. Extracting a realization needs at least one name to instantiate the universal claim. Tuple uniqueness with existence implies component reference without that choice.",
+    "test": "On the empty vocabulary let the theory reject even the empty assignment. All names refer vacuously but realization fails.",
+    "probes": [
+      "empty_names"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Histories.fine_iff",
+    "analysis": "Fixing the entire future fixes the act under any coding. The converse needs acts to distinguish futures only among histories with identical past and laws.",
+    "test": "Two such histories can differ in the future while a constant action map hides the difference. The action is settled and the future remains undetermined.",
+    "probes": [
+      "coarse_acts"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Histories.source_strict",
+    "analysis": "Adding alternatives entails the source condition by projection. Ownership in the standby case supplies failure of the converse. Ownership in open choice supplies a positive instance.",
+    "test": "The exact witness requirements allow any owned unblocked decision with an alternative and any owned unblocked decision without one. The model does not infer ownership from the absence of intervention.",
+    "probes": [
+      "ownership"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Initiation.origin_iff",
+    "analysis": "An immediate agent cause always supplies a source. The no-event restriction eliminates a mediated source by excluding the final link to the target.",
+    "test": "A relay provides an agent source and an event cause without direct production by an agent. This obstruction concerns mediation rather than multiple simultaneous direct causes.",
+    "probes": [
+      "relay"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Intention.least",
+    "analysis": "Every goal must lie in the proposed upper bound. Full means closure also tests ends outside the intended plan, though induction never reaches them.",
+    "test": "Restrict the closure step to intended ends. The resulting conditions are jointly necessary and sufficient. Foreseeing an effect supplies neither constructor.",
+    "probes": [
+      "means_closure"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Machine.many",
+    "analysis": "A repeated role forces a repeated mental value whenever roles determine mentality. No transition or output condition is used in that transfer.",
+    "test": "For mental values in the role type itself the converse follows by testing the role map. A smaller chosen codomain could force repetition on its own.",
+    "probes": [
+      "role_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.disjunctive_iff",
+    "analysis": "A local biconditional supplies a sufficient realizer at the instance. The converse pools realizers into one coextensive physical kind. Availability of that union is an inventory assumption.",
+    "test": "Two separate physical kinds suffice locally for one mental type but fail to provide a single law on a common class. The counterexample keeps token realization.",
+    "probes": [
+      "split_kinds"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MindBody.refine_laws",
+    "analysis": "A fine class contained in the coarse class permits reuse of its law. Only agreement within the finer class is transferred. The direction of determination matters.",
+    "test": "In splitKinds each singleton class has a law. Merging the two classes destroys coverage by a single physical kind. The constant classifier cannot determine identity.",
+    "probes": [
+      "split_kinds"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Newcomb.recommendation_conflict",
+    "analysis": "Holding contents fixed makes two boxes causally preferable. A strict evidential advantage for one box forces opposite recommendations. Each rule separately defines an asymmetric relation.",
+    "test": "On these two acts conflict holds exactly above the threshold. At a tie the causal order extends the strict evidential part. Allow both directions between distinct acts and even above threshold a joint recommendation exists.",
+    "probes": [
+      "threshold_exact",
+      "opposite_acts"
+    ],
+    "lemmas": [
+      "PhilLib.Newcomb.recommendation_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.strict",
+    "analysis": "Transfer preserves every direct judgment. Strictness needs a positive witness and a failure of the converse. A counterexample to the conditional cannot supply the latter.",
+    "test": "Recover both existential premises from strictness. Any transferred but indirect instance must be outside the antecedent since transfer here amounts to material satisfaction.",
+    "probes": [
+      "strict_direct"
+    ]
+  },
+  {
+    "theorem": "PhilLib.NormEmbedding.rectangular",
+    "analysis": "Projection of a surviving joint point always yields a live factual assignment. Rebuilding a point from each fact uses a compatible standard and the product decomposition.",
+    "test": "The standard witness is necessary exactly when some factual assignment is live. With no such assignment equality is vacuous. The public correlation case separately tests loss of the product assumption.",
+    "probes": [
+      "standard_witness"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.forward_equivalent",
+    "analysis": "Possibility to necessity uses local stability and Euclideanness. Necessity to possibility only needs a successor at the point under evaluation.",
+    "test": "At a fixed point the exact condition is a nonempty row whose worlds agree on the content. A two-cycle works for every content without Euclideanness. A dead end invalidates the converse.",
+    "probes": [
+      "row_unanimity",
+      "cycle"
+    ],
+    "lemmas": [
+      "PhilLib.Ontological.possibility_necessity_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.premises_conflict",
+    "analysis": "Global stability propagates truth along finite paths. Seriality supplies the separate witnesses via constant propositions. Incompatibility uses propagation from one successor to another.",
+    "test": "The exact condition is a nonempty successor set with every member reachable from every other. If a path is missing, the forward closure of its origin is a stable proposition realizing both possibilities. This criterion uses global stability.",
+    "probes": [
+      "stable_conflict"
+    ],
+    "lemmas": [
+      "PhilLib.Ontological.premises_conflict_iff",
+      "PhilLib.Ontological.stable_along"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.reverse_equivalent",
+    "analysis": "A possible negation contradicts any positive successor once local stability and Euclideanness propagate that positive truth. Stability of negation is unnecessary. A successor supplies the converse.",
+    "test": "Negating the content preserves row unanimity. The exact condition is the same as for the positive content, even without frame laws. A non-Euclidean cycle witnesses the weakening.",
+    "probes": [
+      "row_unanimity",
+      "cycle"
+    ],
+    "lemmas": [
+      "PhilLib.Ontological.possibility_necessity_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.stable_forward",
+    "analysis": "From actual stable truth a single edge yields possible truth. For the return direction symmetry gives a one-step path from the witnessing successor back to the evaluation point.",
+    "test": "Uniformly over stable propositions, a successor must exist and every successor must have a finite return path. The reachable set of a successor with no return separates possibility from actuality.",
+    "probes": [
+      "possible_actual"
+    ],
+    "lemmas": [
+      "PhilLib.Ontological.stable_forward_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ontological.stable_reverse",
+    "analysis": "Actual truth already propagates forward, excluding possible negation. Producing a negative successor from actual negation only needs one successor from which stable truth could return.",
+    "test": "For all stable contents the precise condition is one returning successor. The converse tests the union of forward closures of successors. A return from every successor is unnecessary.",
+    "probes": [
+      "negative_actual"
+    ],
+    "lemmas": [
+      "PhilLib.Ontological.stable_reverse_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.critical_total_reversal",
+    "analysis": "The original reversal adds one person with one unit of welfare. The strict bound above one ensures the gain falls short of the critical charge for that particular addition.",
+    "test": "Across arbitrary pairs the threshold is positive c. Compare size three and welfare one against size one and welfare zero. At zero both orders coincide. The example uses aggregate populations only.",
+    "probes": [
+      "critical_exact"
+    ],
+    "lemmas": [
+      "PhilLib.Population.critical_total_reversal_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Population.larger_critical_total",
+    "analysis": "On larger populations the critical charge cannot favor the larger side. Positive charge supplies a total improvement that need not clear the charge. Equal sizes would cancel the charge.",
+    "test": "Strictness on the larger-population subtype is equivalent to positivity of the critical level. At zero the separating witness is impossible by zero_critical.",
+    "probes": [
+      "larger_exact"
+    ],
+    "lemmas": [
+      "PhilLib.Population.larger_critical_total_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Prevention.unique_iff",
+    "analysis": "A uniform reason always covers each plan. For the reverse, at most one available plan prevents the two costs from splitting. Both tests pass on an empty menu.",
+    "test": "Uniformity amounts to excluding an available plan without harm together with an available plan without loss. This permits several plans. In the library’s crossed menu both plans are costly but the kinds of cost differ.",
+    "probes": [
+      "no_split"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.raven_only_iff",
+    "analysis": "Fixed raven frequency balances the combined shoe columns. Positive white-raven mass then guarantees a favorable black raven. Failure of either shoe to confirm forces both shoe differences to vanish.",
+    "test": "Drop frequency balance. Counts (5,3,4) against (1,1,1,1) leave a black shoe neutral while a white shoe confirms. The reverse implication fails.",
+    "probes": [
+      "two_shoes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.selection_reversal",
+    "analysis": "The selected population contains only white objects. Its hypothesis row has precisely the original white-shoe count. Positivity permits conditioning even when the unrestricted update favors the complement.",
+    "test": "With zero white shoes under the hypothesis, no admissible table can have the required selected first row. The restriction concerns definedness. The original reversal uses one population for both updates.",
+    "probes": [
+      "lost_row"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.selection_strict",
+    "analysis": "Given selection and the row restriction, positive relevance follows from prediction and the live white-raven alternative alone. The premise about unrestricted support supplies no extra step in that direction.",
+    "test": "A zero count makes the selected test undefined under this table interface. The existing selection_reversal supplies the converse countermodel within the defined domain.",
+    "probes": [
+      "lost_row"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.shoe_reversal",
+    "analysis": "Raven neutrality makes the two normalized shoe differences sum to zero. Either strict sign can then be recovered from the other with its sign reversed.",
+    "test": "In the off-balance sample a white shoe confirms and a black shoe is neutral. The complement is not raised. This defeats the forward implication while preserving all positive margins.",
+    "probes": [
+      "two_shoes"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.contraposition_trilemma",
+    "analysis": "Contraposition moves an observation satisfying neither predicate into a positive instance. The existing contraposition_trilemma_iff recovers precisely the existence of such an observation from the trilemma.",
+    "test": "A false antecedent and true consequent everywhere leave matching compatible with all three requirements. Full pointwise invariance changes that verdict.",
+    "probes": [
+      "transfer_scope"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.hempel_trilemma",
+    "analysis": "The inherited proof uses a double negative observation to invoke the weaker contraposition argument. Full invariance allows a true antecedent presentation of the same conditional, so the consequent restriction can be removed.",
+    "test": "On a singleton with false antecedent and true consequent the full trilemma still holds. The weaker package has a joint model there.",
+    "probes": [
+      "transfer_scope"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.matching_least",
+    "analysis": "The positive clause covers the true-true half of matching. Transferring it from the contrapositive covers the false-false half. Only backward transfer on the designated law is needed for this inclusion.",
+    "test": "On a law with two false predicates the direct rule preserves positivity alone and the empty rule preserves contraposition alone. Both omit the matching judgment.",
+    "probes": [
+      "matching_deletions"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.nonraising_conflict",
+    "analysis": "A nonraising table rejects the exact judgment forced by positivity and invariance. Neutral evidence suffices. The statement does not require evidence for the rival.",
+    "test": "Even with just contraposition invariance conflict is equivalent to failure to raise probability. Removing either qualitative requirement admits agreement. A raising table admits the stronger invariant rule as well.",
+    "probes": [
+      "white_shoe"
+    ],
+    "lemmas": [
+      "PhilLib.Nicod.white_shoe_conflict_iff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.pointwise_trilemma",
+    "analysis": "Full invariance forces support at every materially satisfying observation. A noninstance is enough, even when its consequent is true. Existence of a noninstance is necessary by pointwise_trilemma_iff.",
+    "test": "The one-object test keeps the trilemma with a true consequent. If every object satisfies the antecedent then irrelevance imposes no restriction and material satisfaction meets all three clauses.",
+    "probes": [
+      "transfer_scope"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reasons.no_deviance",
+    "analysis": "A guiding motive already causes the action. The converse in the theorem promotes every taken cause to a guiding reason, although the conclusion only asks for one guide.",
+    "test": "In one episode a guided motive and a deviant taken cause coexist. Both existential descriptions hold without universal nondeviance. The reasons need not be identical.",
+    "probes": [
+      "mixed_motives"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.domain",
+    "analysis": "One model matching the larger domain also matches a subdomain. The proof never combines models for different questions. The observed and observable labels are unused.",
+    "test": "For Boolean answers and arbitrary theories the inclusion is necessary. A singleton theory can flip exactly one omitted answer. A one-valued answer type would prevent this construction.",
+    "probes": [
+      "fit_exact"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Mediation.stable_iff",
+    "analysis": "Equal mediator settings identify the two contrasts at each unit and treatment pair. Neither an average effect nor empirical identification is represented.",
+    "test": "It suffices that the outcome at the second treatment be insensitive to replacing its mediator by the baseline value. The library’s independent witnesses exhibit pure mediation and cancellation without this protection.",
+    "probes": [
+      "mediator_response"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Sen.RightsScope.safe_trilemma",
+    "analysis": "The Pareto subtype constrains all three original pair witnesses. The contradiction follows from opposite protected chains, strict ranking and identical votes on the unprotected pair. Pareto never supplies a chain edge.",
+    "test": "Forget Pareto and lift the pair witnesses. The same cross-profile contradiction remains. Relaxing strict ranking to viability instead admits a joint rule even with Pareto on the safe domain.",
+    "probes": [
+      "remove_pareto",
+      "viable_escape"
+    ]
+  },
+  {
+    "theorem": "PhilLib.UniversalLaw.trust_iff",
+    "analysis": "An actual need lets viability instantiate the loan maxim and yields a nonadopter. A nonadopter suffices independently of whether anyone needs funds.",
+    "test": "For arbitrary domains viability means that no one needs funds or someone does not adopt. The first disjunct handles vacuity, including an empty population.",
+    "probes": [
+      "trust_population"
+    ]
+  },
+  {
+    "theorem": "PhilLib.UniversalLaw.viable_iff",
+    "analysis": "Viability excludes self-defeat directly. The converse uses effectiveness in isolation to turn a failure under general adoption into a self-defeating instance.",
+    "test": "A uniformly ineffective maxim with one triggered person has no contrast between private success and public failure. It avoids self-defeat yet fails viability.",
+    "probes": [
+      "futile"
+    ]
+  }
+]

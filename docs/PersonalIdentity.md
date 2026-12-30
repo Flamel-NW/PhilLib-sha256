@@ -1,5 +1,7 @@
 # Personal identity across time
 
+For global consistency and the smallest counterexample to the local bans, see [the fission study](FissionScope.md).
+
 [Lean module](../PhilLib/Metaphysics/PersonalIdentity.lean) · [Regression examples](../PhilLibTest/PersonalIdentity.lean)
 
 The model distinguishes a stage of a life from the person to whom that stage belongs. Stages carry dates. An assignment of person labels induces an equivalence relation by equality of labels. The additional principle `Single` permits at most one stage per person at each date. That principle expresses a substantive constraint on the interpretation of stages.

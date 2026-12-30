@@ -1,0 +1,18 @@
+[
+  {
+    "module": "PhilLib.Logic.AtomScope",
+    "term": "PhilLib.ManyValued.TwoLetters",
+    "result": "PhilLib.ManyValued.independence_threshold",
+    "risk": "domain",
+    "assumption": "There are no truth constants, only negation, conjunction and disjunction. Each sequent has exactly one conclusion.",
+    "probe": "Give the only letter both supports. A conclusion with neither support would invalidate the induction if added as a constant."
+  },
+  {
+    "module": "PhilLib.Decision.DaySignal",
+    "term": "PhilLib.SleepingBeauty.DaySignal",
+    "result": "PhilLib.SleepingBeauty.signal_boundary",
+    "risk": "strength",
+    "assumption": "The likelihood of the report is common to both Mondays. The trials use a fair coin and tickets add linearly for the accounting test.",
+    "probe": "Vary the Tuesday likelihood while holding the waking weights fixed. Change the purchase schedule independently of the book."
+  }
+]

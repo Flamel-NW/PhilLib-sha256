@@ -11,9 +11,11 @@ assumed by the library. No individuals or de re modalities are introduced.
 
 namespace PhilLib.Ontological
 
+universe u
+
 open Comparison
 
-variable {W : Type} {R : Relation W} {p : Intension W} {w : W}
+variable {W : Type u} {R : Relation W} {p : Intension W} {w : W}
 
 /-- The schema from possible necessity to truth at the evaluation world. -/
 def ToActual (R : Relation W) := ∀ p, Entails (Diamond R (Box R p)) p
@@ -24,22 +26,16 @@ def ToNecessary (R : Relation W) := ∀ p, Entails (Diamond R (Box R p)) (Box R 
 /-- Possible necessity implies actuality for every proposition exactly on symmetric frames.
 Taking p to be the successors of v recovers the edge from v back to w. -/
 theorem actual_iff_symmetric :
-    Equivalent (ToActual (W := W)) Frame.Symmetric := by
-  intro r
-  constructor
-  · exact fun h x y hxy => h (r y) x ⟨y, hxy, fun _ e => e⟩
-  · rintro h q x ⟨y, hxy, hy⟩
-    exact hy x (h x y hxy)
+    Equivalent (ToActual (W := W)) Frame.Symmetric :=
+  fun r => ⟨fun h x y e => (box_elim_iff_edge r y x).mp (fun p a => h p x ⟨y, e, a⟩),
+    fun h p x ⟨y, e, a⟩ => (box_elim_iff_edge r y x).mpr (h x y e) p a⟩
 
 /-- Possible necessity implies necessity for every proposition exactly when
 any two successors of the same world are accessible from one another. -/
 theorem necessary_iff_euclidean :
-    Equivalent (ToNecessary (W := W)) Frame.Euclidean := by
-  intro r
-  constructor
-  · exact fun h x y z hxy hxz => h (r y) x ⟨y, hxy, fun _ e => e⟩ z hxz
-  · rintro h q x ⟨y, hxy, hy⟩ z hxz
-    exact hy z (h x y z hxy hxz)
+    Equivalent (ToNecessary (W := W)) Frame.Euclidean :=
+  fun r => ⟨fun h x y z e => (box_transfer_iff r r y x).mp (fun p a => h p x ⟨y, e, a⟩) z,
+    fun h p x ⟨y, e, a⟩ => (box_transfer_iff r r y x).mpr (fun z => h x y z e) p a⟩
 
 /-- The actuality schema has the same frame validity as axiom B. -/
 theorem actual_iff_B : Equivalent (ToActual (W := W)) Frame.B :=
@@ -89,9 +85,8 @@ theorem local_of_stable (h : Stable R p) : Valid (StableAt R p) :=
 
 /-- Possibility and the shared premise give possible necessity on any frame. -/
 theorem possible_necessity (h : StableAt R p w) (hp : Diamond R p w) :
-    Diamond R (Box R p) w := by
-  obtain ⟨v, hv, pv⟩ := hp
-  exact ⟨v, hv, h v hv pv⟩
+    Diamond R (Box R p) w :=
+  diamond_mp h hp
 
 /-- Symmetry suffices to conclude actuality from the forward possibility premise. -/
 theorem forward_actual (sym : Frame.Symmetric R) (h : StableAt R p w)
@@ -145,7 +140,7 @@ theorem reverse_equivalent (s : Frame.Serial R) (eu : Frame.Euclidean R) (p : In
   fun x => ⟨reverse_necessary eu x.property, (Frame.d_iff R).mpr s _ x.val⟩
 
 /-- On any serial Euclidean frame the two possibility premises are separately
-satisfiable but jointly impossible among stable propositions at a fixed world. -/
+satisfiable but jointly impossible at a fixed world among globally stable propositions. -/
 theorem premises_conflict (s : Frame.Serial R) (eu : Frame.Euclidean R) (w : W) :
     Conflict (fun p : {q // Stable R q} => Diamond R p.val w)
       (fun p => Diamond R (fun v => ¬ p.val v) w) := by
@@ -155,6 +150,7 @@ theorem premises_conflict (s : Frame.Serial R) (eu : Frame.Euclidean R) (w : W) 
   rintro ⟨q, hp, v, hv, hn⟩
   exact hn (forward_necessary eu (local_of_stable q.property w) hp v hv)
 
+/-- A two-world frame with every ordered pair accessible. -/
 def universal : Relation Bool := fun _ _ => True
 
 /-- A reflexive transitive frame can admit both possibility premises even for
@@ -178,5 +174,85 @@ theorem two_world_trilemma :
     ⟨fun b => b = true, ⟨true, trivial, rfl⟩, false, trivial, by decide⟩, ?_⟩
   rintro _ h hp ⟨v, hv, n⟩
   exact n (forward_necessary eu h hp v hv)
+
+open Frame (Reach)
+
+/-- Stability propagates truth along a finite directed path. -/
+theorem stable_along {q : Intension W} {x y : W} (h : Stable R q)
+    (route : Reach R x y) (a : q x) : q y :=
+  route.propagate h a
+
+/-- For globally stable contents the conflict at w requires a live successor set in which each member reaches every other by a finite path. -/
+theorem premises_conflict_iff (w : W) :
+    Conflict (fun p : {q // Stable R q} => Diamond R p.val w)
+      (fun p => Diamond R (fun v => ¬ p.val v) w) ↔
+    (∃ x, R w x) ∧ ∀ x y, R w x → R w y → Reach R x y := by
+  constructor
+  · intro h
+    obtain ⟨_,x,hx,_⟩ := h.left
+    refine ⟨⟨x,hx⟩,?_⟩
+    intro a b ha hb
+    exact Classical.byContradiction fun n => h.incompatible
+      ⟨⟨Reach R a,fun _ r _ e => .step r e⟩,⟨a,ha,.start⟩,b,hb,n⟩
+  · rintro ⟨⟨x,hx⟩,connected⟩
+    refine ⟨⟨⟨fun _ => True,fun _ _ _ _ => trivial⟩,x,hx,trivial⟩,
+      ⟨⟨fun _ => False,fun _ h _ _ => h⟩,x,hx,id⟩,?_⟩
+    rintro ⟨p,⟨a,ha,yes⟩,b,hb,no⟩
+    exact no (stable_along p.property (connected a b ha hb) yes)
+
+/-- At a fixed point, possibility agrees with necessity for either polarity exactly when there is a successor and the successors agree on the proposition. -/
+theorem possibility_necessity_iff (p : Intension W) (w : W) :
+    ((Diamond R p w ↔ Box R p w) ↔
+      (Diamond R (fun v => ¬ p v) w ↔ Box R (fun v => ¬ p v) w)) ∧
+    ((Diamond R p w ↔ Box R p w) ↔
+      (∃ x, R w x) ∧ ∀ x y, R w x → R w y → (p x ↔ p y)) := by
+  have shape (q : Intension W) : (Diamond R q w ↔ Box R q w) ↔
+      (∃ x, R w x) ∧ ∀ x y, R w x → R w y → (q x ↔ q y) := by
+    constructor
+    · intro h
+      constructor
+      · apply Classical.byContradiction
+        intro n
+        obtain ⟨x,hx,_⟩ := h.mpr (fun x e => False.elim (n ⟨x,e⟩))
+        exact n ⟨x,hx⟩
+      · exact fun x y hx hy =>
+          ⟨fun a => h.mp ⟨x,hx,a⟩ y hy,fun b => h.mp ⟨y,hy,b⟩ x hx⟩
+    · rintro ⟨⟨x,hx⟩,agree⟩
+      exact ⟨fun ⟨a,e,h⟩ b f => (agree a b e f).mp h,fun h => ⟨x,hx,h x hx⟩⟩
+  refine ⟨?_,shape p⟩
+  rw [shape,shape]
+  constructor
+  · exact fun ⟨h,k⟩ => ⟨h,fun x y a b => not_congr (k x y a b)⟩
+  · rintro ⟨h,k⟩
+    refine ⟨h,fun x y a b => ?_⟩
+    exact ⟨fun u => Classical.byContradiction fun n => (k x y a b).mpr n u,
+      fun u => Classical.byContradiction fun n => (k x y a b).mp n u⟩
+
+/-- Uniformly over stable contents, possibility agrees with actuality at a point exactly when it has a successor and every successor can reach it. -/
+theorem stable_forward_iff (w : W) :
+    (∀ p, Stable R p → (Diamond R p w ↔ p w)) ↔
+      (∃ x, R w x) ∧ ∀ x, R w x → Reach R x w := by
+  constructor
+  · intro h
+    obtain ⟨x,hx,_⟩ := (h (fun _ => True) (fun _ _ _ _ => trivial)).mpr trivial
+    exact ⟨⟨x,hx⟩,fun y hy => (Reach.iff_invariants R y w).mpr
+      (fun p stable a => (h p stable).mp ⟨y,hy,a⟩)⟩
+  · rintro ⟨⟨x,hx⟩,back⟩ p h
+    exact ⟨fun ⟨y,hy,a⟩ => stable_along h (back y hy) a,fun a => ⟨x,hx,h w a x hx⟩⟩
+
+/-- For negations of stable contents, just one successor with a return path is necessary and sufficient for uniform agreement with actuality. -/
+theorem stable_reverse_iff (w : W) :
+    (∀ p, Stable R p → (Diamond R (fun x => ¬ p x) w ↔ ¬ p w)) ↔
+      ∃ x, R w x ∧ Reach R x w := by
+  constructor
+  · intro h
+    let q := fun y => ∃ x, R w x ∧ Reach R x y
+    have stable : Stable R q := fun _ ⟨x,e,r⟩ _ f => ⟨x,e,.step r f⟩
+    apply Classical.byContradiction
+    intro no
+    obtain ⟨x,hx,n⟩ := (h q stable).mpr no
+    exact n ⟨x,hx,.start⟩
+  · rintro ⟨x,hx,back⟩ p h
+    exact ⟨reverse_actual h,fun n => ⟨x,hx,fun a => n (stable_along h back a)⟩⟩
 
 end PhilLib.Ontological

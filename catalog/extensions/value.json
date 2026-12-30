@@ -1,0 +1,26 @@
+[
+  {
+    "id": "weak-recovery",
+    "bridge": "Record the entire strict part of an arbitrary weak comparison and the yes or no answer to each selected indifference query. Count a comparison as identified when every relation producing those reports agrees on it.",
+    "result": "A pair is identified exactly when one direction is strict or either orientation is queried. Thus universal recovery requires and suffices to query every unordered pair, including the diagonal. Equality and universal indifference agree on diagonal queries alone.",
+    "limit": "Reports are accurate and missing queries carry no information. Additional restrictions such as reflexivity or transitivity may rule out the local gap-to-tie switch used in the necessity proof."
+  },
+  {
+    "id": "utility-information",
+    "bridge": "Restrict each lottery to two equally probable tickets, allowing the same prize twice. Compare whole families under every pair of natural utility scales inducing the same prize ballot.",
+    "result": "Expected rankings are invariant exactly when each pair of lotteries shares a prize or both lotteries are certain. A common ticket permits arbitrarily many prizes across the family. For disjoint supports with at least one risky lottery, squaring a suitable scale yields a strict reversal.",
+    "limit": "The criterion quantifies over prize rankings as well as their numerical representations. It leaves open the corresponding classification for a fixed ballot or for unequal ticket probabilities and larger lotteries."
+  },
+  {
+    "id": "distributive-improvement",
+    "bridge": "Treat each coordinate of a two-person allocation as a welfare score. Allow independent natural-valued recodings preserving each person's complete ranking of scores and require a strict total gain under every such pair of recodings.",
+    "result": "A gain survives exactly when it is a Pareto improvement. Any individual loss can be made decisive by rescaling just that person's unit. Opposite choices of the doubled unit reverse a total ranking with both individual ballots unchanged.",
+    "limit": "This tests what remains of total comparisons when interpersonal units are unspecified. The coordinates already represent individual welfare and the test supplies no ethical argument for summation or any particular interpersonal scale."
+  },
+  {
+    "id": "responsibility-alternatives",
+    "bridge": "Give each binary situation admissible reason profiles, a recommended decision per profile and a decision procedure anchored to the actual case. Require agreement with the actual recommendation and with at least one live contrary recommendation. Hold the override policy fixed.",
+    "result": "An action or route response to contrary reasons is equivalent to this weak decision test together with the corresponding alternative. The same open choice admits responsive and inert mechanisms. Standby permits a route response alone, so granting responsibility to unblocked responsive decisions there conflicts with action-based PAP.",
+    "limit": "Binary decisions make the contrary choice unique. The test assumes an external recommendation and models neither degrees of reasons nor ownership of a mechanism. Treating the test and nonintervention as sufficient for responsibility remains an independent evaluative premise."
+  }
+]

@@ -1,0 +1,1185 @@
+{
+  "tag": "0.3.0-dev foundation preview",
+  "toolchain": "leanprover/lean4:v4.37.1",
+  "imports": [
+    "PhilLib.Foundations.Alignment",
+    "PhilLib.Foundations.Reflection",
+    "PhilLib.Foundations.Regions",
+    "PhilLib.Foundations.Semantics",
+    "PhilLib.Foundations.Translation",
+    "PhilLib.Foundations.WitnessTransfer",
+    "PhilLib.Logic.Background",
+    "PhilLib.Logic.Basic",
+    "PhilLib.Logic.Comparison",
+    "PhilLib.Logic.Determination",
+    "PhilLib.Logic.Frames",
+    "PhilLib.Logic.MinimalConflict"
+  ],
+  "public": {
+    "PhilLib.Box": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Box {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) : PhilLib.Intension W"
+    ],
+    "PhilLib.Comparison.BinaryClaim": [
+      "PhilLib.Foundations.Regions",
+      "inductive",
+      "PhilLib.Comparison.BinaryClaim : Type"
+    ],
+    "PhilLib.Comparison.Compatible": [
+      "PhilLib.Logic.Comparison",
+      "def",
+      "PhilLib.Comparison.Compatible.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Compatible.congr": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Compatible.congr.{u} {M : Type u} {P Q R S : M → Prop} (p : @PhilLib.Comparison.Equivalent M P R) (q : @PhilLib.Comparison.Equivalent M Q S) : Iff (@PhilLib.Comparison.Compatible M P Q) (@PhilLib.Comparison.Compatible M R S)"
+    ],
+    "PhilLib.Comparison.CompatibleUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.CompatibleUnder.{u} {M : Type u} (B P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Conflict": [
+      "PhilLib.Logic.Comparison",
+      "structure",
+      "PhilLib.Comparison.Conflict.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Conflict.incomparable": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Conflict.incomparable.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Conflict M P Q) : @PhilLib.Comparison.Incomparable M P Q"
+    ],
+    "PhilLib.Comparison.Conflict.restrict_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.Conflict.restrict_iff.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Conflict M P Q) (B : M → Prop) : Iff (@PhilLib.Comparison.ConflictUnder M B P Q) (And (@PhilLib.Comparison.RealizableUnder M B P) (@PhilLib.Comparison.RealizableUnder M B Q))"
+    ],
+    "PhilLib.Comparison.Conflict.strengthen": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Conflict.strengthen.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Conflict M Q R) (k : @PhilLib.Comparison.Implies M P Q) (hp : @Exists M fun m => P m) : @PhilLib.Comparison.Conflict M P R"
+    ],
+    "PhilLib.Comparison.Conflict.strict_of_common": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Conflict.strict_of_common.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Conflict M P Q) (p : @PhilLib.Comparison.Implies M P R) (q : @PhilLib.Comparison.Implies M Q R) : @PhilLib.Comparison.Strict M P R"
+    ],
+    "PhilLib.Comparison.Conflict.symm": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Conflict.symm.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Conflict M P Q) : @PhilLib.Comparison.Conflict M Q P"
+    ],
+    "PhilLib.Comparison.Conflict.transfer": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Conflict.transfer.{u, v} {M : Type u} {P Q : M → Prop} {N : Type v} {U V : N → Prop} (h : @PhilLib.Comparison.Conflict M P Q) (f : N → M) (joint : ∀ (n : N), U n → V n → And (P (f n)) (Q (f n))) (u : @Exists N fun n => U n) (v : @Exists N fun n => V n) : @PhilLib.Comparison.Conflict N U V"
+    ],
+    "PhilLib.Comparison.ConflictUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.ConflictUnder.{u} {M : Type u} (B P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.CoversRegions": [
+      "PhilLib.Foundations.Regions",
+      "def",
+      "PhilLib.Comparison.CoversRegions.{u, v} {M : Type u} {N : Type v} (f : N → M) (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.CoversRegions.compare": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.CoversRegions.compare.{u, v} {M : Type u} {N : Type v} {f : N → M} {P Q : M → Prop} (h : @PhilLib.Comparison.CoversRegions M N f P Q) (k : PhilLib.Comparison.BinaryClaim) : Iff (@PhilLib.Comparison.denotesClaim M P Q k) (@PhilLib.Comparison.denotesClaim N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f) k)"
+    ],
+    "PhilLib.Comparison.CoversRegions.of_surjective": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.CoversRegions.of_surjective.{u, v} {M : Type u} {N : Type v} {f : N → M} (onto : ∀ (m : M), @Exists N fun n => @Eq M (f n) m) (P Q : M → Prop) : @PhilLib.Comparison.CoversRegions M N f P Q"
+    ],
+    "PhilLib.Comparison.Equivalent": [
+      "PhilLib.Logic.Comparison",
+      "def",
+      "PhilLib.Comparison.Equivalent.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Equivalent.eq": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Equivalent.eq.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Equivalent M P Q) : @Eq (M → Prop) P Q"
+    ],
+    "PhilLib.Comparison.Equivalent.pullback": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Equivalent.pullback.{u, v} {M : Type u} {P Q : M → Prop} {N : Type v} (h : @PhilLib.Comparison.Equivalent M P Q) (f : N → M) : @PhilLib.Comparison.Equivalent N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f)"
+    ],
+    "PhilLib.Comparison.Equivalent.strict_conj_iff": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Equivalent.strict_conj_iff.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Equivalent M R fun m => And (P m) (Q m)) : Iff (@PhilLib.Comparison.Strict M R P) (And (@PhilLib.Comparison.Separates M P Q) (@PhilLib.Comparison.Compatible M P Q))"
+    ],
+    "PhilLib.Comparison.Equivalent.symm": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Equivalent.symm.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Equivalent M P Q) : @PhilLib.Comparison.Equivalent M Q P"
+    ],
+    "PhilLib.Comparison.Equivalent.trans": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Equivalent.trans.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Equivalent M P Q) (k : @PhilLib.Comparison.Equivalent M Q R) : @PhilLib.Comparison.Equivalent M P R"
+    ],
+    "PhilLib.Comparison.EquivalentUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.EquivalentUnder.{u} {M : Type u} (B P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.EquivalentUnder.strengthen": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.EquivalentUnder.strengthen.{u} {M : Type u} {B C P Q : M → Prop} (h : @PhilLib.Comparison.EquivalentUnder M B P Q) (k : @PhilLib.Comparison.Implies M C B) : @PhilLib.Comparison.EquivalentUnder M C P Q"
+    ],
+    "PhilLib.Comparison.Hits": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "def",
+      "PhilLib.Comparison.Hits.{u, v} {M : Type u} {N : Type v} (f : N → M) (region : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Implies": [
+      "PhilLib.Logic.Comparison",
+      "def",
+      "PhilLib.Comparison.Implies.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Implies.pullback": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Implies.pullback.{u, v} {M : Type u} {P Q : M → Prop} {N : Type v} (h : @PhilLib.Comparison.Implies M P Q) (f : N → M) : @PhilLib.Comparison.Implies N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f)"
+    ],
+    "PhilLib.Comparison.Implies.trans": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Implies.trans.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Implies M P Q) (k : @PhilLib.Comparison.Implies M Q R) : @PhilLib.Comparison.Implies M P R"
+    ],
+    "PhilLib.Comparison.Implies.under": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.Implies.under.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Implies M P Q) (B : M → Prop) : @PhilLib.Comparison.ImpliesUnder M B P Q"
+    ],
+    "PhilLib.Comparison.ImpliesUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.ImpliesUnder.{u} {M : Type u} (B P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.ImpliesUnder.compatible": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.ImpliesUnder.compatible.{u} {M : Type u} {B P Q : M → Prop} (h : @PhilLib.Comparison.ImpliesUnder M B P Q) (hp : @PhilLib.Comparison.RealizableUnder M B P) : @PhilLib.Comparison.CompatibleUnder M B P Q"
+    ],
+    "PhilLib.Comparison.ImpliesUnder.compose": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.ImpliesUnder.compose.{u} {M : Type u} {B C P Q R : M → Prop} (h : @PhilLib.Comparison.ImpliesUnder M B P Q) (k : @PhilLib.Comparison.ImpliesUnder M C Q R) : @PhilLib.Comparison.ImpliesUnder M (fun m => And (B m) (C m)) P R"
+    ],
+    "PhilLib.Comparison.ImpliesUnder.equivalent_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.ImpliesUnder.equivalent_iff.{u} {M : Type u} {B P Q : M → Prop} (h : @PhilLib.Comparison.ImpliesUnder M B P Q) : Iff (@PhilLib.Comparison.EquivalentUnder M B P Q) (Not (@PhilLib.Comparison.SeparatesUnder M B Q P))"
+    ],
+    "PhilLib.Comparison.ImpliesUnder.strengthen": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.ImpliesUnder.strengthen.{u} {M : Type u} {B C P Q : M → Prop} (h : @PhilLib.Comparison.ImpliesUnder M B P Q) (k : @PhilLib.Comparison.Implies M C B) : @PhilLib.Comparison.ImpliesUnder M C P Q"
+    ],
+    "PhilLib.Comparison.ImpliesUnder.strict_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.ImpliesUnder.strict_iff.{u} {M : Type u} {B P Q : M → Prop} (h : @PhilLib.Comparison.ImpliesUnder M B P Q) (hp : @PhilLib.Comparison.RealizableUnder M B P) : Iff (@PhilLib.Comparison.StrictUnder M B P Q) (Not (@PhilLib.Comparison.EquivalentUnder M B P Q))"
+    ],
+    "PhilLib.Comparison.Incomparable": [
+      "PhilLib.Logic.Comparison",
+      "structure",
+      "PhilLib.Comparison.Incomparable.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Independent": [
+      "PhilLib.Logic.Comparison",
+      "structure",
+      "PhilLib.Comparison.Independent.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.IndependentUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.IndependentUnder.{u} {M : Type u} (B P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.IndependentUnder.forget": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.IndependentUnder.forget.{u} {M : Type u} {B P Q : M → Prop} (h : @PhilLib.Comparison.IndependentUnder M B P Q) : @PhilLib.Comparison.Independent M P Q"
+    ],
+    "PhilLib.Comparison.MinimalConflict": [
+      "PhilLib.Logic.MinimalConflict",
+      "structure",
+      "PhilLib.Comparison.MinimalConflict.{u, v} {M : Type u} {I : Type v} (B : M → Prop) (F : I → M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.MinimalConflict.not_implies": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.MinimalConflict.not_implies.{u, v} {M : Type u} {I : Type v} {B : M → Prop} {F : I → M → Prop} (h : @PhilLib.Comparison.MinimalConflict M I B F) {i j : I} (ne : @Ne I i j) : Not (@PhilLib.Comparison.ImpliesUnder M B (F i) (F j))"
+    ],
+    "PhilLib.Comparison.MinimalConflict.pullback_iff": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.MinimalConflict.pullback_iff.{u, v, w} {M : Type u} {N : Type v} {I : Type w} {B : M → Prop} {F : I → M → Prop} (h : @PhilLib.Comparison.MinimalConflict M I B F) (f : N → M) : Iff (@PhilLib.Comparison.MinimalConflict N I (@Function.comp N M Prop B f) fun i => @Function.comp N M Prop (F i) f) (∀ (i : I), @PhilLib.Comparison.Hits M N f fun m => And (B m) (@PhilLib.Comparison.omitOne M I F i m))"
+    ],
+    "PhilLib.Comparison.MinimalConflict.realizable_iff": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.MinimalConflict.realizable_iff.{u, v} {M : Type u} {I : Type v} {B : M → Prop} {F : I → M → Prop} (h : @PhilLib.Comparison.MinimalConflict M I B F) (keep : I → Prop) : Iff (@PhilLib.Comparison.RealizableUnder M B (@PhilLib.Comparison.jointOn M I F keep)) (@Exists I fun i => Not (keep i))"
+    ],
+    "PhilLib.Comparison.MinimalConflict.removalWitness": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.MinimalConflict.removalWitness.{u, v} {M : Type u} {I : Type v} {B : M → Prop} {F : I → M → Prop} (h : @PhilLib.Comparison.MinimalConflict M I B F) (i : I) : @PhilLib.Comparison.SeparatesUnder M B (@PhilLib.Comparison.omitOne M I F i) (F i)"
+    ],
+    "PhilLib.Comparison.MinimalSufficient": [
+      "PhilLib.Logic.MinimalConflict",
+      "structure",
+      "PhilLib.Comparison.MinimalSufficient.{u, v} {M : Type u} {I : Type v} (B : M → Prop) (F : I → M → Prop) (Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.MinimalSufficient.pullback_iff": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.MinimalSufficient.pullback_iff.{u, v, w} {M : Type u} {N : Type v} {Q : M → Prop} {I : Type w} {B : M → Prop} {F : I → M → Prop} (h : @PhilLib.Comparison.MinimalSufficient M I B F Q) (f : N → M) : Iff (@PhilLib.Comparison.MinimalSufficient N I (@Function.comp N M Prop B f) (fun i => @Function.comp N M Prop (F i) f) (@Function.comp N M Prop Q f)) (And (@PhilLib.Comparison.Hits M N f fun m => And (B m) (@PhilLib.Comparison.joint M I F m)) (∀ (i : I), @PhilLib.Comparison.Hits M N f fun m => And (B m) (And (@PhilLib.Comparison.omitOne M I F i m) (Not (Q m)))))"
+    ],
+    "PhilLib.Comparison.MinimalSufficient.sufficient_iff": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.MinimalSufficient.sufficient_iff.{u, v} {M : Type u} {I : Type v} {B Q : M → Prop} {F : I → M → Prop} (h : @PhilLib.Comparison.MinimalSufficient M I B F Q) (keep : I → Prop) : Iff (@PhilLib.Comparison.ImpliesUnder M B (@PhilLib.Comparison.jointOn M I F keep) Q) (∀ (i : I), keep i)"
+    ],
+    "PhilLib.Comparison.RealizableUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.RealizableUnder.{u} {M : Type u} (B P : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Reversal": [
+      "PhilLib.Logic.Comparison",
+      "def",
+      "PhilLib.Comparison.Reversal.{u} {M : Type u} (P Q : M → M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Separates": [
+      "PhilLib.Logic.Comparison",
+      "def",
+      "PhilLib.Comparison.Separates.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Separates.pullback": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Separates.pullback.{u, v} {M : Type u} {P Q : M → Prop} {N : Type v} (h : @PhilLib.Comparison.Separates M P Q) {f : N → M} (onto : ∀ (m : M), @Exists N fun n => @Eq M (f n) m) : @PhilLib.Comparison.Separates N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f)"
+    ],
+    "PhilLib.Comparison.Separates.weaken": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Separates.weaken.{u} {M : Type u} {P Q R S : M → Prop} (h : @PhilLib.Comparison.Separates M P Q) (left : @PhilLib.Comparison.Implies M P R) (right : @PhilLib.Comparison.Implies M S Q) : @PhilLib.Comparison.Separates M R S"
+    ],
+    "PhilLib.Comparison.SeparatesUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.SeparatesUnder.{u} {M : Type u} (B P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Strict": [
+      "PhilLib.Logic.Comparison",
+      "structure",
+      "PhilLib.Comparison.Strict.{u} {M : Type u} (P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Strict.compatible": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Strict.compatible.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Strict M P Q) : @PhilLib.Comparison.Compatible M P Q"
+    ],
+    "PhilLib.Comparison.Strict.congr": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Strict.congr.{u} {M : Type u} {P Q R S : M → Prop} (p : @PhilLib.Comparison.Equivalent M P R) (q : @PhilLib.Comparison.Equivalent M Q S) : Iff (@PhilLib.Comparison.Strict M P Q) (@PhilLib.Comparison.Strict M R S)"
+    ],
+    "PhilLib.Comparison.Strict.pullback": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Strict.pullback.{u, v} {M : Type u} {P Q : M → Prop} {N : Type v} (h : @PhilLib.Comparison.Strict M P Q) {f : N → M} (onto : ∀ (m : M), @Exists N fun n => @Eq M (f n) m) : @PhilLib.Comparison.Strict N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f)"
+    ],
+    "PhilLib.Comparison.Strict.trans": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Strict.trans.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Strict M P Q) (k : @PhilLib.Comparison.Strict M Q R) : @PhilLib.Comparison.Strict M P R"
+    ],
+    "PhilLib.Comparison.Strict.weaker": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Strict.weaker.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Strict M P Q) : @Exists M fun m => Q m"
+    ],
+    "PhilLib.Comparison.StrictUnder": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.StrictUnder.{u} {M : Type u} (B P Q : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Trilemma": [
+      "PhilLib.Logic.Comparison",
+      "structure",
+      "PhilLib.Comparison.Trilemma.{u} {M : Type u} (P Q R : M → Prop) : Prop"
+    ],
+    "PhilLib.Comparison.Trilemma.combine": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.Trilemma.combine.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Trilemma M P Q R) : @PhilLib.Comparison.Conflict M (fun m => And (P m) (Q m)) R"
+    ],
+    "PhilLib.Comparison.Trilemma.conflictUnder": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.Trilemma.conflictUnder.{u} {M : Type u} {P Q R : M → Prop} (h : @PhilLib.Comparison.Trilemma M P Q R) : @PhilLib.Comparison.ConflictUnder M R P Q"
+    ],
+    "PhilLib.Comparison.VerdictPair": [
+      "PhilLib.Foundations.Regions",
+      "inductive",
+      "PhilLib.Comparison.VerdictPair : Type"
+    ],
+    "PhilLib.Comparison.adjoin": [
+      "PhilLib.Logic.MinimalConflict",
+      "def",
+      "PhilLib.Comparison.adjoin.{u, v} {M : Type u} {I : Type v} (F : I → M → Prop) (R : M → Prop) : Option I → M → Prop"
+    ],
+    "PhilLib.Comparison.all_separations_iff": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.all_separations_iff.{u, v} {M : Type u} {N : Type v} (f : N → M) : Iff (∀ (A B : M → Prop), @PhilLib.Comparison.Separates M A B → @PhilLib.Comparison.Separates N (@Function.comp N M Prop A f) (@Function.comp N M Prop B f)) (∀ (m : M), @Exists N fun n => @Eq M (f n) m)"
+    ],
+    "PhilLib.Comparison.conflictUnder_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.conflictUnder_iff.{u} {M : Type u} {B P Q : M → Prop} : Iff (@PhilLib.Comparison.ConflictUnder M B P Q) (And (@PhilLib.Comparison.RealizableUnder M B P) (And (@PhilLib.Comparison.RealizableUnder M B Q) (Not (@PhilLib.Comparison.CompatibleUnder M B P Q))))"
+    ],
+    "PhilLib.Comparison.conflictUnder_iff_minimalConflict": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.conflictUnder_iff_minimalConflict.{u} {M : Type u} {B P Q : M → Prop} : Iff (@PhilLib.Comparison.ConflictUnder M B P Q) (@PhilLib.Comparison.MinimalConflict M Bool B (@PhilLib.Comparison.pairFamily M P Q))"
+    ],
+    "PhilLib.Comparison.conflict_criterion_iff": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.conflict_criterion_iff.{u} {M : Type u} {Q : M → Prop} {A : (M → Prop) → Prop} (possible : @Exists (M → Prop) fun v => A v) : Iff (@PhilLib.Comparison.Conflict (M → Prop) A fun v => @PhilLib.Comparison.Equivalent M v Q) (Not (A Q))"
+    ],
+    "PhilLib.Comparison.conflict_iff_hits": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.conflict_iff_hits.{u, v} {M : Type u} {N : Type v} {P Q : M → Prop} (h : Not (@PhilLib.Comparison.Compatible M P Q)) (f : N → M) : Iff (@PhilLib.Comparison.Conflict N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f)) (And (@PhilLib.Comparison.Hits M N f P) (@PhilLib.Comparison.Hits M N f Q))"
+    ],
+    "PhilLib.Comparison.conflict_iff_of_instances": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.conflict_iff_of_instances.{u} {M : Type u} {P Q : M → Prop} (p : @Exists M fun m => P m) (q : @Exists M fun m => Q m) : Iff (@PhilLib.Comparison.Conflict M P Q) (Not (@PhilLib.Comparison.Compatible M P Q))"
+    ],
+    "PhilLib.Comparison.constraintAt": [
+      "PhilLib.Foundations.Regions",
+      "def",
+      "PhilLib.Comparison.constraintAt : PhilLib.Comparison.BinaryClaim → PhilLib.Comparison.VerdictPair → Option Bool"
+    ],
+    "PhilLib.Comparison.denotesClaim": [
+      "PhilLib.Foundations.Regions",
+      "def",
+      "PhilLib.Comparison.denotesClaim.{u} {M : Type u} (P Q : M → Prop) : PhilLib.Comparison.BinaryClaim → Prop"
+    ],
+    "PhilLib.Comparison.equivalentUnder_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.equivalentUnder_iff.{u} {M : Type u} {B P Q : M → Prop} : Iff (@PhilLib.Comparison.EquivalentUnder M B P Q) (And (@PhilLib.Comparison.ImpliesUnder M B P Q) (@PhilLib.Comparison.ImpliesUnder M B Q P))"
+    ],
+    "PhilLib.Comparison.equivalent_and_iff": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.equivalent_and_iff.{u} {M : Type u} {P Q : M → Prop} : Iff (@PhilLib.Comparison.Equivalent M P fun m => And (P m) (Q m)) (@PhilLib.Comparison.Implies M P Q)"
+    ],
+    "PhilLib.Comparison.equivalent_iff": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.equivalent_iff.{u} {M : Type u} {P Q : M → Prop} : Iff (@PhilLib.Comparison.Equivalent M P Q) (And (@PhilLib.Comparison.Implies M P Q) (@PhilLib.Comparison.Implies M Q P))"
+    ],
+    "PhilLib.Comparison.impliesUnder_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.impliesUnder_iff.{u} {M : Type u} {B P Q : M → Prop} : Iff (@PhilLib.Comparison.ImpliesUnder M B P Q) (∀ (m : M), B m → P m → Q m)"
+    ],
+    "PhilLib.Comparison.joint": [
+      "PhilLib.Logic.MinimalConflict",
+      "def",
+      "PhilLib.Comparison.joint.{u, v} {M : Type u} {I : Type v} (F : I → M → Prop) (m : M) : Prop"
+    ],
+    "PhilLib.Comparison.jointOn": [
+      "PhilLib.Logic.MinimalConflict",
+      "def",
+      "PhilLib.Comparison.jointOn.{u, v} {M : Type u} {I : Type v} (F : I → M → Prop) (keep : I → Prop) (m : M) : Prop"
+    ],
+    "PhilLib.Comparison.matchesCell": [
+      "PhilLib.Foundations.Regions",
+      "def",
+      "PhilLib.Comparison.matchesCell.{u} {M : Type u} (P Q : M → Prop) (m : M) : PhilLib.Comparison.VerdictPair → Prop"
+    ],
+    "PhilLib.Comparison.matchesConstraint": [
+      "PhilLib.Foundations.Regions",
+      "def",
+      "PhilLib.Comparison.matchesConstraint (p : Prop) : Option Bool → Prop"
+    ],
+    "PhilLib.Comparison.matrix_agreement_iff": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.matrix_agreement_iff.{u, v} {M : Type u} {N : Type v} {P Q : M → Prop} {R S : N → Prop} : Iff (∀ (k : PhilLib.Comparison.BinaryClaim), Iff (@PhilLib.Comparison.denotesClaim M P Q k) (@PhilLib.Comparison.denotesClaim N R S k)) (And (Iff (@PhilLib.Comparison.Compatible M P Q) (@PhilLib.Comparison.Compatible N R S)) (And (Iff (@PhilLib.Comparison.Separates M P Q) (@PhilLib.Comparison.Separates N R S)) (And (Iff (@PhilLib.Comparison.Separates M Q P) (@PhilLib.Comparison.Separates N S R)) (Iff (@PhilLib.Comparison.Independent M P Q) (@PhilLib.Comparison.Independent N R S)))))"
+    ],
+    "PhilLib.Comparison.matrix_iff": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.matrix_iff.{u} {M : Type u} (P Q : M → Prop) (k : PhilLib.Comparison.BinaryClaim) : Iff (@PhilLib.Comparison.denotesClaim M P Q k) (∀ (r : PhilLib.Comparison.VerdictPair), PhilLib.Comparison.matchesConstraint (@PhilLib.Comparison.occupies M P Q r) (PhilLib.Comparison.constraintAt k r))"
+    ],
+    "PhilLib.Comparison.matrix_sharp": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.matrix_sharp (k : PhilLib.Comparison.BinaryClaim) (free : PhilLib.Comparison.VerdictPair → Prop) : @Exists Type fun D => @Exists (D → Prop) fun P => @Exists (D → Prop) fun Q => And (@PhilLib.Comparison.denotesClaim D P Q k) (∀ (r : PhilLib.Comparison.VerdictPair), @Eq (Option Bool) (PhilLib.Comparison.constraintAt k r) (@Option.none Bool) → Iff (@PhilLib.Comparison.occupies D P Q r) (free r))"
+    ],
+    "PhilLib.Comparison.matrix_transfer": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.matrix_transfer.{u, v} {M : Type u} {N : Type v} {P Q : M → Prop} {R S : N → Prop} (h : ∀ (r : PhilLib.Comparison.VerdictPair), Iff (@PhilLib.Comparison.occupies M P Q r) (@PhilLib.Comparison.occupies N R S r)) (k : PhilLib.Comparison.BinaryClaim) : Iff (@PhilLib.Comparison.denotesClaim M P Q k) (@PhilLib.Comparison.denotesClaim N R S k)"
+    ],
+    "PhilLib.Comparison.minimalSufficient_iff_minimalConflict": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.minimalSufficient_iff_minimalConflict.{u, v} {M : Type u} {I : Type v} {B Q : M → Prop} {F : I → M → Prop} : Iff (@PhilLib.Comparison.MinimalSufficient M I B F Q) (@PhilLib.Comparison.MinimalConflict M (Option I) B (@PhilLib.Comparison.adjoin M I F fun m => Not (Q m)))"
+    ],
+    "PhilLib.Comparison.minimalSufficient_pair_iff": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.minimalSufficient_pair_iff.{u} {M : Type u} {B P Q R : M → Prop} : Iff (@PhilLib.Comparison.MinimalSufficient M Bool B (@PhilLib.Comparison.pairFamily M P Q) R) (And (@PhilLib.Comparison.CompatibleUnder M B P Q) (And (@PhilLib.Comparison.ImpliesUnder M B (fun m => And (P m) (Q m)) R) (And (@PhilLib.Comparison.SeparatesUnder M B P R) (@PhilLib.Comparison.SeparatesUnder M B Q R))))"
+    ],
+    "PhilLib.Comparison.minimalSufficient_pair_iff_of_exact": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.minimalSufficient_pair_iff_of_exact.{u} {M : Type u} {B P Q R : M → Prop} (e : @PhilLib.Comparison.EquivalentUnder M B (fun m => And (P m) (Q m)) R) : Iff (@PhilLib.Comparison.MinimalSufficient M Bool B (@PhilLib.Comparison.pairFamily M P Q) R) (And (@PhilLib.Comparison.CompatibleUnder M B P Q) (@PhilLib.Comparison.Incomparable (@Subtype M fun x => B x) (@PhilLib.Comparison.restrict M B P) (@PhilLib.Comparison.restrict M B Q)))"
+    ],
+    "PhilLib.Comparison.not_impliesUnder_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.not_impliesUnder_iff.{u} {M : Type u} {B P Q : M → Prop} : Iff (Not (@PhilLib.Comparison.ImpliesUnder M B P Q)) (@PhilLib.Comparison.SeparatesUnder M B P Q)"
+    ],
+    "PhilLib.Comparison.not_implies_iff": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.not_implies_iff.{u} {M : Type u} {P Q : M → Prop} : Iff (Not (@PhilLib.Comparison.Implies M P Q)) (@PhilLib.Comparison.Separates M P Q)"
+    ],
+    "PhilLib.Comparison.occupies": [
+      "PhilLib.Foundations.Regions",
+      "def",
+      "PhilLib.Comparison.occupies.{u} {M : Type u} (P Q : M → Prop) (r : PhilLib.Comparison.VerdictPair) : Prop"
+    ],
+    "PhilLib.Comparison.omitOne": [
+      "PhilLib.Logic.MinimalConflict",
+      "def",
+      "PhilLib.Comparison.omitOne.{u, v} {M : Type u} {I : Type v} (F : I → M → Prop) (i : I) (m : M) : Prop"
+    ],
+    "PhilLib.Comparison.pairFamily": [
+      "PhilLib.Logic.MinimalConflict",
+      "def",
+      "PhilLib.Comparison.pairFamily.{u} {M : Type u} (P Q : M → Prop) : Bool → M → Prop"
+    ],
+    "PhilLib.Comparison.realize_regions": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.realize_regions (s : PhilLib.Comparison.VerdictPair → Prop) : @Exists (@Subtype PhilLib.Comparison.VerdictPair s → Prop) fun P => @Exists (@Subtype PhilLib.Comparison.VerdictPair s → Prop) fun Q => ∀ (r : PhilLib.Comparison.VerdictPair), Iff (@PhilLib.Comparison.occupies (@Subtype PhilLib.Comparison.VerdictPair s) P Q r) (s r)"
+    ],
+    "PhilLib.Comparison.region_coverage": [
+      "PhilLib.Foundations.Regions",
+      "theorem",
+      "PhilLib.Comparison.region_coverage.{u, v} {M : Type u} {N : Type v} (P Q : M → Prop) (f : N → M) : Iff (∀ (r : PhilLib.Comparison.VerdictPair), Iff (@PhilLib.Comparison.occupies M P Q r) (@PhilLib.Comparison.occupies N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f) r)) (∀ (r : PhilLib.Comparison.VerdictPair) (m : M), @PhilLib.Comparison.matchesCell M P Q m r → @Exists N fun n => @PhilLib.Comparison.matchesCell M P Q (f n) r)"
+    ],
+    "PhilLib.Comparison.restrict": [
+      "PhilLib.Logic.Background",
+      "def",
+      "PhilLib.Comparison.restrict.{u} {M : Type u} (B P : M → Prop) (m : @Subtype M fun x => B x) : Prop"
+    ],
+    "PhilLib.Comparison.restricted_trilemma_iff_minimalConflict": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.restricted_trilemma_iff_minimalConflict.{u} {M : Type u} {B P Q R : M → Prop} : Iff (@PhilLib.Comparison.Trilemma (@Subtype M fun x => B x) (@PhilLib.Comparison.restrict M B P) (@PhilLib.Comparison.restrict M B Q) (@PhilLib.Comparison.restrict M B R)) (@PhilLib.Comparison.MinimalConflict M (Option Bool) B (@PhilLib.Comparison.tripleFamily M P Q R))"
+    ],
+    "PhilLib.Comparison.separation_iff_hits": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.separation_iff_hits.{u, v} {M : Type u} {N : Type v} {P Q : M → Prop} (f : N → M) : Iff (@PhilLib.Comparison.Separates N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f)) (@PhilLib.Comparison.Hits M N f fun m => And (P m) (Not (Q m)))"
+    ],
+    "PhilLib.Comparison.strictUnder_iff": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.strictUnder_iff.{u} {M : Type u} {B P Q : M → Prop} : Iff (@PhilLib.Comparison.StrictUnder M B P Q) (And (@PhilLib.Comparison.ImpliesUnder M B P Q) (And (@PhilLib.Comparison.RealizableUnder M B P) (@PhilLib.Comparison.SeparatesUnder M B Q P)))"
+    ],
+    "PhilLib.Comparison.strict_iff_hits": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.strict_iff_hits.{u, v} {M : Type u} {N : Type v} {P Q : M → Prop} (h : @PhilLib.Comparison.Implies M P Q) (f : N → M) : Iff (@PhilLib.Comparison.Strict N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f)) (And (@PhilLib.Comparison.Hits M N f P) (@PhilLib.Comparison.Hits M N f fun m => And (Q m) (Not (P m))))"
+    ],
+    "PhilLib.Comparison.strict_universal_iff": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.strict_universal_iff.{u} {M : Type u} {P Q : M → Prop} (h : @PhilLib.Comparison.Implies M Q P) : Iff (@PhilLib.Comparison.Strict (M → Prop) (@PhilLib.Comparison.Implies M P) (@PhilLib.Comparison.Implies M Q)) (@PhilLib.Comparison.Separates M P Q)"
+    ],
+    "PhilLib.Comparison.transfer_at": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.transfer_at.{u, v} {M : Type u} {N : Type v} {P Q : M → Prop} {U V : N → Prop} {m : M} {n : N} (p : P m) (q : Not (Q m)) (keep : P m → U n) (reflect : V n → Q m) : And (U n) (Not (V n))"
+    ],
+    "PhilLib.Comparison.transfer_failure": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.transfer_failure.{u, v, w, x, y, z} {M : Type u} {N : Type v} {A : Type w} {B : Type x} {C : Type y} {D : Type z} {record : M → A} {answer : M → B} {obs : N → C} {target : N → D} (f : M → N) (keep : @PhilLib.Determines M A C record (@Function.comp M N C obs f)) (reflect : @PhilLib.Determines M D B (@Function.comp M N D target f) answer) (bad : Not (@PhilLib.Determines M A B record answer)) : Not (@PhilLib.Determines N C D obs target)"
+    ],
+    "PhilLib.Comparison.transfer_pair": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.transfer_pair.{u, v, w, x, y, z} {M : Type u} {N : Type v} {A : Type w} {B : Type x} {C : Type y} {D : Type z} {record : M → A} {answer : M → B} {obs : N → C} {target : N → D} {a b : M} {c d : N} (same : @Eq A (record a) (record b)) (diff : @Ne B (answer a) (answer b)) (keep : @Eq A (record a) (record b) → @Eq C (obs c) (obs d)) (reflect : @Eq D (target c) (target d) → @Eq B (answer a) (answer b)) : Not (@PhilLib.Determines N C D obs target)"
+    ],
+    "PhilLib.Comparison.trilemma_iff_conflictUnder": [
+      "PhilLib.Logic.Background",
+      "theorem",
+      "PhilLib.Comparison.trilemma_iff_conflictUnder.{u} {M : Type u} {P Q R : M → Prop} : Iff (@PhilLib.Comparison.Trilemma M P Q R) (And (@PhilLib.Comparison.Compatible M P Q) (@PhilLib.Comparison.ConflictUnder M R P Q))"
+    ],
+    "PhilLib.Comparison.trilemma_iff_hits": [
+      "PhilLib.Foundations.WitnessTransfer",
+      "theorem",
+      "PhilLib.Comparison.trilemma_iff_hits.{u, v} {M : Type u} {N : Type v} {P Q R : M → Prop} (h : ∀ (m : M), P m → Q m → R m → False) (f : N → M) : Iff (@PhilLib.Comparison.Trilemma N (@Function.comp N M Prop P f) (@Function.comp N M Prop Q f) (@Function.comp N M Prop R f)) (And (@PhilLib.Comparison.Hits M N f fun m => And (P m) (Q m)) (And (@PhilLib.Comparison.Hits M N f fun m => And (P m) (R m)) (@PhilLib.Comparison.Hits M N f fun m => And (Q m) (R m))))"
+    ],
+    "PhilLib.Comparison.trilemma_iff_minimalConflict": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.trilemma_iff_minimalConflict.{u} {M : Type u} {P Q R : M → Prop} : Iff (@PhilLib.Comparison.Trilemma M P Q R) (@PhilLib.Comparison.MinimalConflict M (Option Bool) (fun x => True) (@PhilLib.Comparison.tripleFamily M P Q R))"
+    ],
+    "PhilLib.Comparison.trilemma_iff_minimalSufficient": [
+      "PhilLib.Logic.MinimalConflict",
+      "theorem",
+      "PhilLib.Comparison.trilemma_iff_minimalSufficient.{u} {M : Type u} {P Q R : M → Prop} : Iff (@PhilLib.Comparison.Trilemma M P Q R) (@PhilLib.Comparison.MinimalSufficient M Bool (fun x => True) (@PhilLib.Comparison.pairFamily M P Q) fun m => Not (R m))"
+    ],
+    "PhilLib.Comparison.tripleFamily": [
+      "PhilLib.Logic.MinimalConflict",
+      "def",
+      "PhilLib.Comparison.tripleFamily.{u} {M : Type u} (P Q R : M → Prop) : Option Bool → M → Prop"
+    ],
+    "PhilLib.Comparison.universal_iff_subset": [
+      "PhilLib.Logic.Comparison",
+      "theorem",
+      "PhilLib.Comparison.universal_iff_subset.{u} {M : Type u} {P Q : M → Prop} : Iff (@PhilLib.Comparison.Implies (M → Prop) (@PhilLib.Comparison.Implies M P) (@PhilLib.Comparison.Implies M Q)) (@PhilLib.Comparison.Implies M Q P)"
+    ],
+    "PhilLib.Determines": [
+      "PhilLib.Logic.Determination",
+      "def",
+      "PhilLib.Determines.{u, v, w} {X : Type u} {B : Type v} {C : Type w} (base : X → B) (target : X → C) : Prop"
+    ],
+    "PhilLib.Determines.context_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.context_iff.{u, v, w, z} {X : Type u} {B : Type v} {C : Type w} {D : Type z} (b : X → D → B) (c : X → D → C) : Iff (@PhilLib.Determines (Prod X D) (Prod X B) C (fun z => @Prod.mk X B (@Prod.fst X D z) (b (@Prod.fst X D z) (@Prod.snd X D z))) fun z => c (@Prod.fst X D z) (@Prod.snd X D z)) (∀ (x : X), @PhilLib.Determines D B C (b x) (c x))"
+    ],
+    "PhilLib.Determines.iff_factor": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.iff_factor.{u, v, w} {X : Type u} {B : Type v} {C : Type w} (b : X → B) (c : X → C) : Iff (@PhilLib.Determines X B C b c) (@Exists ((@Subtype B fun v => @Exists X fun x => @Eq B (b x) v) → C) fun f => ∀ (x : X), @Eq C (f (@Subtype.mk B (fun v => @Exists X fun x => @Eq B (b x) v) (b x) (@Exists.intro X (fun x_1 => @Eq B (b x_1) (b x)) x (@rfl B (b x))))) (c x))"
+    ],
+    "PhilLib.Determines.not_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.not_iff.{u, v, w} {X : Type u} {B : Type v} {C : Type w} (b : X → B) (c : X → C) : Iff (Not (@PhilLib.Determines X B C b c)) (@Exists X fun x => @Exists X fun y => And (@Eq B (b x) (b y)) (@Ne C (c x) (c y)))"
+    ],
+    "PhilLib.Determines.pair_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.pair_iff.{u, v, w, z} {X : Type u} {B : Type v} {C : Type w} {D : Type z} (b : X → B) (c : X → C) (d : X → D) : Iff (@PhilLib.Determines X B (Prod C D) b fun x => @Prod.mk C D (c x) (d x)) (And (@PhilLib.Determines X B C b c) (@PhilLib.Determines X B D b d))"
+    ],
+    "PhilLib.Determines.pointwise_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.pointwise_iff.{u, v, w, z} {X : Type u} {B : Type v} {C : Type w} {D : Type z} (b : X → B) (c : X → D → C) : Iff (@PhilLib.Determines X B (D → C) b c) (∀ (i : D), @PhilLib.Determines X B C b fun x => c x i)"
+    ],
+    "PhilLib.Determines.post": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.post.{u, v, w} {X : Type u} {B : Type v} {C : Type w} (b : X → B) (f : B → C) : @PhilLib.Determines X B C b fun x => f (b x)"
+    ],
+    "PhilLib.Determines.predicate_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.predicate_iff.{u, v} {X : Type u} {B : Type v} (b : X → B) (p : X → Prop) : Iff (@PhilLib.Determines X B Prop b p) (@Exists (B → Prop) fun q => ∀ (x : X), Iff (p x) (q (b x)))"
+    ],
+    "PhilLib.Determines.pullback": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.pullback.{u, v, w, z} {X : Type u} {B : Type v} {C : Type w} {D : Type z} {b : X → B} {c : X → C} (h : @PhilLib.Determines X B C b c) (f : D → X) : @PhilLib.Determines D B C (@Function.comp D X B b f) (@Function.comp D X C c f)"
+    ],
+    "PhilLib.Determines.refl": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.refl.{u, v} {X : Type u} {B : Type v} (b : X → B) : @PhilLib.Determines X B B b b"
+    ],
+    "PhilLib.Determines.refute": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.refute.{u, v, w} {X : Type u} {B : Type v} {C : Type w} {b : X → B} {c : X → C} {x y : X} (same : @Eq B (b x) (b y)) (diff : @Ne C (c x) (c y)) : Not (@PhilLib.Determines X B C b c)"
+    ],
+    "PhilLib.Determines.refute_verdict": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.refute_verdict.{u, v} {X : Type u} {B : Type v} {b : X → B} {p : X → Prop} {x y : X} (same : @Eq B (b x) (b y)) (yes : p x) (no : Not (p y)) : Not (@PhilLib.Determines X B Prop b p)"
+    ],
+    "PhilLib.Determines.trans": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Determines.trans.{u, v, w, z} {X : Type u} {B : Type v} {C : Type w} {D : Type z} {b : X → B} {c : X → C} {d : X → D} (h : @PhilLib.Determines X B C b c) (k : @PhilLib.Determines X C D c d) : @PhilLib.Determines X B D b d"
+    ],
+    "PhilLib.Diamond": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Diamond {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) : PhilLib.Intension W"
+    ],
+    "PhilLib.Entails": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Entails {W : Type} (p q : PhilLib.Intension W) : Prop"
+    ],
+    "PhilLib.Frame.B": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.B {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.D": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.D {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Euclidean": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Euclidean {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Five": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Five {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Four": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Four {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Reach": [
+      "PhilLib.Logic.Frames",
+      "inductive",
+      "PhilLib.Frame.Reach {W : Type} (R : PhilLib.Relation W) (x : W) : W → Prop"
+    ],
+    "PhilLib.Frame.Reflexive": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Reflexive {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.S4": [
+      "PhilLib.Logic.Frames",
+      "structure",
+      "PhilLib.Frame.S4 {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.S5": [
+      "PhilLib.Logic.Frames",
+      "structure",
+      "PhilLib.Frame.S5 {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Serial": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Serial {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Symmetric": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Symmetric {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.T": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.T {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.Transitive": [
+      "PhilLib.Logic.Frames",
+      "def",
+      "PhilLib.Frame.Transitive {W : Type} (R : PhilLib.Relation W) : Prop"
+    ],
+    "PhilLib.Frame.b_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.b_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.B W R) (@PhilLib.Frame.Symmetric W R)"
+    ],
+    "PhilLib.Frame.collapse_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.collapse_iff {W : Type} (R : PhilLib.Relation W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Entails W p (@PhilLib.Box W R p)) (∀ (w v : W), R w v → @Eq W v w)"
+    ],
+    "PhilLib.Frame.d_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.d_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.D W R) (@PhilLib.Frame.Serial W R)"
+    ],
+    "PhilLib.Frame.five_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.five_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.Five W R) (@PhilLib.Frame.Euclidean W R)"
+    ],
+    "PhilLib.Frame.four_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.four_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.Four W R) (@PhilLib.Frame.Transitive W R)"
+    ],
+    "PhilLib.Frame.s4_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.s4_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.S4 W R) (And (@PhilLib.Frame.T W R) (@PhilLib.Frame.Four W R))"
+    ],
+    "PhilLib.Frame.s4_not_s5": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.s4_not_s5 : @Exists (PhilLib.Relation Bool) fun r => And (@PhilLib.Frame.S4 Bool r) (Not (@PhilLib.Frame.S5 Bool r))"
+    ],
+    "PhilLib.Frame.s5_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.s5_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.S5 W R) (And (@PhilLib.Frame.T W R) (@PhilLib.Frame.Five W R))"
+    ],
+    "PhilLib.Frame.t_iff": [
+      "PhilLib.Logic.Frames",
+      "theorem",
+      "PhilLib.Frame.t_iff {W : Type} (R : PhilLib.Relation W) : Iff (@PhilLib.Frame.T W R) (@PhilLib.Frame.Reflexive W R)"
+    ],
+    "PhilLib.Intension": [
+      "PhilLib.Logic.Basic",
+      "abbrev",
+      "PhilLib.Intension (W : Type) : Type"
+    ],
+    "PhilLib.Predication.blocks_relation": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Predication.blocks_relation.{u, v} {X : Type u} {B : Type v} {f : X → B} {r : X → X → Prop} {x y : X} (same : @Eq B (f x) (f y)) (related : r x y) (diagonal : Not (r x x)) : Not (@Exists (B → B → Prop) fun s => ∀ (u v : X), Iff (r u v) (s (f u) (f v)))"
+    ],
+    "PhilLib.Predication.indexed_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Predication.indexed_iff.{u, v} {X : Type u} {B : Type v} (holds : X → B → Prop) (x y : X) : Iff (∀ (p : X → Prop), (@Exists B fun b => @Eq (X → Prop) p fun z => holds z b) → Iff (p x) (p y)) (∀ (b : B), Iff (holds x b) (holds y b))"
+    ],
+    "PhilLib.Predication.predicate_eq_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Predication.predicate_eq_iff.{u} {X : Type u} {p q : X → Prop} : Iff (@Eq (X → Prop) p q) (∀ (x : X), Iff (p x) (q x))"
+    ],
+    "PhilLib.Predication.profile_determines_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Predication.profile_determines_iff.{u, v, w} {X : Type u} {B : Type v} {C : Type w} (holds : X → B → Prop) (target : X → C) : Iff (@PhilLib.Determines X (B → Prop) C holds target) (∀ (x y : X), (∀ (b : B), Iff (holds x b) (holds y b)) → @Eq C (target x) (target y))"
+    ],
+    "PhilLib.Predication.readings_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Predication.readings_iff.{u, v, w} {X : Type u} {B : Type v} {C : Type w} (record : X → B → C) (x y : X) : Iff (∀ (p : X → Prop), (@Exists B fun b => @Exists C fun c => @Eq (X → Prop) p fun z => @Eq C (record z b) c) → Iff (p x) (p y)) (∀ (b : B), @Eq C (record x b) (record y b))"
+    ],
+    "PhilLib.Predication.relation_iff": [
+      "PhilLib.Logic.Determination",
+      "theorem",
+      "PhilLib.Predication.relation_iff.{u, v, w, z} {X : Type u} {B : Type v} {C : Type w} {D : Type z} (f : X → B) (g : D → C) (r : X → D → Prop) : Iff (@Exists (B → C → Prop) fun s => ∀ (x : X) (y : D), Iff (r x y) (s (f x) (g y))) (And (∀ (x x' : X), @Eq B (f x) (f x') → ∀ (y : D), Iff (r x y) (r x' y)) (∀ (y y' : D), @Eq C (g y) (g y') → ∀ (x : X), Iff (r x y) (r x y')))"
+    ],
+    "PhilLib.Relation": [
+      "PhilLib.Logic.Basic",
+      "abbrev",
+      "PhilLib.Relation (W : Type) : Type"
+    ],
+    "PhilLib.Semantics.Alignment": [
+      "PhilLib.Foundations.Alignment",
+      "structure",
+      "PhilLib.Semantics.Alignment.{u, v, w} (C : Type u) (A : Type v) (B : Type w) : Type (max (max u v) w)"
+    ],
+    "PhilLib.Semantics.Alignment.agreement_iff": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.agreement_iff.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (Q : B → Prop) : Iff (@PhilLib.Comparison.Equivalent C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop Q (@PhilLib.Semantics.Alignment.right C A B a))) (And (@PhilLib.Comparison.Implies B (@PhilLib.Semantics.Alignment.someMatch C A B a P) Q) (@PhilLib.Comparison.Implies B Q (@PhilLib.Semantics.Alignment.everyMatch C A B a P)))"
+    ],
+    "PhilLib.Semantics.Alignment.compare": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.compare.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (Q : B → Prop) {R : A → Prop} {S : B → Prop} (first : @PhilLib.Comparison.Equivalent C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop Q (@PhilLib.Semantics.Alignment.right C A B a))) (second : @PhilLib.Comparison.Equivalent C (@Function.comp C A Prop R (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop S (@PhilLib.Semantics.Alignment.right C A B a))) (left : @PhilLib.Comparison.CoversRegions A C (@PhilLib.Semantics.Alignment.left C A B a) P R) (right : @PhilLib.Comparison.CoversRegions B C (@PhilLib.Semantics.Alignment.right C A B a) Q S) (k : PhilLib.Comparison.BinaryClaim) : Iff (@PhilLib.Comparison.denotesClaim A P R k) (@PhilLib.Comparison.denotesClaim B Q S k)"
+    ],
+    "PhilLib.Semantics.Alignment.conflict_iff": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.conflict_iff.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (Q : B → Prop) : Iff (@PhilLib.Comparison.Conflict C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop Q (@PhilLib.Semantics.Alignment.right C A B a))) (And (@PhilLib.Comparison.Hits A C (@PhilLib.Semantics.Alignment.left C A B a) P) (And (@PhilLib.Comparison.Hits B C (@PhilLib.Semantics.Alignment.right C A B a) Q) (Not (@PhilLib.Comparison.Compatible B (@PhilLib.Semantics.Alignment.someMatch C A B a P) Q))))"
+    ],
+    "PhilLib.Semantics.Alignment.everyMatch": [
+      "PhilLib.Foundations.Alignment",
+      "def",
+      "PhilLib.Semantics.Alignment.everyMatch.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (b : B) : Prop"
+    ],
+    "PhilLib.Semantics.Alignment.forward_iff": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.forward_iff.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (Q : B → Prop) : Iff (@PhilLib.Comparison.Implies C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop Q (@PhilLib.Semantics.Alignment.right C A B a))) (@PhilLib.Comparison.Implies B (@PhilLib.Semantics.Alignment.someMatch C A B a P) Q)"
+    ],
+    "PhilLib.Semantics.Alignment.join": [
+      "PhilLib.Foundations.Alignment",
+      "def",
+      "PhilLib.Semantics.Alignment.join.{u, v, w, x, y} {C : Type u} {A : Type v} {B : Type w} {D : Type x} {E : Type y} (a : PhilLib.Semantics.Alignment C A B) (b : PhilLib.Semantics.Alignment D B E) : PhilLib.Semantics.Alignment (@Subtype (Prod C D) fun cd => @Eq B (@PhilLib.Semantics.Alignment.right C A B a (@Prod.fst C D cd)) (@PhilLib.Semantics.Alignment.left D B E b (@Prod.snd C D cd))) A E"
+    ],
+    "PhilLib.Semantics.Alignment.join_forward": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.join_forward.{u, v, w, x, y} {C : Type u} {A : Type v} {B : Type w} {D : Type x} {E : Type y} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (Q : B → Prop) (b : PhilLib.Semantics.Alignment D B E) (R : E → Prop) (h : @PhilLib.Comparison.Implies C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop Q (@PhilLib.Semantics.Alignment.right C A B a))) (k : @PhilLib.Comparison.Implies D (@Function.comp D B Prop Q (@PhilLib.Semantics.Alignment.left D B E b)) (@Function.comp D E Prop R (@PhilLib.Semantics.Alignment.right D B E b))) (cd : @Subtype (Prod C D) fun cd => @Eq B (@PhilLib.Semantics.Alignment.right C A B a (@Prod.fst C D cd)) (@PhilLib.Semantics.Alignment.left D B E b (@Prod.snd C D cd))) : P (@PhilLib.Semantics.Alignment.left (@Subtype (Prod C D) fun cd => @Eq B (@PhilLib.Semantics.Alignment.right C A B a (@Prod.fst C D cd)) (@PhilLib.Semantics.Alignment.left D B E b (@Prod.snd C D cd))) A E (@PhilLib.Semantics.Alignment.join C A B D E a b) cd) → R (@PhilLib.Semantics.Alignment.right (@Subtype (Prod C D) fun cd => @Eq B (@PhilLib.Semantics.Alignment.right C A B a (@Prod.fst C D cd)) (@PhilLib.Semantics.Alignment.left D B E b (@Prod.snd C D cd))) A E (@PhilLib.Semantics.Alignment.join C A B D E a b) cd)"
+    ],
+    "PhilLib.Semantics.Alignment.ofTranslation": [
+      "PhilLib.Foundations.Alignment",
+      "def",
+      "PhilLib.Semantics.Alignment.ofTranslation.{v, w, x, y} {A : Type v} {B : Type w} {S : Type x} {T : Type y} {s : PhilLib.Semantics.Satisfaction S A} {t : PhilLib.Semantics.Satisfaction T B} (f : @PhilLib.Semantics.Translation S A T B s t) : PhilLib.Semantics.Alignment B A B"
+    ],
+    "PhilLib.Semantics.Alignment.representable_iff": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.representable_iff.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) : Iff (@Exists (B → Prop) fun R => @PhilLib.Comparison.Equivalent C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop R (@PhilLib.Semantics.Alignment.right C A B a))) (@PhilLib.Determines C B Prop (@PhilLib.Semantics.Alignment.right C A B a) (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)))"
+    ],
+    "PhilLib.Semantics.Alignment.someMatch": [
+      "PhilLib.Foundations.Alignment",
+      "def",
+      "PhilLib.Semantics.Alignment.someMatch.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (b : B) : Prop"
+    ],
+    "PhilLib.Semantics.Alignment.translated_claim": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.translated_claim.{v, w, x, y} {A : Type v} {B : Type w} {S : Type x} {T : Type y} {s : PhilLib.Semantics.Satisfaction S A} {t : PhilLib.Semantics.Satisfaction T B} (f : @PhilLib.Semantics.Translation S A T B s t) (Γ Δ : PhilLib.Semantics.Theory S) (cover : @PhilLib.Comparison.CoversRegions A B (@PhilLib.Semantics.Translation.reduct S A T B s t f) (@PhilLib.Semantics.Models S A s Γ) (@PhilLib.Semantics.Models S A s Δ)) (k : PhilLib.Comparison.BinaryClaim) : Iff (@PhilLib.Comparison.denotesClaim A (@PhilLib.Semantics.Models S A s Γ) (@PhilLib.Semantics.Models S A s Δ) k) (@PhilLib.Comparison.denotesClaim B (@PhilLib.Semantics.Models T B t (@PhilLib.Semantics.Translation.image S A T B s t f Γ)) (@PhilLib.Semantics.Models T B t (@PhilLib.Semantics.Translation.image S A T B s t f Δ)) k)"
+    ],
+    "PhilLib.Semantics.Alignment.translated_iff": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.translated_iff.{v, w, x, y} {A : Type v} {B : Type w} {S : Type x} {T : Type y} {s : PhilLib.Semantics.Satisfaction S A} {t : PhilLib.Semantics.Satisfaction T B} (f : @PhilLib.Semantics.Translation S A T B s t) (Γ : PhilLib.Semantics.Theory S) (b : B) : Iff (@PhilLib.Semantics.Models S A s Γ (@PhilLib.Semantics.Alignment.left B A B (@PhilLib.Semantics.Alignment.ofTranslation A B S T s t f) b)) (@PhilLib.Semantics.Models T B t (@PhilLib.Semantics.Translation.image S A T B s t f Γ) (@PhilLib.Semantics.Alignment.right B A B (@PhilLib.Semantics.Alignment.ofTranslation A B S T s t f) b))"
+    ],
+    "PhilLib.Semantics.Alignment.unique_iff": [
+      "PhilLib.Foundations.Alignment",
+      "theorem",
+      "PhilLib.Semantics.Alignment.unique_iff.{u, v, w} {C : Type u} {A : Type v} {B : Type w} (a : PhilLib.Semantics.Alignment C A B) (P : A → Prop) (h : @PhilLib.Determines C B Prop (@PhilLib.Semantics.Alignment.right C A B a) (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a))) : Iff (∀ (Q R : B → Prop), @PhilLib.Comparison.Equivalent C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop Q (@PhilLib.Semantics.Alignment.right C A B a)) → @PhilLib.Comparison.Equivalent C (@Function.comp C A Prop P (@PhilLib.Semantics.Alignment.left C A B a)) (@Function.comp C B Prop R (@PhilLib.Semantics.Alignment.right C A B a)) → @Eq (B → Prop) Q R) (∀ (b : B), @Exists C fun c => @Eq B (@PhilLib.Semantics.Alignment.right C A B a c) b)"
+    ],
+    "PhilLib.Semantics.Calculus": [
+      "PhilLib.Foundations.Semantics",
+      "abbrev",
+      "PhilLib.Semantics.Calculus.{u} (S : Type u) : Type u"
+    ],
+    "PhilLib.Semantics.Complete": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.Complete.{u, v} {S : Type u} {M : Type v} (sat : PhilLib.Semantics.Satisfaction S M) (d : PhilLib.Semantics.Calculus S) : Prop"
+    ],
+    "PhilLib.Semantics.Consequence": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.Consequence.{u, v} {S : Type u} {M : Type v} (sat : PhilLib.Semantics.Satisfaction S M) (Γ : PhilLib.Semantics.Theory S) (p : S) : Prop"
+    ],
+    "PhilLib.Semantics.Countermodel": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.Countermodel.{u, v} {S : Type u} {M : Type v} (sat : PhilLib.Semantics.Satisfaction S M) (Γ : PhilLib.Semantics.Theory S) (p : S) : Prop"
+    ],
+    "PhilLib.Semantics.Extends": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.Extends.{u} {S : Type u} (d e : PhilLib.Semantics.Calculus S) : Prop"
+    ],
+    "PhilLib.Semantics.Extends.of_correct": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.Extends.of_correct.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {d e : PhilLib.Semantics.Calculus S} (hs : @PhilLib.Semantics.Sound S M sat d) (hc : @PhilLib.Semantics.Complete S M sat e) : @PhilLib.Semantics.Extends S d e"
+    ],
+    "PhilLib.Semantics.Models": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.Models.{u, v} {S : Type u} {M : Type v} (sat : PhilLib.Semantics.Satisfaction S M) (Γ : PhilLib.Semantics.Theory S) (m : M) : Prop"
+    ],
+    "PhilLib.Semantics.Satisfaction": [
+      "PhilLib.Foundations.Semantics",
+      "abbrev",
+      "PhilLib.Semantics.Satisfaction.{u, v} (S : Type u) (M : Type v) : Type (max u v)"
+    ],
+    "PhilLib.Semantics.Satisfiable": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.Satisfiable.{u, v} {S : Type u} {M : Type v} (sat : PhilLib.Semantics.Satisfaction S M) (Γ : PhilLib.Semantics.Theory S) : Prop"
+    ],
+    "PhilLib.Semantics.Sound": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.Sound.{u, v} {S : Type u} {M : Type v} (sat : PhilLib.Semantics.Satisfaction S M) (d : PhilLib.Semantics.Calculus S) : Prop"
+    ],
+    "PhilLib.Semantics.Sound.refute": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.Sound.refute.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ : PhilLib.Semantics.Theory S} {p : S} {d : PhilLib.Semantics.Calculus S} (h : @PhilLib.Semantics.Sound S M sat d) (c : @PhilLib.Semantics.Countermodel S M sat Γ p) : Not (d Γ p)"
+    ],
+    "PhilLib.Semantics.Theory": [
+      "PhilLib.Foundations.Semantics",
+      "abbrev",
+      "PhilLib.Semantics.Theory.{u} (S : Type u) : Type u"
+    ],
+    "PhilLib.Semantics.Translation": [
+      "PhilLib.Foundations.Translation",
+      "structure",
+      "PhilLib.Semantics.Translation.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} (s : PhilLib.Semantics.Satisfaction S M) (t : PhilLib.Semantics.Satisfaction T N) : Type (max (max (max u v) w) x)"
+    ],
+    "PhilLib.Semantics.Translation.Conservative": [
+      "PhilLib.Foundations.Translation",
+      "def",
+      "PhilLib.Semantics.Translation.Conservative.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) (Γ : PhilLib.Semantics.Theory S) (Δ : PhilLib.Semantics.Theory T) : Prop"
+    ],
+    "PhilLib.Semantics.Translation.Expands": [
+      "PhilLib.Foundations.Translation",
+      "def",
+      "PhilLib.Semantics.Translation.Expands.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) (Γ : PhilLib.Semantics.Theory S) (Δ : PhilLib.Semantics.Theory T) : Prop"
+    ],
+    "PhilLib.Semantics.Translation.Interprets": [
+      "PhilLib.Foundations.Translation",
+      "def",
+      "PhilLib.Semantics.Translation.Interprets.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) (Γ : PhilLib.Semantics.Theory S) (Δ : PhilLib.Semantics.Theory T) : Prop"
+    ],
+    "PhilLib.Semantics.Translation.Isolates": [
+      "PhilLib.Foundations.Reflection",
+      "def",
+      "PhilLib.Semantics.Translation.Isolates.{u, v} {S : Type u} {M : Type v} (sat : PhilLib.Semantics.Satisfaction S M) (Γ : PhilLib.Semantics.Theory S) : Prop"
+    ],
+    "PhilLib.Semantics.Translation.ProofConservative": [
+      "PhilLib.Foundations.Translation",
+      "def",
+      "PhilLib.Semantics.Translation.ProofConservative.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) (d : PhilLib.Semantics.Calculus S) (e : PhilLib.Semantics.Calculus T) (Γ : PhilLib.Semantics.Theory S) (Δ : PhilLib.Semantics.Theory T) : Prop"
+    ],
+    "PhilLib.Semantics.Translation.compose_conservative": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.compose_conservative.{u, v, w, x, y, z} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {U : Type y} {O : Type z} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} {r : PhilLib.Semantics.Satisfaction U O} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} {Ξ : PhilLib.Semantics.Theory U} (g : @PhilLib.Semantics.Translation T N U O t r) (h : @PhilLib.Semantics.Translation.Conservative S M T N s t f Γ Δ) (k : @PhilLib.Semantics.Translation.Conservative T N U O t r g Δ Ξ) : @PhilLib.Semantics.Translation.Conservative S M U O s r (@PhilLib.Semantics.Translation.thenTranslate S M T N U O s t r f g) Γ Ξ"
+    ],
+    "PhilLib.Semantics.Translation.compose_interprets": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.compose_interprets.{u, v, w, x, y, z} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {U : Type y} {O : Type z} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} {r : PhilLib.Semantics.Satisfaction U O} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} {Ξ : PhilLib.Semantics.Theory U} (g : @PhilLib.Semantics.Translation T N U O t r) (h : @PhilLib.Semantics.Translation.Interprets S M T N s t f Γ Δ) (k : @PhilLib.Semantics.Translation.Interprets T N U O t r g Δ Ξ) : @PhilLib.Semantics.Translation.Interprets S M U O s r (@PhilLib.Semantics.Translation.thenTranslate S M T N U O s t r f g) Γ Ξ"
+    ],
+    "PhilLib.Semantics.Translation.conservative_iff": [
+      "PhilLib.Foundations.Reflection",
+      "theorem",
+      "PhilLib.Semantics.Translation.conservative_iff.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (Γ : PhilLib.Semantics.Theory S) (Δ : PhilLib.Semantics.Theory T) : @PhilLib.Comparison.Equivalent (@PhilLib.Semantics.Translation S M T N s t) (fun f => @PhilLib.Semantics.Translation.Conservative S M T N s t f Γ Δ) fun f => And (@PhilLib.Semantics.Translation.Interprets S M T N s t f Γ Δ) (∀ (p : S), @PhilLib.Semantics.Countermodel S M s Γ p → @PhilLib.Semantics.Countermodel T N t Δ (@PhilLib.Semantics.Translation.sentence S M T N s t f p))"
+    ],
+    "PhilLib.Semantics.Translation.conservative_image": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.conservative_image.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) (onto : ∀ (m : M), @Exists N fun n => @Eq M (@PhilLib.Semantics.Translation.reduct S M T N s t f n) m) (Γ : PhilLib.Semantics.Theory S) : @PhilLib.Semantics.Translation.Conservative S M T N s t f Γ (@PhilLib.Semantics.Translation.image S M T N s t f Γ)"
+    ],
+    "PhilLib.Semantics.Translation.conservative_of_expansions": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.conservative_of_expansions.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} (h : @PhilLib.Semantics.Translation.Interprets S M T N s t f Γ Δ) (e : @PhilLib.Semantics.Translation.Expands S M T N s t f Γ Δ) : @PhilLib.Semantics.Translation.Conservative S M T N s t f Γ Δ"
+    ],
+    "PhilLib.Semantics.Translation.distinguish": [
+      "PhilLib.Foundations.Reflection",
+      "theorem",
+      "PhilLib.Semantics.Translation.distinguish {m n : Option Bool} (e : ∀ (p : Bool), Iff (PhilLib.Semantics.Translation.twoLetters m p) (PhilLib.Semantics.Translation.twoLetters n p)) : @Eq (Option Bool) m n"
+    ],
+    "PhilLib.Semantics.Translation.embed": [
+      "PhilLib.Foundations.Reflection",
+      "def",
+      "PhilLib.Semantics.Translation.embed : @PhilLib.Semantics.Translation Bool (Option Bool) (Option Bool) (Option Bool) PhilLib.Semantics.Translation.twoLetters PhilLib.Semantics.Translation.enriched"
+    ],
+    "PhilLib.Semantics.Translation.enriched": [
+      "PhilLib.Foundations.Reflection",
+      "def",
+      "PhilLib.Semantics.Translation.enriched : PhilLib.Semantics.Satisfaction (Option Bool) (Option Bool)"
+    ],
+    "PhilLib.Semantics.Translation.expand_countermodel": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.expand_countermodel.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} {p : S} (h : @PhilLib.Semantics.Translation.Expands S M T N s t f Γ Δ) (c : @PhilLib.Semantics.Countermodel S M s Γ p) : @PhilLib.Semantics.Countermodel T N t Δ (@PhilLib.Semantics.Translation.sentence S M T N s t f p)"
+    ],
+    "PhilLib.Semantics.Translation.expansion_iff": [
+      "PhilLib.Foundations.Reflection",
+      "theorem",
+      "PhilLib.Semantics.Translation.expansion_iff.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} {Γ : PhilLib.Semantics.Theory S} (h : @PhilLib.Semantics.Translation.Isolates S M s Γ) (Δ : PhilLib.Semantics.Theory T) : @PhilLib.Comparison.Equivalent (@PhilLib.Semantics.Translation S M T N s t) (fun f => @PhilLib.Semantics.Translation.Conservative S M T N s t f Γ Δ) fun f => And (@PhilLib.Semantics.Translation.Interprets S M T N s t f Γ Δ) (@PhilLib.Semantics.Translation.Expands S M T N s t f Γ Δ)"
+    ],
+    "PhilLib.Semantics.Translation.expansion_strict": [
+      "PhilLib.Foundations.Reflection",
+      "theorem",
+      "PhilLib.Semantics.Translation.expansion_strict : @PhilLib.Comparison.Strict (PhilLib.Semantics.Theory (Option Bool)) (@PhilLib.Semantics.Translation.Expands Bool (Option Bool) (Option Bool) (Option Bool) PhilLib.Semantics.Translation.twoLetters PhilLib.Semantics.Translation.enriched PhilLib.Semantics.Translation.embed fun x => False) (@PhilLib.Semantics.Translation.Conservative Bool (Option Bool) (Option Bool) (Option Bool) PhilLib.Semantics.Translation.twoLetters PhilLib.Semantics.Translation.enriched PhilLib.Semantics.Translation.embed fun x => False)"
+    ],
+    "PhilLib.Semantics.Translation.identity": [
+      "PhilLib.Foundations.Translation",
+      "def",
+      "PhilLib.Semantics.Translation.identity.{u, v} {S : Type u} {M : Type v} (s : PhilLib.Semantics.Satisfaction S M) : @PhilLib.Semantics.Translation S M S M s s"
+    ],
+    "PhilLib.Semantics.Translation.image": [
+      "PhilLib.Foundations.Translation",
+      "def",
+      "PhilLib.Semantics.Translation.image.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) (Γ : PhilLib.Semantics.Theory S) : PhilLib.Semantics.Theory T"
+    ],
+    "PhilLib.Semantics.Translation.image_interprets": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.image_interprets.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) (Γ : PhilLib.Semantics.Theory S) : @PhilLib.Semantics.Translation.Interprets S M T N s t f Γ (@PhilLib.Semantics.Translation.image S M T N s t f Γ)"
+    ],
+    "PhilLib.Semantics.Translation.interprets_iff": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.interprets_iff.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} : Iff (@PhilLib.Semantics.Translation.Interprets S M T N s t f Γ Δ) (∀ (a : S), Γ a → @PhilLib.Semantics.Consequence T N t Δ (@PhilLib.Semantics.Translation.sentence S M T N s t f a))"
+    ],
+    "PhilLib.Semantics.Translation.models_image": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.models_image.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} (n : N) : Iff (@PhilLib.Semantics.Models T N t (@PhilLib.Semantics.Translation.image S M T N s t f Γ) n) (@PhilLib.Semantics.Models S M s Γ (@PhilLib.Semantics.Translation.reduct S M T N s t f n))"
+    ],
+    "PhilLib.Semantics.Translation.preserve": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.preserve.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} {p : S} (h : @PhilLib.Semantics.Translation.Interprets S M T N s t f Γ Δ) (c : @PhilLib.Semantics.Consequence S M s Γ p) : @PhilLib.Semantics.Consequence T N t Δ (@PhilLib.Semantics.Translation.sentence S M T N s t f p)"
+    ],
+    "PhilLib.Semantics.Translation.proof_conservative": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.proof_conservative.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} {d : PhilLib.Semantics.Calculus S} {e : PhilLib.Semantics.Calculus T} (h : @PhilLib.Semantics.Translation.Conservative S M T N s t f Γ Δ) (sd : @PhilLib.Semantics.Sound S M s d) (cd : @PhilLib.Semantics.Complete S M s d) (se : @PhilLib.Semantics.Sound T N t e) (ce : @PhilLib.Semantics.Complete T N t e) : @PhilLib.Semantics.Translation.ProofConservative S M T N s t f d e Γ Δ"
+    ],
+    "PhilLib.Semantics.Translation.reflect": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.reflect.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} {p : S} (h : @PhilLib.Semantics.Translation.Expands S M T N s t f Γ Δ) (c : @PhilLib.Semantics.Consequence T N t Δ (@PhilLib.Semantics.Translation.sentence S M T N s t f p)) : @PhilLib.Semantics.Consequence S M s Γ p"
+    ],
+    "PhilLib.Semantics.Translation.relative_satisfiability": [
+      "PhilLib.Foundations.Translation",
+      "theorem",
+      "PhilLib.Semantics.Translation.relative_satisfiability.{u, v, w, x} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} (f : @PhilLib.Semantics.Translation S M T N s t) {Γ : PhilLib.Semantics.Theory S} {Δ : PhilLib.Semantics.Theory T} (h : @PhilLib.Semantics.Translation.Interprets S M T N s t f Γ Δ) : @PhilLib.Semantics.Satisfiable T N t Δ → @PhilLib.Semantics.Satisfiable S M s Γ"
+    ],
+    "PhilLib.Semantics.Translation.thenTranslate": [
+      "PhilLib.Foundations.Translation",
+      "def",
+      "PhilLib.Semantics.Translation.thenTranslate.{u, v, w, x, y, z} {S : Type u} {M : Type v} {T : Type w} {N : Type x} {U : Type y} {O : Type z} {s : PhilLib.Semantics.Satisfaction S M} {t : PhilLib.Semantics.Satisfaction T N} {r : PhilLib.Semantics.Satisfaction U O} (f : @PhilLib.Semantics.Translation S M T N s t) (g : @PhilLib.Semantics.Translation T N U O t r) : @PhilLib.Semantics.Translation S M U O s r"
+    ],
+    "PhilLib.Semantics.Translation.twoLetters": [
+      "PhilLib.Foundations.Reflection",
+      "def",
+      "PhilLib.Semantics.Translation.twoLetters : PhilLib.Semantics.Satisfaction Bool (Option Bool)"
+    ],
+    "PhilLib.Semantics.assume": [
+      "PhilLib.Foundations.Semantics",
+      "def",
+      "PhilLib.Semantics.assume.{u} {S : Type u} (Γ : PhilLib.Semantics.Theory S) (p : S) : PhilLib.Semantics.Theory S"
+    ],
+    "PhilLib.Semantics.consequence_iff": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.consequence_iff.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ : PhilLib.Semantics.Theory S} {p : S} : Iff (@PhilLib.Semantics.Consequence S M sat Γ p) (@PhilLib.Comparison.Implies M (@PhilLib.Semantics.Models S M sat Γ) fun m => sat m p)"
+    ],
+    "PhilLib.Semantics.cut": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.cut.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ : PhilLib.Semantics.Theory S} {p q : S} (hp : @PhilLib.Semantics.Consequence S M sat Γ p) (hq : @PhilLib.Semantics.Consequence S M sat (@PhilLib.Semantics.assume S Γ p) q) : @PhilLib.Semantics.Consequence S M sat Γ q"
+    ],
+    "PhilLib.Semantics.entails_theory_iff": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.entails_theory_iff.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ Δ : PhilLib.Semantics.Theory S} : Iff (∀ (p : S), Δ p → @PhilLib.Semantics.Consequence S M sat Γ p) (@PhilLib.Comparison.Implies M (@PhilLib.Semantics.Models S M sat Γ) (@PhilLib.Semantics.Models S M sat Δ))"
+    ],
+    "PhilLib.Semantics.models_assume": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.models_assume.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ : PhilLib.Semantics.Theory S} {p : S} (m : M) : Iff (@PhilLib.Semantics.Models S M sat (@PhilLib.Semantics.assume S Γ p) m) (And (@PhilLib.Semantics.Models S M sat Γ m) (sat m p))"
+    ],
+    "PhilLib.Semantics.mutual_iff": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.mutual_iff.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ Δ : PhilLib.Semantics.Theory S} : Iff (@PhilLib.Comparison.Equivalent M (@PhilLib.Semantics.Models S M sat Γ) (@PhilLib.Semantics.Models S M sat Δ)) (And (∀ (p : S), Δ p → @PhilLib.Semantics.Consequence S M sat Γ p) (∀ (p : S), Γ p → @PhilLib.Semantics.Consequence S M sat Δ p))"
+    ],
+    "PhilLib.Semantics.not_consequence_iff": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.not_consequence_iff.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ : PhilLib.Semantics.Theory S} {p : S} : Iff (Not (@PhilLib.Semantics.Consequence S M sat Γ p)) (@PhilLib.Semantics.Countermodel S M sat Γ p)"
+    ],
+    "PhilLib.Semantics.premise": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.premise.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ : PhilLib.Semantics.Theory S} {p : S} (h : Γ p) : @PhilLib.Semantics.Consequence S M sat Γ p"
+    ],
+    "PhilLib.Semantics.strict_iff": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.strict_iff.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ Δ : PhilLib.Semantics.Theory S} : Iff (@PhilLib.Comparison.Strict M (@PhilLib.Semantics.Models S M sat Γ) (@PhilLib.Semantics.Models S M sat Δ)) (And (∀ (p : S), Δ p → @PhilLib.Semantics.Consequence S M sat Γ p) (And (@PhilLib.Comparison.Separates M (@PhilLib.Semantics.Models S M sat Δ) (@PhilLib.Semantics.Models S M sat Γ)) (@PhilLib.Semantics.Satisfiable S M sat Γ)))"
+    ],
+    "PhilLib.Semantics.vacuous": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.vacuous.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ : PhilLib.Semantics.Theory S} (h : Not (@PhilLib.Semantics.Satisfiable S M sat Γ)) (p : S) : @PhilLib.Semantics.Consequence S M sat Γ p"
+    ],
+    "PhilLib.Semantics.weaken": [
+      "PhilLib.Foundations.Semantics",
+      "theorem",
+      "PhilLib.Semantics.weaken.{u, v} {S : Type u} {M : Type v} {sat : PhilLib.Semantics.Satisfaction S M} {Γ Δ : PhilLib.Semantics.Theory S} {p : S} (inc : ∀ (a : S), Γ a → Δ a) (h : @PhilLib.Semantics.Consequence S M sat Γ p) : @PhilLib.Semantics.Consequence S M sat Δ p"
+    ],
+    "PhilLib.Valid": [
+      "PhilLib.Logic.Basic",
+      "def",
+      "PhilLib.Valid {W : Type} (p : PhilLib.Intension W) : Prop"
+    ],
+    "PhilLib.box_and": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_and {W : Type} (R : PhilLib.Relation W) (p q : PhilLib.Intension W) (w : W) : Iff (@PhilLib.Box W R (fun v => And (p v) (q v)) w) (And (@PhilLib.Box W R p w) (@PhilLib.Box W R q w))"
+    ],
+    "PhilLib.box_chain_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_chain_iff {W : Type} (R S T : PhilLib.Relation W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Entails W (@PhilLib.Box W R p) (@PhilLib.Box W S (@PhilLib.Box W T p))) (∀ (w v u : W), S w v → T v u → R w u)"
+    ],
+    "PhilLib.box_diamond_return_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_diamond_return_iff {W : Type} (R S : PhilLib.Relation W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Entails W p (@PhilLib.Box W R (@PhilLib.Diamond W S p))) (∀ (w v : W), R w v → S v w)"
+    ],
+    "PhilLib.box_elim_iff_edge": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_elim_iff_edge {W : Type} (R : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Box W R p w → p v) (R w v)"
+    ],
+    "PhilLib.box_mono": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_mono {W : Type} (R : PhilLib.Relation W) {p q : PhilLib.Intension W} (h : @PhilLib.Entails W p q) : @PhilLib.Entails W (@PhilLib.Box W R p) (@PhilLib.Box W R q)"
+    ],
+    "PhilLib.box_mp": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_mp {W : Type} {R : PhilLib.Relation W} {p q : PhilLib.Intension W} {w : W} (h : @PhilLib.Box W R (fun v => p v → q v) w) (hp : @PhilLib.Box W R p w) : @PhilLib.Box W R q w"
+    ],
+    "PhilLib.box_transfer_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.box_transfer_iff {W : Type} (R S : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Box W R p w → @PhilLib.Box W S p v) (∀ (u : W), S v u → R w u)"
+    ],
+    "PhilLib.diamond_dual": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_dual {W : Type} (R : PhilLib.Relation W) (p : PhilLib.Intension W) (w : W) : Iff (@PhilLib.Diamond W R p w) (Not (@PhilLib.Box W R (fun v => Not (p v)) w))"
+    ],
+    "PhilLib.diamond_intro_iff_edge": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_intro_iff_edge {W : Type} (R : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), p v → @PhilLib.Diamond W R p w) (R w v)"
+    ],
+    "PhilLib.diamond_mp": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_mp {W : Type} {R : PhilLib.Relation W} {p q : PhilLib.Intension W} {w : W} (h : @PhilLib.Box W R (fun v => p v → q v) w) (hp : @PhilLib.Diamond W R p w) : @PhilLib.Diamond W R q w"
+    ],
+    "PhilLib.diamond_transfer_iff": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.diamond_transfer_iff {W : Type} (R S : PhilLib.Relation W) (w v : W) : Iff (∀ (p : PhilLib.Intension W), @PhilLib.Diamond W R p w → @PhilLib.Diamond W S p v) (∀ (u : W), R w u → S v u)"
+    ],
+    "PhilLib.necessitate": [
+      "PhilLib.Logic.Basic",
+      "theorem",
+      "PhilLib.necessitate {W : Type} (R : PhilLib.Relation W) {p : PhilLib.Intension W} (hp : @PhilLib.Valid W p) : @PhilLib.Valid W (@PhilLib.Box W R p)"
+    ]
+  }
+}

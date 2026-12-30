@@ -1,0 +1,20 @@
+[
+  {
+    "id": "designated-support",
+    "bridge": "Replace the two-letter vocabulary by a singleton, retaining the same three connectives and exactly one positively designated conclusion.",
+    "result": "FDE and K3 now agree on all sequents, as do LP and classical consequence. Each member of the first pair is strictly included in each member of the second. Two distinct letters are necessary and sufficient for K3 and LP to be independent and for both exclusions of gluts to strengthen validity strictly.",
+    "limit": "The valuation classes still differ. The proof that all-glut input cannot refute a sequent depends on the absence of constants and empty conclusions.",
+    "results": [
+      "PhilLib.ManyValued.no_second_atom",
+      "PhilLib.ManyValued.one_letter_middle",
+      "PhilLib.ManyValued.consistency_threshold",
+      "PhilLib.ManyValued.independence_threshold"
+    ]
+  },
+  {
+    "id": "speaker-observation",
+    "bridge": "Keep the presentation function fixed and let two false alternatives exchange priority. Use four worlds so that the actual and the distinct presented world can both satisfy the proposition.",
+    "result": "The methods agree on every belief at every world and reproduce the same singleton view at actuality. They disagree on sensitivity. Agreement on the closest false alternatives and on beliefs about the target proposition suffices to transfer sensitivity.",
+    "limit": "The ranking change concerns one target. No epistemic norm for selecting a ranking follows and the counterexample uses one more world than the base panel."
+  }
+]

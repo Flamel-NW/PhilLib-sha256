@@ -1,0 +1,2027 @@
+[
+  {
+    "theorem": "PhilLib.Decision.risk_iff",
+    "kind": "definition",
+    "term": "PhilLib.Decision.known",
+    "analysis": "Under one prior the first act's total witnesses the strict threshold. Adding another prior can destroy its guarantee even when both use the same denominator.",
+    "probes": [
+      "hk_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.Urn.lower_iff",
+    "kind": "model",
+    "term": "PhilLib.Decision.Urn.uncertain",
+    "analysis": "The conjunction exhausts the allowed priors. Even with the same denominator, checking just the black endpoint overstates the guarantee on a black ticket.",
+    "probes": [
+      "hk_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.Urn.extension",
+    "kind": "model",
+    "term": "PhilLib.Decision.Urn.Ellsberg",
+    "analysis": "A change of common consequence can switch which endpoint binds. This obstructs representation by any single additive prior on the full ticket menu.",
+    "probes": [
+      "hk_endpoint"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ConditionalChoice.normalization",
+    "kind": "field",
+    "term": "PhilLib.ConditionalChoice.Data",
+    "analysis": "Replicating by the opposite positive row mass preserves each conditional mean. Comparing unscaled totals instead lets frequency alone reverse the order.",
+    "probes": [
+      "hk_unequal",
+      "hk_rebalance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ConditionalChoice.sealed_iff",
+    "kind": "definition",
+    "term": "PhilLib.ConditionalChoice.sealed",
+    "analysis": "Balancing may alter the population mix. Fixed contents make the bonus a gain in every case, so this change cannot affect the causal ranking.",
+    "probes": [
+      "hk_response",
+      "hk_rebalance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ConditionalChoice.reversal",
+    "kind": "definition",
+    "term": "PhilLib.ConditionalChoice.sealed",
+    "analysis": "The calibrated cutoff tests opposition to a guaranteed causal gain. Allowing a response to the imposed act permits opposition even below that cutoff.",
+    "probes": [
+      "hk_response"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ConditionalChoice.raw_reversal",
+    "kind": "model",
+    "term": "PhilLib.ConditionalChoice.unequal",
+    "analysis": "The one-box row has twice the observations. Holding full-box frequencies fixed while equalizing counts removes the raw advantage.",
+    "probes": [
+      "hk_unequal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.ConditionalChoice.mechanism_reversal",
+    "kind": "model",
+    "term": "PhilLib.ConditionalChoice.responsive",
+    "analysis": "Consistency with natural acts leaves departures unconstrained. The device changes precisely these entries while the observational comparison stays fixed.",
+    "probes": [
+      "hk_response",
+      "hk_rebalance"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.certain_iff",
+    "kind": "definition",
+    "term": "PhilLib.Decision.sure",
+    "analysis": "Certainty reduces the comparison to one utility value per side. A common ticket count is dispensable for constant prizes because means cancel repetitions.",
+    "probes": [
+      "hk_repeated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.induced_iff",
+    "kind": "definition",
+    "term": "PhilLib.Decision.Lottery.map",
+    "analysis": "Mapping retains every occurrence, so both induced lotteries share a denominator. Arbitrary replication on one side defeats comparison by totals alone.",
+    "probes": [
+      "hk_repeated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.square_reversal",
+    "kind": "model",
+    "term": "PhilLib.Decision.EU",
+    "analysis": "The square transformation exploits dispersion between prizes. Repeating one prize creates no such opportunity, even with unequal ticket counts.",
+    "probes": [
+      "hk_repeated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Newcomb.evidential_one",
+    "kind": "field",
+    "term": "PhilLib.Newcomb.Problem",
+    "analysis": "Balance substitutes the one-box mass for the two-box bonus multiplier. An unequal table requires conditional means before applying this threshold.",
+    "probes": [
+      "hk_cutoff",
+      "hk_unequal"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Newcomb.evidential_two",
+    "kind": "definition",
+    "term": "PhilLib.Newcomb.BelowThreshold",
+    "analysis": "The two-box inequality is strict. At equality even a positive guaranteed bonus supplies no strict evidential verdict.",
+    "probes": [
+      "hk_cutoff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Newcomb.reversal_iff",
+    "kind": "model",
+    "term": "PhilLib.Newcomb.Act",
+    "analysis": "Two available acts and a fixed-content bonus leave only one direction for disagreement by reversal. A responsive mechanism admits the other direction.",
+    "probes": [
+      "hk_cutoff",
+      "hk_response"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Newcomb.agreement_iff",
+    "kind": "definition",
+    "term": "PhilLib.Newcomb.BelowThreshold",
+    "analysis": "Coincidence of the entire strict order demands a positive evidential preference for both boxes. A tie already breaks coincidence without reversing anything.",
+    "probes": [
+      "hk_cutoff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Newcomb.standard_reversal",
+    "kind": "model",
+    "term": "PhilLib.Newcomb.standard",
+    "analysis": "The large prize makes the extra correct predictions worth more than the bonus. At the same success rate a smaller prize can put the acts exactly at the cutoff.",
+    "probes": [
+      "hk_cutoff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Newcomb.two_box_implication",
+    "kind": "field",
+    "term": "PhilLib.Newcomb.Stakes",
+    "analysis": "Causal two-boxing follows from positive gain on a nonempty population independently of the evidential premise. A device that changes contents breaks that implication.",
+    "probes": [
+      "hk_cutoff",
+      "hk_response"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Decision.representation",
+    "kind": "definition",
+    "term": "PhilLib.Decision.Represents",
+    "analysis": "The converse isolates each state with a zero payoff elsewhere. Scores for constant acts alone cannot identify benchmark weights, even with the scale fixed.",
+    "probes": [
+      "hk_constants"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Agreement.common_iff_all_levels",
+    "kind": "definition",
+    "term": "PhilLib.Agreement.Common",
+    "analysis": "Level zero forces truth and classical decidability turns all levels together into a Boolean closed event. When both partitions coincide one step already suffices.",
+    "probes": [
+      "hk_same_cells"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Agreement.Example.common_stronger",
+    "kind": "model",
+    "term": "PhilLib.Agreement.Mutual",
+    "analysis": "The middle state reaches further points by alternating partitions than in one step. Identical partitions erase that distinction independently of priors.",
+    "probes": [
+      "hk_same_cells"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Armchair.fixes_iff",
+    "kind": "definition",
+    "term": "PhilLib.Armchair.atUse",
+    "analysis": "The translation identifies thought with equality of meanings and environment with equality of extensions at every use. Restricting the worlds tested can conceal semantic variation.",
+    "probes": [
+      "hk_local_link"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Armchair.box_link",
+    "kind": "definition",
+    "term": "PhilLib.Armchair.Link",
+    "analysis": "A box admits every valid conditional, even on a sparse relation. A link verified only at accessible uses cannot recover global determination.",
+    "probes": [
+      "hk_local_link"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Armchair.four_way",
+    "kind": "definition",
+    "term": "PhilLib.Armchair.Deduction",
+    "analysis": "The clash needs only one application of modus ponens to this thought and bridge. Factivity and the three-state domain serve the deletion witnesses.",
+    "probes": [
+      "hk_local_mp"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.standard_iff",
+    "kind": "definition",
+    "term": "PhilLib.Evidence.Evidentialist",
+    "analysis": "A common standard need only assign verdicts to realized evidence sets. Even a constant standard can respect evidence agreement while the underlying evidence varies between mental duplicates.",
+    "probes": [
+      "hk_fit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.transfer_iff",
+    "kind": "definition",
+    "term": "PhilLib.Evidence.InternalEvidence",
+    "analysis": "Recovering the mental dependence of evidence requires transfer for all standards including the evidence map itself. One constant standard hides variation.",
+    "probes": [
+      "hk_fit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.based_iff",
+    "kind": "definition",
+    "term": "PhilLib.Evidence.Based",
+    "analysis": "The always-accept standard exposes the whole held-and-proper condition. An always-reject standard hides every difference of basis.",
+    "probes": [
+      "hk_masking"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.basing_separates",
+    "kind": "model",
+    "term": "PhilLib.Evidence.Based",
+    "analysis": "Identical evidence and belief leave the proper basis unconstrained. Removing acceptance of the belief from the standard blocks this particular separation.",
+    "probes": [
+      "hk_masking"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.harper_acceptance",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.harper",
+    "analysis": "Acceptance at a union demands entailment from both components, even if revision returns no worlds and its half of the test is vacuous.",
+    "probes": [
+      "hk_empty_change"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.levi_harper_iff",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.levi",
+    "analysis": "Success alone allows empty output. Re-expanding the Harper union restores prior worlds satisfying the input, exposing missing revision inclusion.",
+    "probes": [
+      "hk_empty_change"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.harper_levi_iff",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.harper",
+    "analysis": "Recovery alone permits discarding all worlds. The Harper step necessarily reinserts the prior, which explains the independent inclusion demand.",
+    "probes": [
+      "hk_empty_change"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.consistent_iff",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.revise",
+    "analysis": "Every inhabited input has a least realized natural rank. A selection rule allowed to return nothing loses this guarantee even when it satisfies success.",
+    "probes": [
+      "hk_rerank",
+      "hk_empty_change"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.superexpansion",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.expand",
+    "analysis": "A selected world satisfying the added condition stays minimal in the smaller set. Reversing this step needs an old minimum satisfying that condition.",
+    "probes": [
+      "hk_rerank"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.factoring_iff_supplementary",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.RegularChange",
+    "analysis": "The carrier already enforces success and preservation of satisfiability. Constant universal output factors but violates the supplementary test when success is dropped.",
+    "probes": [
+      "hk_irregular"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.monotone_iff_flat",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.MonotoneInputs",
+    "analysis": "Singleton inputs force each world to survive weakening to the tautology. On one world this constrains no comparison between distinct ranks.",
+    "probes": [
+      "hk_singleton_rank"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.decisive_iff_no_ties",
+    "kind": "definition",
+    "term": "PhilLib.BeliefRevision.Decisive",
+    "analysis": "Full propositional quantification separates tied alternatives. A singleton leaves no distinct alternatives even under a constant ranking.",
+    "probes": [
+      "hk_singleton_rank"
+    ]
+  },
+  {
+    "theorem": "PhilLib.BeliefRevision.monotonicity_decisiveness_conflict",
+    "kind": "model",
+    "term": "PhilLib.BeliefRevision.revise",
+    "analysis": "Flatness and injectivity clash because the Boolean domain supplies two worlds. Both revision policies coexist on a singleton.",
+    "probes": [
+      "hk_singleton_rank"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.BeliefScope.lower_box",
+    "kind": "definition",
+    "term": "PhilLib.Epistemology.BeliefScope.lower",
+    "analysis": "Adding the actual point explicitly enforces truth even if belief accessibility is empty. Reflexivity makes that extra check redundant.",
+    "probes": [
+      "hk_reflexive_edge"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CausalKnowledge.from_fact",
+    "kind": "definition",
+    "term": "PhilLib.CausalKnowledge.Connected",
+    "analysis": "A directed path supplies the first disjunct. A common cause can certify the second without any causal path out of the fact.",
+    "probes": [
+      "hk_fork"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CausalKnowledge.appropriate_bare",
+    "kind": "definition",
+    "term": "PhilLib.CausalKnowledge.Link",
+    "analysis": "Eligibility and inferential checks only filter genuine causal edges. Removing the inferential label preserves bare connectivity while changing appropriateness.",
+    "probes": [
+      "hk_noninferential"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CausalKnowledge.report_iff",
+    "kind": "model",
+    "term": "PhilLib.CausalKnowledge.report",
+    "analysis": "Every route to formation in this report ends with an inferential step. Relabeling that step removes the need for both reconstruction and warrant.",
+    "probes": [
+      "hk_noninferential"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CausalKnowledge.directed_strict",
+    "kind": "model",
+    "term": "PhilLib.CausalKnowledge.prediction",
+    "analysis": "A fork with no edge leaving the fact witnesses strictness. An added eligible shortcut restores a directed explanation without removing the fork.",
+    "probes": [
+      "hk_fork"
+    ]
+  },
+  {
+    "theorem": "PhilLib.CausalKnowledge.appropriate_strict",
+    "kind": "model",
+    "term": "PhilLib.CausalKnowledge.report",
+    "analysis": "The gap uses an existing causal chain with defective inferential credentials. A noninferential reading of the same chain passes the local test.",
+    "probes": [
+      "hk_noninferential"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.ford_strict",
+    "kind": "model",
+    "term": "PhilLib.Epistemology.Relevant",
+    "analysis": "Relevance tests a possibility outside truth, belief and normal support in the Ford case. Restricting relevance to covered worlds makes JTB sufficient.",
+    "probes": [
+      "hk_cover"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.tracking_closure_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Epistemology.Closed",
+    "analysis": "Equivalence on all propositions transfers closure to the zoo analysis. Correcting the observation map everywhere restores closure with the ranking unchanged.",
+    "probes": [
+      "hk_transparent"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Coherence.deletion_iff",
+    "kind": "definition",
+    "term": "PhilLib.Coherence.Redundant",
+    "analysis": "Deletion equality reinstates the removed claim, but redundant contradictions can have empty extensions throughout. The consistency conjunct excludes them.",
+    "probes": [
+      "hk_impossible"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Coherence.single_suffices",
+    "kind": "definition",
+    "term": "PhilLib.Coherence.SingleSupport",
+    "analysis": "The supporting index must survive deletion. A different index suffices even if it simply repeats the same content.",
+    "probes": [
+      "hk_duplicates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Coherence.single_strict",
+    "kind": "model",
+    "term": "PhilLib.Coherence.triple",
+    "analysis": "The conjunction in the triple needs both other claims together. Repeated copies of one claim supply single support by index alone.",
+    "probes": [
+      "hk_duplicates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Coherence.coherence_strict",
+    "kind": "definition",
+    "term": "PhilLib.Coherence.Deductive",
+    "analysis": "The weakened triple admits a joint realization but loses reconstruction after deletion. Duplicating the missing content instead would restore local support.",
+    "probes": [
+      "hk_duplicates"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Coherence.rival_systems",
+    "kind": "model",
+    "term": "PhilLib.Coherence.triple",
+    "analysis": "Acceptance requires one world satisfying both systems in full. Separate realizations coexist and dropping all but a shared logical consequence avoids the clash.",
+    "probes": [
+      "hk_rivals"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.posterior_iff",
+    "kind": "field",
+    "term": "PhilLib.Agreement.Prior",
+    "analysis": "Full support and a reflexive cell secure a positive conditioning denominator. A coherent quote alone can assign zero to a nonempty observation.",
+    "probes": [
+      "hk_null_news"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.update_strict",
+    "kind": "model",
+    "term": "PhilLib.Credence.news",
+    "analysis": "The news retains two atoms whose prior ratio updating must preserve. Redistributing mass to one still gives coherent certainty but can make the other impossible to condition on.",
+    "probes": [
+      "hk_null_news"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.atomic_iff",
+    "kind": "field",
+    "term": "PhilLib.Credence.Space",
+    "analysis": "The forward decomposition counts each singleton exactly once. Enumerating a positive atom twice inflates the mass of a perfectly coherent event.",
+    "probes": [
+      "hk_duplicate_atom"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.noBook_coherent",
+    "kind": "definition",
+    "term": "PhilLib.Credence.NoBook",
+    "analysis": "Sufficiently rich buy and sell lists permit exploiting an underpriced guaranteed payout by taking the opposite side. Buyers alone need not face any loss.",
+    "probes": [
+      "hk_trade"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.dutch_iff",
+    "kind": "definition",
+    "term": "PhilLib.Credence.NoBook",
+    "analysis": "Finite atomic averaging rules out uniform loss from coherent prices. Recovering coherence from the trading test still needs two-sided positions.",
+    "probes": [
+      "hk_trade"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Credence.weak_strict",
+    "kind": "definition",
+    "term": "PhilLib.Credence.Regular",
+    "analysis": "A null state permits selling a ticket for zero with a possible loss and no gain. Only the weak loss criterion detects the loss confined to that state.",
+    "probes": [
+      "hk_zero_atom"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.identity_iff",
+    "kind": "definition",
+    "term": "PhilLib.Evidence.EvidenceIsKnowledge",
+    "analysis": "Pointwise equality demands both bounds. An empty evidence set respects the upper bound even when it omits actual knowledge.",
+    "probes": [
+      "hk_empty_evidence"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.only_factive",
+    "kind": "field",
+    "term": "PhilLib.Evidence.Profile",
+    "analysis": "Knowledge factivity carries the upper bound to evidence truth even for empty evidence. No inclusion of known truths follows.",
+    "probes": [
+      "hk_empty_evidence"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.no_twins",
+    "kind": "field",
+    "term": "PhilLib.Evidence.Profile",
+    "analysis": "Transferring knowledge across mental duplicates creates a contradiction only because the transferred knowledge must be true at the second case.",
+    "probes": [
+      "hk_enriched_base"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Evidence.base_conflict",
+    "kind": "model",
+    "term": "PhilLib.Evidence.Twins",
+    "analysis": "The constant description permits good and bad cases to count as duplicates. Recording knowledge itself splits the pair without changing either verdict.",
+    "probes": [
+      "hk_enriched_base"
+    ]
+  },
+  {
+    "theorem": "PhilLib.FalseLemmas.augmentation_strict",
+    "kind": "field",
+    "term": "PhilLib.FalseLemmas.Episode",
+    "analysis": "The target and its modal support do not determine which lemmas were used. Clearing the usage record makes cleanliness vacuous even in the job case.",
+    "probes": [
+      "hk_erase_lemma"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FitchScope.distribute",
+    "kind": "definition",
+    "term": "PhilLib.Epistemology.FitchScope.CommonGap",
+    "analysis": "One missed proposition can be reused at every date with no closure rule. Separate misses need not furnish the same bit.",
+    "probes": [
+      "hk_pooled_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FitchScope.full_iff",
+    "kind": "field",
+    "term": "PhilLib.Epistemology.Record",
+    "analysis": "The single-history truth entails every truth there. Conjunct elimination and extensionality let each separate gap rule out knowledge of that history.",
+    "probes": [
+      "hk_pooled_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FitchScope.separate_fitch",
+    "kind": "field",
+    "term": "PhilLib.Epistemology.Record",
+    "analysis": "The all-history vocabulary supplies one common gap and admits its conjunction with ignorance. Restricting tests to individual bits obstructs the first step.",
+    "probes": [
+      "hk_pooled_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FitchScope.bits_strict",
+    "kind": "model",
+    "term": "PhilLib.Epistemology.FitchScope.Bits",
+    "analysis": "Enabled sensors jointly cover both atomic reports but miss their conjunction individually. Admitting the joint truth changes the verdict.",
+    "probes": [
+      "hk_pooled_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.FrameScope.inclusion",
+    "kind": "definition",
+    "term": "PhilLib.Epistemology.KD45",
+    "analysis": "Reflexive access supplies a successor and symmetry with transitivity supplies Euclideanness. On one point even seriality alone suffices for the converse.",
+    "probes": [
+      "hk_singleton_frame"
+    ]
+  },
+  {
+    "theorem": "PhilLib.InferenceReliability.supported_strict",
+    "kind": "definition",
+    "term": "PhilLib.InferenceReliability.Supported",
+    "analysis": "The actual premise warrant flag is independent of accuracy among good-input trials. Even a perfectly successful sample can lack it.",
+    "probes": [
+      "hk_trial_cutoff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.InferenceReliability.perfect_strict",
+    "kind": "field",
+    "term": "PhilLib.InferenceReliability.Inference",
+    "analysis": "A perfect pooled score leaves no erroneous eligible case. At the ordinary cutoff three successes outside the eligible subset can conceal its failure.",
+    "probes": [
+      "hk_trial_cutoff"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.s5_iff_factive_kd45",
+    "kind": "definition",
+    "term": "PhilLib.Epistemology.KD45",
+    "analysis": "Factivity rules out a missing self-edge. Euclideanness then supplies symmetry and the remaining seriality requirement is automatic.",
+    "probes": [
+      "hk_singleton_frame"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.s4_kd45_independent",
+    "kind": "model",
+    "term": "PhilLib.Epistemology.biased",
+    "analysis": "The biased relation needs another world to supply successors without a self-edge. On a singleton this side of independence vanishes.",
+    "probes": [
+      "hk_singleton_frame"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.whether_strict",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.LearnWhether",
+    "analysis": "A singleton update can settle the new value by destroying the old truth. The Moore case separates settlement from learning the original positive claim.",
+    "probes": [
+      "hk_moore_update"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.ignorance_iff_reflexive",
+    "kind": "definition",
+    "term": "PhilLib.Epistemology.UnknowableTruth",
+    "analysis": "Identity knowledge exposes the need for a possible return to actuality. With no accessible history even a known truth can be impossible to know elsewhere.",
+    "probes": [
+      "hk_dead_history"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.fitch_histories",
+    "kind": "field",
+    "term": "PhilLib.Epistemology.Record",
+    "analysis": "The same truth must escape every observer at every date. Existential pooling still distributes knowledge of a conjunction to each conjunct without combining separate reports.",
+    "probes": [
+      "hk_dated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Epistemology.dated_strict",
+    "kind": "model",
+    "term": "PhilLib.Epistemology.later",
+    "analysis": "An earlier gap may disappear when the later operator becomes identity. That possibility relies on assessing ignorance at one date rather than across the record.",
+    "probes": [
+      "hk_dated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MethodTracking.constant_iff",
+    "kind": "definition",
+    "term": "PhilLib.MethodTracking.constant",
+    "analysis": "Constant method use leaves both closest-world searches unchanged. Excluding a single nearer error can change which world tests sensitivity.",
+    "probes": [
+      "hk_switch_radius"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MethodTracking.safety",
+    "kind": "definition",
+    "term": "PhilLib.MethodTracking.SafeBy",
+    "analysis": "Holding the radius fixed restricts the error search to uses of the method. Restoring the excluded nearby case defeats ordinary safety.",
+    "probes": [
+      "hk_switch_radius"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MethodTracking.safeguard",
+    "kind": "definition",
+    "term": "PhilLib.MethodTracking.Detects",
+    "analysis": "A same-method falsifier in range bounds the rank of every selected falsifier. Radius-limited safety can hold while detection fails beyond that range.",
+    "probes": [
+      "hk_switch_radius"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MethodTracking.independent",
+    "kind": "model",
+    "term": "PhilLib.MethodTracking.switch",
+    "analysis": "The nearest falsifier and nearest same-method falsifier can yield different beliefs. Independent response settings permit opposite verdicts in either direction.",
+    "probes": [
+      "hk_switch_radius"
+    ]
+  },
+  {
+    "theorem": "PhilLib.MethodTracking.safety_strict",
+    "kind": "model",
+    "term": "PhilLib.MethodTracking.switch",
+    "analysis": "The excluded error is inside radius two and a same-method falsifier remains in range. Reducing the radius may instead leave no method-relative error test.",
+    "probes": [
+      "hk_switch_radius"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.PreservesSeriality",
+    "analysis": "Only true announcements are tested at the source. A singleton can remove every successor of a nonreflexive point, whereas tautological news cannot.",
+    "probes": [
+      "hk_surviving_news"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.stable_kd45_iff_s5",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.PreservesSeriality",
+    "analysis": "Within KD45, surviving every truthful restriction supplies the missing reflexivity. Stability under tautologies alone would leave biased belief admissible.",
+    "probes": [
+      "hk_surviving_news"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.kd45_unstable",
+    "kind": "model",
+    "term": "PhilLib.Epistemology.biased",
+    "analysis": "The biased agent has a successor everywhere before revision. Announcing just the false-labeled world removes its only successor at that surviving world.",
+    "probes": [
+      "hk_surviving_news"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.reduction",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.after",
+    "analysis": "The guard on truthful announcements and the restriction of successors to surviving points are both needed to read the outer box in the original frame.",
+    "probes": [
+      "hk_moore_update",
+      "hk_sequential"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.composition",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.restrict",
+    "analysis": "The second announcement must be evaluated on the first restricted relation. A Moore claim can already be false there even when originally true.",
+    "probes": [
+      "hk_moore_update",
+      "hk_sequential"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.persistent_implies_successful",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.Persistent",
+    "analysis": "Persistence ranges over every factual restriction including the sentence's original truth set. For a Moore claim even that one restriction can destroy truth.",
+    "probes": [
+      "hk_moore_update"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.moore_success_iff",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.moore",
+    "analysis": "Any surviving alternative satisfies the announced factual part, eliminating the ignorance conjunct. Success therefore requires the original Moore claim to have no instances.",
+    "probes": [
+      "hk_moore_update"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.universal_moore_iff_collapse",
+    "kind": "definition",
+    "term": "PhilLib.PublicAnnouncement.moore",
+    "analysis": "To force diagonal access the vocabulary must expose distinct successors by singleton tests. Constant propositions alone leave every cross-world edge undetected.",
+    "probes": [
+      "hk_surviving_news"
+    ]
+  },
+  {
+    "theorem": "PhilLib.PublicAnnouncement.TwoWorlds.persistence_strict",
+    "kind": "model",
+    "term": "PhilLib.PublicAnnouncement.TwoWorlds.ignorant",
+    "analysis": "Announcing ignorance alone keeps both worlds. Announcing the true fact instead removes its counterexample, so self-success gives no general persistence.",
+    "probes": [
+      "hk_moore_update"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Regress.termination_iff",
+    "kind": "definition",
+    "term": "PhilLib.Regress.Chain",
+    "analysis": "Freshness and its negation partition possible infinite chains. A cycle supplies an infinite defense sequence even when no fresh sequence is possible.",
+    "probes": [
+      "hk_circular_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Regress.foundations_of_termination",
+    "kind": "field",
+    "term": "PhilLib.Regress.System",
+    "analysis": "The continuation field prevents a nonbasic dead end, allowing an unrooted claim to generate an infinite chain. One rooted branch need not terminate every route.",
+    "probes": [
+      "hk_branching_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Regress.termination_strict",
+    "kind": "model",
+    "term": "PhilLib.Regress.branching",
+    "analysis": "An available basic reason for each positive claim coexists with a distinct route through ever larger claims. Existence of a foundation leaves route choice open.",
+    "probes": [
+      "hk_branching_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Regress.agrippa",
+    "kind": "field",
+    "term": "PhilLib.Regress.System",
+    "analysis": "With no basics, continuation supplies a chain. The circle satisfies the ban on fresh regress by repeating, showing why nonrepetition matters.",
+    "probes": [
+      "hk_circular_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Regress.infinite_of_nonrepetition",
+    "kind": "field",
+    "term": "PhilLib.Regress.System",
+    "analysis": "Without basics every challenge admits continuation. Dropping the ban on repetition then allows a cycle instead of a fresh infinite defense.",
+    "probes": [
+      "hk_circular_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Regress.infinite_no_basics",
+    "kind": "field",
+    "term": "PhilLib.Regress.System",
+    "analysis": "Every claim must start a chain, which basic claims cannot do by terminality. A chain only from the distinguished start permits other basics.",
+    "probes": [
+      "hk_branching_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Regress.regress_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Regress.InfiniteDefense",
+    "analysis": "Universal infinite defense excludes basic claims, while a rooted start needs one. A fresh chain only from the start can coexist with a rooted route there.",
+    "probes": [
+      "hk_branching_chain"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reliability.divergence_iff",
+    "kind": "definition",
+    "term": "PhilLib.Reliability.Diverges",
+    "analysis": "A failed supervenience law yields an oriented pair by classical case analysis on verdicts. A base distinguishing the two environments prevents that pair.",
+    "probes": [
+      "hk_demon_base"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reliability.demon_conflict",
+    "kind": "model",
+    "term": "PhilLib.Reliability.environment",
+    "analysis": "A constant internal description identifies the accurate and deceptive environments. Including the environment in that description permits the reliability verdict to supervene.",
+    "probes": [
+      "hk_demon_base"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Reliability.generality",
+    "kind": "definition",
+    "term": "PhilLib.Reliability.population",
+    "analysis": "Narrow and broad classifications matter only when additional tokens cross class boundaries. A sample containing just the current token fixes the same score for both.",
+    "probes": [
+      "hk_lone_token"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Skepticism.Paddock.scrutiny_strict",
+    "kind": "model",
+    "term": "PhilLib.Skepticism.Paddock.policy",
+    "analysis": "Adding a painted mule supplies a new way for the attribution to fail. Adding only a possibility already in the belief range leaves every verdict unchanged.",
+    "probes": [
+      "hk_redundant_scrutiny"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.necessity_iff",
+    "kind": "definition",
+    "term": "PhilLib.Testimony.Generates",
+    "analysis": "Generation means one based recipient knows while the speaker does not. Removing all edges makes the universal necessity test trivially true.",
+    "probes": [
+      "hk_teacher_knows",
+      "hk_disconnected"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.reasons_iff",
+    "kind": "definition",
+    "term": "PhilLib.Testimony.NewReasons",
+    "analysis": "A reason gap compares endpoint justification on one edge, independently of either knowledge verdict. Without a report it cannot witness failure.",
+    "probes": [
+      "hk_reasons_enabled",
+      "hk_disconnected"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.transmission_iff",
+    "kind": "field",
+    "term": "PhilLib.Testimony.Network",
+    "analysis": "The status field supplies recipient clearance whenever the recipient knows. A defeated recipient can lack knowledge despite a knowledgeable source because sufficiency requires clearance.",
+    "probes": [
+      "hk_defeated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.teacher",
+    "kind": "model",
+    "term": "PhilLib.Testimony.exchange",
+    "analysis": "The teacher has reasons but withholds belief while the pupil is granted knowledge. Restoring the teacher's belief in this exchange eliminates the failure of necessity.",
+    "probes": [
+      "hk_teacher_knows"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.reasons_without_knowledge",
+    "kind": "model",
+    "term": "PhilLib.Testimony.exchange",
+    "analysis": "The knowledge clauses can hold because neither endpoint knows. Granting the hearer knowledge with the same reason gap makes necessity fail.",
+    "probes": [
+      "hk_reasons_enabled"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.trusting",
+    "kind": "model",
+    "term": "PhilLib.Testimony.exchange",
+    "analysis": "The hearer is assumed clear despite lacking knowledge. Adding a defeater leaves uptake intact and disables the sufficiency demand.",
+    "probes": [
+      "hk_defeated"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.inheritance_conflict",
+    "kind": "field",
+    "term": "PhilLib.Testimony.Grounds",
+    "analysis": "The account field converts even a single inherited ground into source justification. Requiring only preservation of whatever is present admits an unjustified source with none.",
+    "probes": [
+      "hk_retention_empty"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.hybrid_independent",
+    "kind": "field",
+    "term": "PhilLib.Testimony.Reception",
+    "analysis": "Strong reasons imply modest support but supply no reliability guarantee. The reverse fails because modest support can fall short of strong reasons.",
+    "probes": [
+      "hk_strong_weak"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.reduction_strict",
+    "kind": "definition",
+    "term": "PhilLib.Testimony.Reduction",
+    "analysis": "Clearance survives deleting positive reasons. A clear reliable reception with modest grounds alone is therefore beyond reduction.",
+    "probes": [
+      "hk_strong_weak"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.hybrid_strict",
+    "kind": "definition",
+    "term": "PhilLib.Testimony.Hybrid",
+    "analysis": "Clearance remains when the reference sample fails. Even strong reasons cannot restore the hybrid test under this sample criterion.",
+    "probes": [
+      "hk_strong_weak"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.prior_upstream",
+    "kind": "definition",
+    "term": "PhilLib.Testimony.PriorSource",
+    "analysis": "Erasing the restrictions on return paths keeps the same source witness. The converse is vulnerable when a hearer can be its own upstream source.",
+    "probes": [
+      "hk_relay_loop"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.prior_strict",
+    "kind": "model",
+    "term": "PhilLib.Testimony.circular",
+    "analysis": "The knower can reach the immediate speaker and return along a positive cycle. That witness qualifies upstream but lacks priority.",
+    "probes": [
+      "hk_relay_loop"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.upstream_strict",
+    "kind": "model",
+    "term": "PhilLib.Testimony.interrupted",
+    "analysis": "The intervening speaker lacks knowledge while the earlier speaker knows. Removing the first report deprives the final hearer of this upstream witness.",
+    "probes": [
+      "hk_relay_break"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.retention",
+    "kind": "definition",
+    "term": "PhilLib.Testimony.Inherits",
+    "analysis": "The nonempty source clause supplies a ground to pass on. Preservation by itself can hold vacuously with no shared ground.",
+    "probes": [
+      "hk_retention_empty"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Testimony.sharing_strict",
+    "kind": "definition",
+    "term": "PhilLib.Testimony.Shared",
+    "analysis": "Sharing existentially selects one ground while inheritance demands them all. Distinct Boolean grounds allow selective retention and a singleton rules it out.",
+    "probes": [
+      "hk_sole_ground"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.accuracy_independent",
+    "kind": "field",
+    "term": "PhilLib.Virtue.Performance",
+    "analysis": "Competence controls only normal cases. Requiring the actual believed performance to be normal removes the possibility of adroitness without accuracy.",
+    "probes": [
+      "hk_normal_actual"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.apt_strict",
+    "kind": "definition",
+    "term": "PhilLib.Virtue.Credit",
+    "analysis": "Accurate adroit performance can lack a path from skill to success after rescue. Adding one explanatory edge repairs the gap without changing observational facts.",
+    "probes": [
+      "hk_credit_restore"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Virtue.reflective_strict",
+    "kind": "definition",
+    "term": "PhilLib.Virtue.Reflective",
+    "analysis": "A second apt performance must represent the first performance's success across worlds. Even two apt performances may differ on the required content.",
+    "probes": [
+      "hk_other_claim"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Abduction.wins_best",
+    "kind": "definition",
+    "term": "PhilLib.Abduction.Wins",
+    "analysis": "The winner must be live and strictly outrank every distinct live competitor. Weak bestness allows a live competitor with exactly the same score.",
+    "probes": [
+      "hk_tied_merit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Abduction.unique_iff",
+    "kind": "definition",
+    "term": "PhilLib.Abduction.Best",
+    "analysis": "Natural merits are totally ordered. Any live rival that prevents strict victory over a best candidate must tie and hence count as another best candidate.",
+    "probes": [
+      "hk_tied_merit"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Abduction.threshold_strict",
+    "kind": "definition",
+    "term": "PhilLib.Abduction.Accept",
+    "analysis": "A fixed absolute cutoff distinguishes equal relative rankings at different score levels. At zero it imposes no extra demand on a winner.",
+    "probes": [
+      "hk_threshold"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Abduction.bad_winner",
+    "kind": "model",
+    "term": "PhilLib.Abduction.contest",
+    "analysis": "Unconstrained merit can reward a claim about the hidden coordinate at any finite threshold. Both rival theories already fit every observable answer.",
+    "probes": [
+      "hk_threshold"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.truth_iff",
+    "kind": "definition",
+    "term": "PhilLib.Science.Adequacy.Fits",
+    "analysis": "Full-domain agreement makes the fitted answer function equal to actuality by extensionality. With only one possible answer even an empty test domain suffices.",
+    "probes": [
+      "hk_unit_answers"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.truth_adequate",
+    "kind": "definition",
+    "term": "PhilLib.Science.Adequacy.TrueTheory",
+    "analysis": "The actual answer function witnesses every restriction of fit. The converse can survive a smaller domain when no alternative answer exists.",
+    "probes": [
+      "hk_unit_answers"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.adequate_data",
+    "kind": "field",
+    "term": "PhilLib.Science.Adequacy.Inquiry",
+    "analysis": "The same witness fits the data because access places every observed question inside the observable set. Testing an excluded question breaks this reuse.",
+    "probes": [
+      "hk_observed_outside"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.recovery_iff",
+    "kind": "definition",
+    "term": "PhilLib.Science.Adequacy.Adequate",
+    "analysis": "The necessity direction uses a Boolean rival that flips an unobservable answer. With a singleton answer space adequacy recovers truth regardless of coverage.",
+    "probes": [
+      "hk_unit_answers"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.truth_strict",
+    "kind": "model",
+    "term": "PhilLib.Science.Adequacy.lab",
+    "analysis": "The hidden coordinate admits a false theory with correct answers on every observable. Adding that coordinate to the test exposes its error.",
+    "probes": [
+      "hk_observed_outside"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.data_strict",
+    "kind": "model",
+    "term": "PhilLib.Science.Adequacy.lab",
+    "analysis": "The observed sample omits an observable coordinate. A theory can therefore fit every observation while failing on a question still within empirical scope.",
+    "probes": [
+      "hk_unobserved"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Adequacy.belief_implication",
+    "kind": "definition",
+    "term": "PhilLib.Science.Adequacy.Believes",
+    "analysis": "Universal quantification over alternatives permits a separate fitting witness at each alternative, and makes both attitudes vacuous when no alternative survives.",
+    "probes": [
+      "hk_no_beliefs"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Confirmation.raises_iff",
+    "kind": "definition",
+    "term": "PhilLib.Confirmation.Raises",
+    "analysis": "Strict posterior increase cancels to a positive cross-product difference. Equality of the products gives neutrality even when the posterior exceeds one half.",
+    "probes": [
+      "hk_neutral_table"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Confirmation.favors_iff",
+    "kind": "definition",
+    "term": "PhilLib.Confirmation.Favors",
+    "analysis": "The rival likelihood uses the entire complementary row. Equal likelihoods leave neither row favored, independently of the larger hypothesis count.",
+    "probes": [
+      "hk_neutral_table"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Confirmation.bayes_likelihood",
+    "kind": "field",
+    "term": "PhilLib.Confirmation.Table",
+    "analysis": "Both rules use one exhaustive two-row table and compare the same evidence. Unequal prior masses with equal conditional frequencies leave both tests neutral.",
+    "probes": [
+      "hk_neutral_table"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Confirmation.prediction_strict",
+    "kind": "definition",
+    "term": "PhilLib.Confirmation.Predicts",
+    "analysis": "Entailment requires a live chance of evidence failure elsewhere to guarantee confirmation. Evidence certain under both rows is neutral.",
+    "probes": [
+      "hk_sure_evidence"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Confirmation.probability_independent",
+    "kind": "definition",
+    "term": "PhilLib.Confirmation.Probable",
+    "analysis": "The majority test depends on prior mass as well as association. A large hypothesis row can remain probable with no increase at all.",
+    "probes": [
+      "hk_neutral_table"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Confirmation.complement_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Confirmation.complement",
+    "analysis": "Swapping the exhaustive rows reverses the sign of strict association. If equality counted as support, a neutral table could support both sides.",
+    "probes": [
+      "hk_neutral_table"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Explanation.testability",
+    "kind": "definition",
+    "term": "PhilLib.Explanation.Needed",
+    "analysis": "The required initial-condition counterexample supplies a contrasting outcome against every deriving world. A constant result need not admit any such contrast.",
+    "probes": [
+      "hk_constant_law"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Explanation.dn_iff",
+    "kind": "definition",
+    "term": "PhilLib.Explanation.DN",
+    "analysis": "The specified derivation and necessity clauses already supply the test witness. Keeping derivability and actual truth alone allows a trivial untestable result.",
+    "probes": [
+      "hk_constant_law"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Explanation.factive",
+    "kind": "definition",
+    "term": "PhilLib.Explanation.SoundPremises",
+    "analysis": "Only derivation and actual premise truth produce factivity. Moving the designated world can falsify the result with all nonactual conditions intact.",
+    "probes": [
+      "hk_false_actual"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Explanation.direction_strict",
+    "kind": "model",
+    "term": "PhilLib.Explanation.pole",
+    "analysis": "The symmetric equation supports derivation both ways. Only the independent direction flag blocks the reverse reading from directed explanation.",
+    "probes": [
+      "hk_direction"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Explanation.law_strict",
+    "kind": "field",
+    "term": "PhilLib.Explanation.Argument",
+    "analysis": "Derivation from true premises need not mark a premise as lawlike. Even granting lawhood can leave the distinct necessity condition unsatisfied.",
+    "probes": [
+      "hk_constant_law",
+      "hk_lawless"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Explanation.direction_iff",
+    "kind": "model",
+    "term": "PhilLib.Explanation.manipulation",
+    "analysis": "The two orientations are assigned different response functions by construction. Their coincident observations cannot select which causal direction to use.",
+    "probes": [
+      "hk_direction"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Explanation.intervention_iff",
+    "kind": "model",
+    "term": "PhilLib.Explanation.pole",
+    "analysis": "The identification with intervention sensitivity fixes lawhood to true. With the same responding mechanism and lawhood denied the directed explanation fails.",
+    "probes": [
+      "hk_lawless"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Falsification.disjunction",
+    "kind": "field",
+    "term": "PhilLib.Falsification.Test",
+    "analysis": "A failed consequence rules out the conjunction only because the test carries a derivation. An auxiliary alone can be responsible with the theory intact.",
+    "probes": [
+      "hk_broken_aux"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Falsification.isolate",
+    "kind": "field",
+    "term": "PhilLib.Falsification.Test",
+    "analysis": "The failure isolates the theory only after all actual auxiliaries are secured. A single faulty auxiliary defeats the inference.",
+    "probes": [
+      "hk_broken_aux"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Falsification.risk_strict",
+    "kind": "definition",
+    "term": "PhilLib.Falsification.Risk",
+    "analysis": "An actual failure provides one falsifying world. A possible failure alone survives moving the actual case to a successful test.",
+    "probes": [
+      "hk_possible_failure"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Falsification.test_trilemma",
+    "kind": "field",
+    "term": "PhilLib.Falsification.Test",
+    "analysis": "The stored derivation excludes simultaneous failure and all true premises. Independent truth coordinates in the conjunction model let each pair survive.",
+    "probes": [
+      "hk_broken_aux",
+      "hk_possible_failure"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Falsification.counterinstance",
+    "kind": "definition",
+    "term": "PhilLib.Comparison.Equivalent",
+    "analysis": "The classical existential counterinstance may be outside the sample. Negating universality imposes no observational accessibility requirement.",
+    "probes": [
+      "hk_missed_case"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Falsification.exhaustiveness",
+    "kind": "definition",
+    "term": "PhilLib.Comparison.Equivalent",
+    "analysis": "Necessity uses the sampling predicate itself as a test. If only constant predicates are considered a proper nonempty sample suffices.",
+    "probes": [
+      "hk_missed_case"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Graph.direct_iff",
+    "kind": "definition",
+    "term": "PhilLib.Science.Graph.Direct",
+    "analysis": "Inequality of intervention functions is extensional and needs a difference at only one background. An unchanged observed background cannot rule it out.",
+    "probes": [
+      "hk_intervention_point"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Graph.edges_independent",
+    "kind": "definition",
+    "term": "PhilLib.Science.Graph.Fork",
+    "analysis": "Varying treatment assignment and background response can coexist with a direct response. A constant assignment can eliminate the fork while retaining the response.",
+    "probes": [
+      "hk_intervention_point"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Graph.overlap_sufficient",
+    "kind": "definition",
+    "term": "PhilLib.Science.Graph.Overlap",
+    "analysis": "Coverage is required within each observed covariate stratum so one matched case can supply its target response. A single treatment instance elsewhere does not suffice.",
+    "probes": [
+      "hk_overlap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Graph.overlap_iff",
+    "kind": "definition",
+    "term": "PhilLib.Science.Graph.Identifies",
+    "analysis": "Necessity tests two Boolean response functions differing only at a missing pair. A singleton outcome prevents such a separation.",
+    "probes": [
+      "hk_overlap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Graph.overlap_strict",
+    "kind": "model",
+    "term": "PhilLib.Science.Graph.Overlap",
+    "analysis": "With identity covariates a target treatment seen somewhere can still be missing at another background. Coarsening to a single stratum removes the gap.",
+    "probes": [
+      "hk_overlap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.determination_equivalent_known",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Indistinguishable",
+    "analysis": "A box ranges over exactly the states with identical records. Forgetting the world label enlarges those cells and can defeat both determination and knowledge.",
+    "probes": [
+      "hk_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.known_equivalent_tests",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Tests",
+    "analysis": "The converse is allowed to test equality to the actual target. Constant tests would all pass even on a cell with two distinct values.",
+    "probes": [
+      "hk_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.known_equivalent_reconstruction",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Known",
+    "analysis": "Reconstruction is required only on realized records. A total decoder on the observation type would fail when targets and cases are empty but the record type is inhabited.",
+    "probes": [
+      "hk_empty_range"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.refinement_equivalent_knowledge",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Indistinguishable",
+    "analysis": "To recover refinement one tests the whole coarse observation cell as a proposition. A language of constants would hide the difference between coarse and fine records.",
+    "probes": [
+      "hk_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.known_with_extra",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Known",
+    "analysis": "The richer record retains the original as its first projection. Losing that projection in favor of a constant signal can destroy prior knowledge.",
+    "probes": [
+      "hk_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.experiment_strict",
+    "kind": "model",
+    "term": "PhilLib.Identification.Known",
+    "analysis": "The enlarged record contains the entire response to imposing true. The opposed observationally identical models separate that target but other interventions can still be unknown.",
+    "probes": [
+      "hk_experiment"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.strong_equivalent_known",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Known",
+    "analysis": "Omitting world labels forces agreement across worlds at identical individual physical values. Revealing the world would conceal a cross-world mental difference.",
+    "probes": [
+      "hk_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.weak_equivalent_known",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Known",
+    "analysis": "The world coordinate in the record limits comparison to one world. A world-dependent mental value can be recoverable even when physical values are constant.",
+    "probes": [
+      "hk_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Identification.global_equivalent_known",
+    "kind": "definition",
+    "term": "PhilLib.Identification.Known",
+    "analysis": "Whole physical functions are the records and whole mental functions are the targets. Identical physical profiles across worlds rule out even a one-person mental difference.",
+    "probes": [
+      "hk_label"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Mediation.reduced_iff",
+    "kind": "definition",
+    "term": "PhilLib.Science.Mediation.reduced",
+    "analysis": "The reduced response lets the mediator follow each treatment separately. With a varying mediator even a pure mediated effect counts as a direct edge of that reduced model.",
+    "probes": [
+      "hk_mediator_setting"
+    ],
+    "lemmas": [
+      "PhilLib.Science.Mediation.effects_of_subsingleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Mediation.natural_controlled",
+    "kind": "definition",
+    "term": "PhilLib.Science.Mediation.Natural",
+    "analysis": "The baseline mediator supplies one admissible fixed value for the same unit. The controlled test can also choose settings the baseline never realizes.",
+    "probes": [
+      "hk_mediator_setting"
+    ],
+    "lemmas": [
+      "PhilLib.Science.Mediation.effects_of_subsingleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Mediation.controlled_strict",
+    "kind": "definition",
+    "term": "PhilLib.Science.Mediation.Controlled",
+    "analysis": "The controlled witness may use an unattained setting. When there is only one mediator value every controlled contrast becomes natural.",
+    "probes": [
+      "hk_mediator_setting"
+    ],
+    "lemmas": [
+      "PhilLib.Science.Mediation.effects_of_subsingleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.Mediation.independent",
+    "kind": "model",
+    "term": "PhilLib.Science.Mediation.Natural",
+    "analysis": "Allowing the mediator to move can transmit or cancel a treatment difference. A singleton mediator precludes either source of divergence.",
+    "probes": [
+      "hk_mediator_setting"
+    ],
+    "lemmas": [
+      "PhilLib.Science.Mediation.effects_of_subsingleton"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.extensive",
+    "kind": "definition",
+    "term": "PhilLib.Nicod.Transfer",
+    "analysis": "The original presentation witnesses its own equivalence. Restricting transfer to direct instances in the contrapositive alone can lose original support.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.least",
+    "kind": "definition",
+    "term": "PhilLib.Nicod.Extends",
+    "analysis": "Extending direct judgments alone does not cover their reformulations. Invariance is what transports a judgment back from an equivalent presentation.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.fixed_iff",
+    "kind": "definition",
+    "term": "PhilLib.Nicod.Transfer",
+    "analysis": "Symmetry of equivalence lets feedback on all transferred judgments enforce invariance in both directions. A direct rule rejecting transferred shoe support fails that test.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.transfer_iff",
+    "kind": "definition",
+    "term": "PhilLib.Nicod.Transfer",
+    "analysis": "Full transfer permits recasting a satisfied conditional as a direct positive instance. Mere contraposition would still miss the black shoe.",
+    "probes": [
+      "hk_black_shoe"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.shoe_strict",
+    "kind": "model",
+    "term": "PhilLib.Nicod.Direct",
+    "analysis": "The white shoe supplies a positive contrapositive instance without instantiating the original antecedent. A black raven ensures direct support is inhabited.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.two_rules",
+    "kind": "model",
+    "term": "PhilLib.Nicod.Transfer",
+    "analysis": "Distinct direct and total rules let the shoe count only after transfer. One-way extension preserves this difference.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Nicod.feedback_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Nicod.Extends",
+    "analysis": "Requiring the reverse extension pushes invariant support for a nonraven back into direct judgments. Without feedback the two rules can coexist.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.contraposition",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Law.holds",
+    "analysis": "The reverse step from the contrapositive uses classical double-negation elimination for the consequent. Equivalent material truth still allows different direct instances.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.invariant_implies_contrapositive",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Invariant",
+    "analysis": "Invariance applies to pointwise truth equivalents including the contrapositive. A rule tracking the presented attributes instead can fail the transfer.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.invariance_strict",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.matching",
+    "analysis": "Matching survives simultaneous negation and reversal of the two attributes. It withholds black-shoe support that full equivalence forces.",
+    "probes": [
+      "hk_black_shoe"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.material_characterization",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.ExcludesCounterexamples",
+    "analysis": "Positive support and invariance give a lower bound. Excluding counterexamples provides the upper bound by disallowing confirmation of an actual violation.",
+    "probes": [
+      "hk_permissive"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.pointwise_trilemma_iff",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Irrelevant",
+    "analysis": "A noninstance alone triggers the full clash because its conditional holds vacuously. The consequent can even hold on the entire domain.",
+    "probes": [
+      "hk_only_black"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.contraposition_trilemma_iff",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.ContrapositiveInvariant",
+    "analysis": "The weaker rule forces noninstance support only when the consequent also fails. A true consequent on every noninstance permits irrelevance under matching.",
+    "probes": [
+      "hk_only_black"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.trilemma_strict",
+    "kind": "model",
+    "term": "PhilLib.Ravens.matching",
+    "analysis": "A domain containing only black objects can have a nonraven but no positive instance of the contrapositive. The stronger invariance requirement still causes conflict.",
+    "probes": [
+      "hk_only_black"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.white_shoe_conflict",
+    "kind": "model",
+    "term": "PhilLib.Ravens.ravensBlack",
+    "analysis": "The white shoe is a noninstance positive for the contrapositive. Irrelevance can coexist with direct positivity once the invariance requirement is withdrawn.",
+    "probes": [
+      "hk_transfer_gap"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.opposed_updates",
+    "kind": "model",
+    "term": "PhilLib.Ravens.Admissible",
+    "analysis": "Admissibility establishes realizable cells in a two-object world. It imposes no association sign, while complementary increases on the same table still exclude one another.",
+    "probes": [
+      "hk_shoe_update"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.compatibility_iff_raises",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Agrees",
+    "analysis": "This compatibility test compares just the white shoe, already forced positive by invariance and positivity. At neutrality a direct rule can agree by dropping invariance.",
+    "probes": [
+      "hk_shoe_update"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.weak_profiles",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.extend",
+    "analysis": "Contraposition forces matched attributes, and exclusion rejects violations. The extension construction permits either choice on a noninstance with a true consequent.",
+    "probes": [
+      "hk_black_shoe"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.full_profiles",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.Full",
+    "analysis": "Full equivalence fixes even the black shoe by material satisfaction. The latitude available to matching disappears.",
+    "probes": [
+      "hk_black_shoe"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.weak_fit_iff",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.WeakFit",
+    "analysis": "All four observations share one population. A white raven is impossible under the hypothesis, leaving just the black raven and white shoe as compulsory increases.",
+    "probes": [
+      "hk_shoe_shift",
+      "hk_shoe_only"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.full_fit_iff",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.FullFit",
+    "analysis": "Full invariance adds the black shoe among required increases. At fixed row totals its support can be traded against the white shoe.",
+    "probes": [
+      "hk_shoe_shift"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.full_fit_strict",
+    "kind": "model",
+    "term": "PhilLib.Ravens.Scope.WeakFit",
+    "analysis": "Raven neutrality can coexist with positive white-shoe evidence if black shoes lose support. This gives weak fit while ruling out full fit.",
+    "probes": [
+      "hk_shoe_shift"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.weak_fit_strict",
+    "kind": "model",
+    "term": "PhilLib.Ravens.Scope.WeakFit",
+    "analysis": "Fitting the white shoe alone leaves black-raven support unconstrained. A population skewed toward white shoes can therefore defeat the weak package.",
+    "probes": [
+      "hk_shoe_only"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.balance_iff",
+    "kind": "field",
+    "term": "PhilLib.Ravens.Scope.Sample",
+    "analysis": "Four exhaustive columns with common row totals conserve the combined shoe frequency exactly when raven frequency is conserved. Individual shoe frequencies can move oppositely.",
+    "probes": [
+      "hk_shoe_shift"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.raven_positive",
+    "kind": "field",
+    "term": "PhilLib.Ravens.Scope.Sample",
+    "analysis": "The rival row gives white ravens strictly positive mass while the hypothesis excludes them. With zero mass the strict black-raven increase could collapse to equality.",
+    "probes": [
+      "hk_white_raven_mass"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.joint_neutrality",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.Neutral",
+    "analysis": "After fixing black-shoe frequency, the remaining balance equates raven neutrality with white-shoe neutrality. Fixing raven frequency alone still permits a shoe shift.",
+    "probes": [
+      "hk_shoe_shift"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.weak_independent",
+    "kind": "model",
+    "term": "PhilLib.Ravens.Scope.RavenNeutral",
+    "analysis": "A fixed raven proportion leaves two shoe categories free to exchange mass. Weak agreement can change while that proportion stays fixed.",
+    "probes": [
+      "hk_shoe_shift"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.full_conflict",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.FullFit",
+    "analysis": "Full fit requires both shoes to raise probability in the same population. Conserving their combined frequency blocks that pair of strict increases.",
+    "probes": [
+      "hk_shoe_shift"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.neutrality_strict",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.RavenOnly",
+    "analysis": "The positive profile identifies neither exact neutrality nor the sign of nonpositive changes. A disconfirming shoe can give the same set of positive observations.",
+    "probes": [
+      "hk_neutrality_deletion"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Ravens.Scope.neutrality_minimal",
+    "kind": "definition",
+    "term": "PhilLib.Ravens.Scope.Neutral",
+    "analysis": "The two deletion tests are relative to the stated pair of frequency constraints. Retaining either alone can allow the white shoe to raise probability.",
+    "probes": [
+      "hk_neutrality_deletion",
+      "hk_shoe_shift"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.StructureFit.fixed",
+    "kind": "definition",
+    "term": "PhilLib.Science.StructureFit.unchanged",
+    "analysis": "Identity is an allowed renaming and preserves the same witness on any question set. Excluding it could prevent this immediate embedding.",
+    "probes": [
+      "hk_renaming"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.StructureFit.closed_iff",
+    "kind": "definition",
+    "term": "PhilLib.Science.StructureFit.Closed",
+    "analysis": "Closure transports theory membership to the relabeled witness. The reversed theory fits after a swap yet cannot absorb that swap as a model of itself.",
+    "probes": [
+      "hk_renaming"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.StructureFit.observable",
+    "kind": "definition",
+    "term": "PhilLib.Science.StructureFit.Structural",
+    "analysis": "A single successful renaming and model cover all observable questions by restriction. Extending the same agreement to hidden loops can fail.",
+    "probes": [
+      "hk_loops"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.StructureFit.empirical_strict",
+    "kind": "model",
+    "term": "PhilLib.Science.StructureFit.swap",
+    "analysis": "The off-diagonal observation domain is invariant under swapping nodes. A label-sensitive theory can exploit that symmetry to fit only after renaming.",
+    "probes": [
+      "hk_renaming"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.StructureFit.incomparable",
+    "kind": "model",
+    "term": "PhilLib.Science.StructureFit.network",
+    "analysis": "A swap can repair observable labels while fixed-label agreement can ignore diagonal errors. These are independent ways the two demands can diverge.",
+    "probes": [
+      "hk_renaming",
+      "hk_loops"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Science.StructureFit.structural_strict",
+    "kind": "model",
+    "term": "PhilLib.Science.StructureFit.loopless",
+    "analysis": "The omitted diagonal hides a true loop. Relabeling cannot turn a loopless model into one that agrees there, although all observable edges can match.",
+    "probes": [
+      "hk_loops"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.arrow",
+    "kind": "field",
+    "term": "PhilLib.SocialChoice.Agenda",
+    "analysis": "The third distinct option lets decisiveness spread between pairs on unrestricted ballots. Binary unanimity with social ties satisfies the Arrow conditions without projection.",
+    "probes": [
+      "hk_binary_arrow"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.arrow_conflict",
+    "kind": "field",
+    "term": "PhilLib.SocialChoice.Agenda",
+    "analysis": "A designated voter realizes a projection, but the incompatibility needs the larger agenda. With two alternatives unanimity and nondictatorship coexist.",
+    "probes": [
+      "hk_binary_arrow"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.peaks_protect",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Peaks",
+    "analysis": "The common strict axis supplies a middle candidate on every triple. Without that shared axis even an ordered majority need not have any never-last candidate.",
+    "probes": [
+      "hk_no_axis"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.protected_order",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Protected",
+    "analysis": "Intersecting majorities in a trio make protection sufficient against triangles. All candidates can occur last on separate ballots without producing a cycle.",
+    "probes": [
+      "hk_no_axis"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.peaks_order",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.tally",
+    "analysis": "A common axis suffices for a transitive majority of three strict ballots. The converse fails even for three candidates ranked last by different voters.",
+    "probes": [
+      "hk_no_axis"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Condorcet.order_strict",
+    "kind": "field",
+    "term": "PhilLib.SocialChoice.Ballot",
+    "analysis": "Individual order is already certified in each ballot. Switching one ballot in the cyclic profile can restore social order while leaving all individual certificates intact.",
+    "probes": [
+      "hk_no_axis"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Condorcet.cycle_excluded",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.Condorcet.cyclic",
+    "analysis": "The original cycle excludes every common axis. Even after the cycle disappears a shared axis can still be impossible because every candidate comes last somewhere.",
+    "probes": [
+      "hk_no_axis"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.strict_iia_iff",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.PairIndependence",
+    "analysis": "Strict total ballots determine the reverse comparison from the forward bit on distinct candidates. A tie and a strict defeat have the same forward bit on weak ballots.",
+    "probes": [
+      "hk_tied_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.weak_iia",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.WeakBallot",
+    "analysis": "Tied reports make the reverse bit informative. A priority comparison can depend on that bit even while ignoring all other alternatives.",
+    "probes": [
+      "hk_tied_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.range_iff",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.RangeIs",
+    "analysis": "The agenda of three is imposed on attainable outcomes themselves. With just the two veto outcomes even choosing the top within the exact range can fail.",
+    "probes": [
+      "hk_binary_range"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.binary_exception",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.veto",
+    "analysis": "Either voter alone can secure true against the other by ranking it first. Thus neither voter controls the top throughout the attainable range.",
+    "probes": [
+      "hk_binary_range"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.strategy_monotone",
+    "kind": "field",
+    "term": "PhilLib.SocialChoice.Roll",
+    "analysis": "The proof switches reports one at a time over a covering list. A tail-dependent rule can ignore every unilateral change but switch after infinitely many improvements.",
+    "probes": [
+      "hk_infinite_roll"
+    ],
+    "lemmas": [
+      "PhilLib.SocialChoice.infinite_separation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.top_strategy",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.ChoosesTop",
+    "analysis": "The chosen voter's strict best outcome blocks a profitable change. A constant rule also blocks such changes without selecting any fixed person's global best.",
+    "probes": [
+      "hk_constant_choice",
+      "hk_monotone_reverse"
+    ],
+    "lemmas": [
+      "PhilLib.SocialChoice.strategy_iff_finite_changes",
+      "PhilLib.SocialChoice.strategy_of_monotone",
+      "PhilLib.SocialChoice.strategy_iff_monotone"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.gibbard",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Onto",
+    "analysis": "Onto choice and the agenda jointly guarantee at least three attainable outcomes. A constant choice defeats necessity without surjectivity and binary veto defeats it without the agenda.",
+    "probes": [
+      "hk_constant_choice",
+      "hk_binary_range"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.strategy_iff",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.MonotoneChoice",
+    "analysis": "The finite roll supports the forward direction. For the reverse implication a single intermediate ballot suffices even without surjectivity or a third candidate.",
+    "probes": [
+      "hk_monotone_reverse",
+      "hk_infinite_roll"
+    ],
+    "lemmas": [
+      "PhilLib.SocialChoice.strategy_iff_finite_changes",
+      "PhilLib.SocialChoice.strategy_of_monotone",
+      "PhilLib.SocialChoice.strategy_iff_monotone",
+      "PhilLib.SocialChoice.infinite_separation"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.manipulation",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Manipulable",
+    "analysis": "The existential profitable deviation follows classically from failure of strategy-proofness. A non-onto constant rule evades top choice yet never admits a gain.",
+    "probes": [
+      "hk_constant_choice"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Weak.dictatorship",
+    "kind": "field",
+    "term": "PhilLib.SocialChoice.Agenda",
+    "analysis": "A spare alternative transfers strict-profile decisiveness to tied reports while preserving both comparison bits. Binary unanimity leaves every voter nonbinding.",
+    "probes": [
+      "hk_binary_arrow"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Weak.projection",
+    "kind": "definition",
+    "term": "PhilLib.SocialChoice.Weak.Copies",
+    "analysis": "Copying a weak report transfers order and unanimity and uses only the forward bit for independence. Resolving ties by priority can require both bits.",
+    "probes": [
+      "hk_tied_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Weak.projection_strict",
+    "kind": "model",
+    "term": "PhilLib.SocialChoice.Weak.priority",
+    "analysis": "The priority rule respects strict victories but can decide an indifferent pair. The all-tied profile then rules out copying any voter.",
+    "probes": [
+      "hk_tied_bits"
+    ]
+  },
+  {
+    "theorem": "PhilLib.SocialChoice.Weak.conflict",
+    "kind": "field",
+    "term": "PhilLib.SocialChoice.Weak.Admissible",
+    "analysis": "The impossibility concerns binding strict comparisons, even allowing social tie breaking. Binary unanimity remains admissible with no voter binding.",
+    "probes": [
+      "hk_binary_arrow"
+    ]
+  }
+]

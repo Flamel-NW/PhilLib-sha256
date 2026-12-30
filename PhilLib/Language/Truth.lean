@@ -12,8 +12,11 @@ namespace PhilLib.Truth
 
 open Comparison ManyValued
 
+/-- A support value solves the self-denial equation if negation fixes it. -/
 def Liar (v : Value) := v.negate = v
+/-- Neither truth nor falsity receives support. -/
 def Gap (v : Value) := ¬ v.pos ∧ ¬ v.neg
+/-- Both truth and falsity receive support. -/
 def Glut (v : Value) := v.pos ∧ v.neg
 
 /-- Negation fixes a value precisely when the two support conditions agree. -/

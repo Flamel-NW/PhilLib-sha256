@@ -16,8 +16,10 @@ open Comparison ManyValued
 
 variable {W : Type}
 
+/-- Record universal truth and universal falsity across precisifications separately. -/
 def support (p : Intension W) : Value := ⟨Valid p, Valid (fun w => ¬ p w)⟩
 
+/-- Some precisifications affirm and others deny the sentence. -/
 def Borderline (p : Intension W) := (∃ w, p w) ∧ ∃ v, ¬ p v
 
 /-- Supervaluation forbids gluts provided at least one precisification exists. -/
@@ -32,11 +34,14 @@ theorem borderline_iff :
   intro p
   simp [Borderline, NoGap, support, Valid, and_comm]
 
+/-- Positive support requires either disjunct to have it. Negative support requires both to have it. -/
 def disjoin (x y : Value) : Value := ⟨x.pos ∨ y.pos, x.neg ∧ y.neg⟩
 
+/-- Combine the two support values before testing for positive support. -/
 def KleeneOr (pq : Intension W × Intension W) :=
   (disjoin (support pq.1) (support pq.2)).pos
 
+/-- Disjoin at each precisification before testing for universal truth. -/
 def SuperOr (pq : Intension W × Intension W) :=
   (support (fun w => pq.1 w ∨ pq.2 w)).pos
 

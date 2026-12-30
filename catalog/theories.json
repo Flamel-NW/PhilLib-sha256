@@ -1,0 +1,2497 @@
+{
+  "cdt": {
+    "discipline": "Decision",
+    "title": "Causal decision theory",
+    "aliases": [
+      "CDT"
+    ],
+    "groups": [
+      "PhilLib.Newcomb.statewise_gain",
+      "PhilLib.Newcomb.reversal_iff",
+      "PhilLib.Newcomb.recommendation_conflict",
+      "PhilLib.ConditionalChoice.natural",
+      "PhilLib.ConditionalChoice.mechanism_reversal",
+      "PhilLib.Newcomb.recommendation_conflict_iff",
+      "PhilLib.Newcomb.forecast_payoff",
+      "PhilLib.Newcomb.recover_forecast",
+      "PhilLib.Newcomb.correctness_value"
+    ],
+    "next": "Vary uncertainty over dependency hypotheses and allow state-sensitive utility in the intervention calculation."
+  },
+  "edt": {
+    "discipline": "Decision",
+    "title": "Evidential decision theory",
+    "aliases": [
+      "EDT"
+    ],
+    "groups": [
+      "PhilLib.Newcomb.evidential_one",
+      "PhilLib.Newcomb.reversal_iff",
+      "PhilLib.Newcomb.recommendation_conflict",
+      "PhilLib.ConditionalChoice.mass",
+      "PhilLib.ConditionalChoice.natural",
+      "PhilLib.Newcomb.recommendation_conflict_iff",
+      "PhilLib.Newcomb.forecast_payoff",
+      "PhilLib.Newcomb.recover_forecast",
+      "PhilLib.Newcomb.correctness_value"
+    ],
+    "next": "Model evidential conditioning on background information when both acts have imperfect support."
+  },
+  "agreement": {
+    "discipline": "Epistemology",
+    "title": "Aumann agreement",
+    "groups": [
+      "PhilLib.Agreement.mass_positive",
+      "PhilLib.Agreement.common_iff_all_levels",
+      "PhilLib.Agreement.Example.mutual_disagreement",
+      "PhilLib.Credence.mass_union",
+      "PhilLib.Credence.joint_mass",
+      "PhilLib.Agreement.Original.four_state",
+      "PhilLib.Standards.rate_roundtrip"
+    ],
+    "next": "Move beyond two agents with a positive integer prior."
+  },
+  "agm": {
+    "discipline": "Epistemology",
+    "title": "AGM belief change",
+    "aliases": [
+      "Alchourrón–Gärdenfors–Makinson"
+    ],
+    "groups": [
+      "PhilLib.BeliefRevision.harper_acceptance",
+      "PhilLib.BeliefRevision.ranked_levi_harper"
+    ],
+    "next": "Reconstruct the full postulate sets and their representation results for belief sets."
+  },
+  "ranked": {
+    "discipline": "Epistemology",
+    "title": "Ranked belief revision",
+    "groups": [
+      "PhilLib.BeliefRevision.ranked_success",
+      "PhilLib.BeliefRevision.restrict_selection",
+      "PhilLib.BeliefRevision.monotone_iff_flat",
+      "PhilLib.Defeasible.row",
+      "PhilLib.Defeasible.compatible_iff",
+      "PhilLib.Defeasible.smooth_regular",
+      "PhilLib.Defeasible.partial_smooth",
+      "PhilLib.Defeasible.rational_disjunctive",
+      "PhilLib.Interactions.ties_flat"
+    ],
+    "next": "Distinguish a one-step selection from an iterated ranking update."
+  },
+  "definability": {
+    "discipline": "Epistemology",
+    "title": "Knowledge defined in terms of belief",
+    "groups": [
+      "PhilLib.Epistemology.BeliefScope.lower_box",
+      "PhilLib.Epistemology.BeliefScope.awareness_iff",
+      "PhilLib.Epistemology.BeliefScope.lower_admissible",
+      "PhilLib.Epistemology.BeliefScope.reversed_conflict",
+      "PhilLib.Epistemology.BeliefScope.independent_of_split",
+      "PhilLib.Epistemology.BeliefScope.locality",
+      "PhilLib.Epistemology.BeliefScope.expresses_cell_iff",
+      "PhilLib.Epistemology.BeliefScope.reversed_conflict_iff"
+    ],
+    "next": "Compare implicit determination in a combined logic with truth on one frame."
+  },
+  "closure": {
+    "discipline": "Epistemology",
+    "title": "Epistemic closure",
+    "groups": [
+      "PhilLib.Epistemology.relevant_closed",
+      "PhilLib.Epistemology.relevant_iff_covered",
+      "PhilLib.Epistemology.tracking_closure_conflict",
+      "PhilLib.Tracking.Zoo.conclusion_believed",
+      "PhilLib.Skepticism.fixed_closed",
+      "PhilLib.Skepticism.Paddock.skeptical_argument",
+      "PhilLib.Armchair.reductio",
+      "PhilLib.Armchair.fixes_iff",
+      "PhilLib.Armchair.two_closed",
+      "PhilLib.FalseLemmas.least_basis"
+    ],
+    "next": "Model shifts in method and alternatives across an actual deduction."
+  },
+  "relevant": {
+    "discipline": "Epistemology",
+    "title": "Relevant alternatives",
+    "groups": [
+      "PhilLib.Epistemology.relevant_closed",
+      "PhilLib.Epistemology.relevant_iff_covered",
+      "PhilLib.Epistemology.tracking_closure_conflict",
+      "PhilLib.Gettier.jtb_of_knows",
+      "PhilLib.FalseLemmas.Job.relevant_iff",
+      "PhilLib.FalseLemmas.Barn.direct",
+      "PhilLib.FalseLemmas.augmentation_strict",
+      "PhilLib.Skepticism.fixed_closed",
+      "PhilLib.Skepticism.Paddock.admissible",
+      "PhilLib.FalseLemmas.Cities.three_inferences",
+      "PhilLib.FalseLemmas.Cities.knowledge_iff",
+      "PhilLib.FalseLemmas.Barn.cue_reduction",
+      "PhilLib.Gettier.knows_iff_box"
+    ],
+    "next": "Compare salience-based additions with contrast-dependent alternatives for individual propositions."
+  },
+  "jtb": {
+    "discipline": "Epistemology",
+    "title": "Justified true belief",
+    "aliases": [
+      "JTB"
+    ],
+    "groups": [
+      "PhilLib.Epistemology.relevant_closed",
+      "PhilLib.Gettier.jtb_of_knows",
+      "PhilLib.Gettier.Ford.false_lemma",
+      "PhilLib.FalseLemmas.clean_iff",
+      "PhilLib.FalseLemmas.Job.entailment",
+      "PhilLib.FalseLemmas.Job.relevant_iff",
+      "PhilLib.FalseLemmas.augmentation_strict",
+      "PhilLib.Language.SpeechActs.belief_felicity",
+      "PhilLib.Language.SpeechActs.knowledge_strict",
+      "PhilLib.FalseLemmas.step_jtb",
+      "PhilLib.FalseLemmas.Job.vary_count",
+      "PhilLib.FalseLemmas.Cities.three_inferences",
+      "PhilLib.FalseLemmas.Cities.knowledge_iff",
+      "PhilLib.FalseLemmas.least_basis",
+      "PhilLib.Gettier.knows_iff_box"
+    ],
+    "next": "Compare alternative accounts of propositional and doxastic justification in Case I."
+  },
+  "knowability": {
+    "discipline": "Epistemology",
+    "title": "Fitch knowability paradox",
+    "groups": [
+      "PhilLib.Epistemology.moore_unknowable",
+      "PhilLib.Epistemology.knowable_iff_omniscient",
+      "PhilLib.Interactions.fitch_collapse",
+      "PhilLib.PublicAnnouncement.success_learns",
+      "PhilLib.PublicAnnouncement.dynamic_static_iff",
+      "PhilLib.Epistemology.ignorance_implies_unknowable",
+      "PhilLib.Epistemology.ever_sound",
+      "PhilLib.RestrictedFitch.unrestricted",
+      "PhilLib.RestrictedFitch.complement",
+      "PhilLib.RestrictedFitch.learnable",
+      "PhilLib.Epistemology.FitchScope.distribute",
+      "PhilLib.Epistemology.FitchScope.bits_strict"
+    ],
+    "next": "Compare extensional weakening with structured propositions that distinguish necessarily equivalent presentations."
+  },
+  "epistemic": {
+    "discipline": "Epistemology",
+    "title": "Relational knowledge and belief",
+    "aliases": [
+      "Epistemic logic"
+    ],
+    "groups": [
+      "PhilLib.Epistemology.FrameScope.inclusion",
+      "PhilLib.Epistemology.FrameScope.small_agreement",
+      "PhilLib.Epistemology.of_reflexive",
+      "PhilLib.Epistemology.knowledge_belief_iff",
+      "PhilLib.Epistemology.collapse_iff",
+      "PhilLib.Epistemology.biased_kd45",
+      "PhilLib.Epistemology.boxAt_eq_iff"
+    ],
+    "next": "Extend to interacting agents with explicit object-language operators."
+  },
+  "pal": {
+    "discipline": "Epistemology",
+    "title": "Public announcement logic",
+    "aliases": [
+      "PAL"
+    ],
+    "groups": [
+      "PhilLib.PublicAnnouncement.seriality_iff_reflexive",
+      "PhilLib.PublicAnnouncement.reduction",
+      "PhilLib.PublicAnnouncement.persistent_implies_successful",
+      "PhilLib.PublicAnnouncement.moore_self_refuting",
+      "PhilLib.PublicAnnouncement.TwoWorlds.initial_s5",
+      "PhilLib.PublicAnnouncement.success_learns",
+      "PhilLib.PublicAnnouncement.dynamic_static_iff"
+    ],
+    "next": "Introduce syntax for nested announcements and test reduction laws."
+  },
+  "tracking": {
+    "discipline": "Epistemology",
+    "title": "Truth tracking",
+    "aliases": [
+      "Sensitivity and adherence"
+    ],
+    "groups": [
+      "PhilLib.Epistemology.tracking_closure_conflict",
+      "PhilLib.Tracking.belief_mp",
+      "PhilLib.Tracking.Zoo.zebra_entails",
+      "PhilLib.Tracking.Zoo.conclusion_believed",
+      "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+      "PhilLib.Skepticism.Paddock.skeptical_argument",
+      "PhilLib.MethodTracking.constant_iff",
+      "PhilLib.MethodTracking.safety",
+      "PhilLib.Language.BeliefContent.projected_iff"
+    ],
+    "next": "Compare multiple simultaneously operative methods and nontrivial adherence when a true antecedent admits several closest worlds."
+  },
+  "safety": {
+    "discipline": "Epistemology",
+    "title": "Safety",
+    "groups": [
+      "PhilLib.Tracking.belief_mp",
+      "PhilLib.Tracking.Zoo.zebra_not_safe_two",
+      "PhilLib.Virtue.normal_nearby",
+      "PhilLib.Virtue.trial_safe",
+      "PhilLib.MethodTracking.safety"
+    ],
+    "next": "Vary the probability of error within a specified basis and compare probabilistic and exceptionless nearby-world conditions."
+  },
+  "alternatives": {
+    "discipline": "Action",
+    "title": "Principle of alternative possibilities",
+    "aliases": [
+      "PAP"
+    ],
+    "groups": [
+      "PhilLib.Agency.frankfurt",
+      "PhilLib.Agency.pap_conflict",
+      "PhilLib.Interactions.ability_factivity",
+      "PhilLib.Histories.controller",
+      "PhilLib.Histories.source_strict",
+      "PhilLib.Agency.eligible_conflict_iff",
+      "PhilLib.Agency.missed_alarm_iff",
+      "PhilLib.Agency.standby_trilemma",
+      "PhilLib.Agency.attribution_iff"
+    ],
+    "next": "Specify decision histories and distinguish different kinds of ability."
+  },
+  "dilemmas": {
+    "discipline": "Ethics",
+    "title": "Moral dilemmas and agglomeration",
+    "groups": [
+      "PhilLib.Deontic.ability_iff",
+      "PhilLib.Deontic.box_agglomerates",
+      "PhilLib.Deontic.dyadic_tell",
+      "PhilLib.Deontic.control_iff"
+    ],
+    "next": "Compare conflicting obligations with prima facie duties and defeat."
+  },
+  "leximin": {
+    "discipline": "Ethics",
+    "title": "Leximin and priority to the worse off",
+    "groups": [
+      "PhilLib.Distribution.pareto_total",
+      "PhilLib.Distribution.fixed_sum",
+      "PhilLib.Distribution.leximin_transfer",
+      "PhilLib.Distribution.aligned_or_swap"
+    ],
+    "next": "Compare allocations beyond two persons, keeping rankings distinct from a theory of justice."
+  },
+  "prioritarian": {
+    "discipline": "Ethics",
+    "title": "Prioritarian evaluation",
+    "groups": [
+      "PhilLib.Distribution.leximin_transfer",
+      "PhilLib.Distribution.diminishing_iff_transfers",
+      "PhilLib.Distribution.aligned_or_swap"
+    ],
+    "next": "Extend discrete diminishing increments to a general welfare scale."
+  },
+  "liberal": {
+    "discipline": "Social",
+    "title": "Sen liberalism and Pareto",
+    "groups": [
+      "PhilLib.SocialChoice.Sen.same_constraints",
+      "PhilLib.SocialChoice.Sen.RightsScope.least_relation",
+      "PhilLib.SocialChoice.Sen.RightsScope.ranking_viable",
+      "PhilLib.SocialChoice.Sen.RightsScope.viable_safe",
+      "PhilLib.SocialChoice.Sen.RightsScope.trilemma_iff",
+      "PhilLib.Civic.decisive_independent"
+    ],
+    "next": "Generalize the two protected pairs and allow individual indifference."
+  },
+  "deontic": {
+    "discipline": "Ethics",
+    "title": "Monadic and dyadic obligation",
+    "groups": [
+      "PhilLib.Deontic.ability_iff",
+      "PhilLib.Deontic.no_ideal",
+      "PhilLib.Deontic.detach_iff",
+      "PhilLib.Deontic.dyadic_tell",
+      "PhilLib.Deontic.control_iff",
+      "PhilLib.Deontic.control_recovery"
+    ],
+    "next": "Develop a calculus of conditional obligation beyond the Chisholm case."
+  },
+  "total": {
+    "discipline": "Ethics",
+    "title": "Total utilitarian population ranking",
+    "groups": [
+      "PhilLib.Population.fixed_average",
+      "PhilLib.Population.total_addition",
+      "PhilLib.Population.larger_critical_total",
+      "PhilLib.Population.average_uniform",
+      "PhilLib.Population.two_average",
+      "PhilLib.Consequences.total_iff",
+      "PhilLib.Consequences.welfare_conflict",
+      "PhilLib.Population.critical_total_reversal_iff"
+    ],
+    "next": "Introduce negative well-being and identity across populations."
+  },
+  "average": {
+    "discipline": "Ethics",
+    "title": "Average utilitarian population ranking",
+    "groups": [
+      "PhilLib.Population.fixed_average",
+      "PhilLib.Population.total_addition",
+      "PhilLib.Population.larger_critical_total",
+      "PhilLib.Population.average_uniform",
+      "PhilLib.Consequences.total_iff",
+      "PhilLib.Consequences.welfare_conflict"
+    ],
+    "next": "Specify what happens for an empty population and compare richer utility scales."
+  },
+  "critical": {
+    "discipline": "Ethics",
+    "title": "Critical-level population ranking",
+    "groups": [
+      "PhilLib.Population.fixed_average",
+      "PhilLib.Population.total_addition",
+      "PhilLib.Population.larger_critical_total",
+      "PhilLib.Population.average_uniform",
+      "PhilLib.Population.critical_total_reversal_iff"
+    ],
+    "next": "Handle variable thresholds, negative lives and interpersonal comparisons."
+  },
+  "iia": {
+    "discipline": "Social",
+    "title": "Independence of irrelevant alternatives",
+    "aliases": [
+      "IIA"
+    ],
+    "groups": [
+      "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+      "PhilLib.SocialChoice.Sen.RightsScope.required_viable",
+      "PhilLib.SocialChoice.Sen.RightsScope.dissent_safe",
+      "PhilLib.SocialChoice.Sen.RightsScope.trilemma_iff",
+      "PhilLib.SocialChoice.strict_iia_iff",
+      "PhilLib.SocialChoice.Weak.restrict_rule",
+      "PhilLib.SocialChoice.Weak.projection"
+    ],
+    "next": "Vary the rights assignment and ballot domain before generalizing the rule."
+  },
+  "majority": {
+    "discipline": "Social",
+    "title": "Majority voting and the Condorcet cycle",
+    "groups": [
+      "PhilLib.SocialChoice.Sen.same_constraints",
+      "PhilLib.SocialChoice.StrictRanking.asym",
+      "PhilLib.SocialChoice.Condorcet.individual_orders",
+      "PhilLib.SocialChoice.peaks_protect",
+      "PhilLib.SocialChoice.Condorcet.order_strict",
+      "PhilLib.SocialChoice.Preference.asym_of_irrefl_trans"
+    ],
+    "next": "Compare odd electorates beyond three voters and single-peaked domains."
+  },
+  "presupposition": {
+    "discipline": "Language",
+    "title": "Presuppositional descriptions",
+    "groups": [
+      "PhilLib.Language.defined_iff",
+      "PhilLib.Language.Projection.weak_iff",
+      "PhilLib.Language.Projection.both_orders",
+      "PhilLib.Language.Projection.description_after",
+      "PhilLib.Language.Projection.strong_encode",
+      "PhilLib.Language.Projection.projection_iff",
+      "PhilLib.Language.Projection.update_conj",
+      "PhilLib.Language.ProjectionOrders.preserves",
+      "PhilLib.Language.ProjectionOrders.adaptive",
+      "PhilLib.Language.ProjectionOrders.uniform_strict"
+    ],
+    "next": "Compare projection through quantifiers and disjunction with local and global accommodation."
+  },
+  "scope": {
+    "discipline": "Language",
+    "title": "De re and de dicto descriptions",
+    "groups": [
+      "PhilLib.Language.Description.dicto_iff",
+      "PhilLib.Language.Character.descriptive_scope",
+      "PhilLib.Language.PartialDesignation.guarded_iff",
+      "PhilLib.Language.PartialDesignation.required_iff",
+      "PhilLib.Language.PartialDesignation.total_iff",
+      "PhilLib.Language.Description.single_test_iff_rigid"
+    ],
+    "next": "Allow nonexistence at particular worlds."
+  },
+  "rigid": {
+    "discipline": "Language",
+    "title": "Rigid designation",
+    "groups": [
+      "PhilLib.Language.Description.dicto_iff",
+      "PhilLib.Language.necessary_identity",
+      "PhilLib.Language.Character.speaker_constant",
+      "PhilLib.Language.Character.rigid_descriptive_copy",
+      "PhilLib.Language.Character.descriptive_scope",
+      "PhilLib.Language.Externalism.rigid_fixes",
+      "PhilLib.Language.PartialDesignation.guarded_iff",
+      "PhilLib.Language.PartialDesignation.required_iff",
+      "PhilLib.Language.PartialDesignation.total_iff",
+      "PhilLib.Language.Description.single_test_iff_rigid",
+      "PhilLib.Language.Designation.graph_iff",
+      "PhilLib.Language.Designation.stable_iff"
+    ],
+    "next": "Compare weak and strong rigidity when objects may be absent and names may lack denotations."
+  },
+  "sense": {
+    "discipline": "Language",
+    "title": "Sense and reference",
+    "groups": [
+      "PhilLib.Language.substitutable",
+      "PhilLib.Language.extensional_iff"
+    ],
+    "next": "Build a compositional semantics distinguishing sense from a recognition test."
+  },
+  "descriptions": {
+    "discipline": "Language",
+    "title": "Russellian descriptions",
+    "groups": [
+      "PhilLib.Language.defined_iff",
+      "PhilLib.Language.the_iff",
+      "PhilLib.Language.Monadic.no_rival_iff",
+      "PhilLib.Language.Monadic.scope_iff",
+      "PhilLib.Language.Monadic.intoFO_truth",
+      "PhilLib.Language.Transmission.descriptive_agreement",
+      "PhilLib.Language.Projection.description_after",
+      "PhilLib.Language.Projection.update_conj",
+      "PhilLib.Language.GodelSchmidt.common_history",
+      "PhilLib.Language.GodelSchmidt.description_iff",
+      "PhilLib.Language.GodelSchmidt.public_credit",
+      "PhilLib.Language.GodelSchmidt.fresh_naming_iff",
+      "PhilLib.Language.Designation.graph_iff"
+    ],
+    "next": "Embed open descriptions with relational restrictors and intervening quantifiers."
+  },
+  "liar": {
+    "discipline": "Language",
+    "title": "Liar paradox and semantic fixed points",
+    "groups": [
+      "PhilLib.Truth.fixed_iff",
+      "PhilLib.Truth.k3_iff",
+      "PhilLib.LTL.limit_dual",
+      "PhilLib.Language.FixedPointTruth.grounded_iff",
+      "PhilLib.Language.RevisionTruth.alternates",
+      "PhilLib.Language.RevisionTruth.report_delay"
+    ],
+    "next": "Move from one sentence equation to a compositional truth predicate."
+  },
+  "supervaluation": {
+    "discipline": "Language",
+    "title": "Supervaluationism",
+    "groups": [
+      "PhilLib.SemanticSupport.gap_iff",
+      "PhilLib.SemanticSupport.negated_support",
+      "PhilLib.Vagueness.consistent",
+      "PhilLib.Vagueness.kleene_implies_super",
+      "PhilLib.Vagueness.boundary"
+    ],
+    "next": "Add admissibility constraints and quantified vague predicates."
+  },
+  "sorites": {
+    "discipline": "Language",
+    "title": "Sorites arguments",
+    "groups": [
+      "PhilLib.Vagueness.boundary",
+      "PhilLib.Vagueness.sorites",
+      "PhilLib.Vagueness.uniform_strict"
+    ],
+    "next": "Add a knowledge relation over precisifications and test knowledge of a particular boundary."
+  },
+  "comparisons": {
+    "discipline": "Tools",
+    "title": "Semantic comparison of positions",
+    "groups": [
+      "PhilLib.Comparison.Implies.under",
+      "PhilLib.Comparison.not_impliesUnder_iff",
+      "PhilLib.Comparison.conflictUnder_iff",
+      "PhilLib.Comparison.Equivalent.eq",
+      "PhilLib.Comparison.Equivalent.pullback",
+      "PhilLib.Comparison.not_implies_iff",
+      "PhilLib.Comparison.Strict.compatible",
+      "PhilLib.Vagueness.sorites",
+      "PhilLib.Comparison.separation_iff_hits",
+      "PhilLib.Comparison.all_separations_iff",
+      "PhilLib.Comparison.transfer_pair",
+      "PhilLib.Semantics.Alignment.forward_iff",
+      "PhilLib.Semantics.Alignment.representable_iff",
+      "PhilLib.Preferences.complete_iff",
+      "PhilLib.Comparison.matrix_iff",
+      "PhilLib.Comparison.matrix_transfer",
+      "PhilLib.Comparison.Compatible.congr",
+      "PhilLib.Comparison.conflict_iff_of_instances",
+      "PhilLib.Comparison.universal_iff_subset",
+      "PhilLib.Comparison.MinimalConflict.pullback_iff",
+      "PhilLib.Comparison.CoversRegions.of_surjective",
+      "PhilLib.Semantics.Alignment.compare"
+    ],
+    "next": "Check explicit translation laws before comparing different carriers."
+  },
+  "determination": {
+    "discipline": "Tools",
+    "title": "Functional determination",
+    "groups": [
+      "PhilLib.Determines.refl",
+      "PhilLib.Determines.iff_factor",
+      "PhilLib.Language.extensional_iff",
+      "PhilLib.Evidence.standard_iff",
+      "PhilLib.Consequences.invariant",
+      "PhilLib.Histories.settled_iff",
+      "PhilLib.Comparison.transfer_pair",
+      "PhilLib.Semantics.Alignment.forward_iff",
+      "PhilLib.Semantics.Alignment.representable_iff",
+      "PhilLib.Comparison.matrix_transfer",
+      "PhilLib.Determines.pullback",
+      "PhilLib.Determines.not_iff",
+      "PhilLib.Predication.predicate_eq_iff",
+      "PhilLib.Predication.relation_iff",
+      "PhilLib.Identity.Spheres.no_invariant_representation",
+      "PhilLib.Evidence.evidentialist_box_iff"
+    ],
+    "next": "Distinguish exact recovery from probabilistic estimation."
+  },
+  "minimality": {
+    "discipline": "Tools",
+    "title": "Minimal premise families",
+    "groups": [
+      "PhilLib.Comparison.MinimalConflict.not_implies",
+      "PhilLib.Comparison.MinimalSufficient.sufficient_iff",
+      "PhilLib.Comparison.conflictUnder_iff_minimalConflict",
+      "PhilLib.Vagueness.sorites",
+      "PhilLib.Evil.removal",
+      "PhilLib.Comparison.separation_iff_hits",
+      "PhilLib.Comparison.minimalSufficient_pair_iff",
+      "PhilLib.Comparison.MinimalConflict.pullback_iff"
+    ],
+    "next": "Distinguish a supplied deletion certificate from a search for all explanations."
+  },
+  "normal": {
+    "discipline": "Logic",
+    "title": "Normal modal logic K",
+    "aliases": [
+      "K"
+    ],
+    "groups": [
+      "PhilLib.necessitate",
+      "PhilLib.Modal.eval_propositional",
+      "PhilLib.Modal.valid_T_iff",
+      "PhilLib.Modal.local_to_global",
+      "PhilLib.Modal.possible_iff",
+      "PhilLib.Modal.replay",
+      "PhilLib.Modal.k_kd",
+      "PhilLib.Tense.converse_iff",
+      "PhilLib.box_elim_iff_edge",
+      "PhilLib.diamond_mp"
+    ],
+    "next": "Prove completeness for an explicitly specified proof system."
+  },
+  "conditional": {
+    "discipline": "Logic",
+    "title": "Strict and variably strict conditionals",
+    "groups": [
+      "PhilLib.Counterfactual.universal_implies_ranked",
+      "PhilLib.Counterfactual.ThreeWorlds.centered",
+      "PhilLib.Counterfactual.ThreeWorlds.selected",
+      "PhilLib.CK.prop_eval",
+      "PhilLib.CK.id_iff",
+      "PhilLib.CK.selection_independence",
+      "PhilLib.Defeasible.row",
+      "PhilLib.Defeasible.partial_smooth",
+      "PhilLib.Closeness.defeats",
+      "PhilLib.Closeness.limit_iff",
+      "PhilLib.Closeness.no_minimum",
+      "PhilLib.Defeasible.rational_disjunctive",
+      "PhilLib.Interactions.ties_flat",
+      "PhilLib.Counterfactual.cemFor_iff",
+      "PhilLib.Counterfactual.cemFor_equivalent"
+    ],
+    "next": "Test alternative treatments of impossible antecedents when empty selection would give vacuous truth."
+  },
+  "stalnaker": {
+    "discipline": "Logic",
+    "title": "Single-selection counterfactuals",
+    "groups": [
+      "PhilLib.Counterfactual.cem_iff_atMostOne",
+      "PhilLib.Counterfactual.closest_nonempty",
+      "PhilLib.Counterfactual.ThreeWorlds.selected",
+      "PhilLib.Counterfactual.single_iff",
+      "PhilLib.Closeness.no_ties",
+      "PhilLib.Counterfactual.cemFor_iff",
+      "PhilLib.Counterfactual.cemFor_equivalent"
+    ],
+    "next": "Compare single selection with supervaluation over equally eligible tie breakers."
+  },
+  "lewis": {
+    "discipline": "Logic",
+    "title": "Closest-set counterfactuals",
+    "groups": [
+      "PhilLib.Counterfactual.cem_iff_atMostOne",
+      "PhilLib.Counterfactual.closest_nonempty",
+      "PhilLib.Counterfactual.ThreeWorlds.selected",
+      "PhilLib.Interactions.revision_conditional",
+      "PhilLib.Closeness.defeats",
+      "PhilLib.Closeness.limit_iff",
+      "PhilLib.Closeness.no_minimum",
+      "PhilLib.Closeness.no_ties",
+      "PhilLib.Interactions.ties_flat",
+      "PhilLib.Counterfactual.cemFor_iff",
+      "PhilLib.Counterfactual.cemFor_equivalent"
+    ],
+    "next": "Model systems of spheres without a limit assumption."
+  },
+  "frames": {
+    "discipline": "Logic",
+    "title": "Modal correspondence for D, T, B, 4 and 5",
+    "groups": [
+      "PhilLib.Frame.t_iff",
+      "PhilLib.Frame.s4_iff",
+      "PhilLib.Frame.collapse_iff",
+      "PhilLib.Modal.possible_iff",
+      "PhilLib.Modal.validates_iff",
+      "PhilLib.Modal.replay",
+      "PhilLib.Modal.k_kd",
+      "PhilLib.Counterpart.conjunction_iff",
+      "PhilLib.Frame.Reach.propagate",
+      "PhilLib.Quantified.equivalence_iff_return_if_inhabited"
+    ],
+    "next": "Give modal correspondence proofs for schemata with nested disjunctions and multiple letters."
+  },
+  "s4": {
+    "discipline": "Logic",
+    "title": "Reflexive transitive frames",
+    "aliases": [
+      "S4"
+    ],
+    "groups": [
+      "PhilLib.Frame.s4_iff",
+      "PhilLib.Frame.collapse_iff",
+      "PhilLib.Interactions.s5_s4",
+      "PhilLib.Epistemology.BeliefScope.lower_admissible",
+      "PhilLib.IPC.interior_atom",
+      "PhilLib.IPC.goedel_conservative",
+      "PhilLib.IPC.weak_convergence",
+      "PhilLib.Modal.validates_iff",
+      "PhilLib.Modal.k_kd"
+    ],
+    "next": "Investigate completeness for the specific K plus T and 4 Hilbert calculus."
+  },
+  "s5": {
+    "discipline": "Logic",
+    "title": "Equivalence frames",
+    "aliases": [
+      "S5"
+    ],
+    "groups": [
+      "PhilLib.Frame.s4_iff",
+      "PhilLib.Frame.collapse_iff",
+      "PhilLib.Interactions.s5_s4",
+      "PhilLib.Epistemology.FrameScope.inclusion",
+      "PhilLib.Epistemology.FrameScope.small_agreement",
+      "PhilLib.IPC.weak_convergence",
+      "PhilLib.Modal.validates_iff",
+      "PhilLib.Modal.k_kd",
+      "PhilLib.Worlds.singles_iff"
+    ],
+    "next": "Compare axiom bases T plus 5 and T plus 4 plus 5 at the level of derivations."
+  },
+  "kd45": {
+    "discipline": "Logic",
+    "title": "Serial transitive Euclidean frames",
+    "aliases": [
+      "KD45"
+    ],
+    "groups": [
+      "PhilLib.Epistemology.FrameScope.inclusion",
+      "PhilLib.Epistemology.FrameScope.small_agreement",
+      "PhilLib.Epistemology.collapse_iff",
+      "PhilLib.Epistemology.biased_kd45",
+      "PhilLib.Interactions.s5_s4",
+      "PhilLib.Modal.validates_iff",
+      "PhilLib.Modal.k_kd"
+    ],
+    "next": "Compare interacting agents and belief revision with static single-agent KD45 derivations."
+  },
+  "fde": {
+    "discipline": "Logic",
+    "title": "First-degree entailment",
+    "aliases": [
+      "FDE"
+    ],
+    "groups": [
+      "PhilLib.SemanticSupport.gap_iff",
+      "PhilLib.SemanticSupport.negated_support",
+      "PhilLib.ManyValued.noGlut_eval",
+      "PhilLib.ManyValued.explosion_of_noGlut",
+      "PhilLib.ManyValued.explosion_iff",
+      "PhilLib.ManyValued.identity",
+      "PhilLib.ManyValued.fde_strict_intersection",
+      "PhilLib.ManyValued.local_detach",
+      "PhilLib.ManyValued.premise_inclusion",
+      "PhilLib.Relevance.signed_truth",
+      "PhilLib.MixedStandards.closed",
+      "PhilLib.ManyValued.supports_iff",
+      "PhilLib.ManyValued.exclusion_iff",
+      "PhilLib.ManyValued.all_glut",
+      "PhilLib.ManyValued.two_letter_explosion"
+    ],
+    "next": "Compare the exact connective fragment to a sequent calculus."
+  },
+  "k3": {
+    "discipline": "Logic",
+    "title": "Strong Kleene logic",
+    "aliases": [
+      "K3"
+    ],
+    "groups": [
+      "PhilLib.Truth.fixed_iff",
+      "PhilLib.Truth.k3_iff",
+      "PhilLib.ManyValued.noGlut_eval",
+      "PhilLib.ManyValued.explosion_of_noGlut",
+      "PhilLib.ManyValued.explosion_iff",
+      "PhilLib.ManyValued.identity",
+      "PhilLib.ManyValued.fde_strict_intersection",
+      "PhilLib.FO.Free.consistent_atom",
+      "PhilLib.ManyValued.local_detach",
+      "PhilLib.Language.FixedPointTruth.Refines.refl",
+      "PhilLib.Language.FixedPointTruth.grounded_iff",
+      "PhilLib.MixedStandards.strict_iff",
+      "PhilLib.MixedStandards.st_iff",
+      "PhilLib.Language.FixedPointTruth.fixed_on_grounded",
+      "PhilLib.ManyValued.supports_iff",
+      "PhilLib.ManyValued.exclusion_iff",
+      "PhilLib.ManyValued.all_glut",
+      "PhilLib.ManyValued.two_letter_explosion"
+    ],
+    "next": "Test extensions with implication and a truth predicate."
+  },
+  "lp": {
+    "discipline": "Logic",
+    "title": "Logic of Paradox",
+    "aliases": [
+      "LP"
+    ],
+    "groups": [
+      "PhilLib.Truth.fixed_iff",
+      "PhilLib.Truth.k3_iff",
+      "PhilLib.ManyValued.noGlut_eval",
+      "PhilLib.ManyValued.explosion_of_noGlut",
+      "PhilLib.ManyValued.explosion_iff",
+      "PhilLib.ManyValued.identity",
+      "PhilLib.ManyValued.fde_strict_intersection",
+      "PhilLib.ManyValued.local_detach",
+      "PhilLib.ManyValued.premise_inclusion",
+      "PhilLib.MixedStandards.strict_iff",
+      "PhilLib.MixedStandards.st_iff",
+      "PhilLib.MixedStandards.closed",
+      "PhilLib.ManyValued.supports_iff",
+      "PhilLib.ManyValued.exclusion_iff",
+      "PhilLib.ManyValued.all_glut",
+      "PhilLib.ManyValued.two_letter_explosion"
+    ],
+    "next": "Compare a detachable primitive implication to the material connective and test which classical sequents survive."
+  },
+  "classical": {
+    "discipline": "Logic",
+    "title": "Classical propositional semantics",
+    "aliases": [
+      "Classical propositional logic"
+    ],
+    "groups": [
+      "PhilLib.ManyValued.noGlut_eval",
+      "PhilLib.ManyValued.explosion_of_noGlut",
+      "PhilLib.ManyValued.explosion_iff",
+      "PhilLib.ManyValued.identity",
+      "PhilLib.ManyValued.fde_strict_intersection",
+      "PhilLib.Modal.eval_propositional",
+      "PhilLib.IPC.em_dne",
+      "PhilLib.IPC.classical_strict",
+      "PhilLib.Relevance.material",
+      "PhilLib.MixedStandards.st_iff",
+      "PhilLib.ManyValued.supports_iff",
+      "PhilLib.ManyValued.exclusion_iff",
+      "PhilLib.ManyValued.all_glut",
+      "PhilLib.ManyValued.two_letter_explosion"
+    ],
+    "next": "Separate the currently embedded fragment from a full proof theory."
+  },
+  "quantified": {
+    "discipline": "Logic",
+    "title": "Quantified modal logic",
+    "aliases": [
+      "Barcan formulas"
+    ],
+    "groups": [
+      "PhilLib.Quantified.barcan_iff",
+      "PhilLib.Quantified.symmetric_equivalence",
+      "PhilLib.Inventory.all_iff",
+      "PhilLib.Inventory.global_iff",
+      "PhilLib.Quantified.equivalence_iff_return",
+      "PhilLib.Quantified.equivalence_iff_return_if_inhabited"
+    ],
+    "next": "Add syntax for quantification across worlds and explicit assignments."
+  },
+  "branching": {
+    "discipline": "Logic",
+    "title": "Branching time and future contingents",
+    "groups": [
+      "PhilLib.Time.future_em_equivalent_intersection",
+      "PhilLib.Time.possible_iff",
+      "PhilLib.Time.determinacy_equivalent_collapse",
+      "PhilLib.Time.Examples.delayed_open",
+      "PhilLib.Time.Examples.determinacy_strict_excludedMiddle",
+      "PhilLib.Tense.lin_iff",
+      "PhilLib.Time.during_followedBy",
+      "PhilLib.Time.during_map_iff"
+    ],
+    "next": "Compare history selection and tree axioms in richer temporal languages."
+  },
+  "atomism": {
+    "discipline": "Metaphysics",
+    "title": "Mereological atomism and gunk",
+    "groups": [
+      "PhilLib.Mereology.proper_strict",
+      "PhilLib.Mereology.gunk_iff_no_atom",
+      "PhilLib.Mereology.discrete",
+      "PhilLib.Mereology.Regions.order",
+      "PhilLib.Mereology.Regions.descending",
+      "PhilLib.Mereology.BinaryParts.order",
+      "PhilLib.Mereology.BinaryParts.supplemented_conflict"
+    ],
+    "next": "Investigate mixed regions and stronger composition axioms."
+  },
+  "but-for": {
+    "discipline": "Metaphysics",
+    "title": "Counterfactual dependence",
+    "aliases": [
+      "But-for causation"
+    ],
+    "groups": [
+      "PhilLib.Causation.butFor_equivalent_intervention",
+      "PhilLib.Causation.interventions_differ",
+      "PhilLib.Causation.overdetermination_verdict",
+      "PhilLib.Causation.Examples.butFor_strict_contingent",
+      "PhilLib.CauseMembership.part_iff",
+      "PhilLib.CauseMembership.binary_iff"
+    ],
+    "next": "Replace the two-input response function with structured causal graphs."
+  },
+  "contingency": {
+    "discipline": "Metaphysics",
+    "title": "Causation under contingencies",
+    "groups": [
+      "PhilLib.Causation.butFor_equivalent_intervention",
+      "PhilLib.Causation.interventions_differ",
+      "PhilLib.Causation.overdetermination_verdict",
+      "PhilLib.Causation.Examples.butFor_strict_contingent",
+      "PhilLib.CauseMembership.part_iff",
+      "PhilLib.CauseMembership.binary_iff"
+    ],
+    "next": "Check actual-value restrictions and minimality in full structural models."
+  },
+  "grounding": {
+    "discipline": "Metaphysics",
+    "title": "Grounding and fundamentality",
+    "groups": [
+      "PhilLib.Grounding.asymmetry",
+      "PhilLib.Grounding.regress_strict",
+      "PhilLib.Grounding.descent",
+      "PhilLib.Cosmological.psr_iff",
+      "PhilLib.Cosmological.earlier_founded",
+      "PhilLib.Grounding.ladder_strict",
+      "PhilLib.Grounding.founded_strict"
+    ],
+    "next": "Compare plural full grounds, well-founded descent and mere reachability of a fundamental ground."
+  },
+  "indiscernibles": {
+    "discipline": "Metaphysics",
+    "title": "Identity of indiscernibles",
+    "aliases": [
+      "PII"
+    ],
+    "groups": [
+      "PhilLib.Identity.leibniz",
+      "PhilLib.Identity.pii_of_thisnesses",
+      "PhilLib.Identity.invariant_pii_equivalent_rigidity",
+      "PhilLib.Identity.Spheres.exchange",
+      "PhilLib.Identity.Spheres.pii_strict_leibniz",
+      "PhilLib.Constitution.historical_iff",
+      "PhilLib.Qualities.instantiates_iff",
+      "PhilLib.Qualities.particular_implies",
+      "PhilLib.Qualities.replica_failure",
+      "PhilLib.Nominalism.maximal_iff",
+      "PhilLib.Substance.profile_iff",
+      "PhilLib.Predication.predicate_eq_iff",
+      "PhilLib.Identity.Spheres.no_invariant_representation"
+    ],
+    "next": "Specify admissible qualitative properties in richer relational languages."
+  },
+  "mereology": {
+    "discipline": "Metaphysics",
+    "title": "Classical mereology and supplementation",
+    "groups": [
+      "PhilLib.Mereology.weak_of_strong",
+      "PhilLib.Mereology.extensionality",
+      "PhilLib.Mereology.Regions.order",
+      "PhilLib.Mereology.recover_iff",
+      "PhilLib.Mereology.BinaryParts.order",
+      "PhilLib.Mereology.BinaryParts.supplemented_conflict"
+    ],
+    "next": "Test existence for arbitrary nonempty pluralities in atomistic and atomless models."
+  },
+  "continuity": {
+    "discipline": "Metaphysics",
+    "title": "Psychological continuity",
+    "groups": [
+      "PhilLib.PersonalIdentity.continuous_transitive",
+      "PhilLib.PersonalIdentity.DelayedSplit.forward",
+      "PhilLib.PersonalIdentity.memory_strict",
+      "PhilLib.PersonalIdentity.FissionScope.Walk.equal",
+      "PhilLib.PersonalIdentity.FissionScope.fits_iff",
+      "PhilLib.Theseus.one_at_a_time",
+      "PhilLib.Theseus.disjoint_hulls",
+      "PhilLib.Theseus.service_model",
+      "PhilLib.Theseus.reassembly_trilemma"
+    ],
+    "next": "Separate memory evidence, causal inheritance and the identity criterion."
+  },
+  "nonbranching": {
+    "discipline": "Metaphysics",
+    "title": "Nonbranching criteria for persistence",
+    "groups": [
+      "PhilLib.PersonalIdentity.FissionScope.fits_local",
+      "PhilLib.PersonalIdentity.FissionScope.adjacent_forward",
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.forward",
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.joint_iff",
+      "PhilLib.PersonalIdentity.FissionScope.Delayed.fits_unique",
+      "PhilLib.PersonalIdentity.FissionScope.Skipped.incomplete",
+      "PhilLib.PersonalIdentity.FissionScope.four_needed",
+      "PhilLib.PersonalIdentity.excludes_fission",
+      "PhilLib.PersonalIdentity.Split.branches",
+      "PhilLib.PersonalIdentity.Fusion.no_split_insufficient",
+      "PhilLib.PersonalIdentity.DelayedSplit.local_failure"
+    ],
+    "next": "Examine multiple occupancy and alternatives to one stage per date."
+  },
+  "individual": {
+    "discipline": "Mind",
+    "title": "Weak and strong supervenience",
+    "groups": [
+      "PhilLib.Supervenience.weak_of_strong",
+      "PhilLib.Supervenience.intermediate_of_isomorphic",
+      "PhilLib.MindBody.transfer",
+      "PhilLib.Machine.functional_strong",
+      "PhilLib.Supervenience.classify_weak",
+      "PhilLib.Supervenience.collapse_iff",
+      "PhilLib.Supervenience.variable_labels"
+    ],
+    "next": "Distinguish determination of profiles from reduction or realization."
+  },
+  "global": {
+    "discipline": "Mind",
+    "title": "Global supervenience",
+    "groups": [
+      "PhilLib.Supervenience.intermediate_of_isomorphic",
+      "PhilLib.Supervenience.Profile.weak_global_independent",
+      "PhilLib.Supervenience.Profile.individual_strict_invariant",
+      "PhilLib.Supervenience.Profile.invariant_strict_shared"
+    ],
+    "next": "Allow varying individual domains and relational properties."
+  },
+  "hume": {
+    "discipline": "Mathematics",
+    "title": "Hume's Principle",
+    "groups": [
+      "PhilLib.Abstraction.equinumerous_equivalence",
+      "PhilLib.Abstraction.determines_iff",
+      "PhilLib.Abstraction.extensional_model",
+      "PhilLib.Abstraction.criterion_conflict",
+      "PhilLib.FregeStep.remove",
+      "PhilLib.FregeStep.extend_inverse"
+    ],
+    "next": "Develop arithmetic consequences and distinguish same-domain from external quotients."
+  },
+  "extensions": {
+    "discipline": "Mathematics",
+    "title": "Basic Law V and the diagonal objection",
+    "groups": [
+      "PhilLib.Abstraction.no_basicLawV",
+      "PhilLib.Abstraction.extensional_model",
+      "PhilLib.Abstraction.criterion_conflict"
+    ],
+    "next": "Compare restricted comprehension and typed extension operators."
+  },
+  "ontological": {
+    "discipline": "Religion",
+    "title": "Modal ontological arguments",
+    "groups": [
+      "PhilLib.Ontological.actual_iff_symmetric",
+      "PhilLib.Ontological.local_of_stable",
+      "PhilLib.Ontological.stable_forward",
+      "PhilLib.Ontological.premises_conflict",
+      "PhilLib.Ontological.stable_along"
+    ],
+    "next": "Formalize the attributed predicates and axioms of specific arguments separately."
+  },
+  "bayesian": {
+    "discipline": "Science",
+    "title": "Bayesian relevance confirmation",
+    "groups": [
+      "PhilLib.Confirmation.raises_iff",
+      "PhilLib.Confirmation.prediction_strict",
+      "PhilLib.Confirmation.complement_conflict",
+      "PhilLib.Ravens.Scope.realizable_cells",
+      "PhilLib.Ravens.Scope.nonblack_predicts",
+      "PhilLib.Ravens.cells_realized",
+      "PhilLib.Ravens.compatibility_iff_raises",
+      "PhilLib.Design.odds",
+      "PhilLib.Design.evidence_iff",
+      "PhilLib.Evil.against_iff",
+      "PhilLib.Evil.pooled_iff",
+      "PhilLib.Evil.contest_iff",
+      "PhilLib.Nicod.white_shoe_conflict_iff"
+    ],
+    "next": "Extend finite counts to a probability space and distinguish confirmation measures."
+  },
+  "identification": {
+    "discipline": "Science",
+    "title": "Identification of causal responses",
+    "groups": [
+      "PhilLib.Identification.observation_s5",
+      "PhilLib.Identification.refinement_equivalent_knowledge",
+      "PhilLib.Identification.direct_ignorance",
+      "PhilLib.Identification.strong_equivalent_known",
+      "PhilLib.Science.consistency",
+      "PhilLib.Science.identified",
+      "PhilLib.Explanation.records",
+      "PhilLib.Science.Graph.direct_iff",
+      "PhilLib.Science.Graph.edges_independent",
+      "PhilLib.Science.Graph.overlap_sufficient",
+      "PhilLib.ConditionalChoice.mechanism_reversal",
+      "PhilLib.Science.Mediation.reduced_iff",
+      "PhilLib.Science.Mediation.independent",
+      "PhilLib.Science.Mediation.effects_of_subsingleton"
+    ],
+    "next": "Treat heterogeneous effects, sampling and uncertainty."
+  },
+  "nicod": {
+    "discipline": "Science",
+    "title": "Positive-instance confirmation",
+    "aliases": [
+      "Nicod criterion"
+    ],
+    "groups": [
+      "PhilLib.Ravens.Scope.extend_weak",
+      "PhilLib.Ravens.Scope.weak_fit_iff",
+      "PhilLib.Ravens.contraposition",
+      "PhilLib.Ravens.matching_properties",
+      "PhilLib.Ravens.white_shoe_conflict",
+      "PhilLib.Nicod.extensive",
+      "PhilLib.Nicod.strict",
+      "PhilLib.Nicod.white_shoe_conflict_iff"
+    ],
+    "next": "Compare contraposition-only transfer with mediated support through non-equivalent probabilistically related laws."
+  },
+  "hempel": {
+    "discipline": "Science",
+    "title": "Hempel's paradox of confirmation",
+    "aliases": [
+      "Raven paradox"
+    ],
+    "groups": [
+      "PhilLib.Ravens.Scope.extend_weak",
+      "PhilLib.Ravens.Scope.realizable_cells",
+      "PhilLib.Ravens.Scope.weak_fit_iff",
+      "PhilLib.Ravens.Scope.balance_iff",
+      "PhilLib.Ravens.Scope.weak_independent",
+      "PhilLib.Ravens.Scope.neutrality_strict",
+      "PhilLib.Ravens.Scope.nonblack_predicts",
+      "PhilLib.Ravens.contraposition",
+      "PhilLib.Ravens.matching_properties",
+      "PhilLib.Ravens.support_of_satisfaction",
+      "PhilLib.Ravens.pointwise_trilemma",
+      "PhilLib.Ravens.contraposition_trilemma",
+      "PhilLib.Ravens.white_shoe_conflict",
+      "PhilLib.Ravens.cells_realized",
+      "PhilLib.Ravens.compatibility_iff_raises",
+      "PhilLib.Nicod.extensive",
+      "PhilLib.Nicod.strict",
+      "PhilLib.Nicod.white_shoe_conflict_iff"
+    ],
+    "next": "Compare linguistic equivalence across interpretations with pointwise agreement."
+  },
+  "consequence": {
+    "discipline": "Tools",
+    "title": "Semantic consequence and deduction",
+    "groups": [
+      "PhilLib.Semantics.premise",
+      "PhilLib.Semantics.weaken",
+      "PhilLib.Semantics.Sound.refute",
+      "PhilLib.Modal.local_strict",
+      "PhilLib.FormalGame.explosion_iff",
+      "PhilLib.Semantics.Alignment.join_forward",
+      "PhilLib.ManyValued.supports_iff",
+      "PhilLib.ManyValued.two_letter_explosion"
+    ],
+    "next": "Prove soundness and completeness separately for each concrete calculus."
+  },
+  "translations": {
+    "discipline": "Tools",
+    "title": "Theory interpretation and conservativity",
+    "groups": [
+      "PhilLib.Semantics.Translation.models_image",
+      "PhilLib.Semantics.Translation.relative_satisfiability",
+      "PhilLib.Semantics.Translation.conservative_of_expansions",
+      "PhilLib.Modal.fresh_iff",
+      "PhilLib.Semantics.Translation.conservative_iff",
+      "PhilLib.Comparison.all_separations_iff",
+      "PhilLib.Semantics.Alignment.join_forward",
+      "PhilLib.Semantics.Alignment.compare"
+    ],
+    "next": "Check the model expansion condition for each new vocabulary and set of axioms."
+  },
+  "modal-maps": {
+    "discipline": "Logic",
+    "title": "Modal substitution and bounded morphisms",
+    "groups": [
+      "PhilLib.Modal.local_to_global",
+      "PhilLib.Modal.substitution",
+      "PhilLib.Modal.BoundedMap.local_iff",
+      "PhilLib.Modal.local_strict",
+      "PhilLib.Modal.fresh_iff",
+      "PhilLib.Modal.image_iff"
+    ],
+    "next": "Characterize when a proper image reflects global consequence in a fixed vocabulary."
+  },
+  "monadic": {
+    "discipline": "Logic",
+    "title": "Monadic quantification with equality",
+    "groups": [
+      "PhilLib.Language.Monadic.rename_eval",
+      "PhilLib.Language.Monadic.no_rival_iff",
+      "PhilLib.Language.Monadic.scope_iff",
+      "PhilLib.FO.value_replace",
+      "PhilLib.Language.Monadic.intoFO_truth"
+    ],
+    "next": "Add quantifiers to descriptions with open parameters and verify scope through multiple embeddings."
+  },
+  "first-order": {
+    "discipline": "Logic",
+    "title": "First-order logic",
+    "groups": [
+      "PhilLib.FO.all_iff",
+      "PhilLib.FO.value_replace",
+      "PhilLib.FO.substitutivity",
+      "PhilLib.FO.Free.ui_iff",
+      "PhilLib.Language.Monadic.intoFO_truth",
+      "PhilLib.Language.Monadic.orders"
+    ],
+    "next": "Connect derivations with equality and quantifier rules to satisfaction on nonempty carriers."
+  },
+  "intuitionistic": {
+    "discipline": "Logic",
+    "title": "Intuitionistic logic",
+    "groups": [
+      "PhilLib.IPC.persistence",
+      "PhilLib.IPC.em_dne",
+      "PhilLib.IPC.prelinearity_iff",
+      "PhilLib.IPC.classical_strict",
+      "PhilLib.IPC.interior_atom",
+      "PhilLib.IPC.goedel_conservative",
+      "PhilLib.IPC.weak_convergence"
+    ],
+    "next": "Compare intuitionistic natural deduction with persistent forcing and investigate completeness."
+  },
+  "relevance": {
+    "discipline": "Logic",
+    "title": "Relevance logic",
+    "groups": [
+      "PhilLib.Relevance.normal_iff",
+      "PhilLib.Relevance.twin_pattern",
+      "PhilLib.Relevance.material",
+      "PhilLib.Relevance.signed_truth"
+    ],
+    "next": "Develop a proof system for B and compare additional frame conditions for stronger relevant logics such as R."
+  },
+  "free": {
+    "discipline": "Logic",
+    "title": "Free logic",
+    "groups": [
+      "PhilLib.FO.Free.consistent_atom",
+      "PhilLib.FO.Free.negative_identity",
+      "PhilLib.FO.Free.ui_iff"
+    ],
+    "next": "Compare strict, neutral and positive substitution with partial functions and a primitive existence predicate."
+  },
+  "linear-time": {
+    "discipline": "Logic",
+    "title": "Linear temporal logic",
+    "groups": [
+      "PhilLib.LTL.trace_ext",
+      "PhilLib.LTL.until_step",
+      "PhilLib.LTL.prior_eventually",
+      "PhilLib.LTL.finite_limit",
+      "PhilLib.LTL.limit_dual",
+      "PhilLib.LTL.finite_endpoint",
+      "PhilLib.Time.during_followedBy"
+    ],
+    "next": "Compare trace equivalence under stuttering with equivalence in the fragment without next."
+  },
+  "prior": {
+    "discipline": "Logic",
+    "title": "Prior tense logic",
+    "groups": [
+      "PhilLib.Tense.converse_iff",
+      "PhilLib.Tense.collapse_iff",
+      "PhilLib.Tense.lin_iff",
+      "PhilLib.LTL.prior_eventually",
+      "PhilLib.Tense.ever_iff",
+      "PhilLib.Tense.isolated_exchange"
+    ],
+    "next": "Relate temporal formulas to a first-order translation and test completeness for the specified calculus."
+  },
+  "conditional-calculi": {
+    "discipline": "Logic",
+    "title": "Conditional proof systems",
+    "groups": [
+      "PhilLib.CK.prop_eval",
+      "PhilLib.CK.id_iff",
+      "PhilLib.CK.selection_independence",
+      "PhilLib.Defeasible.row",
+      "PhilLib.Defeasible.compatible_iff",
+      "PhilLib.Defeasible.smooth_regular",
+      "PhilLib.Defeasible.partial_smooth",
+      "PhilLib.Defeasible.rational_disjunctive"
+    ],
+    "next": "Compare CK extensions using conditional excluded middle and conditional strengthening with syntactic completeness."
+  },
+  "paraconsistent": {
+    "discipline": "Logic",
+    "title": "Paraconsistent consequence",
+    "groups": [
+      "PhilLib.ManyValued.local_detach",
+      "PhilLib.ManyValued.premise_inclusion",
+      "PhilLib.Relevance.signed_truth",
+      "PhilLib.MixedStandards.closed"
+    ],
+    "next": "Compare material implication with a primitive detachable connective and explicit consistency operators."
+  },
+  "false-lemmas": {
+    "discipline": "Epistemology",
+    "title": "No false lemmas",
+    "groups": [
+      "PhilLib.FalseLemmas.clean_iff",
+      "PhilLib.FalseLemmas.Job.entailment",
+      "PhilLib.FalseLemmas.Barn.direct",
+      "PhilLib.FalseLemmas.augmentation_strict",
+      "PhilLib.FalseLemmas.step_jtb",
+      "PhilLib.FalseLemmas.Job.vary_count"
+    ],
+    "next": "Separate all used premises from indispensable premises and test redundant false support."
+  },
+  "causal-knowledge": {
+    "discipline": "Epistemology",
+    "title": "Causal theory of knowledge",
+    "groups": [
+      "PhilLib.CausalKnowledge.Path.append",
+      "PhilLib.CausalKnowledge.from_fact",
+      "PhilLib.CausalKnowledge.report_bare",
+      "PhilLib.CausalKnowledge.prediction_fork"
+    ],
+    "next": "Compare fork and directed explanations with causal overdetermination and inferential reconstruction of rival routes."
+  },
+  "reliabilism": {
+    "discipline": "Epistemology",
+    "title": "Process reliabilism",
+    "groups": [
+      "PhilLib.Reliability.lower_cutoff",
+      "PhilLib.Reliability.all_cutoffs_iff",
+      "PhilLib.Reliability.demon_conflict",
+      "PhilLib.Testimony.hybrid_independent",
+      "PhilLib.InferenceReliability.all_true",
+      "PhilLib.InferenceReliability.supported_strict",
+      "PhilLib.FalseLemmas.Barn.cue_reduction",
+      "PhilLib.Standards.extension_iff",
+      "PhilLib.Standards.all_cutoffs_iff",
+      "PhilLib.Standards.rate_roundtrip"
+    ],
+    "next": "Represent a chain of belief-dependent processes and compare recursively justified inputs with defeat-sensitive versions."
+  },
+  "virtue": {
+    "discipline": "Epistemology",
+    "title": "Virtue epistemology",
+    "groups": [
+      "PhilLib.Virtue.adroit_accurate",
+      "PhilLib.Virtue.normal_nearby",
+      "PhilLib.Virtue.trial_adroit",
+      "PhilLib.Virtue.trial_safe",
+      "PhilLib.Virtue.reflective_strict"
+    ],
+    "next": "Replace binary competence with graded risk and compare higher-order aptness under changing normal conditions."
+  },
+  "knowledge-first": {
+    "discipline": "Epistemology",
+    "title": "Knowledge-first epistemology",
+    "groups": [
+      "PhilLib.Evidence.identity_iff",
+      "PhilLib.Evidence.pair_twins",
+      "PhilLib.Evidence.external_verdict",
+      "PhilLib.Evidence.base_iff"
+    ],
+    "next": "Compare evidence as knowledge with principles about knowing one’s own evidence."
+  },
+  "internalism": {
+    "discipline": "Epistemology",
+    "title": "Epistemic internalism",
+    "groups": [
+      "PhilLib.Reliability.divergence_iff",
+      "PhilLib.Reliability.all_cutoffs_iff",
+      "PhilLib.Reliability.demon_conflict",
+      "PhilLib.Evidence.mentalism_iff",
+      "PhilLib.Evidence.pair_twins",
+      "PhilLib.Evidence.base_iff",
+      "PhilLib.Standards.extension_iff"
+    ],
+    "next": "Distinguish accessibility in principle from actual reflective awareness."
+  },
+  "externalism": {
+    "discipline": "Epistemology",
+    "title": "Epistemic externalism",
+    "groups": [
+      "PhilLib.Reliability.divergence_iff",
+      "PhilLib.Reliability.all_cutoffs_iff",
+      "PhilLib.Reliability.demon_conflict",
+      "PhilLib.Evidence.external_verdict"
+    ],
+    "next": "Compare dependence on historical processes with dependence on current environment."
+  },
+  "foundationalism": {
+    "discipline": "Epistemology",
+    "title": "Epistemic foundationalism",
+    "groups": [
+      "PhilLib.Regress.chain_of_extension",
+      "PhilLib.Regress.termination_iff",
+      "PhilLib.Regress.circle_repeats",
+      "PhilLib.Regress.infinite_of_nonrepetition"
+    ],
+    "next": "Allow basic beliefs to receive additional inferential support and retest termination."
+  },
+  "coherentism": {
+    "discipline": "Epistemology",
+    "title": "Epistemic coherentism",
+    "groups": [
+      "PhilLib.Coherence.deletion_iff",
+      "PhilLib.Coherence.triple_coherent",
+      "PhilLib.Coherence.rival_systems"
+    ],
+    "next": "Compare deductive coherence with probability-raising support under a positive prior."
+  },
+  "infinitism": {
+    "discipline": "Epistemology",
+    "title": "Epistemic infinitism",
+    "groups": [
+      "PhilLib.Regress.chain_of_extension",
+      "PhilLib.Regress.termination_iff",
+      "PhilLib.Regress.circle_repeats",
+      "PhilLib.Regress.infinite_of_nonrepetition"
+    ],
+    "next": "Distinguish indefinitely extendible finite defenses from a single available infinite defense."
+  },
+  "contextualism": {
+    "discipline": "Epistemology",
+    "title": "Epistemic contextualism",
+    "groups": [
+      "PhilLib.Skepticism.fixed_closed",
+      "PhilLib.Skepticism.Paddock.admissible"
+    ],
+    "next": "Model changes to the conversation itself and separate standards from subject parameters."
+  },
+  "evidentialism": {
+    "discipline": "Epistemology",
+    "title": "Evidentialism",
+    "groups": [
+      "PhilLib.Evidence.fit_evidentialist",
+      "PhilLib.Evidence.mentalism_iff",
+      "PhilLib.Evidence.external_verdict",
+      "PhilLib.Evidence.standard_iff",
+      "PhilLib.Evidence.based_iff",
+      "PhilLib.Evidence.base_iff",
+      "PhilLib.Standards.extension_iff",
+      "PhilLib.Standards.all_cutoffs_iff",
+      "PhilLib.Evidence.evidentialist_box_iff"
+    ],
+    "next": "Compare causal and explanatory accounts of the basing relation."
+  },
+  "skepticism": {
+    "discipline": "Epistemology",
+    "title": "Skeptical arguments",
+    "groups": [
+      "PhilLib.Regress.circle_repeats",
+      "PhilLib.Skepticism.Paddock.admissible",
+      "PhilLib.Skepticism.Paddock.skeptical_argument"
+    ],
+    "next": "Extend the local skeptical challenge to multiple jointly entertained skeptical hypotheses."
+  },
+  "credence": {
+    "discipline": "Epistemology",
+    "title": "Bayesian epistemology",
+    "groups": [
+      "PhilLib.Credence.complement",
+      "PhilLib.Credence.mass_union",
+      "PhilLib.Credence.decomposition",
+      "PhilLib.Credence.update_iff",
+      "PhilLib.Credence.certain_meet",
+      "PhilLib.Credence.successive",
+      "PhilLib.Credence.joint_mass",
+      "PhilLib.Credence.update_strict",
+      "PhilLib.Credence.same_price",
+      "PhilLib.Credence.total_add",
+      "PhilLib.Credence.dutch_iff",
+      "PhilLib.Credence.weak_iff",
+      "PhilLib.Credence.mixture_iff",
+      "PhilLib.Credence.sharp_strict",
+      "PhilLib.SleepingBeauty.waking_coherent",
+      "PhilLib.SleepingBeauty.monday_increase_iff",
+      "PhilLib.SleepingBeauty.fair_weights",
+      "PhilLib.SleepingBeauty.both_halves_iff",
+      "PhilLib.Standards.rate_roundtrip",
+      "PhilLib.SleepingBeauty.announcement_specializes",
+      "PhilLib.SleepingBeauty.schedule_ratio"
+    ],
+    "next": "Add Jeffrey updating under uncertain evidence and compare it to sharp conditioning under evidence refinements."
+  },
+  "testimony": {
+    "discipline": "Epistemology",
+    "title": "Epistemology of testimony",
+    "groups": [
+      "PhilLib.Testimony.necessity_iff",
+      "PhilLib.Testimony.upstream",
+      "PhilLib.Testimony.exchange_iff",
+      "PhilLib.Testimony.along_exchange",
+      "PhilLib.Testimony.generated_iff",
+      "PhilLib.Testimony.hybrid_independent",
+      "PhilLib.Testimony.upstream_strict",
+      "PhilLib.Testimony.sharing_strict"
+    ],
+    "next": "Test multiple conflicting sources, evidence aggregation and changes in the hearer’s defeaters over time."
+  },
+  "direct-reference": {
+    "discipline": "Language",
+    "title": "Direct reference",
+    "groups": [
+      "PhilLib.Language.Character.speaker_constant",
+      "PhilLib.Language.Character.rigid_descriptive_copy",
+      "PhilLib.Language.Externalism.rigid_fixes",
+      "PhilLib.Language.Transmission.tracking_independent",
+      "PhilLib.Language.PartialDesignation.total_iff"
+    ],
+    "next": "Extend object contribution to structured propositions and compare embedding in attitude reports."
+  },
+  "names": {
+    "discipline": "Language",
+    "title": "Causal-historical theory of names",
+    "groups": [
+      "PhilLib.Language.Transmission.propagation",
+      "PhilLib.Language.Transmission.local_iff",
+      "PhilLib.Language.Transmission.descriptive_agreement",
+      "PhilLib.Language.Transmission.tracking_independent",
+      "PhilLib.Language.GodelSchmidt.common_history",
+      "PhilLib.Language.GodelSchmidt.description_iff",
+      "PhilLib.Language.GodelSchmidt.public_credit",
+      "PhilLib.Language.GodelSchmidt.fresh_naming_iff"
+    ],
+    "next": "Model disputed borrowing intentions, deliberate reuse and systematic changes of reference."
+  },
+  "semantic-externalism": {
+    "discipline": "Language",
+    "title": "Semantic externalism",
+    "groups": [
+      "PhilLib.Language.Externalism.variation_iff",
+      "PhilLib.Language.Externalism.twins_variation",
+      "PhilLib.Language.Externalism.twins_strict",
+      "PhilLib.Language.Externalism.rigid_fixes",
+      "PhilLib.Armchair.reductio",
+      "PhilLib.Armchair.fixes_iff",
+      "PhilLib.Language.Externalism.Water.extension_iff",
+      "PhilLib.Language.Externalism.Water.chemical_variation"
+    ],
+    "next": "Separate social deference from physical environment in models with several speakers and experts."
+  },
+  "kaplan": {
+    "discipline": "Language",
+    "title": "Indexicals and demonstratives",
+    "groups": [
+      "PhilLib.Language.Character.speaker_constant",
+      "PhilLib.Language.Character.rigid_descriptive_copy",
+      "PhilLib.Language.Character.actuality_agreement",
+      "PhilLib.Language.Character.coverage_iff"
+    ],
+    "next": "Add time, place, demonstrations and constraints on proper contexts to the two-dimensional fragment."
+  },
+  "compositional": {
+    "discipline": "Language",
+    "title": "Compositionality",
+    "groups": [
+      "PhilLib.Language.Projection.eval_subst",
+      "PhilLib.Language.Projection.projection_iff",
+      "PhilLib.Language.TruthConditions.classical_eval",
+      "PhilLib.Language.ProjectionOrders.preserves",
+      "PhilLib.Language.ProjectionOrders.uniform_strict"
+    ],
+    "next": "Test replacement across multiple syntactic categories with partial semantic composition."
+  },
+  "truth-conditional": {
+    "discipline": "Language",
+    "title": "Truth-conditional semantics",
+    "groups": [
+      "PhilLib.Language.TruthConditions.classical_eval",
+      "PhilLib.Language.TruthConditions.fit_iff",
+      "PhilLib.Language.TruthConditions.unique_iff",
+      "PhilLib.Language.InferentialRole.role_iff",
+      "PhilLib.Language.InferentialRole.representation",
+      "PhilLib.Language.InferentialRole.sound_strict",
+      "PhilLib.Language.Tarski.copy_truth",
+      "PhilLib.Language.Tarski.conservative"
+    ],
+    "next": "Vary the reliability of assent, partial observation of compounds and the subject’s background beliefs."
+  },
+  "speech": {
+    "discipline": "Language",
+    "title": "Speech act theory",
+    "groups": [
+      "PhilLib.Language.SpeechActs.command_iff",
+      "PhilLib.Language.SpeechActs.promise_iff",
+      "PhilLib.Language.SpeechActs.belief_felicity",
+      "PhilLib.Language.SpeechActs.knowledge_strict",
+      "PhilLib.Language.Implicature.norm_separation",
+      "PhilLib.Language.Uptake.coordinates",
+      "PhilLib.Language.Uptake.command_iff",
+      "PhilLib.Language.Uptake.independence"
+    ],
+    "next": "Model illocutionary uptake, indirect force and the changes in commitment brought about by a successful move."
+  },
+  "grice": {
+    "discipline": "Language",
+    "title": "Gricean implicature",
+    "groups": [
+      "PhilLib.Language.Implicature.fewer_alternatives",
+      "PhilLib.Language.Implicature.relevance_strict",
+      "PhilLib.Language.Implicature.competitors",
+      "PhilLib.Language.Implicature.norm_separation",
+      "PhilLib.Language.SecondaryImplicature.choice",
+      "PhilLib.Language.SecondaryImplicature.blocked",
+      "PhilLib.Language.SecondaryImplicature.separately",
+      "PhilLib.Language.BeliefContent.profile_iff",
+      "PhilLib.Language.BeliefContent.projected_iff"
+    ],
+    "next": "Derive relevant alternatives from questions under discussion and compare embedded scalar readings."
+  },
+  "inferentialism": {
+    "discipline": "Language",
+    "title": "Semantic inferentialism",
+    "groups": [
+      "PhilLib.Language.InferentialRole.role_iff",
+      "PhilLib.Language.InferentialRole.representation",
+      "PhilLib.Language.InferentialRole.sound_strict",
+      "PhilLib.Language.MaterialInference.monotone",
+      "PhilLib.Language.MaterialInference.recovers"
+    ],
+    "next": "Extend the preorder of single-premise licenses to material incompatibility and multi-premise reasoning."
+  },
+  "tarski": {
+    "discipline": "Language",
+    "title": "Tarskian truth",
+    "groups": [
+      "PhilLib.Language.Tarski.copy_truth",
+      "PhilLib.Language.Tarski.conservative",
+      "PhilLib.Language.Tarski.revision_one"
+    ],
+    "next": "Internalize codes and satisfaction for a quantified object language in a stronger formal metalanguage."
+  },
+  "kripke-truth": {
+    "discipline": "Language",
+    "title": "Kripke fixed-point theory of truth",
+    "groups": [
+      "PhilLib.Language.Tarski.revision_one",
+      "PhilLib.Language.FixedPointTruth.Refines.refl",
+      "PhilLib.Language.FixedPointTruth.jump_mono",
+      "PhilLib.Language.FixedPointTruth.grounded_iff",
+      "PhilLib.Language.RevisionTruth.jump_crisp",
+      "PhilLib.Language.RevisionTruth.grounded_uniform",
+      "PhilLib.Language.RevisionTruth.report_delay",
+      "PhilLib.Language.RevisionTruth.report_stage",
+      "PhilLib.Language.FixedPointTruth.fixed_on_grounded"
+    ],
+    "next": "Add quantification over sentences and investigate when closure requires more than the finite stages and their union."
+  },
+  "revision-truth": {
+    "discipline": "Language",
+    "title": "Revision theory of truth",
+    "groups": [
+      "PhilLib.LTL.limit_dual",
+      "PhilLib.Language.Tarski.revision_one",
+      "PhilLib.Language.RevisionTruth.jump_crisp",
+      "PhilLib.Language.RevisionTruth.grounded_uniform",
+      "PhilLib.Language.RevisionTruth.alternates",
+      "PhilLib.Language.RevisionTruth.report_delay",
+      "PhilLib.Language.RevisionTruth.report_stage",
+      "PhilLib.Language.RevisionTruth.agreed_without_uniform"
+    ],
+    "next": "Add limit transitions and distinguish stability and near stability in transfinite revision sequences."
+  },
+  "universals": {
+    "discipline": "Metaphysics",
+    "title": "Realism about universals",
+    "groups": [
+      "PhilLib.Qualities.shared_implies",
+      "PhilLib.Qualities.particular_implies",
+      "PhilLib.Qualities.replica_failure",
+      "PhilLib.Laws.inference_needed"
+    ],
+    "next": "Compare immanent and transcendent universals under possible non-instantiation."
+  },
+  "nominalism": {
+    "discipline": "Metaphysics",
+    "title": "Nominalism",
+    "groups": [
+      "PhilLib.Nominalism.maximal_iff",
+      "PhilLib.Nominalism.triangle_sharing",
+      "PhilLib.Nominalism.no_nesting"
+    ],
+    "next": "Compare higher-order resemblance analyses of imperfect and companion communities with the simple maximality test."
+  },
+  "tropes": {
+    "discipline": "Metaphysics",
+    "title": "Trope theory",
+    "groups": [
+      "PhilLib.Qualities.instantiates_iff",
+      "PhilLib.Qualities.shared_implies",
+      "PhilLib.Qualities.particular_implies",
+      "PhilLib.Qualities.replica_failure"
+    ],
+    "next": "Test resemblance-class representation when resemblance is graded or nontransitive."
+  },
+  "bundle": {
+    "discipline": "Metaphysics",
+    "title": "Bundle theory",
+    "groups": [
+      "PhilLib.Qualities.instantiates_iff",
+      "PhilLib.Qualities.particular_implies",
+      "PhilLib.Qualities.replica_failure",
+      "PhilLib.Substance.profile_iff"
+    ],
+    "next": "Construct bundles from explicit compresence relations and test alternative unity conditions."
+  },
+  "substance": {
+    "discipline": "Metaphysics",
+    "title": "Substance theories",
+    "groups": [
+      "PhilLib.Substance.all_iff",
+      "PhilLib.Substance.careers_some",
+      "PhilLib.Substance.profile_iff"
+    ],
+    "next": "Derive concrete sortal reidentification criteria from biological and artifact histories and test ambiguous changes of kind."
+  },
+  "constitution": {
+    "discipline": "Metaphysics",
+    "title": "Material constitution",
+    "groups": [
+      "PhilLib.Constitution.historical_iff",
+      "PhilLib.Constitution.identity_at_issue",
+      "PhilLib.Constitution.scenario_at_issue",
+      "PhilLib.Theseus.one_at_a_time",
+      "PhilLib.Theseus.disjoint_hulls",
+      "PhilLib.Theseus.service_model",
+      "PhilLib.Theseus.reassembly_trilemma"
+    ],
+    "next": "Compare rigid survival predicates with sortal-relative counterpart accounts of the statue case."
+  },
+  "dependence": {
+    "discipline": "Metaphysics",
+    "title": "Ontological dependence",
+    "groups": [
+      "PhilLib.Dependence.rigid_self",
+      "PhilLib.Dependence.singleton_iff",
+      "PhilLib.Dependence.fixed_iff",
+      "PhilLib.Essence.membership_necessary",
+      "PhilLib.Essence.pair_setting"
+    ],
+    "next": "Contrast existential necessitation with dependence for identity using a relation-sensitive essence account."
+  },
+  "essentialism": {
+    "discipline": "Metaphysics",
+    "title": "Essentialism",
+    "groups": [
+      "PhilLib.Essence.categorical_implies",
+      "PhilLib.Essence.analysis_invariant",
+      "PhilLib.Essence.membership_necessary",
+      "PhilLib.Essence.pair_setting"
+    ],
+    "next": "Distinguish constitutive and consequential essence and test closure principles."
+  },
+  "actualism": {
+    "discipline": "Metaphysics",
+    "title": "Actualism",
+    "groups": [
+      "PhilLib.Inventory.all_iff",
+      "PhilLib.Inventory.global_iff",
+      "PhilLib.Inventory.range_conflict",
+      "PhilLib.Worlds.actual_iff",
+      "PhilLib.Inventory.joint_range_iff"
+    ],
+    "next": "Compare actualist proxy and individual-concept interpretations for de re propositions about nonactual occupants."
+  },
+  "possibilism": {
+    "discipline": "Metaphysics",
+    "title": "Possibilism",
+    "groups": [
+      "PhilLib.Inventory.all_iff",
+      "PhilLib.Inventory.global_iff",
+      "PhilLib.Inventory.range_conflict",
+      "PhilLib.Worlds.actual_iff",
+      "PhilLib.Inventory.joint_range_iff"
+    ],
+    "next": "Allow impossible objects and compare broad quantification with an explicit predicate of actual existence."
+  },
+  "realism-worlds": {
+    "discipline": "Metaphysics",
+    "title": "Modal realism",
+    "groups": [
+      "PhilLib.Worlds.worldbound",
+      "PhilLib.Worlds.actual_iff",
+      "PhilLib.Worlds.singles_iff",
+      "PhilLib.Counterpart.identity_iff",
+      "PhilLib.Counterpart.possibility_strict",
+      "PhilLib.Counterpart.conjunction_iff"
+    ],
+    "next": "Add a mereology of concrete worlds and evaluate recombination and plenitude separately."
+  },
+  "counterparts": {
+    "discipline": "Metaphysics",
+    "title": "Counterpart theory",
+    "groups": [
+      "PhilLib.Worlds.worldbound",
+      "PhilLib.Counterpart.identity_iff",
+      "PhilLib.Counterpart.possibility_strict",
+      "PhilLib.Counterpart.conjunction_iff",
+      "PhilLib.Language.Designation.graph_iff",
+      "PhilLib.Language.Designation.stable_iff"
+    ],
+    "next": "Interpret nested modalities with several variables and a context-sensitive standard of counterpart similarity."
+  },
+  "endurantism": {
+    "discipline": "Metaphysics",
+    "title": "Endurantism",
+    "groups": [
+      "PhilLib.Persistence.all_parts_unsliced"
+    ],
+    "next": "Compare temporal parthood and location-based accounts of whole presence under part replacement."
+  },
+  "perdurantism": {
+    "discipline": "Metaphysics",
+    "title": "Perdurantism",
+    "groups": [
+      "PhilLib.Persistence.sliced_fusion",
+      "PhilLib.Persistence.all_parts_unsliced",
+      "PhilLib.Persistence.sliced_iff"
+    ],
+    "next": "Compare instantaneous slicing with fusion over arbitrary nonempty partitions of a lifespan."
+  },
+  "presentism": {
+    "discipline": "Metaphysics",
+    "title": "Presentism",
+    "groups": [
+      "PhilLib.Tense.ever_iff",
+      "PhilLib.TemporalOntology.scope_iff",
+      "PhilLib.TemporalOntology.growth",
+      "PhilLib.TemporalOntology.present_growing",
+      "PhilLib.TemporalOntology.proper_of_fresh"
+    ],
+    "next": "Compare past-tense truthmaking by currently existing traces with a primitive tensed truth predicate."
+  },
+  "eternalism": {
+    "discipline": "Metaphysics",
+    "title": "Eternalism",
+    "groups": [
+      "PhilLib.Tense.ever_iff",
+      "PhilLib.Tense.isolated_exchange",
+      "PhilLib.TemporalOntology.scope_iff",
+      "PhilLib.TemporalOntology.growth",
+      "PhilLib.TemporalOntology.present_growing",
+      "PhilLib.TemporalOntology.proper_of_fresh"
+    ],
+    "next": "Test location and unrestricted quantification over branching histories with history-relative future individuals."
+  },
+  "laws": {
+    "discipline": "Metaphysics",
+    "title": "Laws of nature",
+    "groups": [
+      "PhilLib.Laws.law_some",
+      "PhilLib.Laws.inference_needed",
+      "PhilLib.Laws.study_theorem",
+      "PhilLib.Laws.supervenes"
+    ],
+    "next": "Compare quantitative simplicity and strength rankings, with chance laws and competing measures of fit."
+  },
+  "dualism": {
+    "discipline": "Mind",
+    "title": "Substance dualism",
+    "groups": [
+      "PhilLib.MindBody.dual_failure",
+      "PhilLib.MindBody.dual_realization"
+    ],
+    "next": "Represent modal separability of a subject from a body and compare it with the immaterial-bearer criterion."
+  },
+  "physicalism": {
+    "discipline": "Mind",
+    "title": "Physicalism",
+    "groups": [
+      "PhilLib.MindBody.dual_failure",
+      "PhilLib.MindBody.identity_realized",
+      "PhilLib.MindBody.transfer",
+      "PhilLib.MindBody.dual_realization",
+      "PhilLib.Machine.functional_strong",
+      "PhilLib.Exclusion.sufficient_physical",
+      "PhilLib.Exclusion.exception_iff",
+      "PhilLib.MindBody.laws_realize",
+      "PhilLib.MindBody.single_iff",
+      "PhilLib.MindBody.split_realized",
+      "PhilLib.MindBody.local_strict",
+      "PhilLib.Mary.missing_fact",
+      "PhilLib.Mary.tomato_release",
+      "PhilLib.Mary.knowledge_trilemma"
+    ],
+    "next": "Compare necessitation in minimal physical duplicates with grounding and with local sufficiency of realizers."
+  },
+  "type-identity": {
+    "discipline": "Mind",
+    "title": "Mind–brain identity",
+    "groups": [
+      "PhilLib.MindBody.dual_failure",
+      "PhilLib.MindBody.identity_realized",
+      "PhilLib.MindBody.transfer",
+      "PhilLib.MindBody.dual_realization",
+      "PhilLib.Machine.type_iff",
+      "PhilLib.FolkTheory.fixed_denotes",
+      "PhilLib.MindBody.laws_realize",
+      "PhilLib.MindBody.single_iff",
+      "PhilLib.MindBody.split_realized",
+      "PhilLib.MindBody.local_strict"
+    ],
+    "next": "Distinguish event identity from property identity under competing criteria of event individuation."
+  },
+  "functionalism": {
+    "discipline": "Mind",
+    "title": "Functionalism",
+    "groups": [
+      "PhilLib.Machine.trace_role",
+      "PhilLib.Machine.type_iff",
+      "PhilLib.Machine.functional_strong",
+      "PhilLib.Exclusion.uniform_realizer",
+      "PhilLib.Supervenience.variable_labels",
+      "PhilLib.ChineseRoom.rules_strict",
+      "PhilLib.ChineseRoom.internalization",
+      "PhilLib.ChineseRoom.systems_trilemma"
+    ],
+    "next": "Relate probabilistic machine descriptions, bisimulation and role assignments under changes of implementation."
+  },
+  "eliminativism": {
+    "discipline": "Mind",
+    "title": "Eliminative materialism",
+    "groups": [
+      "PhilLib.FolkTheory.refers_iff",
+      "PhilLib.FolkTheory.fixed_denotes",
+      "PhilLib.FolkTheory.joint_iff",
+      "PhilLib.FolkTheory.partial_gap"
+    ],
+    "next": "Compare partial realization and causal reference with strict descriptive agreement under theory change."
+  },
+  "property-dualism": {
+    "discipline": "Mind",
+    "title": "Property dualism",
+    "groups": [
+      "PhilLib.MindBody.dual_failure",
+      "PhilLib.MindBody.identity_realized",
+      "PhilLib.MindBody.dual_realization",
+      "PhilLib.Exclusion.sufficient_physical",
+      "PhilLib.Exclusion.absolute_iff"
+    ],
+    "next": "Model nonreducibility with explicit dependence and identity criteria beyond primitive classification."
+  },
+  "mental-causation": {
+    "discipline": "Mind",
+    "title": "Mental causation",
+    "groups": [
+      "PhilLib.Exclusion.sufficient_physical",
+      "PhilLib.Exclusion.uniform_realizer",
+      "PhilLib.Exclusion.absolute_iff",
+      "PhilLib.Exclusion.exception_iff"
+    ],
+    "next": "Permit dependent sufficient causes and distinguish causal competition from causal inheritance."
+  },
+  "falsification": {
+    "discipline": "Science",
+    "title": "Falsificationism",
+    "groups": [
+      "PhilLib.Falsification.disjunction",
+      "PhilLib.Falsification.counterinstance",
+      "PhilLib.Explanation.testability"
+    ],
+    "next": "Compare provisional acceptance of basic statements and competing costs of revising law or auxiliaries."
+  },
+  "scientific-realism": {
+    "discipline": "Science",
+    "title": "Scientific realism",
+    "groups": [
+      "PhilLib.Science.Adequacy.domain",
+      "PhilLib.Science.Adequacy.recovery_iff",
+      "PhilLib.Science.Adequacy.belief_implication",
+      "PhilLib.Abduction.both_fit",
+      "PhilLib.Science.StructureFit.fixed",
+      "PhilLib.Science.StructureFit.loopless_fit"
+    ],
+    "next": "Compare partial retention of structure between successive theories and approximate preservation of theoretical relations."
+  },
+  "empiricism": {
+    "discipline": "Science",
+    "title": "Constructive empiricism",
+    "groups": [
+      "PhilLib.Science.Adequacy.domain",
+      "PhilLib.Science.Adequacy.recovery_iff",
+      "PhilLib.Science.Adequacy.belief_implication",
+      "PhilLib.Abduction.both_fit",
+      "PhilLib.Science.StructureFit.fixed",
+      "PhilLib.Science.StructureFit.reversed_fit",
+      "PhilLib.Science.StructureFit.loopless_fit",
+      "PhilLib.Language.BeliefContent.profile_iff"
+    ],
+    "next": "Extend empirical fit to embeddings into larger structures with distinct observational signatures."
+  },
+  "explanation": {
+    "discipline": "Science",
+    "title": "Deductive-nomological explanation",
+    "groups": [
+      "PhilLib.Explanation.testability",
+      "PhilLib.Explanation.pole_iff",
+      "PhilLib.Explanation.records"
+    ],
+    "next": "Compare interventions with relevance, asymmetric dependence and the use of multiple nonredundant laws."
+  },
+  "inference-best": {
+    "discipline": "Science",
+    "title": "Inference to the best explanation",
+    "groups": [
+      "PhilLib.Abduction.wins_best",
+      "PhilLib.Abduction.both_fit"
+    ],
+    "next": "Compare explanatory ranking with posterior probability using candidate generation and a cost of missed hypotheses."
+  },
+  "causal-graphs": {
+    "discipline": "Science",
+    "title": "Graphical causal inference",
+    "groups": [
+      "PhilLib.Explanation.records",
+      "PhilLib.Science.Graph.direct_iff",
+      "PhilLib.Science.Graph.edges_independent",
+      "PhilLib.Science.Graph.overlap_sufficient",
+      "PhilLib.Science.Mediation.reduced_iff",
+      "PhilLib.Science.Mediation.independent",
+      "PhilLib.Science.Mediation.effects_of_subsingleton"
+    ],
+    "next": "Model stochastic causal graphs, adjustment by parent sets and identification of average treatment effects."
+  },
+  "consequentialism": {
+    "discipline": "Ethics",
+    "title": "Consequentialism",
+    "groups": [
+      "PhilLib.Consequences.invariant",
+      "PhilLib.Consequences.separable",
+      "PhilLib.Consequences.total_iff",
+      "PhilLib.Complaints.utility_iff",
+      "PhilLib.UniversalLaw.welfare_conflict",
+      "PhilLib.Consequences.constant_cost",
+      "PhilLib.Consequences.cost_frontier",
+      "PhilLib.Consequences.teaching_conflict_iff",
+      "PhilLib.UniversalLaw.borrowing_conflict_iff",
+      "PhilLib.Preferences.sure_above",
+      "PhilLib.SocialChoice.Preference.undefeated_on_iff"
+    ],
+    "next": "Model expected acceptance, compliance costs and disagreement between several optimal codes rather than full compliance in two contexts."
+  },
+  "utilitarianism": {
+    "discipline": "Ethics",
+    "title": "Act utilitarianism",
+    "groups": [
+      "PhilLib.Consequences.total_iff",
+      "PhilLib.Consequences.welfare_conflict",
+      "PhilLib.Complaints.reversal",
+      "PhilLib.Complaints.utility_iff"
+    ],
+    "next": "Build the welfare total from individual utilities with signed losses and compare ex ante and ex post aggregate tests."
+  },
+  "deontology": {
+    "discipline": "Ethics",
+    "title": "Kantian deontology",
+    "groups": [
+      "PhilLib.UniversalLaw.viable_iff",
+      "PhilLib.UniversalLaw.welfare_conflict",
+      "PhilLib.UniversalLaw.borrowing_conflict_iff"
+    ],
+    "next": "Compare practical self-defeat with contradiction in the will and the humanity formula on maxims with several permissible descriptions."
+  },
+  "contractualism": {
+    "discipline": "Ethics",
+    "title": "Contractualism",
+    "groups": [
+      "PhilLib.Complaints.matched",
+      "PhilLib.Complaints.reversal",
+      "PhilLib.Complaints.utility_iff",
+      "PhilLib.Complaints.equal_peak",
+      "PhilLib.Complaints.rescue_strict_iff"
+    ],
+    "next": "Test complaint relevance, ties and limited aggregation in rescue cases with unequal numbers of people."
+  },
+  "virtue-ethics": {
+    "discipline": "Ethics",
+    "title": "Virtue ethics",
+    "groups": [
+      "PhilLib.Character.motive_strict",
+      "PhilLib.Character.coverage"
+    ],
+    "next": "Model habituation over time and the role of practical wisdom in selecting context-sensitive responses."
+  },
+  "double-effect": {
+    "discipline": "Ethics",
+    "title": "Doctrine of double effect",
+    "groups": [
+      "PhilLib.DoubleEffect.means_block",
+      "PhilLib.DoubleEffect.routes_side",
+      "PhilLib.DoubleEffect.proportion_strict",
+      "PhilLib.Intention.aim_strict",
+      "PhilLib.Intention.same_plan",
+      "PhilLib.DoubleEffect.common"
+    ],
+    "next": "Add avoidability and proportionality comparisons across feasible interventions with graded harms."
+  },
+  "realism": {
+    "discipline": "Metaethics",
+    "title": "Moral realism",
+    "groups": [
+      "PhilLib.MoralClaims.error_iff",
+      "PhilLib.MoralClaims.invariant_iff",
+      "PhilLib.MoralClaims.gap_strict"
+    ],
+    "next": "Compare stance invariance with an explicit account of metaphysical dependence and explanatory priority."
+  },
+  "cognitivism": {
+    "discipline": "Metaethics",
+    "title": "Cognitivism",
+    "groups": [
+      "PhilLib.MoralClaims.error_iff",
+      "PhilLib.MoralClaims.invariant_iff",
+      "PhilLib.MoralClaims.components",
+      "PhilLib.NormEmbedding.states_iff",
+      "PhilLib.NormEmbedding.shift_iff",
+      "PhilLib.MoralClaims.bivalence_iff",
+      "PhilLib.MoralClaims.gap_strict",
+      "PhilLib.MoralClaims.no_success_iff"
+    ],
+    "next": "Separate truth aptitude from bivalence and investigate normative assertions reporting partially defined facts."
+  },
+  "noncognitivism": {
+    "discipline": "Metaethics",
+    "title": "Noncognitivism",
+    "groups": [
+      "PhilLib.MoralClaims.components",
+      "PhilLib.NormEmbedding.states_iff",
+      "PhilLib.NormEmbedding.shift_iff"
+    ],
+    "next": "Treat mixed speech acts with simultaneous expressions of attitudes and assertoric content."
+  },
+  "error-theory": {
+    "discipline": "Metaethics",
+    "title": "Moral error theory",
+    "groups": [
+      "PhilLib.MoralClaims.error_iff",
+      "PhilLib.MoralClaims.components",
+      "PhilLib.MoralClaims.bivalence_iff",
+      "PhilLib.MoralClaims.gap_strict",
+      "PhilLib.MoralClaims.no_success_iff"
+    ],
+    "next": "Extend the model to presupposition failure and distinguish local error from global error over other kinds of normative predicates."
+  },
+  "expressivism": {
+    "discipline": "Metaethics",
+    "title": "Expressivism",
+    "groups": [
+      "PhilLib.MoralClaims.components",
+      "PhilLib.NormEmbedding.states_iff",
+      "PhilLib.NormEmbedding.shift_iff",
+      "PhilLib.NormEmbedding.factual_iff"
+    ],
+    "next": "Add incomplete plans, disagreement between speakers and revision of an accepted norm under factual uncertainty."
+  },
+  "liberalism": {
+    "discipline": "Politics",
+    "title": "Political liberalism",
+    "groups": [
+      "PhilLib.Civic.scheme_iff",
+      "PhilLib.Civic.common_strict",
+      "PhilLib.Civic.decisive_independent",
+      "PhilLib.Fairness.eligible_iff"
+    ],
+    "next": "Model public reasons offered by citizens with distinct comprehensive doctrines and distinguish acceptance from a stable overlapping consensus."
+  },
+  "egalitarianism": {
+    "discipline": "Politics",
+    "title": "Egalitarianism",
+    "groups": [
+      "PhilLib.Fairness.total_reversal",
+      "PhilLib.Fairness.currency_iff"
+    ],
+    "next": "Compare equality of opportunity with equality of realized outcomes under unequal circumstances and responsibility for choice."
+  },
+  "libertarianism": {
+    "discipline": "Politics",
+    "title": "Libertarian entitlement theory",
+    "groups": [
+      "PhilLib.Title.initial",
+      "PhilLib.Title.consent_strict",
+      "PhilLib.Title.secure_implies_possible"
+    ],
+    "next": "Allow multiple goods, competing original claims and rectification following a defective transaction."
+  },
+  "rawls": {
+    "discipline": "Politics",
+    "title": "Justice as fairness",
+    "groups": [
+      "PhilLib.Fairness.eligible_iff",
+      "PhilLib.Fairness.total_reversal"
+    ],
+    "next": "Compare indices of primary goods and model the fair value of political liberties, background justice and savings over generations."
+  },
+  "expected": {
+    "discipline": "Decision",
+    "title": "Expected utility theory",
+    "groups": [
+      "PhilLib.Decision.certain_iff",
+      "PhilLib.Decision.affine_total",
+      "PhilLib.Decision.induced_iff",
+      "PhilLib.Decision.risk_iff",
+      "PhilLib.ConditionalChoice.mass",
+      "PhilLib.Preferences.sure_above",
+      "PhilLib.Preferences.risk_strict",
+      "PhilLib.SocialChoice.Preference.undefeated_on_iff"
+    ],
+    "next": "Derive a utility representation from lottery preferences and compare continuity hypotheses."
+  },
+  "subjective": {
+    "discipline": "Decision",
+    "title": "Subjective expected utility",
+    "groups": [
+      "PhilLib.Decision.induced_iff",
+      "PhilLib.Decision.isolate",
+      "PhilLib.Decision.representation",
+      "PhilLib.Decision.risk_iff",
+      "PhilLib.Decision.Urn.sure_conflict"
+    ],
+    "next": "Recover subjective probabilities from ordinal act preferences under explicit richness and separability conditions."
+  },
+  "risk": {
+    "discipline": "Decision",
+    "title": "Choice under risk and uncertainty",
+    "groups": [
+      "PhilLib.Decision.risk_iff",
+      "PhilLib.Decision.Urn.ambiguity",
+      "PhilLib.Decision.Urn.sure_conflict",
+      "PhilLib.Decision.Urn.bag_score",
+      "PhilLib.Preferences.risk_strict"
+    ],
+    "next": "Compare maximality and E-admissibility with lower expectation for non-singleton sets of priors."
+  },
+  "arrow": {
+    "discipline": "Social",
+    "title": "Arrow impossibility theorem",
+    "groups": [
+      "PhilLib.SocialChoice.Agenda.spare",
+      "PhilLib.SocialChoice.ArrowRule.divide",
+      "PhilLib.SocialChoice.arrow",
+      "PhilLib.SocialChoice.reduction",
+      "PhilLib.SocialChoice.strict_iia_iff",
+      "PhilLib.SocialChoice.Weak.restrict_rule",
+      "PhilLib.SocialChoice.Weak.projection",
+      "PhilLib.Preferences.complete_iff",
+      "PhilLib.Preferences.risk_strict",
+      "PhilLib.SocialChoice.Preference.asym_of_irrefl_trans"
+    ],
+    "next": "Extend the input language to complete weak orders with individual indifference and test restricted single-peaked domains."
+  },
+  "gibbard": {
+    "discipline": "Social",
+    "title": "Gibbard–Satterthwaite theorem",
+    "groups": [
+      "PhilLib.SocialChoice.switch_list",
+      "PhilLib.SocialChoice.reduction",
+      "PhilLib.SocialChoice.gibbard",
+      "PhilLib.SocialChoice.Ballot.extend_iff",
+      "PhilLib.SocialChoice.range_iff",
+      "PhilLib.SocialChoice.binary_exception",
+      "PhilLib.SocialChoice.strategy_iff_finite_changes",
+      "PhilLib.SocialChoice.infinite_separation"
+    ],
+    "next": "Compare the strict resolute result with set-valued choice, randomized choice and strategy-proofness on single-peaked domains."
+  },
+  "logicism": {
+    "discipline": "Mathematics",
+    "title": "Logicism",
+    "groups": [
+      "PhilLib.FregeStep.remove",
+      "PhilLib.FregeStep.extend_inverse",
+      "PhilLib.FregeStep.room_iff"
+    ],
+    "next": "Compare the fixed-domain abstraction with a single-sorted interpretation of second-order arithmetic and its comprehension assumptions."
+  },
+  "formalism": {
+    "discipline": "Mathematics",
+    "title": "Formalism",
+    "groups": [
+      "PhilLib.FormalGame.explosion_iff",
+      "PhilLib.FormalGame.play_sound"
+    ],
+    "next": "Distinguish finitistic proofs of consistency from relative model existence for particular formal systems."
+  },
+  "intuitionism": {
+    "discipline": "Mathematics",
+    "title": "Mathematical intuitionism",
+    "groups": [
+      "PhilLib.Witnesses.none_iff",
+      "PhilLib.Witnesses.extract_iff"
+    ],
+    "next": "Add growing domains and compare finite search, choice sequences and constructive extraction from proofs."
+  },
+  "structuralism": {
+    "discipline": "Mathematics",
+    "title": "Mathematical structuralism",
+    "groups": [
+      "PhilLib.Positions.induction_iff",
+      "PhilLib.Positions.terms",
+      "PhilLib.Positions.invariant_iff"
+    ],
+    "next": "Extend the structural test to nonrigid systems and distinguish structural equivalence from identity of objects."
+  },
+  "platonism": {
+    "discipline": "Mathematics",
+    "title": "Mathematical Platonism",
+    "groups": [
+      "PhilLib.MathAccess.sample_iff",
+      "PhilLib.MathAccess.obstruction",
+      "PhilLib.MathAccess.reliable_iff",
+      "PhilLib.MathAccess.access_independent"
+    ],
+    "next": "Compare noncausal reliability accounts of mathematical knowledge with alternative explanations of the accuracy of mathematical beliefs."
+  },
+  "cosmological": {
+    "discipline": "Religion",
+    "title": "Cosmological arguments",
+    "groups": [
+      "PhilLib.Cosmological.psr_iff",
+      "PhilLib.Cosmological.earlier_founded"
+    ],
+    "next": "Compare collection principles, modal necessity and the further steps from a root to a unique personal cause."
+  },
+  "teleological": {
+    "discipline": "Religion",
+    "title": "Arguments from design",
+    "groups": [
+      "PhilLib.Design.odds",
+      "PhilLib.Design.evidence_iff"
+    ],
+    "next": "Vary rival weights, observer selection effects and the distribution over possible designer intentions."
+  },
+  "evil": {
+    "discipline": "Religion",
+    "title": "Problem of evil",
+    "groups": [
+      "PhilLib.Evil.obstacle",
+      "PhilLib.Evil.removal",
+      "PhilLib.Evil.against_iff",
+      "PhilLib.Prevention.cost_iff",
+      "PhilLib.Prevention.uniform_strict",
+      "PhilLib.Evil.pooled_iff",
+      "PhilLib.Evil.contest_iff"
+    ],
+    "next": "Compare probabilistic models of apparently gratuitous evil with epistemic limits on recognizing a sufficient reason."
+  },
+  "intention": {
+    "discipline": "Action",
+    "title": "Intention",
+    "groups": [
+      "PhilLib.DoubleEffect.means_block",
+      "PhilLib.DoubleEffect.routes_side",
+      "PhilLib.Intention.least",
+      "PhilLib.Intention.aim_strict",
+      "PhilLib.Reasons.plan_iff",
+      "PhilLib.Intention.same_plan",
+      "PhilLib.Intention.keeps",
+      "PhilLib.Intention.train_iff",
+      "PhilLib.Intention.preserves_iff",
+      "PhilLib.Intention.Intended.map_iff"
+    ],
+    "next": "Model future-directed planning, plan revision and unsuccessful attempts independently of realized descriptions."
+  },
+  "reasons": {
+    "discipline": "Action",
+    "title": "Reasons and action explanation",
+    "groups": [
+      "PhilLib.Reasons.nondeviance",
+      "PhilLib.Reasons.overlap_strict",
+      "PhilLib.Reasons.plan_iff"
+    ],
+    "next": "Replace the guidance test with an explicit model of nondeviant causal processes across several deliberative steps."
+  },
+  "responsibility": {
+    "discipline": "Action",
+    "title": "Moral responsibility",
+    "groups": [
+      "PhilLib.Histories.controller",
+      "PhilLib.Histories.source_strict",
+      "PhilLib.Agency.missed_alarm_iff",
+      "PhilLib.Agency.standby_trilemma",
+      "PhilLib.Agency.attribution_iff"
+    ],
+    "next": "Compare reasons-responsiveness and historical ownership of a mechanism under manipulation."
+  },
+  "action-causation": {
+    "discipline": "Action",
+    "title": "Agent causation",
+    "groups": [
+      "PhilLib.Initiation.event_iff",
+      "PhilLib.Initiation.independent"
+    ],
+    "next": "Distinguish degrees of causal contribution and trace an exercise of agent power through downstream events."
+  },
+  "determinism": {
+    "discipline": "Action",
+    "title": "Free will and determinism",
+    "groups": [
+      "PhilLib.Histories.settled_iff",
+      "PhilLib.Histories.controller",
+      "PhilLib.Histories.source_strict"
+    ],
+    "next": "Vary the accessible histories under different notions of the power to act otherwise and under laws of chance."
+  },
+  "art": {
+    "discipline": "Aesthetics",
+    "title": "Definitions of art",
+    "groups": [
+      "PhilLib.Art.least_iff",
+      "PhilLib.Art.agreement_iff",
+      "PhilLib.Art.forget"
+    ],
+    "next": "Model the emergence of an artworld and compare nonintentional historical narratives with the intentional relation to past practice."
+  },
+  "judgment": {
+    "discipline": "Aesthetics",
+    "title": "Aesthetic judgment",
+    "groups": [
+      "PhilLib.Taste.standard_iff",
+      "PhilLib.Taste.disagreement_independent",
+      "PhilLib.Taste.anchor_iff"
+    ],
+    "next": "Compare competing accounts of competent judges, including the role of familiarity, disinterest and critical reflection."
+  },
+  "aesthetic-value": {
+    "discipline": "Aesthetics",
+    "title": "Aesthetic value",
+    "groups": [
+      "PhilLib.Taste.formal_context",
+      "PhilLib.Taste.standard_iff"
+    ],
+    "next": "Distinguish actual from perceived category membership and compare aesthetic value with other dimensions of artistic merit."
+  },
+  "positivism": {
+    "discipline": "Law",
+    "title": "Legal positivism",
+    "groups": [
+      "PhilLib.Recognition.incorporation_iff",
+      "PhilLib.Recognition.authority_strict",
+      "PhilLib.Recognition.authority_strict_iff"
+    ],
+    "next": "Specify the social practices of officials that sustain a rule of recognition and compare theories of hard cases."
+  },
+  "natural-law": {
+    "discipline": "Law",
+    "title": "Natural law theory",
+    "groups": [
+      "PhilLib.Recognition.authority_strict",
+      "PhilLib.Recognition.collateral_iff",
+      "PhilLib.Recognition.authority_strict_iff"
+    ],
+    "next": "Compare degrees of injustice, duties to third parties and defeasible reasons when independent grounds conflict."
+  },
+  "legal-interpretation": {
+    "discipline": "Law",
+    "title": "Legal interpretation",
+    "groups": [
+      "PhilLib.Statute.scope_iff",
+      "PhilLib.Statute.opposed_conflict",
+      "PhilLib.Statute.narrowing_iff"
+    ],
+    "next": "Model canons, precedent and legislative history as competing sources of constraints on admissible readings."
+  },
+  "lc": {
+    "discipline": "Logic",
+    "title": "Gödel–Dummett logic",
+    "aliases": [
+      "LC",
+      "Prelinearity"
+    ],
+    "groups": [
+      "PhilLib.IPC.prelinearity_iff",
+      "PhilLib.IPC.classical_strict",
+      "PhilLib.IPC.weak_convergence"
+    ],
+    "next": "Compare finite-height linear frames and finite-valued Gödel logics."
+  },
+  "kc": {
+    "discipline": "Logic",
+    "title": "Jankov logic",
+    "aliases": [
+      "KC",
+      "Weak excluded middle"
+    ],
+    "groups": [
+      "PhilLib.IPC.prelinearity_iff",
+      "PhilLib.IPC.classical_strict",
+      "PhilLib.IPC.weak_convergence"
+    ],
+    "next": "Relate common extensions to the unique maximal stage condition on finite rooted orders."
+  },
+  "goedel-modal": {
+    "discipline": "Logic",
+    "title": "Gödel–McKinsey–Tarski translation",
+    "aliases": [
+      "Modal interpretation of intuitionistic logic"
+    ],
+    "groups": [
+      "PhilLib.IPC.interior_atom",
+      "PhilLib.IPC.goedel_conservative"
+    ],
+    "next": "Transport formal derivations between a specified pair of calculi."
+  },
+  "self-knowledge": {
+    "discipline": "Epistemology",
+    "title": "Externalism and self-knowledge",
+    "aliases": [
+      "McKinsey paradox",
+      "Privileged access"
+    ],
+    "groups": [
+      "PhilLib.Armchair.reductio",
+      "PhilLib.Armchair.fixes_iff",
+      "PhilLib.Armchair.two_closed"
+    ],
+    "next": "Separate armchair knowledge from transmission of warrant and compare first-person access across slow switches."
+  }
+}

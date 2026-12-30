@@ -1,0 +1,55 @@
+[
+  {
+    "theorem": "PhilLib.Preferences.complete_iff",
+    "kind": "definition",
+    "term": "PhilLib.Preferences.strictPart",
+    "analysis": "Weak incomparability and ties both erase strict distinctions. Reconstruction needs completeness including self-comparison, independently of transitivity.",
+    "probes": [
+      "pref_gap",
+      "pref_triangle"
+    ],
+    "lemmas": [
+      "PhilLib.Preferences.ballot_order"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Preferences.best_iff",
+    "kind": "definition",
+    "term": "PhilLib.Preferences.Undefeated",
+    "analysis": "The sure prospects use the same score as the outcome ranking and higher scores are preferred. A tie leaves both options undefeated and an infinite menu may have none.",
+    "probes": [
+      "pref_rank",
+      "pref_tie",
+      "pref_empty"
+    ],
+    "lemmas": [
+      "PhilLib.Preferences.sure_above"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Preferences.risk_strict",
+    "kind": "model",
+    "term": "PhilLib.Preferences.RiskAgreement",
+    "analysis": "The scales can differ by nonlinear transformations of the three distinct prizes. Restricting to positive affine transformations preserves all expected comparisons.",
+    "probes": [
+      "pref_risk",
+      "pref_two"
+    ],
+    "lemmas": [
+      "PhilLib.Preferences.ordinal_iff_two"
+    ]
+  },
+  {
+    "theorem": "PhilLib.Preferences.ordinal_conflict",
+    "kind": "field",
+    "term": "PhilLib.Preferences.Rule",
+    "analysis": "Even if rankings are complete, transitive and correct on certainties, they may respect ordinal invariance or use the input scale for expectations. The three-prize reversal blocks their conjunction.",
+    "probes": [
+      "pref_ordinal",
+      "pref_two"
+    ],
+    "lemmas": [
+      "PhilLib.Preferences.ordinal_iff_two"
+    ]
+  }
+]

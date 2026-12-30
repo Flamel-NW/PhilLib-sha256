@@ -1,0 +1,191 @@
+[
+  {
+    "key": "PhilLib.SocialChoice.arrow",
+    "work": "A Difficulty in the Concept of Social Welfare",
+    "rival": "A fixed priority order can break a dictator’s ties. It satisfies both-direction independence and unanimity but copies no voter, even when everybody is indifferent.",
+    "repair": "PhilLib.SocialChoice.Weak.projection_strict"
+  },
+  {
+    "key": "PhilLib.SocialChoice.gibbard",
+    "work": "Manipulation of Voting Schemes: A General Result",
+    "rival": "When only two alternatives are attainable, a majority threshold can be truthful without following a single voter. Ties also make the output of a best-choice correspondence ambiguous."
+  },
+  {
+    "key": "PhilLib.Consequences.separable",
+    "work": "Variable Versus Fixed-Rate Rule-Utilitarianism",
+    "rival": "Even if each recommendation can be replaced, a joint teaching charge breaks separability. In the four-code example a charge of two adds an optimum and three displaces the old one.",
+    "repair": "PhilLib.Consequences.teaching_conflict"
+  },
+  {
+    "key": "PhilLib.Complaints.matched",
+    "work": "What We Owe to Each Other",
+    "rival": "Allow equal claims to count on each side when maximum complaints tie. The two-against-one example then separates the permissible sets without comparing differently severe injuries.",
+    "repair": "PhilLib.Complaints.rescue_strict"
+  },
+  {
+    "key": "PhilLib.DoubleEffect.means_block",
+    "work": "Actions, Intentions, and Consequences: The Doctrine of Double Effect",
+    "rival": "An agent may deliberately involve someone to further a purpose while only foreseeing the resulting injury. A test of intended involvement can classify this as direct even when the injury is neither a selected step nor a useful link.",
+    "repair": "PhilLib.DoubleEffect.agency_independent"
+  },
+  {
+    "key": "PhilLib.Intention.least",
+    "work": "What Is Intention?",
+    "rival": "Quantify over plan completions that preserve prior choices. A step common to every completion may still be unadopted. A step available in one completion may be absent in another.",
+    "repair": "PhilLib.Intention.ticket_strict"
+  },
+  {
+    "key": "PhilLib.Intention.aim_strict",
+    "work": "Essays on Actions and Events",
+    "rival": "Keeping exactly three descriptions and suppressing awareness of the warning makes foresight coextensive with intention. This agreement is vocabulary-dependent.",
+    "repair": "PhilLib.Intention.foresight_iff"
+  },
+  {
+    "key": "PhilLib.Reasons.nondeviance",
+    "work": "Essays on Actions and Events",
+    "rival": "If only facts can be motivating reasons, a misguided agent acts in light of an apparent reason. This changes the subject of the factuality test without ruling out deviant causation."
+  },
+  {
+    "key": "PhilLib.Reasons.plan_iff",
+    "work": "Essays on Actions and Events",
+    "rival": "A causing attitude can prompt an unchosen movement. If that path counts as explanatory, an extra description may be explained without being in the plan."
+  },
+  {
+    "key": "PhilLib.Initiation.independent",
+    "work": "Human Freedom and the Self",
+    "rival": "If only competing sufficient causes are barred, a contributing event may coexist with a direct agent contribution. The old uniqueness premise then lacks support."
+  },
+  {
+    "key": "PhilLib.Histories.settled_iff",
+    "work": "The Incompatibility of Free Will and Determinism",
+    "rival": "If the histories differ in the post-action environment but always display one act, the coarser observation is settled even though the full future remains open."
+  },
+  {
+    "key": "PhilLib.Histories.source_strict",
+    "work": "Alternate Possibilities and Moral Responsibility (abridged)",
+    "rival": "Allow an earlier difference in the decision process to count as an alternative. An act-level output map may then conceal the very difference a defender of alternatives needs."
+  },
+  {
+    "key": "PhilLib.MoralClaims.error_iff",
+    "work": "Ethics: Inventing Right and Wrong",
+    "rival": "A failed presupposition can remove all successful positive verdicts without making every item false. Restrict totality to actuality to recover just the actual-error equivalence.",
+    "repair": "PhilLib.MoralClaims.gap_strict"
+  },
+  {
+    "key": "PhilLib.MoralClaims.invariant_iff",
+    "work": "Moral Realism",
+    "rival": "Treat the preferences of an idealized agent as constitutive of the assessment. Ordinary observers can then vary freely while the verdict remains fixed. Invariance does not exclude response dependence."
+  },
+  {
+    "key": "PhilLib.MoralClaims.components",
+    "work": "Language, Truth and Logic",
+    "rival": "A hybrid speaker can both convey a belief and express a practical attitude. The conflict with cognition then applies only after adding the exclusivity clause."
+  },
+  {
+    "key": "PhilLib.NormEmbedding.states_iff",
+    "work": "Assertion",
+    "rival": "Restrict the admissible combinations of facts and standards. Pointwise detachment survives in the restricted space, while sequents with counterexamples only outside it may become valid."
+  },
+  {
+    "key": "PhilLib.Civic.common_strict",
+    "work": "Justice as Fairness: Political not Metaphysical",
+    "rival": "Require citizens to support the conception as a stable moral commitment. Bare assent or pairwise overlap backed by transient bargaining interests may cease to suffice."
+  },
+  {
+    "key": "PhilLib.Fairness.currency_iff",
+    "work": "Equality of What?",
+    "rival": "Distinct resources may attain identical opportunities after saturation. Then even a shared conversion no longer makes equality of achievement imply equality of goods."
+  },
+  {
+    "key": "PhilLib.Recognition.incorporation_iff",
+    "work": "Positivism and the Separation of Law and Morals",
+    "rival": "A convention authorizing an additional source of moral reasons can generate further law. It need not be representable as a filter on a fixed stock of rules."
+  },
+  {
+    "key": "PhilLib.Recognition.authority_strict",
+    "work": "Summa Theologiae, I–II, question 96, article 4",
+    "rival": "Separate systemic membership from binding in conscience. An unjust rule may still be recognized, and a collateral reason to comply need not be a reason supplied by the enactment."
+  },
+  {
+    "key": "PhilLib.Statute.scope_iff",
+    "work": "Riggs v. Palmer, 115 N.Y. 506",
+    "rival": "If a court can introduce an equitable exception absent from every initial candidate, a formerly secure textual answer can fail. If only one outcome matters, different pools can also agree."
+  },
+  {
+    "key": "PhilLib.Art.least_iff",
+    "work": "Defining Art Historically",
+    "rival": "Impose a standing requirement. The screened history agrees with the original precisely when it is already closed under the earlier continuation rule.",
+    "repair": "PhilLib.Art.preservation_iff"
+  },
+  {
+    "key": "PhilLib.Art.agreement_iff",
+    "work": "What Is Art? An Institutional Analysis",
+    "rival": "If authority to confer itself depends on historically established practices, some combinations may no longer be coherent. Actual appreciation would add a different condition."
+  },
+  {
+    "key": "PhilLib.Taste.formal_context",
+    "work": "Categories of Art",
+    "rival": "A theory limiting aesthetic predicates to a fixed sparse set can fail to distinguish categories even when form leaves them open. The converse needs sufficiently discriminating tests."
+  },
+  {
+    "key": "PhilLib.Taste.disagreement_independent",
+    "work": "Of the Standard of Taste",
+    "rival": "Outsider dissent can leave consensus among qualified judges intact. A nonempty qualification class is needed to extract a panel verdict.",
+    "repair": "PhilLib.Taste.qualified_strict"
+  },
+  {
+    "key": "PhilLib.Deontic.ability_iff",
+    "work": "The Varieties of Ought-implies-Can and Deontic STIT Logic",
+    "rival": "One available action with two possible outcomes makes success possible but beyond the agent’s control. A whole nonempty option inside the ideal set restores the guarantee. Both versions exclude the given monadic package.",
+    "repair": "PhilLib.Deontic.control_strict"
+  },
+  {
+    "key": "PhilLib.Deontic.box_agglomerates",
+    "work": "Moral Luck",
+    "rival": "Read the conflicting demands as reasons from different sources. Closing each source under conjunction need not license agglomeration of the combined stock. The unrestricted code accepting everything is a limiting witness."
+  },
+  {
+    "key": "PhilLib.Distribution.pareto_total",
+    "work": "Interpersonally Comparable Utility (draft)",
+    "rival": "With weak preferences a maximin tie yields comparisons in both directions. Leximin can drop one direction when breaking that tie. Strict inclusion therefore cannot simply be reused for the weak relations."
+  },
+  {
+    "key": "PhilLib.Distribution.leximin_transfer",
+    "work": "On the Measurement of Inequality",
+    "rival": "Require the ranks of the two named people to remain aligned. This weakens the restriction on arbitrary rankings. Independent anonymity of the proposal recovers equivalence and the conflict with sum indifference survives.",
+    "repair": "PhilLib.Distribution.anonymous_transfer"
+  },
+  {
+    "key": "PhilLib.Deontic.no_ideal",
+    "work": "A Dyadic Deontic Logic in HOL",
+    "rival": "Exporting every duty triggered by an actual violation to global optima destroys the ranked witness. Indexing duties to the violation avoids that inference.",
+    "repair": "PhilLib.Deontic.reparation_conflict"
+  },
+  {
+    "key": "PhilLib.Population.fixed_average",
+    "work": "Quality, Quantity and Duration of Lives",
+    "rival": "A nonlinear transformation of individual welfare must be applied before summing. Equal untransformed totals can then differ even at equal size."
+  },
+  {
+    "key": "PhilLib.Population.larger_critical_total",
+    "work": "Reasons and Persons",
+    "rival": "If the margin for one added life is below a positive critical level, adding it may raise total value but lower critical value. Population changes involving several lives need a comparison of total gain and total penalty."
+  },
+  {
+    "key": "PhilLib.SocialChoice.Sen.RightsScope.required_iia",
+    "work": "A Difficulty in the Concept of Social Welfare",
+    "rival": "Allow indifference and equality of one directional report becomes too coarse. Full pair information can permit a rule that fails that stronger test. The strict-domain characterization then needs a new completion argument.",
+    "repair": "PhilLib.SocialChoice.weak_iia"
+  },
+  {
+    "key": "PhilLib.SocialChoice.StrictRanking.asym",
+    "work": "A Difficulty in the Concept of Social Welfare",
+    "rival": "Under weak reports the missing reverse vote may be an abstention or a tie. The pivotal-voter calculation would require a tie policy and a specification of the majority denominator."
+  },
+  {
+    "key": "PhilLib.SocialChoice.Condorcet.individual_orders",
+    "work": "A Difficulty in the Concept of Social Welfare",
+    "rival": "Requiring all three reports to avoid valleys on one axis removes the displayed cycle and yields transitivity. The impossibility cannot be generalized to that restricted domain.",
+    "repair": "PhilLib.SocialChoice.peaks_order"
+  }
+]

@@ -13,19 +13,27 @@ namespace PhilLib.Distribution
 
 open Comparison SocialChoice
 
+/-- A pair of nonnegative integer welfare levels for two people. -/
 abbrev Allocation := Nat × Nat
+/-- An ordered comparison of two allocations. -/
 abbrev Pair := Allocation × Allocation
 
+/-- Welfare of the worse-off person. -/
 def worst (x : Allocation) := min x.1 x.2
+/-- Welfare of the better-off person. -/
 def best (x : Allocation) := max x.1 x.2
+/-- The combined welfare of both people. -/
 def sum (x : Allocation) := x.1 + x.2
 
 /-- A weak gain for both persons and a strict gain for at least one. -/
 def Pareto (x y : Allocation) : Prop :=
   y.1 ≤ x.1 ∧ y.2 ≤ x.2 ∧ (y.1 < x.1 ∨ y.2 < x.2)
 
+/-- Strict preference for the allocation with greater total welfare. -/
 def Total (x y : Allocation) := sum y < sum x
+/-- Strict preference for higher welfare of the worse-off person. -/
 def Maximin (x y : Allocation) := worst y < worst x
+/-- First compare the minimum welfare, breaking ties by the maximum. -/
 def Leximin (x y : Allocation) :=
   Maximin x y ∨ (worst x = worst y ∧ best y < best x)
 
@@ -78,7 +86,8 @@ theorem leximin_total_reversal : Reversal Leximin Total := by
   refine ⟨(4, 4), (1, 10), ?_, ?_⟩ <;>
     simp only [Leximin, Maximin, worst, best, Total, sum] <;> decide
 
-/-- A positive transfer to the worse-off person, without reversing ranks, is a strict improvement. -/
+/-- At a fixed total, any higher minimum must be strictly preferred,
+even when the identities of the two ranks change. -/
 def PigouDalton (r : Preference Allocation) :=
   ∀ x y, sum x = sum y → worst y < worst x → r x y
 
@@ -107,6 +116,7 @@ theorem transfer_conflict : Conflict PigouDalton SumIndifference := by
 abbrev Scale (n : Nat) :=
   {f : Nat → Nat // ∀ i j, i < j → j ≤ n → f i < f j}
 
+/-- Rank allocations by the sum of individually transformed welfare levels. -/
 def Additive (f : Nat → Nat) (x y : Allocation) :=
   f y.1 + f y.2 < f x.1 + f x.2
 
@@ -148,6 +158,7 @@ theorem priority_transfers : UnitTransfers 5 (Additive priority.val) := by
   simp only [priority]
   omega
 
+/-- Allocations in which each welfare level is at most five. -/
 abbrev Bounded := {x : Allocation // x.1 ≤ 5 ∧ x.2 ≤ 5}
 
 /-- On the bounded domain, priority favors (2,2) over (0,5), reversing the total. -/

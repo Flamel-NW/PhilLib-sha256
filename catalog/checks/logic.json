@@ -1,0 +1,676 @@
+[
+  {
+    "key": "PhilLib.Language.defined_iff",
+    "basis": "primary",
+    "source": "strawson-1950",
+    "locator": "p. 330, the assessment of an utterance about the king of France.",
+    "scope": "The historical example motivates suspending a truth verdict for an empty description. The Lean clause also suspends it when two objects satisfy F. It tests all objects in the domain and has no parameter for context.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.defined_iff",
+      "PhilLib.Language.negation_agreement",
+      "PhilLib.Language.gap"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.Description.dicto_iff",
+    "basis": "primary",
+    "source": "kripke-1980",
+    "locator": "Preface, p. 11, distinction between rigidity and a convention assigning wide scope to names.",
+    "scope": "The reverse implication chooses the property of being the local bearer. The four witnesses vary predicates while keeping the evaluation world and bearer function fixed. This test does not treat rigidity as a scope convention in natural language.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Language.Description.dicto_iff",
+      "PhilLib.Language.Description.re_iff",
+      "PhilLib.Language.Description.scope_iff_rigid",
+      "PhilLib.Language.Description.scope_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.necessary_identity",
+    "basis": "primary",
+    "source": "kripke-1980",
+    "locator": "Preface, pp. 3–4, necessary identity for co-referring rigid designators.",
+    "scope": "The hypothesis supplies an actual point of co-reference. The countermodel replaces one constant by the identity function on Bool, without denying necessary self-identity or claiming that ordinary names are rigid.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.necessary_identity",
+      "PhilLib.Language.contingent_coreference"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.substitutable",
+    "basis": "primary",
+    "source": "frege-1892",
+    "locator": "Original p. 27, evening and morning star example, in the Kölbel translation.",
+    "scope": "Frege distinguishes senses at a common reference. The one-object model stipulates an asymmetric recognition test. Substitution follows only for predicates already defined on the referent, excluding that guise-dependent test.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.substitutable",
+      "PhilLib.Language.Venus.recognition_not_extensional"
+    ]
+  },
+  {
+    "key": "PhilLib.Language.the_iff",
+    "basis": "primary",
+    "source": "russell-1905",
+    "locator": "pp. 481–482, the father of Charles II, and p. 490, the negated king of France example.",
+    "scope": "The unique quantifier binds the satisfier of F before testing G. The wide negation proof splits on unique existence classically. The empty example falsifies the affirmative sentence and narrow negation together.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Language.the_iff",
+      "PhilLib.Language.scope_negation",
+      "PhilLib.Language.empty_description"
+    ]
+  },
+  {
+    "key": "PhilLib.SemanticSupport.gap_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "SemanticSupport.encode and consistent_fixed, using Language.defined_iff, Truth.k3_iff and Vagueness.consistent.",
+    "scope": "The support encoding makes a gap equivalent to failure of exhaustiveness. Disjointness excludes the other negation fixed point, a glut. Thus failed unique existence in the separate presuppositional semantics and disagreement across a nonempty space of precisifications each characterize fixed points. Unique existence and consistency are supplied by the respective PhilLib models.",
+    "action": "retain",
+    "members": [
+      "PhilLib.SemanticSupport.gap_iff",
+      "PhilLib.SemanticSupport.presupposition_gap",
+      "PhilLib.SemanticSupport.consistent_fixed",
+      "PhilLib.SemanticSupport.description_fixed",
+      "PhilLib.SemanticSupport.borderline_fixed"
+    ]
+  },
+  {
+    "key": "PhilLib.SemanticSupport.negated_support",
+    "basis": "primary",
+    "source": "fraassen-1966",
+    "locator": "p. 487, definition 10 and the table for the undefined name b.",
+    "scope": "PhilLib expresses agreement of a proposition and its negation by invariance under swapping supports. It adapts the table by contrasting excluded middle with repetition of the borderline atom. Allowing every intension then isolates the exact case where the two input supports determine disjunctive supertruth, a space with at most one point.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.SemanticSupport.negated_support",
+      "PhilLib.SemanticSupport.loses_disjunction",
+      "PhilLib.SemanticSupport.truth_functional_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Truth.fixed_iff",
+    "basis": "primary",
+    "source": "tarski-1944",
+    "locator": "Sections 7–8, the antinomy of the liar and semantic closure.",
+    "scope": "Tarski derives a contradiction in a classical setting. Lean starts from the equation obtained by swapping support coordinates. Its pairwise witnesses use gaps and gluts outside that classical setting.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Truth.fixed_iff",
+      "PhilLib.Truth.solutions",
+      "PhilLib.Truth.liar_trilemma"
+    ]
+  },
+  {
+    "key": "PhilLib.Truth.k3_iff",
+    "basis": "primary",
+    "source": "hazen-pelletier-2019",
+    "locator": "PDF pp. 4–6 in the linked version, the liar and its strengthened form, Section 3 on K3 and LP, and Section 4 on FDE.",
+    "scope": "Hazen and Pelletier discuss gap and glut readings of the liar and give negation matrices fixing the respective middle values. Lean models simple self-denial solely by a value equaling its negation. Classification by failure of explosion or excluded middle is a further result for four chosen semantics.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Truth.k3_iff",
+      "PhilLib.Truth.lp_iff",
+      "PhilLib.Truth.classical_conflict",
+      "PhilLib.Truth.solvable_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.consistent",
+    "basis": "primary",
+    "source": "fine-1975",
+    "locator": "Opening discussion of truth over complete precisifications, p. 265.",
+    "scope": "Universal truth and universal falsity are computed separately. An inhabited index prevents a glut. The disagreement equivalence itself has no inhabitance premise, since an empty set of indices has neither disagreement nor a gap.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Vagueness.consistent",
+      "PhilLib.Vagueness.borderline_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.kleene_implies_super",
+    "basis": "primary",
+    "source": "fraassen-1966",
+    "locator": "Definition 10, PDF p. 8, the supervaluation over a model.",
+    "scope": "The definition quantifies over classical valuations. The theorem transfers that construction to precisifications and compares it with taking support of each disjunct separately. The paper concerns gaps in reference.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Vagueness.kleene_implies_super",
+      "PhilLib.Vagueness.super_em",
+      "PhilLib.Vagueness.disagreement_iff",
+      "PhilLib.Vagueness.disjunction_strict"
+    ]
+  },
+  {
+    "key": "PhilLib.Vagueness.boundary",
+    "basis": "primary",
+    "source": "wright-1975",
+    "locator": "Page 332 on a heap boundary and PDF pp. 10–14 on tolerance of small changes.",
+    "scope": "Wright motivates the local tolerance premise. Lean proves the finite endpoint obstruction and exhibits different cut points in two assignments. The example adds a particular account of precisification.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Vagueness.boundary",
+      "PhilLib.Vagueness.no_uniform_boundary"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Implies.under",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison.restrict, ImpliesUnder and EquivalentUnder.",
+    "scope": "Unwrapping subtypes gives conditional implication and pointwise equivalence. A stronger background supplies the earlier assumption. Chaining two different restricted implications uses their intersection, which may be empty.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.Implies.under",
+      "PhilLib.Comparison.impliesUnder_iff",
+      "PhilLib.Comparison.equivalentUnder_iff",
+      "PhilLib.Comparison.ImpliesUnder.strengthen",
+      "PhilLib.Comparison.EquivalentUnder.strengthen",
+      "PhilLib.Comparison.ImpliesUnder.compose"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.not_impliesUnder_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison relative comparisons on a subtype.",
+    "scope": "The counterexample must satisfy the background. Realization supplies compatibility and the positive half of strictness. Excluding all converse counterexamples gives equivalence. A surviving converse counterexample gives strictness only with realization. Forgetting a restriction preserves each of the four independence witnesses.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.not_impliesUnder_iff",
+      "PhilLib.Comparison.ImpliesUnder.compatible",
+      "PhilLib.Comparison.strictUnder_iff",
+      "PhilLib.Comparison.ImpliesUnder.equivalent_iff",
+      "PhilLib.Comparison.ImpliesUnder.strict_iff",
+      "PhilLib.Comparison.IndependentUnder.forget"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.conflictUnder_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison.ConflictUnder, restrict and Trilemma.",
+    "scope": "The background restricts both sides. Separate realizability must be checked again after restriction. Fixing the third commitment and conversely dropping it expose the three pairwise witnesses needed for a trilemma.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.conflictUnder_iff",
+      "PhilLib.Comparison.Conflict.restrict_iff",
+      "PhilLib.Comparison.Trilemma.conflictUnder",
+      "PhilLib.Comparison.trilemma_iff_conflictUnder"
+    ]
+  },
+  {
+    "key": "PhilLib.necessitate",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Section 2, lifted connectives and validity on PDF pp. 2–3.",
+    "scope": "The embedding interprets box over a relation and validity at all worlds. Lean derives necessitation, distribution, conjunction preservation and duality from these clauses. No seriality enters.",
+    "action": "retain",
+    "members": [
+      "PhilLib.necessitate",
+      "PhilLib.box_mp",
+      "PhilLib.box_mono",
+      "PhilLib.box_and",
+      "PhilLib.diamond_dual"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Equivalent.eq",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison.Equivalent, Implies, Strict and function extensionality.",
+    "scope": "Pointwise biconditionals give predicate equality by propositional and function extensionality. Symmetry and composition use the same carrier. Strict composition additionally transports a counterexample and a positive witness.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.Equivalent.eq",
+      "PhilLib.Comparison.Equivalent.symm",
+      "PhilLib.Comparison.Equivalent.trans",
+      "PhilLib.Comparison.Implies.trans",
+      "PhilLib.Comparison.Strict.trans"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Equivalent.pullback",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison pullbacks along a model map.",
+    "scope": "Precomposition carries universal implications and equivalences into a new model class. Lifting a countermodel or both witnesses for strictness uses surjectivity. A map missing a witness can erase strictness.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.Equivalent.pullback",
+      "PhilLib.Comparison.Implies.pullback",
+      "PhilLib.Comparison.Separates.pullback",
+      "PhilLib.Comparison.Strict.pullback"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.not_implies_iff",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison.Implies, Separates and Equivalent.",
+    "scope": "Classical negation of the universal implication produces an existential counterexample. Mutual implication is simply the two projections of a pointwise biconditional. This gives no decision procedure.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.not_implies_iff",
+      "PhilLib.Comparison.equivalent_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.Strict.compatible",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison.Strict, Conflict, Incomparable and Trilemma.",
+    "scope": "The antecedent witness gives compatibility in a strict inclusion. Strengthening a conflicting side needs a new witness. Separate models of a conflict refute both directions of implication. Pairwise witnesses justify grouping two commitments against the third.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.Strict.compatible",
+      "PhilLib.Comparison.Conflict.strengthen",
+      "PhilLib.Comparison.Conflict.incomparable",
+      "PhilLib.Comparison.Trilemma.combine"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.universal_implies_ranked",
+    "basis": "primary",
+    "source": "stalnaker-1968",
+    "locator": "p. 104, discussion of selection condition (3) for true antecedents.",
+    "scope": "Stalnaker selects the evaluation world for a true antecedent. PhilLib permits several minimizers, separates weak from unique centering, and tests flatness by comparing the ranked reading to global entailment. Only the rank model is characterized by the converses.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Counterfactual.universal_implies_ranked",
+      "PhilLib.Counterfactual.modus_ponens_iff",
+      "PhilLib.Counterfactual.true_antecedent_iff",
+      "PhilLib.Counterfactual.universal_iff_flat"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.ThreeWorlds.centered",
+    "basis": "internal",
+    "source": null,
+    "locator": "Counterfactual.ThreeWorlds.distance, strengthening_fails and Comparison.Strict.trans.",
+    "scope": "PhilLib fixes all worlds as the strict range and checks centering on its own three-world distance. A contingent actual truth separates ranked from strict implication. A false but possible antecedent separates material from ranked implication. Composition yields the third strict inclusion on that same carrier.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Counterfactual.ThreeWorlds.centered",
+      "PhilLib.Counterfactual.ThreeWorlds.strict_to_ranked",
+      "PhilLib.Counterfactual.ThreeWorlds.ranked_to_material",
+      "PhilLib.Counterfactual.ThreeWorlds.strict_to_material"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.cem_iff_atMostOne",
+    "basis": "primary",
+    "source": "lewis-1973",
+    "locator": "p. 58, set-selection semantics and its dependence on the limit assumption.",
+    "scope": "The raw Selection type imposes neither success nor existence. Conditional excluded middle is tested at one antecedent and one point. A singleton consequent distinguishes two selected worlds even if they would be observationally indistinguishable in a smaller language.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Counterfactual.cem_iff_atMostOne",
+      "PhilLib.Counterfactual.cem_iff_unique"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.closest_nonempty",
+    "basis": "primary",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 420–424, Analyses 1 and 2, ties and the limit assumption.",
+    "scope": "Lewis distinguishes a unique selected world from several equally close ones. Lean uses natural ranks to obtain attainment, then recovers absence of ties by allowing all antecedents and consequents.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Counterfactual.closest_nonempty",
+      "PhilLib.Counterfactual.cem_all_iff_noTies"
+    ]
+  },
+  {
+    "key": "PhilLib.Counterfactual.ThreeWorlds.selected",
+    "basis": "primary",
+    "source": "lewis-comparative-1973",
+    "locator": "Pages 421–423, the Verdi and Bizet tie, and Section 3, Fallacies, strengthening.",
+    "scope": "The text challenges a single selected world and lists strengthening as invalid. Lean witnesses both failures on one stipulated three-world distance table.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Counterfactual.ThreeWorlds.selected",
+      "PhilLib.Counterfactual.ThreeWorlds.not_cem",
+      "PhilLib.Counterfactual.ThreeWorlds.strengthening_fails"
+    ]
+  },
+  {
+    "key": "PhilLib.Determines.refl",
+    "basis": "primary",
+    "source": "kim-1993",
+    "locator": "Section II, Weak Supervenience, PDF pp. 5–6 in the book reprint.",
+    "scope": "Kim uses agreement in base properties to constrain agreement in the target properties. Lean puts both profiles on one fixed carrier and proves composition of equality preservation. It does not quantify over possible worlds by default.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Determines.refl",
+      "PhilLib.Determines.trans",
+      "PhilLib.Determines.post"
+    ]
+  },
+  {
+    "key": "PhilLib.Determines.iff_factor",
+    "basis": "internal",
+    "source": null,
+    "locator": "Determines and the image subtype in Determines.iff_factor.",
+    "scope": "Pick a representative for each realized base value. Constancy on fibers makes its target value independent of the choice. Conversely a factorization forces equality, so two different outputs on one fiber refute determination. No extension off the image or priority claim is intended.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Determines.iff_factor",
+      "PhilLib.Determines.refute"
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.t_iff",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.1.1–3.1.5, M, B, D, 4 and 5.",
+    "scope": "The five Isabelle correspondences use quantification over propositions at every world. Lean takes all predicates on worlds, calls M by the name T and proves the same frame conditions.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Frame.t_iff",
+      "PhilLib.Frame.d_iff",
+      "PhilLib.Frame.b_iff",
+      "PhilLib.Frame.four_iff",
+      "PhilLib.Frame.five_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.s4_iff",
+    "basis": "primary",
+    "source": "kripke-1963",
+    "locator": "§2, p. 68, normal model structures for S4 and S5.",
+    "scope": "The library treats S4 as reflexive and transitive and S5 as an equivalence relation. For the converse from T and 5, reflexivity and right Euclideanness first yield symmetry. The frame API drops the distinguished point and also permits the empty type.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Frame.s4_iff",
+      "PhilLib.Frame.s5_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Frame.collapse_iff",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.2.4 and 3.3.24, Theorems B4 and C24-C, PDF pp. 5 and 12.",
+    "scope": "The same frame on Bool violates symmetry. The other member independently tests modal collapse against all predicates, excluding proper edges but allowing dead ends. Reflexivity would additionally force identity.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Frame.collapse_iff",
+      "PhilLib.Frame.s4_not_s5"
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.revision_conditional",
+    "basis": "internal",
+    "source": null,
+    "locator": "BeliefRevision.monotone_iff_flat and decisive_iff_no_ties, Counterfactual.universal_iff_flat and cem_all_iff_noTies.",
+    "scope": "With a common ranking, monotonicity and strict-conditional agreement both require flat rows. Decisiveness and conditional excluded middle both require no ties at the selected point. A two-world row cannot be flat and tie-free, though separate rankings witness each demand. No general equivalence between belief revision and counterfactual theories follows.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Interactions.revision_conditional",
+      "PhilLib.Interactions.revision_cem",
+      "PhilLib.Interactions.strict_decisive_conflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.ability_factivity",
+    "basis": "internal",
+    "source": null,
+    "locator": "Deontic.actual_only and Frame.t_iff.",
+    "scope": "Making feasibility identity turns possibility into actual truth. Both the ability principle and factivity then characterize reflexivity of the ideality relation. The equivalence would need a new argument with other feasible outcomes.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Interactions.ability_factivity"
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.s5_s4",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.3.21 and 3.3.24, S5 over D45 and S4.",
+    "scope": "The paper verifies both strict comparisons at the level of relations. The Lean statements use a Boolean world type and supply actual frames witnessing each non-converse.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Interactions.s5_s4",
+      "PhilLib.Interactions.s5_kd45"
+    ]
+  },
+  {
+    "key": "PhilLib.Interactions.fitch_collapse",
+    "basis": "primary",
+    "source": "tennant-2001",
+    "locator": "PDF p. 2, unrestricted knowability and its Cartesian restriction.",
+    "scope": "Tennant distinguishes two quantifier domains. The original comparison takes every proposition and identifies epistemic with modal access. The new theorem separates those choices and states the closure assumption.",
+    "action": "correct",
+    "members": [
+      "PhilLib.Interactions.fitch_collapse"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.noGlut_eval",
+    "basis": "primary",
+    "source": "hazen-pelletier-2019",
+    "locator": "Sections 3–4, especially the four values and designated set on PDF p. 6.",
+    "scope": "The matrix includes K3 and LP by restricting admissible values. The Lean induction establishes preservation of the restrictions for the shared negation, conjunction and disjunction syntax.",
+    "action": "retain",
+    "members": [
+      "PhilLib.ManyValued.noGlut_eval",
+      "PhilLib.ManyValued.noGap_eval",
+      "PhilLib.ManyValued.restrict_values"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.explosion_of_noGlut",
+    "basis": "primary",
+    "source": "hazen-pelletier-2019",
+    "locator": "Sections 3–4 and PDF p. 15, the separating inference for FDE and M.",
+    "scope": "The paper identifies the designated glut and undesignated gap and combines them to separate FDE. Lean gives sufficient conditions on all formulas plus concrete two-letter refutations.",
+    "action": "retain",
+    "members": [
+      "PhilLib.ManyValued.explosion_of_noGlut",
+      "PhilLib.ManyValued.excludedMiddle_of_noGap",
+      "PhilLib.ManyValued.glut_refutes_explosion",
+      "PhilLib.ManyValued.gap_refutes_excludedMiddle"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.explosion_iff",
+    "basis": "primary",
+    "source": "moore-2021",
+    "locator": "PDF pp. 5–6, FDE and the three restrictions of its truth tables.",
+    "scope": "The first two equivalences range over this four-member family with positive support as designation. They recast the matrix restrictions as semantic tests. The single four-witness independence certificate is packaged by PhilLib. No claim extends to arbitrary matrices.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.ManyValued.explosion_iff",
+      "PhilLib.ManyValued.excludedMiddle_iff",
+      "PhilLib.ManyValued.principles_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.identity",
+    "basis": "primary",
+    "source": "blomet-egre-2024",
+    "locator": "§2, Definitions 2.3–2.5, Strong Kleene valuations and LP and K3 validity.",
+    "scope": "The source permits multiple conclusions. PhilLib uses a single conclusion, a finite list of premises, and the constant-free fragment. Explosion and excluded middle give the two directions of separation. The remaining cases use identity and an unsupported atom.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.ManyValued.identity",
+      "PhilLib.ManyValued.k3_lp_independent",
+      "PhilLib.ManyValued.fde_strict_k3",
+      "PhilLib.ManyValued.fde_strict_lp",
+      "PhilLib.ManyValued.k3_strict_classical",
+      "PhilLib.ManyValued.lp_strict_classical"
+    ]
+  },
+  {
+    "key": "PhilLib.ManyValued.fde_strict_intersection",
+    "basis": "primary",
+    "source": "blomet-egre-2024",
+    "locator": "§3, p. 1678, failures of set-theoretic union and intersection as comparisons with ST.",
+    "scope": "Here the lower comparison is FDE and the upper is classical consequence. The source motivates the set operations but concerns ST and TS. The Lean witness separating FDE uses a glut at one atom and a gap at another in the same valuation.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.ManyValued.fde_strict_intersection",
+      "PhilLib.ManyValued.union_strict_classical"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.MinimalConflict.not_implies",
+    "basis": "primary",
+    "source": "bendik-meel-2021",
+    "locator": "Definition 1 (MUS) and the monotonicity observation after Definition 2.",
+    "scope": "Single deletions certify inclusion minimality. PhilLib asks for a satisfiable background and generalizes beyond finite clause sets to indexed predicates on models. Distinct indices cannot entail each other on that background.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Comparison.MinimalConflict.not_implies",
+      "PhilLib.Comparison.MinimalConflict.realizable_iff",
+      "PhilLib.Comparison.MinimalConflict.removalWitness"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.MinimalSufficient.sufficient_iff",
+    "basis": "primary",
+    "source": "gamba-2021",
+    "locator": "PDF p. 2, explanation sequence algorithm and correspondence for a literal and its negation.",
+    "scope": "The reduction is recast for an indexed family and a fixed background. Deleting the new index requires joint realizability of all original premises. The arbitrary retention test and the equivalence for a trilemma use PhilLib’s particular deletion witnesses.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Comparison.MinimalSufficient.sufficient_iff",
+      "PhilLib.Comparison.minimalSufficient_iff_minimalConflict",
+      "PhilLib.Comparison.trilemma_iff_minimalSufficient"
+    ]
+  },
+  {
+    "key": "PhilLib.Comparison.conflictUnder_iff_minimalConflict",
+    "basis": "internal",
+    "source": null,
+    "locator": "Comparison.pairFamily, tripleFamily and restricted_trilemma_iff_minimalConflict.",
+    "scope": "PhilLib encodes two and three commitments by finite index types. Unfolding the omitted positions gives exactly the witnesses in its conflict predicates. The background is held fixed and is never a candidate for deletion. The unrestricted corollary uses the true background.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Comparison.conflictUnder_iff_minimalConflict",
+      "PhilLib.Comparison.restricted_trilemma_iff_minimalConflict",
+      "PhilLib.Comparison.trilemma_iff_minimalConflict"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.eval_propositional",
+    "basis": "primary",
+    "source": "jerabek-2009",
+    "locator": "January manuscript, p. 5, language and normal modal rule systems.",
+    "scope": "Jeřábek specifies implication, bottom, box, tautologies, distribution and two inference rules. Lean proves soundness under global satisfaction of any extra axioms and derives regularity within this calculus.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Modal.eval_propositional",
+      "PhilLib.Modal.sound",
+      "PhilLib.Modal.regularity"
+    ]
+  },
+  {
+    "key": "PhilLib.Modal.valid_T_iff",
+    "basis": "primary",
+    "source": "benzmuller-2015",
+    "locator": "Sections 3.1.1 and 3.3.8, M and seriality over unrestricted K.",
+    "scope": "The paper verifies reflexivity for M and strictness of D over K. The Lean argument specializes to one letter on a dead end and excludes the T instance from K by soundness.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Modal.valid_T_iff",
+      "PhilLib.Modal.not_provable_T"
+    ]
+  },
+  {
+    "key": "PhilLib.Quantified.barcan_iff",
+    "basis": "primary",
+    "source": "barcan-1946",
+    "locator": "p. 2, axiom schema 11, the existential possibility version with strict implication.",
+    "scope": "The paper motivates the direction of the schema. The Lean formula uses a classically dual universal-box form, with pointwise implication tested at all worlds. The domain characterizations are separate semantic results. Predication at absent objects is allowed.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Quantified.barcan_iff",
+      "PhilLib.Quantified.converse_iff",
+      "PhilLib.Quantified.both_iff"
+    ]
+  },
+  {
+    "key": "PhilLib.Quantified.symmetric_equivalence",
+    "basis": "primary",
+    "source": "lyon-2023",
+    "locator": "Version 3, PDF pp. 3–4, frame semantics and Table 1, rows B, CBF and BF.",
+    "scope": "Lyon and Orlandelli match CBF with increasing domains, BF with decreasing domains and B with symmetry. Lean quantifies over all world-indexed predicates on an outer type. Reversal of symmetric edges then equates the two conditions. The separate independence proof uses changing nonempty domains on a directed edge.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Quantified.symmetric_equivalence",
+      "PhilLib.Quantified.barcan_independent"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.future_em_equivalent_intersection",
+    "basis": "primary",
+    "source": "rumberg-2023",
+    "locator": "Section 3.2.1, Peirceanism, Future clause, PDF p. 9 in the Aarhus copy.",
+    "scope": "Rumberg and Lauer quantify over histories first and allow a different later moment in each. Lean fixes the present and derives a pairwise-intersection criterion for Fp or F(¬p). Its converse test uses the full range of predicates, including membership in a selected future path.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Time.future_em_equivalent_intersection"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.possible_iff",
+    "basis": "primary",
+    "source": "thomason-2007",
+    "locator": "March 2007 manuscript, Definition 2.2, clauses 4–5, PDF p. 3.",
+    "scope": "Thomason evaluates future possibility along a history and historical necessity across histories. Lean fixes the present, assumes a nonempty family and distinguishes an eventual event on each path from a shared occurrence.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Time.possible_iff",
+      "PhilLib.Time.shared_implies_inevitable",
+      "PhilLib.Time.inevitable_implies_possible",
+      "PhilLib.Time.unsettled_iff",
+      "PhilLib.Time.history_excluded_middle"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.determinacy_equivalent_collapse",
+    "basis": "primary",
+    "source": "thomason-2007",
+    "locator": "Definition 2.1 and Definition 2.2, clause 1, PDF pp. 2–3.",
+    "scope": "Thomason uses maximal histories and moment-relative atomic truth. Lean abstracts the future cone as a covering family of maximal chains and proves collapse with every node predicate available. It need not include all mathematically possible chains.",
+    "action": "qualify",
+    "members": [
+      "PhilLib.Time.determinacy_equivalent_collapse",
+      "PhilLib.Time.determinacy_equivalent_agreement",
+      "PhilLib.Time.all_nodes_of_linear",
+      "PhilLib.Time.linear_equivalent_determinate",
+      "PhilLib.Time.linear_equivalent_shared"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.Examples.delayed_open",
+    "basis": "internal",
+    "source": null,
+    "locator": "Time.Examples.fork and delayed with future_em_equivalent_intersection and linear_equivalent_determinate.",
+    "scope": "A fork with one eventful leaf defeats the universal future alternatives. Settledness there is agreement of the two leaves. A stem shared before the split suffices for the future disjunction for every predicate, though later occurrences can still differ. The branch shapes are constructed here.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Time.Examples.delayed_open",
+      "PhilLib.Time.Examples.fork_settled_equivalent_uniform",
+      "PhilLib.Time.Examples.fork_unsettled",
+      "PhilLib.Time.Examples.fork_refutes_future_em"
+    ]
+  },
+  {
+    "key": "PhilLib.Time.Examples.determinacy_strict_excludedMiddle",
+    "basis": "internal",
+    "source": null,
+    "locator": "Time.history_excluded_middle and Time.Examples.line, fork and shared_strict_inevitable.",
+    "scope": "Excluded middle within each history can coexist with lack of determinacy. On the fork, inevitability implies possibility with strict inclusion. A common witness implies inevitability but branch-specific witnesses may differ. These comparisons range over different carriers and cannot be chained directly.",
+    "action": "retain",
+    "members": [
+      "PhilLib.Time.Examples.determinacy_strict_excludedMiddle",
+      "PhilLib.Time.Examples.inevitable_strict_possible",
+      "PhilLib.Time.Examples.shared_strict_inevitable"
+    ]
+  }
+]

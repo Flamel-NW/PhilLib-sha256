@@ -1,0 +1,50 @@
+[
+  {
+    "module": "PhilLib.Language.BeliefContent",
+    "term": "PhilLib.Language.BeliefContent.projected",
+    "result": "PhilLib.Language.BeliefContent.tracking_iff",
+    "risk": "domain",
+    "assumption": "A speaker has a live possibility. Only predicates of the selected description are tested against observation.",
+    "probe": "Collapse two live worlds to one description and compare the result with unrestricted predication."
+  },
+  {
+    "module": "PhilLib.Logic.SupportSemantics",
+    "term": "PhilLib.ManyValued.supports",
+    "result": "PhilLib.ManyValued.exclusion_iff",
+    "risk": "levels",
+    "assumption": "Positive support alone counts as satisfaction even on a glut. Object negation exchanges the support components.",
+    "probe": "Compare a gap in K3 and a glut in LP, then recover the countermodel to explosion under semantic consequence."
+  },
+  {
+    "module": "PhilLib.Foundations.Alignment",
+    "term": "PhilLib.Semantics.Alignment",
+    "result": "PhilLib.Semantics.Alignment.representable_iff",
+    "risk": "domain",
+    "assumption": "A common presentation can omit models on either side. An extensional reconstruction on observed cases need not fix an extension elsewhere.",
+    "probe": "Test a missing right point, a joined class with no points and a pair of scales with the same ordinal ranking."
+  },
+  {
+    "module": "PhilLib.Epistemology.Standards",
+    "term": "PhilLib.Standards.Matches",
+    "result": "PhilLib.Standards.conflict_iff",
+    "risk": "direction",
+    "assumption": "Several recorded tokens of one content can disagree at a single case. That precludes a process extension even before evidential constraints enter.",
+    "probe": "Compare evidence duplicates, incompatible tokens of one case and contents with no recorded tokens."
+  },
+  {
+    "module": "PhilLib.Language.Designation",
+    "term": "PhilLib.Language.Designation.GuardedCode",
+    "result": "PhilLib.Language.Designation.guarded_iff",
+    "risk": "domain",
+    "assumption": "The test quantifies over all world-indexed predications with access to every world. A poorer language can fail to detect multiplicity.",
+    "probe": "Give the subject two counterparts at one world, hide their difference by restricting predicates and vary access."
+  },
+  {
+    "module": "PhilLib.Social.Preferences",
+    "term": "PhilLib.Preferences.Ordinal",
+    "result": "PhilLib.Preferences.ordinal_conflict",
+    "risk": "strength",
+    "assumption": "Ordinal invariance quantifies over changes of an input score that preserve strict prize order. Expected utility evaluates that very input scale.",
+    "probe": "Keep only two possible prizes and test compatibility. Reintroduce three prizes with a nonlinear regrading."
+  }
+]

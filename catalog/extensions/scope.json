@@ -1,0 +1,29 @@
+[
+  {
+    "id": "explanation",
+    "bridge": "Treat the complete natural observation record of a deterministic model as a candidate law. Assume its lawhood separately. Fix the actual treatment and ask whether changing treatment in the actual background can change the outcome.",
+    "result": "Directed deduction requires agreement of outcomes on the observed treatment class, acceptance of the candidate law and a contrasting intervention. A direct mechanism and a common cause agree on the record and pass the deductive test but differ on direction. An intervention effect alone need not yield a deduction.",
+    "limit": "Statistical regularity does not confer lawhood. The effect is local to one background and is only one candidate account of explanatory direction."
+  },
+  {
+    "id": "waking",
+    "bridge": "Fix the Sunday fair toss and sum the additive cost and reward of tickets purchased at the centers actually reached. Compare one offer per trial with one per awakening.",
+    "result": "A common positive price for a Heads ticket cannot break even on both schedules. For one ticket at each awakening the prize is three times the fair price. The general test compares counts by a cross product and allows an empty second schedule.",
+    "limit": "The offer protocol may condition on the day. An amnesic subject need not be able to select a given schedule. A zero price can defeat the cancellation step. Neither a rule for action nor a waking credence follows from Sunday accounting.",
+    "results": [
+      "PhilLib.SleepingBeauty.schedule_ratio",
+      "PhilLib.SleepingBeauty.offer_frequency"
+    ]
+  },
+  {
+    "id": "positive-tuesday",
+    "bridge": "Reweight both Mondays by the same positive likelihood and Tuesday by any nonnegative likelihood of receiving the report. Keep Tuesday mass positive before updating.",
+    "result": "The prior-half and report-half tests conflict precisely when day likelihoods differ. Otherwise they agree on the whole class. Symmetry and the report-half test remain independent for every such signal, including a perfect announcement.",
+    "limit": "The likelihood on Monday cannot depend on the toss here. Reweighting addresses one report and does not give an account of how the waking distribution was formed.",
+    "results": [
+      "PhilLib.SleepingBeauty.announcement_specializes",
+      "PhilLib.SleepingBeauty.signal_boundary",
+      "PhilLib.SleepingBeauty.imperfect_half"
+    ]
+  }
+]

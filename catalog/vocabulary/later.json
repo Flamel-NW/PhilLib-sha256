@@ -1,0 +1,623 @@
+[
+  {
+    "name": "Scheme",
+    "terms": [
+      "PhilLib.Civic.Scheme",
+      "PhilLib.Fairness.Scheme",
+      "PhilLib.Language.FixedPointTruth.Scheme"
+    ],
+    "policy": "distinct",
+    "distinction": "Civic tests equal liberties with minimum coverage. Fairness records two priority tests and a goods allocation. FixedPointTruth supplies ground truths and a sentence for each name.",
+    "condition": "A civic test can supply the liberty field only after fixing citizens and basic liberties. Neither distributive data nor reference assignments follow.",
+    "fingerprint": "ba5f58f3c086ec9dbecdfaae5984f83da3d74699f6780f40ec806cac08b89de1"
+  },
+  {
+    "name": "Secure",
+    "terms": [
+      "PhilLib.Statute.Secure",
+      "PhilLib.Title.Secure"
+    ],
+    "policy": "exact",
+    "distinction": "Statute requires the issue at all admissible readings. Title requires entitlement at all eligible valid histories, with a defective actual record in the background.",
+    "condition": "Use the eligible valid histories as the method, its viability proof for nonemptiness and entitlement to the person as the issue. This preserves the verdict only.",
+    "fingerprint": "9929e9ced9df9a7a78cb2b23697d0b8bb3cae93cd34bc176053c489070f11414"
+  },
+  {
+    "name": "Sentence",
+    "terms": [
+      "PhilLib.Language.Character.Sentence",
+      "PhilLib.Language.FixedPointTruth.Sentence",
+      "PhilLib.Language.Monadic.Sentence",
+      "PhilLib.NormEmbedding.Sentence",
+      "PhilLib.PublicAnnouncement.Sentence"
+    ],
+    "policy": "mixed",
+    "distinction": "Character varies truth conditions by context. PublicAnnouncement varies them by accessibility. Monadic closes a variable grammar. FixedPointTruth and NormEmbedding share a sum-letter grammar for ground and truth atoms or factual and normative atoms.",
+    "condition": "Instantiate context with a relation to compare truth conditions. Reusing a formula tree still requires relating truth-name support to world and standard valuations. Close monadic binders before interpreting them.",
+    "fingerprint": "da306ac373718aeaa209003d462a11e02b7aba1a05378fa9b61c7c6cb84bcbb3"
+  },
+  {
+    "name": "Settled",
+    "terms": [
+      "PhilLib.Histories.Settled",
+      "PhilLib.Language.Implicature.Settled",
+      "PhilLib.Language.Projection.Settled",
+      "PhilLib.Time.Settled"
+    ],
+    "policy": "mixed",
+    "distinction": "Histories fixes actions at equal pasts and laws. Time decides eventuality across histories. Implicature decides an alternative across live possibilities. Projection tests definedness of strong conjunction.",
+    "condition": "Take histories as the live possibilities and eventuality as the alternative to recover Time. Action agreement requires a separate readout. Definedness alone supplies no modal unanimity.",
+    "fingerprint": "3d26f377b7371982ad134420d8f53f709ade56dc1ddaca8595f76f4e84b6559f"
+  },
+  {
+    "name": "Shared",
+    "terms": [
+      "PhilLib.Qualities.Shared",
+      "PhilLib.Taste.Shared",
+      "PhilLib.Testimony.Shared",
+      "PhilLib.Time.Shared"
+    ],
+    "policy": "distinct",
+    "distinction": "Qualities needs two distinct bearers of one quality. Taste demands verdict agreement at matching descriptions. Testimony requires overlapping grounds for each acquisition. Time requires one event node on all paths.",
+    "condition": "Preserve witness scope. A common ground may depend on a transmission pair, a common node must work for all histories and verdict agreement needs no distinct duplicates.",
+    "fingerprint": "ef7e051227805015792e9b35a585427de35ea32a6a344511bde9ac483cd0c4b2"
+  },
+  {
+    "name": "Single",
+    "terms": [
+      "PhilLib.Counterfactual.Single",
+      "PhilLib.PersonalIdentity.Single"
+    ],
+    "policy": "exact",
+    "distinction": "Counterfactual requires a selected world and uniqueness at one input. PersonalIdentity requires at most one stage for a given date and person.",
+    "condition": "Index selection by an existing stage and select exactly the stages with its date and person. Universal singleton selection then expresses the identity constraint without positing stages at unoccupied dates. The existence of the indexing stage supplies the witness. An arbitrary selector has no such guarantee.",
+    "fingerprint": "7869d663fb9270f6145965734aa9a2c1c957590fa4b90bd83d263b6f404c41a5"
+  },
+  {
+    "name": "Situation",
+    "terms": [
+      "PhilLib.Agency.Situation",
+      "PhilLib.Causation.Situation",
+      "PhilLib.Evil.Situation",
+      "PhilLib.Language.SpeechActs.Situation"
+    ],
+    "policy": "distinct",
+    "distinction": "Agency models a decision and possible override. Causation stores two actual inputs and an outcome function. Evil classifies occurrences, knowledge, preventability and reasons. SpeechActs records action content, feasibility, authority and attitudes at a point.",
+    "condition": "An override can contribute a response only with a specified intervention interpretation. Supply the evaluative or conversational fields independently before drawing moral or speech-act conclusions.",
+    "fingerprint": "14a4bcb5cddd9211389363cc74e7901efc35d2d67750f089a1b2c9a5d76f60c5"
+  },
+  {
+    "name": "Sound",
+    "terms": [
+      "PhilLib.Essence.Sound",
+      "PhilLib.Language.InferentialRole.Sound",
+      "PhilLib.Semantics.Sound"
+    ],
+    "policy": "mixed",
+    "distinction": "Essence checks essential predications under existence. InferentialRole checks single licenses against truth conditions. Semantics checks a calculus against consequence from premise sets.",
+    "condition": "Represent licenses by derivations from a licensed premise in the set and evaluate sentences at worlds. An essence test also needs a translation of essential predication and its existence restriction.",
+    "fingerprint": "3756e788ef9f5ac3d86f70d5de8c8332996b0eeec1a6f2a6bd96eb87134c798e"
+  },
+  {
+    "name": "Stable",
+    "terms": [
+      "PhilLib.Language.PartialDesignation.Stable",
+      "PhilLib.Language.RevisionTruth.Stable",
+      "PhilLib.Ontological.Stable",
+      "PhilLib.Standards.Stable",
+      "PhilLib.Substance.Stable"
+    ],
+    "policy": "mixed",
+    "distinction": "PartialDesignation agrees on jointly defined edge endpoints. Ontological propagates truth forward. RevisionTruth stabilizes one run eventually. Standards matches token rates across evidence duplicates. Substance fixes sortals per bearer.",
+    "condition": "Specify the comparison domain and direction. Name gaps escape the edge test, verdicts may depend on the initial hypothesis, equal rates allow different counts and a bearer can change other qualities. Forward preservation extends to every finite directed path, including the empty path.",
+    "fingerprint": "6ba99f635b3b67b375b5ae8e9987f21e56322eb881500eeef1c79ef0b29d8726"
+  },
+  {
+    "name": "Stage",
+    "terms": [
+      "PhilLib.Mary.Stage",
+      "PhilLib.PersonalIdentity.DelayedSplit.Stage",
+      "PhilLib.PersonalIdentity.Split.Stage",
+      "PhilLib.Theseus.Stage"
+    ],
+    "policy": "mixed",
+    "distinction": "Mary records knowledge, skills and exposure. Split uses an initial stage and two successors. DelayedSplit inserts an intermediate stage. Theseus indexes service by repair count and permits reconstruction only with its flag.",
+    "condition": "Relate stages by an explicit chronology and specify which connections survive compression. Simultaneous stages need separate identities. A knowledge snapshot has no intrinsic date.",
+    "fingerprint": "fcd0f90a610198ed5b7dc18baeb5ffa3c9e7d68377d4384f6080a93c8f8b7bb9"
+  },
+  {
+    "name": "State",
+    "terms": [
+      "PhilLib.Agreement.Example.State",
+      "PhilLib.Coherence.State",
+      "PhilLib.RestrictedFitch.State"
+    ],
+    "policy": "mixed",
+    "distinction": "Agreement uses six signal states. Coherence and RestrictedFitch both use Boolean pairs, for two elementary claims and for a fact and observation respectively.",
+    "condition": "Coordinate reuse requires an interpretation of the second bit and a separate check of information or probability structure. A signal partition cannot be read off the pair type.",
+    "fingerprint": "b59a015ea684906705ff01e0fbe792fbf045247c1ee872d15ab107ff01e7c533"
+  },
+  {
+    "name": "Strict",
+    "terms": [
+      "PhilLib.Comparison.Strict",
+      "PhilLib.Grounding.Strict"
+    ],
+    "policy": "distinct",
+    "distinction": "Comparison certifies one-way implication with a converse counterexample and an antecedent witness. Grounding demands an irreflexive transitive relation.",
+    "condition": "To order positions by strict implication, prove the order laws on those positions. Irreflexivity and transitivity of grounds alone produce no model witnesses.",
+    "fingerprint": "f8b2efd0f3771b2477d12f62b6d79f3dacc800be37cdaeef75f45c2ce2fa33b6"
+  },
+  {
+    "name": "Strong",
+    "terms": [
+      "PhilLib.Language.Implicature.Strong",
+      "PhilLib.Supervenience.Strong"
+    ],
+    "policy": "distinct",
+    "distinction": "Implicature requires belief in the negation of an alternative. Supervenience requires mental agreement for physical duplicates across world and individual pairs.",
+    "condition": "Use possibility support to assess belief and physical and mental readouts to compare duplicates. The two strengths are relative to different weaker tests.",
+    "fingerprint": "982c0078088b7d2e13f12f72b8cf1943d6a7a77c2ddf37558985c7634844011b"
+  },
+  {
+    "name": "Success",
+    "terms": [
+      "PhilLib.BeliefRevision.Success",
+      "PhilLib.CK.Success",
+      "PhilLib.MoralClaims.Success"
+    ],
+    "policy": "mixed",
+    "distinction": "Revision returns a subset of its input. CK requires this of selection at every world. MoralClaims asks for one positive verdict at the actual stance.",
+    "condition": "Fix the evaluation world to obtain a change operation and quantify over every world to recover CK success. Empty outputs can pass these universal tests while moral success requires a witness.",
+    "fingerprint": "98912758f8af6a195e22bb51d435c72cabd8c4b10b28b3b61b5e94671a1709ec"
+  },
+  {
+    "name": "Successful",
+    "terms": [
+      "PhilLib.FolkTheory.Successful",
+      "PhilLib.PublicAnnouncement.Successful"
+    ],
+    "policy": "distinct",
+    "distinction": "FolkTheory needs a single joint assignment of referents. PublicAnnouncement needs truth to persist after the content restricts the accessibility relation.",
+    "condition": "Check realizability by an assignment and announcement preservation by reevaluation at initially truthful points. Unannounceable content can pass the latter vacuously.",
+    "fingerprint": "3d2685c51e33739b171b41702e25397d6cdbe9d13a66ebce9e09181ab9e1965b"
+  },
+  {
+    "name": "Sufficient",
+    "terms": [
+      "PhilLib.Causation.Sufficient",
+      "PhilLib.PersonalIdentity.Split.Sufficient",
+      "PhilLib.Testimony.Sufficient"
+    ],
+    "policy": "distinct",
+    "distinction": "Causation requires actuality and a positive response for every background setting. Split requires continuity to preserve person labels. Testimony requires knowledge transmission given basis, source knowledge and clearance.",
+    "condition": "Retain the causal intervention range, identity assignment and testimonial defeater test separately. Only the causal clause includes an actual positive instance.",
+    "fingerprint": "1db3f9730b86943682533d750d1f955cf0ed1af48be66b368e8325d360fd7e30"
+  },
+  {
+    "name": "Symmetric",
+    "terms": [
+      "PhilLib.Frame.Symmetric",
+      "PhilLib.Language.ProjectionOrders.Symmetric"
+    ],
+    "policy": "distinct",
+    "distinction": "Frame reverses every accessibility edge. ProjectionOrders tests whether parallel evaluation is defined throughout a context.",
+    "condition": "Exchanging evaluation order does not describe a converse edge. Supply truth supports and a context for projection, and a binary relation for frame symmetry. A finite path back to the source need not give the reverse edge.",
+    "fingerprint": "c1ba99b89db5a7a2959a9890be4e58252ed81fc6baa71d7c5f953888f59e98fa"
+  },
+  {
+    "name": "System",
+    "terms": [
+      "PhilLib.Modal.System",
+      "PhilLib.Positions.System",
+      "PhilLib.Recognition.System",
+      "PhilLib.Regress.System",
+      "PhilLib.Science.Mediation.System"
+    ],
+    "policy": "distinct",
+    "distinction": "Modal enumerates six logics. Positions supplies a base and injective successor missing the base. Recognition records source, qualification and grave defects. Regress constrains reasons from basic and nonbasic claims. Mediation orders three equations.",
+    "condition": "Choose the intended structure before importing laws. Successor separation gives no modal frame condition, and neither legal authority nor a chain of reasons determines interventions.",
+    "fingerprint": "a2d1a124a675c9cac9a52f91f5d485bbca547cdac06f29431868a2691dcc4405"
+  },
+  {
+    "name": "Term",
+    "terms": [
+      "PhilLib.FO.Term",
+      "PhilLib.Language.Character.Term"
+    ],
+    "policy": "distinct",
+    "distinction": "FO builds variables and arity-indexed applications. Character maps contexts to object or descriptive contributions.",
+    "condition": "Translate via a context-sensitive interpretation and variable assignment. Extensional values alone do not retain term trees or the mode of contribution.",
+    "fingerprint": "0d4a61b2df64fe9ae2e64f2bde5b3dba9dab5c5a326f9151f8722173fd57af45"
+  },
+  {
+    "name": "Theory",
+    "terms": [
+      "PhilLib.FolkTheory.Theory",
+      "PhilLib.Science.Adequacy.Theory",
+      "PhilLib.Semantics.Theory"
+    ],
+    "policy": "mixed",
+    "distinction": "Semantics specifies premises. Adequacy specifies admissible complete answers. FolkTheory specifies realizations plus a separate recognition predicate on referents.",
+    "condition": "Use Models with an explicit satisfaction relation to pass from premises to admissible assignments. Viewing realizations as assignments forgets recognition and gives no observable domain.",
+    "fingerprint": "e38b6454c5e21c5390e1383f04a21acb2423fe1ba60a7bc34b3cf0adfc0eeb76"
+  },
+  {
+    "name": "Token",
+    "terms": [
+      "PhilLib.FormalGame.Token",
+      "PhilLib.MindBody.Token",
+      "PhilLib.Reliability.Token"
+    ],
+    "policy": "distinct",
+    "distinction": "FormalGame uses a signed letter or absurdity. Reliability records features and output correctness. MindBody states that every mental subject is material.",
+    "condition": "A proof token needs a production event and correctness criterion to supply reliability data. Subject materiality is a claim about the whole inventory.",
+    "fingerprint": "5c9f709e65798ac88e41db52dda71cd020048a28be915ed2f94b6b8aa517c832"
+  },
+  {
+    "name": "Total",
+    "terms": [
+      "PhilLib.Distribution.Total",
+      "PhilLib.Population.Total",
+      "PhilLib.Science.Mediation.Total"
+    ],
+    "policy": "mixed",
+    "distinction": "Distribution and Population compare welfare sums for two people and positive-sized populations respectively. Mediation detects a difference between intervention response functions.",
+    "condition": "Map an allocation to size two and summed welfare to preserve strict total comparisons. The summary loses individual shares. A causal contrast supplies no welfare scale.",
+    "fingerprint": "9d463810706e40e18bec85c63c188593a8f5f6d4c898ebd24f09aae6cf4714c8"
+  },
+  {
+    "name": "Tracks",
+    "terms": [
+      "PhilLib.Language.Transmission.Tracks",
+      "PhilLib.Tracking.Tracks"
+    ],
+    "policy": "distinct",
+    "distinction": "Transmission tests actual designations against a history of dubbing and borrowing. Tracking requires actual truth and belief plus sensitivity and adherence.",
+    "condition": "A history of names would need a target proposition, beliefs and a closeness ranking before epistemic tracking could be tested. Reference preservation supplies none of the counterfactual clauses.",
+    "fingerprint": "19a57e23997b5818895022d3d9c9b6d54c07f11dd041b9b365db4d2e85653101"
+  },
+  {
+    "name": "Transfer",
+    "terms": [
+      "PhilLib.ChineseRoom.Transfer",
+      "PhilLib.Nicod.Transfer",
+      "PhilLib.Skepticism.Transfer",
+      "PhilLib.Title.Transfer"
+    ],
+    "policy": "distinct",
+    "distinction": "ChineseRoom transfers understanding from system to operator after internalization. Nicod closes a rule under equivalent hypotheses. Skepticism changes analysis across modus ponens. Title records a licensed or unlicensed transaction.",
+    "condition": "Preserve the attribution level, equivalence test, premise and conclusion contexts, or grantor and recipient respectively. A transaction certificate leaves prior title open.",
+    "fingerprint": "8a9b09a2c6597697d0f76f31a157784ee23f91d882d02328d1e3876fc0a1bfb5"
+  },
+  {
+    "name": "Twins",
+    "terms": [
+      "PhilLib.Evidence.Twins",
+      "PhilLib.Language.Externalism.Twins"
+    ],
+    "policy": "forward",
+    "distinction": "Evidence requires knowledge in one case and falsity in a mental duplicate. Externalism requires different extensions at equal narrow states.",
+    "condition": "Use the mental description as state and the full truth profile as extension. Factivity gives an extension difference. An extension difference alone need involve no known proposition.",
+    "fingerprint": "88e78ab37fa028741001c6d6eb165ace0cf5223d130e299fdc15cea5a9dbcaf9"
+  },
+  {
+    "name": "Uniform",
+    "terms": [
+      "PhilLib.Dependence.Uniform",
+      "PhilLib.Exclusion.Uniform",
+      "PhilLib.Language.ProjectionOrders.Uniform",
+      "PhilLib.Language.RevisionTruth.Uniform",
+      "PhilLib.Prevention.Uniform"
+    ],
+    "policy": "mixed",
+    "distinction": "Dependence fixes an individual across relevant worlds. Exclusion fixes a sufficient mental kind across cases. ProjectionOrders fixes an order across context. RevisionTruth fixes a bound and verdict across starts. Prevention fixes a cost category across available plans.",
+    "condition": "Reuse the common-witness quantifier pattern only with the original restrictions on existence, cases, context, run stages or availability. A different witness per index weakens the requirement.",
+    "fingerprint": "b1eef5ff0fa3815e62bb8dda1c6b9fef924fc6aaf34ca58e82841f8dc5fff62a"
+  },
+  {
+    "name": "UniqueAt",
+    "terms": [
+      "PhilLib.Counterpart.UniqueAt",
+      "PhilLib.PersonalIdentity.UniqueAt"
+    ],
+    "policy": "conditional",
+    "distinction": "Counterpart requires at most one candidate in a target world. PersonalIdentity requires a specified continuer and uniqueness at its date.",
+    "condition": "Represent the target world by exactly the stages at that date and retain the proposed continuation edge. The local tests then agree without importing counterpart laws or assuming every date is occupied.",
+    "fingerprint": "bb3bd67275d0599f4abeda21f44888c84fa4206a7d4ab68b1de2e161ebb3e07e"
+  },
+  {
+    "name": "Use",
+    "terms": [
+      "PhilLib.Language.Externalism.Water.Use",
+      "PhilLib.Language.GodelSchmidt.Use"
+    ],
+    "policy": "distinct",
+    "distinction": "Water pairs Earth and Twin Earth uses before chemical identification. GodelSchmidt distinguishes a baptism, a teacher and a learner.",
+    "condition": "Specify whether uses are paired environmental duplicates or successive links of a naming chain. Cross-environment comparison supplies no borrowing order.",
+    "fingerprint": "c9c39de73c3f4bd5324bfbab0cf8b3e9ac2d2cd7d218691b68ef71d7e7f1717b"
+  },
+  {
+    "name": "Valid",
+    "terms": [
+      "PhilLib.Title.Valid",
+      "PhilLib.Valid"
+    ],
+    "policy": "distinct",
+    "distinction": "Title checks entitlement of the terminal holder under a particular record. Logical validity requires truth throughout the world type.",
+    "condition": "A predicate of valid histories can itself be tested globally. One valid history does not license a universal verdict over records. The universe of the world type is independent of the issue of its inhabitation.",
+    "fingerprint": "923d98583f8c97cac4754dd14bcd5423b937794203d5de5ac5bf4dfb5493acca"
+  },
+  {
+    "name": "Validates",
+    "terms": [
+      "PhilLib.CK.Validates",
+      "PhilLib.Modal.Validates"
+    ],
+    "policy": "distinct",
+    "distinction": "CK quantifies over theorems of a conditional extension on a selection function. Modal quantifies over theorems of a normal system on an accessibility relation.",
+    "condition": "Preserve valuation and global truth quantifiers. Moving a validation result requires translating formulas, preserving evaluation and relating the two derivation systems.",
+    "fingerprint": "97c618f481edcb6a27266441304f5a7125945a204f3d2a441f78424e4be88c6b"
+  },
+  {
+    "name": "Variation",
+    "terms": [
+      "PhilLib.Inventory.Variation",
+      "PhilLib.Language.Externalism.Variation"
+    ],
+    "policy": "distinct",
+    "distinction": "Inventory detects an object missing at one world and present elsewhere. Externalism detects different meanings at equal narrow states.",
+    "condition": "Supply a domain predicate for novelty or two readouts for semantic variation. Semantic differences need no change in the stock of individuals.",
+    "fingerprint": "6941123a9ecf5b6696194abc060dbbe57e1c0e8263b9073dc312ffa202761d6e"
+  },
+  {
+    "name": "Viable",
+    "terms": [
+      "PhilLib.SocialChoice.Sen.RightsScope.Viable",
+      "PhilLib.UniversalLaw.Viable"
+    ],
+    "policy": "distinct",
+    "distinction": "RightsScope requires an undefeated member in each nonempty menu. UniversalLaw requires effectiveness for each triggered agent under universal adoption.",
+    "condition": "Distinguish the existential choice within a menu from the universal test over adopters. With no triggers the latter has no instances to check.",
+    "fingerprint": "79067042de3b9e9ab2b9a0023021823d7798b2b338547b0730c68c08ba7593c4"
+  },
+  {
+    "name": "Weak",
+    "terms": [
+      "PhilLib.Language.Implicature.Weak",
+      "PhilLib.Ravens.Scope.Weak",
+      "PhilLib.Supervenience.Weak"
+    ],
+    "policy": "distinct",
+    "distinction": "Implicature withholds belief in a stronger alternative. RavenScope combines positive support, contraposition invariance and exclusion of counterexamples. Supervenience compares duplicates within each world.",
+    "condition": "Check the appropriate comparison independently. Nonbelief leaves the opposite belief open, support rules need their own hypothesis semantics and within-world agreement leaves cross-world variation open.",
+    "fingerprint": "1c8bf810f9b4c637939771f1f94e5b85880a470ebcb3231112e0efeb9ceded18"
+  },
+  {
+    "name": "Wins",
+    "terms": [
+      "PhilLib.Abduction.Wins",
+      "PhilLib.SocialChoice.Wins"
+    ],
+    "policy": "distinct",
+    "distinction": "Abduction requires a live candidate strictly ahead of every live rival. SocialChoice tests coalition decisiveness on a pair across profiles with exactly that coalition in favor.",
+    "condition": "Fix the live set and merit score for explanatory choice. A social result also needs a welfare rule and the specified pattern of individual rankings.",
+    "fingerprint": "d7b496266b5e231ca48e264f4248691b99c6a30dcb1a036d9c5e581528d34f75"
+  },
+  {
+    "name": "World",
+    "terms": [
+      "PhilLib.Agreement.Original.World",
+      "PhilLib.Deontic.Chisholm.World",
+      "PhilLib.FalseLemmas.Cities.World",
+      "PhilLib.FalseLemmas.Job.World",
+      "PhilLib.Gettier.Ford.World",
+      "PhilLib.Ravens.World",
+      "PhilLib.Tracking.Zoo.World"
+    ],
+    "policy": "mixed",
+    "distinction": "Agreement uses four prior states. Chisholm pairs going and telling. Cities records ownership, rental and location. Job records hiring and coins. Ford compresses the disjunction to three cases. Ravens pairs sample objects. Zoo distinguishes four animal appearances or species.",
+    "condition": "Map Cities to Ford by prioritizing ownership, then Barcelona, then neither. This preserves that disjunction while dropping rental and other locations. Other transfers must respect the relevant prior, obligations, hiring facts, sampling or similarity order.",
+    "fingerprint": "1e6a87a6393ff808f4ae1b6b76e9b72d90919d1971a13c43fc74a9c062344a8d"
+  },
+  {
+    "name": "access",
+    "terms": [
+      "PhilLib.Histories.access",
+      "PhilLib.Tense.access"
+    ],
+    "policy": "conditional",
+    "distinction": "Histories relates histories with matching past and law. Tense keeps the supplied relation for the future and reverses it for the past.",
+    "condition": "With history access as the input relation both directions coincide by symmetry. Treating this equivalence as temporal precedence would require separate justification.",
+    "fingerprint": "8c12f666b16e0a2821195773afec819b1b1d9dc95816c7a7fe2b6a3a8a216905"
+  },
+  {
+    "name": "assertion",
+    "terms": [
+      "PhilLib.Language.Projection.assertion",
+      "PhilLib.MoralClaims.assertion"
+    ],
+    "policy": "distinct",
+    "distinction": "Projection builds disjoint positive and negative supports from a proposition and its negation. MoralClaims constructs speech with a single item and optional Boolean verdicts at two stances.",
+    "condition": "Evaluate the speech at a stance and require a present verdict before using a total assertion. An absent verdict would otherwise be collapsed into a classical answer.",
+    "fingerprint": "88f05baacd71e14c14e2ad874bec4891f0bcb5e502e641c926936e49cd0b0ea1"
+  },
+  {
+    "name": "atom",
+    "terms": [
+      "PhilLib.Credence.atom",
+      "PhilLib.FO.Free.atom"
+    ],
+    "policy": "distinct",
+    "distinction": "Credence returns the singleton event of a given possibility. Free logic assigns supports for a predication according to argument definedness and the selected policy.",
+    "condition": "A singleton test uses decidable equality. Neither a choice of denotation policy nor undefined predication is encoded in this event.",
+    "fingerprint": "b7d8b07a157bb154746915783821819ec0bfea1211326296b7b16edce5849f6b"
+  },
+  {
+    "name": "biased",
+    "terms": [
+      "PhilLib.Agreement.Example.biased",
+      "PhilLib.Epistemology.biased"
+    ],
+    "policy": "distinct",
+    "distinction": "Agreement gives the favored Boolean state twice the weight of its rival, with both weights positive. Epistemology admits only the true state as a belief alternative.",
+    "condition": "Selecting maximizers with true favored would reproduce the relation. Selecting all positive-weight states would retain false as well. The relation alone does not specify odds.",
+    "fingerprint": "dc967eefe541af8aac776bae90fa6bdd1d5fad89260ef1b24191a5432734ab43"
+  },
+  {
+    "name": "byRank",
+    "terms": [
+      "PhilLib.Closeness.byRank",
+      "PhilLib.SocialChoice.byRank"
+    ],
+    "policy": "exact",
+    "distinction": "Closeness produces a weak total preorder from the row at a base world. SocialChoice uses a strict comparison of numerical ranks.",
+    "condition": "Fix the same row. Strict preference is the asymmetric part of closeness and weak closeness is absence of reverse preference. Both conversions retain ties and neither recovers rank magnitudes.",
+    "fingerprint": "6d5656a7f5ae53018bd338eaec8bfbc14c51dbdc6d9fdd044f6c46efd010a7d3"
+  },
+  {
+    "name": "cell",
+    "terms": [
+      "PhilLib.Epistemology.BeliefScope.cell",
+      "PhilLib.Ravens.cell"
+    ],
+    "policy": "distinct",
+    "distinction": "BeliefScope compares two worlds by equality of their entire belief neighborhoods. Ravens looks up a count by hypothesis and evidence bits.",
+    "condition": "Choose a sampling scheme and two predicates to obtain a contingency table. Equal doxastic neighborhoods supply no frequencies.",
+    "fingerprint": "e9bc214110b0686f075627bcbd66f2e5218a97210b9b27ea38312194ba9c1701"
+  },
+  {
+    "name": "chain",
+    "terms": [
+      "PhilLib.CK.chain",
+      "PhilLib.Cosmological.chain",
+      "PhilLib.IPC.chain"
+    ],
+    "policy": "distinct",
+    "distinction": "CK folds implications over a finite premise list. Cosmological uses strict natural order for explanation with arbitrary dates. IPC orders four information stages reflexively.",
+    "condition": "Preserve the direction and reflexivity of each relation. A curried formula has no built-in order of temporal, explanatory or informational growth.",
+    "fingerprint": "514a9cdbac301446f2e4157f00511bcd13afa7da35be5c28a4b9fff1677cae14"
+  },
+  {
+    "name": "claim",
+    "terms": [
+      "PhilLib.FalseLemmas.Cities.claim",
+      "PhilLib.MethodTracking.claim"
+    ],
+    "policy": "distinct",
+    "distinction": "Cities evaluates Ford ownership or being in the named location. MethodTracking selects only the distinguished point of an option type.",
+    "condition": "To preserve truth by a world map, the preimage of the distinguished point must equal the chosen disjunction. Belief, method and deduction data still need their own maps.",
+    "fingerprint": "d0eec34a67fb46cdda0ce79ebfee2c30dc46f1da6d81e481fee35ef156af2028"
+  },
+  {
+    "name": "complement",
+    "terms": [
+      "PhilLib.BeliefRevision.complement",
+      "PhilLib.Confirmation.complement"
+    ],
+    "policy": "conditional",
+    "distinction": "BeliefRevision negates a proposition pointwise. Confirmation exchanges hypothesis and rival rows while preserving the evidence column and table admissibility.",
+    "condition": "Interpret the rows as the truth and falsity cases of the same proposition, keeping evidence fixed. Complement then commutes with reading the row counts, without reconstructing any worlds.",
+    "fingerprint": "9f06722c9cf04b32c45c475cc61911b67793e28185bcbebc73d202578a2d77b1"
+  },
+  {
+    "name": "conclusion",
+    "terms": [
+      "PhilLib.FalseLemmas.Job.conclusion",
+      "PhilLib.Gettier.Ford.conclusion"
+    ],
+    "policy": "distinct",
+    "distinction": "Job counts the coins of whoever is hired. Ford states an ownership or location disjunction in a different space.",
+    "condition": "Reusing a false-lemma argument requires checking the specific premise, entailment and accidental truth of each conclusion separately.",
+    "fingerprint": "b858531c414e8cc8e99521c48ce55915131e2e437ca83502f9becf278cb4f1e3"
+  },
+  {
+    "name": "condition",
+    "terms": [
+      "PhilLib.Credence.condition",
+      "PhilLib.Modal.condition"
+    ],
+    "policy": "distinct",
+    "distinction": "Credence constructs a new book with prices for intersections scaled by a positive evidence price. Modal selects a property of a frame for an axiom schema.",
+    "condition": "A successful update requires a positive quote. A frame correspondence needs an accessibility relation and the relevant schema. Neither operation tests the other.",
+    "fingerprint": "88878805f5a3cba381d119901bbbd8d05c4fb5ce4089aad7bc6190ac6ce88b88"
+  },
+  {
+    "name": "constant",
+    "terms": [
+      "PhilLib.MethodTracking.constant",
+      "PhilLib.MoralClaims.constant"
+    ],
+    "policy": "distinct",
+    "distinction": "MethodTracking marks a method as used at every world in an arbitrary tracking scene. MoralClaims gives a uniformly positive factual report across stances.",
+    "condition": "Unrestricted method use retains the original variation in beliefs and truth. A constant verdict does not describe which method produced it.",
+    "fingerprint": "b0f5d96926287332a2e7502abcb5e76d54b3a2322ed43f99fa74d4ea6d6bb03b"
+  },
+  {
+    "name": "contest",
+    "terms": [
+      "PhilLib.Abduction.contest",
+      "PhilLib.Evil.contest"
+    ],
+    "policy": "distinct",
+    "distinction": "Abduction scores two theories that fit the observations but disagree on a hidden answer. Evil sets observation weights for theism, indifference and a residual block.",
+    "condition": "To relate the examples specify how likelihoods generate merit and which rivals are pooled. A two-candidate merit ranking gives no residual weight.",
+    "fingerprint": "f99c24d600591c4dff21f39d338ce3c392e2a773c85e3d13c65756d1410e4068"
+  },
+  {
+    "name": "context",
+    "terms": [
+      "PhilLib.ManyValued.Sequent.context",
+      "PhilLib.Skepticism.context"
+    ],
+    "policy": "distinct",
+    "distinction": "Sequent context is membership in a list of premises. Skepticism extends relevance by context while retaining belief and normal support.",
+    "condition": "Use premise membership for satisfaction and a policy index for alternative selection. Adding premises and adding relevant worlds affect different arguments of an inference.",
+    "fingerprint": "89034e9abd19a0a28a0e6eaba48dd51d4c3261d3c5cae1c3e99f57f1cd274c2f"
+  },
+  {
+    "name": "date",
+    "terms": [
+      "PhilLib.PersonalIdentity.DelayedSplit.date",
+      "PhilLib.PersonalIdentity.Split.date",
+      "PhilLib.Theseus.date"
+    ],
+    "policy": "mixed",
+    "distinction": "Split places rivals at date one. DelayedSplit puts them at two after a middle stage. Theseus dates service by repairs and any reconstructed hull alongside the final service stage.",
+    "condition": "A one-repair rebuild can match the immediate split chronology, and two repairs the delayed one. Equal dates alone never identify rivals or transfer psychological or material continuity.",
+    "fingerprint": "d08c862d2b903e95839320e30e23e4a3ded41a407d2aa9017daf1d2ebf5b1b13"
+  },
+  {
+    "name": "delayed",
+    "terms": [
+      "PhilLib.Time.Examples.delayed",
+      "PhilLib.Witnesses.delayed"
+    ],
+    "policy": "distinct",
+    "distinction": "Time gives two paths with a common first future node before branching. Witnesses makes a single candidate verifiable from stage one on a four-point chain.",
+    "condition": "Distinguish the shared initial segment of histories from the onset of persistent verification. A common future event need have no evidential significance.",
+    "fingerprint": "d0da05b36921e0809936237b38c2da16dcd6657afea40d00772a59224e07057e"
+  },
+  {
+    "name": "denote",
+    "terms": [
+      "PhilLib.Language.Character.denote",
+      "PhilLib.Language.Venus.denote"
+    ],
+    "policy": "lossy",
+    "distinction": "Character sends a contribution to a world-indexed bearer. Venus sends two guises to one object despite different recognition verdicts.",
+    "condition": "Lift the Venus referent to an object contribution. Its constant denotation reproduces reference in every circumstance while losing the guise needed to recover recognition.",
+    "fingerprint": "078f1e5a6a6d582556869f842366b291419bf2e993ace6fce146730334fa227d"
+  },
+  {
+    "name": "direct",
+    "terms": [
+      "PhilLib.Causation.Examples.direct",
+      "PhilLib.Science.direct"
+    ],
+    "policy": "conditional",
+    "distinction": "The causal situation fixes both actual inputs at true and copies the first input to the outcome. The science model copies the background to treatment and treatment to outcome.",
+    "condition": "Use asModel with the second input as background to compare interventions. All treatment responses coincide. Natural treatments and observations disagree at false background.",
+    "fingerprint": "50914cc2b2536d53f0ef84d9faab2c691374879f4d773b35c23583f2b6f312f0"
+  }
+]

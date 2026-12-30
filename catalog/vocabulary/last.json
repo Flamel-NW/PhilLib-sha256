@@ -1,0 +1,608 @@
+[
+  {
+    "name": "embed",
+    "terms": [
+      "PhilLib.Relevance.embed",
+      "PhilLib.Semantics.Translation.embed",
+      "PhilLib.SocialChoice.Weak.embed"
+    ],
+    "policy": "mixed",
+    "distinction": "A fragment inclusion, a translation adding a letter and a strict ballot viewed as weak act on different data.",
+    "condition": "For each map check separately what a reduct recovers and whether new target objects have preimages.",
+    "fingerprint": "310fa51d8c5d367f80069a34cab1fe1d606cc823af699fe466be3045b06a0dd5"
+  },
+  {
+    "name": "eval",
+    "terms": [
+      "PhilLib.CK.eval",
+      "PhilLib.FO.eval",
+      "PhilLib.LTL.eval",
+      "PhilLib.Language.Monadic.eval",
+      "PhilLib.Language.Projection.eval",
+      "PhilLib.ManyValued.eval",
+      "PhilLib.Modal.eval",
+      "PhilLib.Relevance.eval",
+      "PhilLib.Tense.eval"
+    ],
+    "policy": "mixed",
+    "distinction": "First-order and monadic satisfaction use assignments. Modal, conditional, temporal and relevance clauses read different frames. Support-based evaluators return finer values than positive truth.",
+    "condition": "Compare the monadic fragment by restricting relations and translating syntax. Crossing other languages also needs a connective interpretation and a designated-value policy.",
+    "fingerprint": "76eef893aab5b362fa74d36e75cf564dd05338a2c1c0db129913608b45fea516"
+  },
+  {
+    "name": "extend",
+    "terms": [
+      "PhilLib.FO.extend",
+      "PhilLib.FregeStep.extend",
+      "PhilLib.Language.Monadic.extend",
+      "PhilLib.Population.extend",
+      "PhilLib.Ravens.Scope.extend",
+      "PhilLib.SocialChoice.Ballot.extend"
+    ],
+    "policy": "mixed",
+    "distinction": "Two assignment extensions introduce a variable at none. The other operations enlarge a map, population, confirmation rule or ballot.",
+    "condition": "Use the common Option convention only for the two binders. Extending an order off a subset requires additional ranking data.",
+    "fingerprint": "0e08bc4c3507d911e96a7a1ce4507127b63159b1e1c5c49f85f9fe72b832893d"
+  },
+  {
+    "name": "fixed",
+    "terms": [
+      "PhilLib.FolkTheory.fixed",
+      "PhilLib.Science.Mediation.fixed",
+      "PhilLib.Supervenience.Profile.fixed"
+    ],
+    "policy": "distinct",
+    "distinction": "Fixing a recognitional parameter, holding a mediator constant and testing global supervenience on fixed data play different roles.",
+    "condition": "Distinguish a model constructor from a predicate on profiles. Holding a mediator fixed also specifies which structural equation is bypassed.",
+    "fingerprint": "0dff57e18176ed185ac12fc29fb441e82ecd5543c47a39fb562279859e5a5ad7"
+  },
+  {
+    "name": "fork",
+    "terms": [
+      "PhilLib.IPC.fork",
+      "PhilLib.PersonalIdentity.FissionScope.Skipped.fork",
+      "PhilLib.PersonalIdentity.Split.fork",
+      "PhilLib.Time.Examples.fork"
+    ],
+    "policy": "mixed",
+    "distinction": "A reflexive Kripke frame, two branching continuity diagrams and a temporal cone all depict alternatives.",
+    "condition": "Compare immediate successors after specifying stages and edge closure. Reflexive reachability would introduce self-links absent from the split diagrams.",
+    "fingerprint": "46e80506341a958dc6b2bc325e511b0171713931295a5e5066829e4bbc7ee8ed"
+  },
+  {
+    "name": "holds",
+    "terms": [
+      "PhilLib.FO.holds",
+      "PhilLib.Language.Monadic.holds",
+      "PhilLib.Ravens.Law.holds"
+    ],
+    "policy": "mixed",
+    "distinction": "Two notions of sentence satisfaction close an empty assignment. A raven law instead tests an instance of a material conditional.",
+    "condition": "Translate a monadic sentence and forget unused relations. Turn a law into a sentence only after specifying a domain and quantification.",
+    "fingerprint": "275800ba8a11a2673cba34890cd54a1aeeed7d2bf7b367e72db13ca101a193d6"
+  },
+  {
+    "name": "input",
+    "terms": [
+      "PhilLib.Language.FixedPointTruth.input",
+      "PhilLib.Language.ProjectionOrders.input"
+    ],
+    "policy": "distinct",
+    "distinction": "Truth iteration combines ground information with a candidate valuation. Projection order selects one of two inputs at a point.",
+    "condition": "Keep the ground and name tags separate from the Boolean position selector.",
+    "fingerprint": "6f17fdbb208aabc8abe906e1f8cfae758c9424909f14d3853b7b29cc060d6923"
+  },
+  {
+    "name": "join",
+    "terms": [
+      "PhilLib.IPC.join",
+      "PhilLib.Semantics.Alignment.join"
+    ],
+    "policy": "distinct",
+    "distinction": "The IPC helper encodes classical disjunction in modal syntax. Alignment composition forms pairs matching at an intermediate object.",
+    "condition": "Interpret disjunction through evaluation. Compose comparisons through equality of the actual intermediate readings.",
+    "fingerprint": "b5d941e6e596fd8f50f32eb10d8e1bc7e30ce002c4e42aab0280401a17c2b6f1"
+  },
+  {
+    "name": "joint",
+    "terms": [
+      "PhilLib.Causation.Examples.joint",
+      "PhilLib.Comparison.joint",
+      "PhilLib.Supervenience.Profile.joint"
+    ],
+    "policy": "mixed",
+    "distinction": "An example of conjunctive causation is a situation. A comparison tests every indexed premise and the supervenience profile tests two constraints.",
+    "condition": "A Boolean index can package exactly the two profile constraints. Causal contribution requires the separate response table.",
+    "fingerprint": "80364e36985bb019949ccf435776dd35116347ea2e8ff6dbdf204ee2e56f26dd"
+  },
+  {
+    "name": "link",
+    "terms": [
+      "PhilLib.Initiation.link",
+      "PhilLib.PersonalIdentity.DelayedSplit.link"
+    ],
+    "policy": "distinct",
+    "distinction": "Initiation extracts production from events. Delayed fission lists particular continuity links between stages.",
+    "condition": "A shared binary relation type leaves production, continuity and their transitive closures unspecified.",
+    "fingerprint": "14be3c7cd3a1765622579511e1ac25be5473299a227780395799048818ae017e"
+  },
+  {
+    "name": "loan",
+    "terms": [
+      "PhilLib.Art.loan",
+      "PhilLib.UniversalLaw.loan"
+    ],
+    "policy": "distinct",
+    "distinction": "A test archive for art classification and a maxim about borrowing supply different objects of assessment.",
+    "condition": "Specify agents, adoption and circumstances before applying a maxim. Archive scores supply none of these.",
+    "fingerprint": "5bc8493983ba779d5da3e8b22039a9bc59b66219aafff2f42d33d766ec977c1c"
+  },
+  {
+    "name": "mass",
+    "terms": [
+      "PhilLib.Agreement.mass",
+      "PhilLib.Newcomb.Row.mass"
+    ],
+    "policy": "exact",
+    "distinction": "Full-event mass on two distinct Boolean cells sums the counts in a Newcomb row.",
+    "condition": "Enumerate full then empty once each and use the row counts as weights. Equality concerns the total only and needs no positive denominator.",
+    "fingerprint": "b8b0a749beff25ec1292c8a6f12eff426331f3c448d27a76dac6a3fc4aa6ae0f"
+  },
+  {
+    "name": "meet",
+    "terms": [
+      "PhilLib.Credence.meet",
+      "PhilLib.IPC.meet"
+    ],
+    "policy": "conditional",
+    "distinction": "An intersection of decidable events can represent classical conjunction encoded in modal implication and falsity.",
+    "condition": "Read both modal operands by their truth events at the same points. This comparison uses classical evaluation and says nothing about proof syntax.",
+    "fingerprint": "5cf5cb742fda8b75eccb3999f1fc68d63fd7d3771aa35aea3870ebf49db0ca9a"
+  },
+  {
+    "name": "negate",
+    "terms": [
+      "PhilLib.Language.Projection.negate",
+      "PhilLib.ManyValued.Value.negate"
+    ],
+    "policy": "forward",
+    "distinction": "Swapping the two supports commutes with forgetting the disjointness proof of partial truth.",
+    "condition": "The reverse construction requires disjointness. A value supported both positively and negatively has no partial preimage.",
+    "fingerprint": "9d02d8e6c7c3a56682d045a965a4a05c83088ad53599e5a4f1256ade9d5706e3"
+  },
+  {
+    "name": "observe",
+    "terms": [
+      "PhilLib.Agreement.observe",
+      "PhilLib.Science.observe"
+    ],
+    "policy": "distinct",
+    "distinction": "A signal induces an equivalence partition. Observation in a structural model returns the realized treatment and response.",
+    "condition": "An observed pair may serve as a signal with decidable equality. Its cells alone cannot specify responses to interventions.",
+    "fingerprint": "7b083f8915038d1286811fccd75d6ea2200e147b3615e238b890d55f88ac3ffb"
+  },
+  {
+    "name": "pair",
+    "terms": [
+      "PhilLib.Essence.pair",
+      "PhilLib.Evidence.pair",
+      "PhilLib.Initiation.pair",
+      "PhilLib.Language.Externalism.pair",
+      "PhilLib.Language.Monadic.pair",
+      "PhilLib.Language.ProjectionOrders.pair"
+    ],
+    "policy": "mixed",
+    "distinction": "Several constructors build small models of essence, evidence, agency or externalism. The two syntactic constructors form a binary predication or an ordered conjunction.",
+    "condition": "Compare models through named observables. Predicate arity and evaluation order require different syntax maps.",
+    "fingerprint": "6108adbb401481ede0d7edc1aee86159d30ee028a21fddc9b5a610a27750b48f"
+  },
+  {
+    "name": "paired",
+    "terms": [
+      "PhilLib.Language.MaterialInference.paired",
+      "PhilLib.Standards.paired"
+    ],
+    "policy": "distinct",
+    "distinction": "One practice requires two premises to license a conclusion. A standards bridge uses a pair of mental duplicates with process samples.",
+    "condition": "Identify a premise language and a sampling rule before linking inferential license to an evidential classification.",
+    "fingerprint": "35de47e30c74f97a252dfb46f956c70b6b13770e76370d10ea3450ba3f673c6b"
+  },
+  {
+    "name": "part",
+    "terms": [
+      "PhilLib.ConditionalChoice.part",
+      "PhilLib.Mereology.BinaryParts.part",
+      "PhilLib.Mereology.Regions.part"
+    ],
+    "policy": "mixed",
+    "distinction": "One numerical summand belongs to a decision calculation. Prefix containment and inclusion are two mereological orders.",
+    "condition": "An order embedding between address and region models must preserve orientation and the chosen regions. Arithmetic decomposition has no such order built in.",
+    "fingerprint": "c03a12ca50d8ef37c687db116973b43bd5bb78f8a4ed57903c4113ca4d55090d"
+  },
+  {
+    "name": "payout",
+    "terms": [
+      "PhilLib.Credence.payout",
+      "PhilLib.Newcomb.payout"
+    ],
+    "policy": "distinct",
+    "distinction": "A book pays a scaled sum across bets. A Newcomb payoff depends on a forecast and a chosen act.",
+    "condition": "A comparison needs a coding of bets by acts, an account of box contents and a common unit of payment.",
+    "fingerprint": "28843dc548a16bc6c345894925d2c05d5b07ecfdd5c562cf672921feae4e0dcb"
+  },
+  {
+    "name": "pool",
+    "terms": [
+      "PhilLib.Decision.pool",
+      "PhilLib.Design.pool"
+    ],
+    "policy": "conditional",
+    "distinction": "Concatenating binary lottery tickets adds success and failure counts in the same way as pooling blocks.",
+    "condition": "Forget ticket order and count both outcomes with multiplicity. The block summary cannot recover the original sequence.",
+    "fingerprint": "83c7af2d4aa5f2c3e444ab15eb9f5d315701f4ceba40ed0ed9088eafd6d13307"
+  },
+  {
+    "name": "possible",
+    "terms": [
+      "PhilLib.Deontic.possible",
+      "PhilLib.Modal.possible"
+    ],
+    "policy": "lossy",
+    "distinction": "Taking the union of action outcomes supplies a frame for evaluating modal possibility but forgets which alternatives belong to one choice.",
+    "condition": "A diamond needs only one reachable witness. Guaranteeing the same proposition requires a nonempty action cell entirely inside it.",
+    "fingerprint": "00af5eafb89393416aa45c4c92a535b3631304b2fa5eddd7accb1424cdf715eb"
+  },
+  {
+    "name": "prediction",
+    "terms": [
+      "PhilLib.CausalKnowledge.prediction",
+      "PhilLib.Explanation.prediction"
+    ],
+    "policy": "distinct",
+    "distinction": "A history models a possible route of belief formation. An explanatory derivation supplies an empirical test.",
+    "condition": "A successful test needs an additional account of causal uptake to explain how a belief arose.",
+    "fingerprint": "a0c2d6f9c72b08b2d5da776c0e56409db4f8c83f4bc5e8381bbb2c846fafba32"
+  },
+  {
+    "name": "prior",
+    "terms": [
+      "PhilLib.Agreement.Example.prior",
+      "PhilLib.BeliefRevision.prior"
+    ],
+    "policy": "distinct",
+    "distinction": "A finite weighted prior and the worlds selected by revision on a tautology have different types of content.",
+    "condition": "Any passage to plausibility ranks must specify ties and support. Selected worlds alone do not specify probability ratios.",
+    "fingerprint": "ade8dd83feeba5868f146ae88216ab62574fe3af271a43604583d494e007d318"
+  },
+  {
+    "name": "priority",
+    "terms": [
+      "PhilLib.Distribution.priority",
+      "PhilLib.SocialChoice.Weak.priority"
+    ],
+    "policy": "distinct",
+    "distinction": "A concave welfare scale gives marginal priority to benefits. A ballot breaks indifference in a weak ranking.",
+    "condition": "Choose a welfare-to-ballot rule and a tie policy explicitly. The scale does not rank tied alternatives strictly.",
+    "fingerprint": "d5c151e3fdc33e839eb32caf20dd25e20b0675c3535f9430730c9fe9eb385b6a"
+  },
+  {
+    "name": "propositional",
+    "terms": [
+      "PhilLib.Modal.propositional",
+      "PhilLib.Tense.propositional"
+    ],
+    "policy": "conditional",
+    "distinction": "Both propositional skeletons evaluate implication and falsity while accepting external verdicts on opaque formulas.",
+    "condition": "Synchronize those verdicts under a modal-to-tense formula map preserving the propositional constructors. No tense converse law follows.",
+    "fingerprint": "687ca7adcdbf412a80176aad213f29c925df847df9f0478357642d1644040747"
+  },
+  {
+    "name": "regress",
+    "terms": [
+      "PhilLib.Cosmological.regress",
+      "PhilLib.Grounding.regress"
+    ],
+    "policy": "lossy",
+    "distinction": "Projecting the cosmological example to explanatory priority yields the grounding regress.",
+    "condition": "This projection discards contingency and dates. A different date assignment can preserve every explanatory edge.",
+    "fingerprint": "8c5917a37a196be5154098686d9f2668837b1acde3b43500a4932621c3eed17c"
+  },
+  {
+    "name": "relay",
+    "terms": [
+      "PhilLib.Language.GodelSchmidt.relay",
+      "PhilLib.Language.Transmission.relay"
+    ],
+    "policy": "mixed",
+    "distinction": "The two transmission histories differ in their number of uses and the switch controlling the final borrowing link.",
+    "condition": "Compare a specified segment or reachable source after checking the final link. Collapsing a chain may erase precisely the disputed break.",
+    "fingerprint": "8d9f0d086309325c00bad2cf38c57033232d2cb9849014427e13cc9f56773cbe"
+  },
+  {
+    "name": "rename",
+    "terms": [
+      "PhilLib.Language.Monadic.rename",
+      "PhilLib.Science.StructureFit.rename"
+    ],
+    "policy": "distinct",
+    "distinction": "Renaming monadic predicates translates formulas. A structural renaming acts on pairs of objects in a tested response.",
+    "condition": "Distinguish reindexing vocabulary from permuting a domain under an observational constraint.",
+    "fingerprint": "db4fd45b7d7da2582307873541f4cbff0736ac56148f2f0b509d96756ea20791"
+  },
+  {
+    "name": "replace",
+    "terms": [
+      "PhilLib.FO.replace",
+      "PhilLib.ManyValued.replace"
+    ],
+    "policy": "distinct",
+    "distinction": "First-order replacement rewrites term variables while many-valued replacement expands sentence letters into formulas.",
+    "condition": "Compare substitution laws through their separate valuation actions. Passing under a first-order binder requires a lifted substitution.",
+    "fingerprint": "fb57ed8b6f0759d999ef0a8b338091db12dea86572d56ef0452b32f290f22211"
+  },
+  {
+    "name": "report",
+    "terms": [
+      "PhilLib.CausalKnowledge.report",
+      "PhilLib.MoralClaims.report"
+    ],
+    "policy": "distinct",
+    "distinction": "An accuracy and warrant example builds a causal history. A moral reporting practice supplies a truth evaluation and a practical component.",
+    "condition": "Keep causal transmission separate from whether reporting performs a practical role.",
+    "fingerprint": "6fb95ca15612543955efb2b240e876f095dfdab056515218d1d5079d4879e56b"
+  },
+  {
+    "name": "reports",
+    "terms": [
+      "PhilLib.Agreement.Example.reports",
+      "PhilLib.Agreement.Original.reports",
+      "PhilLib.Language.RevisionTruth.reports"
+    ],
+    "policy": "mixed",
+    "distinction": "Two agreement examples assert pairs of posterior reports in different priors. Revision truth instead supplies a scheme of sentences about truth.",
+    "condition": "Identify the event, partition and conditioning point for posterior comparison. Stage-indexed truth revision needs a sentence interpreter.",
+    "fingerprint": "0b963cb389cf3c9acdd91c17868415ba1c9c1afe1c8073c63de12a5b53e1da36"
+  },
+  {
+    "name": "restrict",
+    "terms": [
+      "PhilLib.Comparison.restrict",
+      "PhilLib.PublicAnnouncement.restrict"
+    ],
+    "policy": "conditional",
+    "distinction": "Pullback to a subtype keeps the predicate on surviving models. Public restriction gates the two endpoints of a relation on the old domain.",
+    "condition": "On pairs of surviving endpoints the edges coincide. An excluded old point remains in the gated carrier with no surviving incident edges.",
+    "fingerprint": "03c59b3f93c26a5991197b02630559629b08ea200c5b8591c580b341215b5d22"
+  },
+  {
+    "name": "revise",
+    "terms": [
+      "PhilLib.BeliefRevision.revise",
+      "PhilLib.Language.RevisionTruth.revise"
+    ],
+    "policy": "distinct",
+    "distinction": "Conditioning by nearest worlds acts on an input proposition. Truth revision reevaluates named sentences under a hypothesis.",
+    "condition": "Specify whether the changing object is an information state or an extension of a truth predicate before comparing iterations.",
+    "fingerprint": "4de6319e46d75d83762dc7b33ed25d199ecfc30c7506d2ae5301dc9571c4ac0e"
+  },
+  {
+    "name": "sample",
+    "terms": [
+      "PhilLib.Art.sample",
+      "PhilLib.MathAccess.sample"
+    ],
+    "policy": "distinct",
+    "distinction": "A heterogeneous archive and a single mathematical object serve as fixtures for different theory comparisons.",
+    "condition": "Compare witness roles relative to their own theories. Enumeration alone gives no common interpretation.",
+    "fingerprint": "594b60f0c64c334fb954e972ed9189422e75e983524cd1143d6a2480b1a004c5"
+  },
+  {
+    "name": "scene",
+    "terms": [
+      "PhilLib.FalseLemmas.Cities.scene",
+      "PhilLib.FalseLemmas.Job.scene",
+      "PhilLib.Gettier.Ford.scene",
+      "PhilLib.Tracking.Zoo.scene"
+    ],
+    "policy": "mixed",
+    "distinction": "The job and cities cases and the Ford fixture use Gettier alternatives. Tracking at the zoo adds an actuality point and a ranking.",
+    "condition": "A tracking comparison needs a selection of nearby worlds and the proposition being tracked. Admitting an alternative alone does not fix its rank.",
+    "fingerprint": "91e72b395564588872c16f78c0aced0b76ddc93380a541eb8e2f7fcfce66699d"
+  },
+  {
+    "name": "score",
+    "terms": [
+      "PhilLib.Consequences.score",
+      "PhilLib.Decision.Scores.score",
+      "PhilLib.Reliability.score"
+    ],
+    "policy": "mixed",
+    "distinction": "A code payoff and an act score aggregate utilities. Reliability counts correct tokens within a reference class and retains the sample size.",
+    "condition": "Reduce a two-state score to a sum only after naming the acts and utilities. A correctness ratio also needs its denominator.",
+    "fingerprint": "916d53209394fd075ca38233b11f78599943e2d82b00ba7ed96ba19922910045"
+  },
+  {
+    "name": "singleton",
+    "terms": [
+      "PhilLib.Language.Character.singleton",
+      "PhilLib.Relevance.singleton"
+    ],
+    "policy": "distinct",
+    "distinction": "One construction rigidly describes a particular individual. The other builds a one-point relevance frame.",
+    "condition": "A description may pick one individual at every world even on a frame with many worlds.",
+    "fingerprint": "4618d5be8726c64340396a240b3f8698bab78844ad534be43c9793f1735dc600"
+  },
+  {
+    "name": "split",
+    "terms": [
+      "PhilLib.Armchair.split",
+      "PhilLib.Witnesses.split"
+    ],
+    "policy": "distinct",
+    "distinction": "A profile separates access to certain features. A Kripke valuation distinguishes branches through principal upsets.",
+    "condition": "To read the profile as forcing, specify a preorder and check persistence for every atomic assignment.",
+    "fingerprint": "274d6e850091a9669290369048913710d117f23ecd7aeae1d3228f42ee1c52b2"
+  },
+  {
+    "name": "standard",
+    "terms": [
+      "PhilLib.Newcomb.standard",
+      "PhilLib.Reliability.standard"
+    ],
+    "policy": "distinct",
+    "distinction": "The Newcomb stakes specify two positive payoffs. The reliability benchmark specifies a success fraction.",
+    "condition": "The two natural numbers have different roles. Changing currency and changing a reliability cutoff affect different judgments.",
+    "fingerprint": "6d4caae9760c85674bf526ee7c513abf32affa4e94666959be9cab7f29e2f8b2"
+  },
+  {
+    "name": "substitute",
+    "terms": [
+      "PhilLib.FO.substitute",
+      "PhilLib.Modal.substitute"
+    ],
+    "policy": "distinct",
+    "distinction": "A first-order substitution inserts terms without variable capture. A modal substitution inserts formulas for propositional atoms.",
+    "condition": "Use their separate truth lemmas. The term assignment and the valuation reduct live on different semantic structures.",
+    "fingerprint": "87f13dc118573108be81d69f49694b34997a7e9a9045dfb21610521e17dfc5fe"
+  },
+  {
+    "name": "swap",
+    "terms": [
+      "PhilLib.Causation.swap",
+      "PhilLib.Science.StructureFit.swap"
+    ],
+    "policy": "distinct",
+    "distinction": "One operation exchanges causal inputs and transposes a response. The other witnesses an allowed permutation of a particular network.",
+    "condition": "Renaming input roles need not preserve data about observed nodes. Check invariance against the actual observation map.",
+    "fingerprint": "59e3278e2f8d5a545c79aba21a7f6781d00cdabb0e114d706f3e7febab7b022f"
+  },
+  {
+    "name": "table",
+    "terms": [
+      "PhilLib.Design.table",
+      "PhilLib.Ravens.Scope.Sample.table",
+      "PhilLib.SocialChoice.Sen.RightsScope.table"
+    ],
+    "policy": "mixed",
+    "distinction": "Design contrasts two populations of counts and raven confirmation tabulates hypothesis and evidence. The rights example fills entries of a preference relation.",
+    "condition": "Declare row and column events and verify margins before transporting counts. A preference entry has no implied frequency.",
+    "fingerprint": "8037f126da8ce0e57c92bf167372fa95a21fec4eab14fb16b384af8275d5fcc0"
+  },
+  {
+    "name": "three",
+    "terms": [
+      "PhilLib.CauseMembership.three",
+      "PhilLib.Credence.three"
+    ],
+    "policy": "distinct",
+    "distinction": "One fixture has three settings of a causal variable. Another enumerates a space of three possibilities.",
+    "condition": "An equivalence of carriers supplies neither causal responses nor a distribution on states.",
+    "fingerprint": "f1de013f93281c3c2e8d9f130d5b8a719db059a7700b0e429f7228e030f0a6fe"
+  },
+  {
+    "name": "time",
+    "terms": [
+      "PhilLib.PersonalIdentity.FissionScope.Crossed.time",
+      "PhilLib.PersonalIdentity.FissionScope.Skipped.time",
+      "PhilLib.PersonalIdentity.FissionScope.SmallCrossed.time",
+      "PhilLib.PersonalIdentity.FissionScope.TwoDates.time",
+      "PhilLib.PersonalIdentity.Fusion.time"
+    ],
+    "policy": "mixed",
+    "distinction": "The five schedules attach dates to different continuity diagrams. Several schedules identify distinct stages at the same date.",
+    "condition": "Transport time inequalities by an order-preserving map. Reflection and recovery of stage identity require further conditions on ties.",
+    "fingerprint": "ce1d4216e8f87b018a1c359f39e1adda7c96cf2f952782752e926788fda33752"
+  },
+  {
+    "name": "total",
+    "terms": [
+      "PhilLib.ConditionalChoice.total",
+      "PhilLib.Credence.total",
+      "PhilLib.Decision.total",
+      "PhilLib.Inventory.total"
+    ],
+    "policy": "mixed",
+    "distinction": "Weighted book payouts and ticket sums agree after weighting each summand. Conditional choice sums over acts and inventory builds an object domain.",
+    "condition": "Keep multiplicities and weights fixed for arithmetic comparisons. The inventory model has no additive interpretation.",
+    "fingerprint": "338ef5a1c29896ee2f789d9329222634406002dbf815ef8676598b90868de4a8"
+  },
+  {
+    "name": "translation",
+    "terms": [
+      "PhilLib.Language.Monadic.translation",
+      "PhilLib.Modal.translation"
+    ],
+    "policy": "distinct",
+    "distinction": "Predicate renaming and substitution of modal formulas instantiate the satisfaction-preserving interface for different source and target languages.",
+    "condition": "Use the common translation laws at each typed instance. Composing them would first require an interpretation between monadic sentences and modal formulas.",
+    "fingerprint": "70543fd6133c097364fb7c999b292bd61bb69a888838a6f1a22cefff1f97bb17"
+  },
+  {
+    "name": "trial",
+    "terms": [
+      "PhilLib.MathAccess.trial",
+      "PhilLib.SleepingBeauty.trial",
+      "PhilLib.Virtue.trial"
+    ],
+    "policy": "distinct",
+    "distinction": "A mathematical practice witness, a projection from awakening centers to tosses and a model of cognitive performance have different sample units.",
+    "condition": "Count centers and tosses separately. Neither the practice nor the performance fixture specifies a sampling protocol.",
+    "fingerprint": "984559d1e850dd4080fe809dc6f43fed696b6b6f9b300e77fa719665a97cd199"
+  },
+  {
+    "name": "twins",
+    "terms": [
+      "PhilLib.Counterpart.twins",
+      "PhilLib.Relevance.twins"
+    ],
+    "policy": "distinct",
+    "distinction": "An atlas relates counterparts across world membership data. A relevance frame pairs points by its negation operation.",
+    "condition": "A counterpart tie need not select a unique image or implement an involutive negation.",
+    "fingerprint": "3ce0a8b5e426a41d63bffa659d3fc3121f0869dd8c7e6774a5798e1847b94b39"
+  },
+  {
+    "name": "uniform",
+    "terms": [
+      "PhilLib.Agreement.Original.uniform",
+      "PhilLib.Language.Monadic.uniform",
+      "PhilLib.Population.uniform"
+    ],
+    "policy": "mixed",
+    "distinction": "Equal state weights, one quantifier witness for all inputs and equal welfare per person impose uniformity on different objects.",
+    "condition": "Keep the quantifier order in view. Equality of individual welfare does not impose a probability over individuals.",
+    "fingerprint": "9154d62223e945fddc32949f1cbafe1b41ef0a031b8b474e59147b4ca6c513a5"
+  },
+  {
+    "name": "update",
+    "terms": [
+      "PhilLib.Language.Projection.update",
+      "PhilLib.NormEmbedding.update"
+    ],
+    "policy": "conditional",
+    "distinction": "Both updates retain live points meeting a sentence test. Projection reads positive support while normative admission uses complete assignments.",
+    "condition": "The outputs agree exactly when the two tests agree on live points under the chosen point map. The output does not distinguish gaps from negative support.",
+    "fingerprint": "1160430ed7858ee78318c7d6243b7c59519294a2e629898866cd496e054147a6"
+  },
+  {
+    "name": "value",
+    "terms": [
+      "PhilLib.ConditionalChoice.value",
+      "PhilLib.FO.value"
+    ],
+    "policy": "distinct",
+    "distinction": "An intervention-dependent payoff and the denotation of a first-order term are different semantic outputs.",
+    "condition": "A payoff could be named by a term only after supplying a suitable domain, signature and interpretation.",
+    "fingerprint": "a37e055e8613057b50899a2998d1decdf36e3b65f82749b0c856f59559bc8009"
+  },
+  {
+    "name": "weighted",
+    "terms": [
+      "PhilLib.Credence.weighted",
+      "PhilLib.Decision.weighted"
+    ],
+    "policy": "conditional",
+    "distinction": "A normalized book quotes the mass of an event. A decision score computes a weighted utility numerator.",
+    "condition": "Use a zero-one indicator payoff on the same state enumeration and weights. Building the book also needs positive total mass.",
+    "fingerprint": "c724b3aca9ece50c408004ff1ff2883a4ede552dc6c76a0b41e2d93147a51390"
+  }
+]
