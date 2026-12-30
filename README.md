@@ -140,7 +140,17 @@ git = "https://github.com/Flamel-NW/PhilLib.git"
 rev = "0.3.0"
 ```
 
-For local development with an adjacent checkout named `PhilLib`, use the following block instead. Adjust the path to your checkout if necessary.
+PhilLib uses Git's SHA-256 object format. Lake 4.37.1 can initialize new dependencies as SHA-1, causing a `mismatched algorithms` error. **Before the first fetch in each fresh downstream checkout**, initialize only PhilLib's package directory. With the default Lake package layout, run these commands from the downstream project root.
+
+```sh
+git init --quiet --object-format=sha256 .lake/packages/PhilLib
+lake update
+lake build
+```
+
+Repeat the initialization step in fresh CI workspaces before Lake fetches dependencies. If a failed attempt already created a SHA-1 directory, move that directory aside first to preserve its contents. This setup leaves the Git format of other dependencies unchanged.
+
+For an extracted source archive or adjacent checkout named `PhilLib`, skip the Git initialization and use the following block instead of the Git dependency. Adjust the path to your checkout if necessary.
 
 ```toml
 [[require]]
